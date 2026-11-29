@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "something oddly satisfying",
     "a common misconception, debunked",
     "Did You Know: The World's Most Unexpected Travel Destination",
     "Did You Know: Travel Hacks",
@@ -199,15 +198,10 @@
     "Why Some Beaches Have Black or Pink Sand Instead of White",
     "Why Bananas Are Technically Berries But Strawberries Aren't",
     "The Train Route With No Roads for 1,700 Miles",
-    "The Village Where Every House Is Painted the Same Color"
+    "The Village Where Every House Is Painted the Same Color",
+    "The Bridge That Disappears Underwater Twice a Day"
   ],
   "videos": [
-    {
-      "title": "The Shanghai Maglev: A New Era in High-Speed Rail",
-      "url": "https://youtu.be/p2W63dCXtTs",
-      "format": "long",
-      "publishedAt": "2026-07-31T18:37:01.258Z"
-    },
     {
       "title": "The World's Oldest Tree Still Standing",
       "url": "https://youtu.be/p7miTowhjnc",
@@ -1507,6 +1501,13 @@
       "format": "short",
       "publishedAt": "2026-11-29T02:50:12.159Z",
       "sourcePoolItem": "The Village Where Every House Is Painted the Same Color"
+    },
+    {
+      "title": "Bridge of the Americas",
+      "url": "https://youtu.be/oFSmXRYqse8",
+      "format": "short",
+      "publishedAt": "2026-11-29T21:36:31.129Z",
+      "sourcePoolItem": "The Bridge That Disappears Underwater Twice a Day"
     }
   ]
 }
