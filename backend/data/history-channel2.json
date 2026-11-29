@@ -131,7 +131,8 @@
     "One Two Buckle My Shoe",
     "Counting Farm Animals",
     "Days of the Week Song",
-    "Head, Shoulders, Knees and Toes (Sing-Along Body Parts)"
+    "Head, Shoulders, Knees and Toes (Sing-Along Body Parts)",
+    "Humpty Dumpty"
   ],
   "videos": [
     {
@@ -1143,6 +1144,13 @@
       "format": "short",
       "publishedAt": "2026-11-28T20:43:23.005Z",
       "sourcePoolItem": "Head, Shoulders, Knees and Toes"
+    },
+    {
+      "title": "Humpty Dumpty Falls Apart! Counting the Pieces",
+      "url": "https://youtu.be/wTkn8QVsf5k",
+      "format": "short",
+      "publishedAt": "2026-11-29T21:07:53.280Z",
+      "sourcePoolItem": "Humpty Dumpty"
     }
   ]
 }
