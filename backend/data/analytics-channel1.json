@@ -1,36 +1,6 @@
 {
-  "fetchedAt": "2026-11-28T14:47:54.779Z",
+  "fetchedAt": "2026-11-29T14:48:48.117Z",
   "videos": [
-    {
-      "url": "https://youtu.be/pOsWf0o5sdk",
-      "title": "Fiji's Best Hidden Beaches for 2026 Travelers",
-      "format": "short",
-      "publishedAt": "2026-07-30T15:59:16.227Z",
-      "sourcePoolItem": null,
-      "viewCount": 96,
-      "likeCount": 2,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/qj5gvgRZ4eA",
-      "title": "The World's Most Abandoned Theme Parks",
-      "format": "short",
-      "publishedAt": "2026-07-30T23:11:53.274Z",
-      "sourcePoolItem": null,
-      "viewCount": 262,
-      "likeCount": 6,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/U5GCFmbXPwk",
-      "title": "Ancient Egyptians' Glassmaking Secrets",
-      "format": "short",
-      "publishedAt": "2026-07-31T16:06:55.318Z",
-      "sourcePoolItem": null,
-      "viewCount": 21,
-      "likeCount": 2,
-      "commentCount": 0
-    },
     {
       "url": "https://youtu.be/p2W63dCXtTs",
       "title": "The Shanghai Maglev: A New Era in High-Speed Rail",
@@ -187,7 +157,7 @@
       "format": "short",
       "publishedAt": "2026-08-08T14:36:00.009Z",
       "sourcePoolItem": null,
-      "viewCount": 568,
+      "viewCount": 569,
       "likeCount": 12,
       "commentCount": 0
     },
@@ -337,7 +307,7 @@
       "format": "long",
       "publishedAt": "2026-08-17T17:46:42.152Z",
       "sourcePoolItem": "The Forest Where Every Tree Grows Sideways",
-      "viewCount": 7,
+      "viewCount": 10,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -457,7 +427,7 @@
       "format": "short",
       "publishedAt": "2026-08-23T14:27:14.155Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 1467,
+      "viewCount": 1470,
       "likeCount": 28,
       "commentCount": 2
     },
@@ -477,7 +447,7 @@
       "format": "short",
       "publishedAt": "2026-08-24T14:49:40.869Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
-      "viewCount": 174,
+      "viewCount": 175,
       "likeCount": 3,
       "commentCount": 0
     },
@@ -647,7 +617,7 @@
       "format": "short",
       "publishedAt": "2026-09-01T23:56:20.318Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
-      "viewCount": 1039,
+      "viewCount": 1040,
       "likeCount": 24,
       "commentCount": 2
     },
@@ -1397,7 +1367,7 @@
       "format": "short",
       "publishedAt": "2026-10-12T01:05:44.850Z",
       "sourcePoolItem": null,
-      "viewCount": 929,
+      "viewCount": 930,
       "likeCount": 10,
       "commentCount": 0
     },
@@ -1407,7 +1377,7 @@
       "format": "short",
       "publishedAt": "2026-10-19T12:39:15.078Z",
       "sourcePoolItem": null,
-      "viewCount": 130,
+      "viewCount": 132,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1467,7 +1437,7 @@
       "format": "short",
       "publishedAt": "2026-10-22T18:53:33.514Z",
       "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
-      "viewCount": 18,
+      "viewCount": 19,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1557,7 +1527,7 @@
       "format": "short",
       "publishedAt": "2026-10-27T01:09:42.175Z",
       "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
-      "viewCount": 24,
+      "viewCount": 25,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1587,7 +1557,7 @@
       "format": "short",
       "publishedAt": "2026-10-29T01:34:19.015Z",
       "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
-      "viewCount": 13,
+      "viewCount": 14,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1727,7 +1697,7 @@
       "format": "long",
       "publishedAt": "2026-11-06T22:01:49.842Z",
       "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea",
-      "viewCount": 5,
+      "viewCount": 6,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1977,8 +1947,8 @@
       "format": "short",
       "publishedAt": "2026-11-26T22:49:30.046Z",
       "sourcePoolItem": "Sharks Existed Before Trees",
-      "viewCount": 13,
-      "likeCount": 2,
+      "viewCount": 14,
+      "likeCount": 3,
       "commentCount": 0
     },
     {
@@ -1987,7 +1957,7 @@
       "format": "short",
       "publishedAt": "2026-11-27T22:30:56.353Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "viewCount": 1075,
+      "viewCount": 1103,
       "likeCount": 31,
       "commentCount": 2
     },
@@ -1997,9 +1967,39 @@
       "format": "long",
       "publishedAt": "2026-11-28T00:28:02.197Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
-      "viewCount": 2,
+      "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/c6qhp5vHuhc",
+      "title": "1,700-Mile Rail Line With No Roads: Lifeline Stations Explained",
+      "format": "short",
+      "publishedAt": "2026-11-28T20:36:39.242Z",
+      "sourcePoolItem": "The Train Route With No Roads for 1,700 Miles",
+      "viewCount": 90,
+      "likeCount": 4,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/JbGUzQP7MOI",
+      "title": "Antarctica Is a Desert: Dry Air, Not Cold",
+      "format": "short",
+      "publishedAt": "2026-11-28T21:33:40.442Z",
+      "sourcePoolItem": "Antarctica Is Technically Classified as a Desert",
+      "viewCount": 121,
+      "likeCount": 2,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/QgvuZd9Xbfc",
+      "title": "Orkney's Unique Yellow Houses",
+      "format": "short",
+      "publishedAt": "2026-11-29T02:50:12.159Z",
+      "sourcePoolItem": "The Village Where Every House Is Painted the Same Color",
+      "viewCount": 1024,
+      "likeCount": 39,
+      "commentCount": 1
     }
   ]
 }
