@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T14:48:48.932Z",
+  "fetchedAt": "2026-11-30T17:54:03.908Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -467,7 +467,7 @@
       "format": "long",
       "publishedAt": "2026-08-01T15:14:07.932Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -647,7 +647,7 @@
       "format": "long",
       "publishedAt": "2026-08-19T15:00:45.580Z",
       "sourcePoolItem": "Five Little Ducks",
-      "viewCount": 0,
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1147,7 +1147,7 @@
       "format": "short",
       "publishedAt": "2026-10-11T17:57:33.538Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
-      "viewCount": 18,
+      "viewCount": 19,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1547,6 +1547,16 @@
       "format": "short",
       "publishedAt": "2026-11-28T20:43:23.005Z",
       "sourcePoolItem": "Head, Shoulders, Knees and Toes",
+      "viewCount": 1,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/wTkn8QVsf5k",
+      "title": "Humpty Dumpty Falls Apart! Counting the Pieces",
+      "format": "short",
+      "publishedAt": "2026-11-29T21:07:53.280Z",
+      "sourcePoolItem": "Humpty Dumpty",
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0
