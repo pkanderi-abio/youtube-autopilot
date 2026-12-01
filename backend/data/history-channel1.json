@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "The World's Deepest Mine Shaft Under a Supermarket",
-      "url": "https://youtu.be/NoZQOyAwr40",
-      "format": "short",
-      "publishedAt": "2026-08-01T15:06:49.405Z"
-    },
-    {
       "title": "Fiji's Best Hidden Beaches",
       "url": "https://youtu.be/SbVOxpAKpm4",
       "format": "short",
@@ -1509,6 +1503,13 @@
       "format": "short",
       "publishedAt": "2026-11-30T03:10:01.957Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth"
+    },
+    {
+      "title": "New Zealand's Tilted Forests",
+      "url": "https://youtu.be/dkQgfH2aeqo",
+      "format": "short",
+      "publishedAt": "2026-12-01T04:27:39.942Z",
+      "sourcePoolItem": "The Forest Where Every Tree Grows Sideways"
     }
   ]
 }
