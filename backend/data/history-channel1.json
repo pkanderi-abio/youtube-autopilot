@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Fiji's Best Hidden Beaches",
-      "url": "https://youtu.be/SbVOxpAKpm4",
-      "format": "short",
-      "publishedAt": "2026-08-02T23:00:02.606Z"
-    },
-    {
       "title": "The Largest Living Organism",
       "url": "https://youtu.be/4N09zUQgBOg",
       "format": "short",
@@ -1510,6 +1504,13 @@
       "format": "short",
       "publishedAt": "2026-12-01T04:27:39.942Z",
       "sourcePoolItem": "The Forest Where Every Tree Grows Sideways"
+    },
+    {
+      "title": "Westray to Papa Westray Flight",
+      "url": "https://youtu.be/h9NU4mLAeUc",
+      "format": "long",
+      "publishedAt": "2026-12-01T07:34:38.664Z",
+      "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes"
     }
   ]
 }
