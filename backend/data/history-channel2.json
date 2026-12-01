@@ -132,7 +132,8 @@
     "Counting Farm Animals",
     "Days of the Week Song",
     "Head, Shoulders, Knees and Toes (Sing-Along Body Parts)",
-    "Humpty Dumpty"
+    "Humpty Dumpty",
+    "This Little Piggy"
   ],
   "videos": [
     {
@@ -1151,6 +1152,13 @@
       "format": "short",
       "publishedAt": "2026-11-29T21:07:53.280Z",
       "sourcePoolItem": "Humpty Dumpty"
+    },
+    {
+      "title": "This Little Piggy Went to Market",
+      "url": "https://youtu.be/UeuKSWrCuVg",
+      "format": "short",
+      "publishedAt": "2026-12-01T03:28:42.750Z",
+      "sourcePoolItem": "This Little Piggy"
     }
   ]
 }
