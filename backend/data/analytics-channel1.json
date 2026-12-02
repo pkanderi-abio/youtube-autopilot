@@ -1,26 +1,6 @@
 {
-  "fetchedAt": "2026-11-30T17:54:03.248Z",
+  "fetchedAt": "2026-12-02T00:47:14.416Z",
   "videos": [
-    {
-      "url": "https://youtu.be/NoZQOyAwr40",
-      "title": "The World's Deepest Mine Shaft Under a Supermarket",
-      "format": "short",
-      "publishedAt": "2026-08-01T15:06:49.405Z",
-      "sourcePoolItem": null,
-      "viewCount": 71,
-      "likeCount": 2,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/SbVOxpAKpm4",
-      "title": "Fiji's Best Hidden Beaches",
-      "format": "short",
-      "publishedAt": "2026-08-02T23:00:02.606Z",
-      "sourcePoolItem": null,
-      "viewCount": 166,
-      "likeCount": 2,
-      "commentCount": 1
-    },
     {
       "url": "https://youtu.be/4N09zUQgBOg",
       "title": "The Largest Living Organism",
@@ -407,7 +387,7 @@
       "format": "short",
       "publishedAt": "2026-08-23T14:27:14.155Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 1472,
+      "viewCount": 1474,
       "likeCount": 28,
       "commentCount": 2
     },
@@ -457,7 +437,7 @@
       "format": "short",
       "publishedAt": "2026-08-25T14:50:35.874Z",
       "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
-      "viewCount": 79,
+      "viewCount": 80,
       "likeCount": 6,
       "commentCount": 0
     },
@@ -1267,7 +1247,7 @@
       "format": "short",
       "publishedAt": "2026-10-08T01:41:01.415Z",
       "sourcePoolItem": null,
-      "viewCount": 38,
+      "viewCount": 42,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1487,7 +1467,7 @@
       "format": "short",
       "publishedAt": "2026-10-26T19:46:19.477Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
-      "viewCount": 44,
+      "viewCount": 45,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1607,7 +1587,7 @@
       "format": "short",
       "publishedAt": "2026-11-02T22:37:06.163Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
-      "viewCount": 613,
+      "viewCount": 614,
       "likeCount": 22,
       "commentCount": 1
     },
@@ -1837,7 +1817,7 @@
       "format": "short",
       "publishedAt": "2026-11-19T22:03:26.041Z",
       "sourcePoolItem": "There's a Tree That Produces 40 Different Fruits",
-      "viewCount": 50,
+      "viewCount": 51,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1907,7 +1887,7 @@
       "format": "long",
       "publishedAt": "2026-11-24T03:14:57.406Z",
       "sourcePoolItem": "Why Some Beaches Have Black or Pink Sand Instead of White",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1937,7 +1917,7 @@
       "format": "short",
       "publishedAt": "2026-11-27T22:30:56.353Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "viewCount": 1114,
+      "viewCount": 1125,
       "likeCount": 32,
       "commentCount": 2
     },
@@ -1947,7 +1927,7 @@
       "format": "long",
       "publishedAt": "2026-11-28T00:28:02.197Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
-      "viewCount": 7,
+      "viewCount": 8,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1957,7 +1937,7 @@
       "format": "short",
       "publishedAt": "2026-11-28T20:36:39.242Z",
       "sourcePoolItem": "The Train Route With No Roads for 1,700 Miles",
-      "viewCount": 137,
+      "viewCount": 141,
       "likeCount": 5,
       "commentCount": 0
     },
@@ -1967,7 +1947,7 @@
       "format": "short",
       "publishedAt": "2026-11-28T21:33:40.442Z",
       "sourcePoolItem": "Antarctica Is Technically Classified as a Desert",
-      "viewCount": 140,
+      "viewCount": 141,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1977,7 +1957,7 @@
       "format": "short",
       "publishedAt": "2026-11-29T02:50:12.159Z",
       "sourcePoolItem": "The Village Where Every House Is Painted the Same Color",
-      "viewCount": 1035,
+      "viewCount": 1050,
       "likeCount": 39,
       "commentCount": 1
     },
@@ -1987,7 +1967,7 @@
       "format": "short",
       "publishedAt": "2026-11-29T21:36:31.129Z",
       "sourcePoolItem": "The Bridge That Disappears Underwater Twice a Day",
-      "viewCount": 93,
+      "viewCount": 102,
       "likeCount": 5,
       "commentCount": 0
     },
@@ -1997,8 +1977,28 @@
       "format": "short",
       "publishedAt": "2026-11-30T03:10:01.957Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
-      "viewCount": 25,
+      "viewCount": 41,
       "likeCount": 2,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/dkQgfH2aeqo",
+      "title": "New Zealand's Tilted Forests",
+      "format": "short",
+      "publishedAt": "2026-12-01T04:27:39.942Z",
+      "sourcePoolItem": "The Forest Where Every Tree Grows Sideways",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/h9NU4mLAeUc",
+      "title": "Westray to Papa Westray Flight",
+      "format": "long",
+      "publishedAt": "2026-12-01T07:34:38.664Z",
+      "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
+      "viewCount": 21,
+      "likeCount": 0,
       "commentCount": 0
     }
   ]

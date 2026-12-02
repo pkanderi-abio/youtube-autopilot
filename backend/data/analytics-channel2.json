@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T17:54:03.908Z",
+  "fetchedAt": "2026-12-02T00:47:15.097Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -1087,7 +1087,7 @@
       "format": "short",
       "publishedAt": "2026-10-04T17:21:17.394Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
-      "viewCount": 280,
+      "viewCount": 281,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1117,7 +1117,7 @@
       "format": "short",
       "publishedAt": "2026-10-08T19:19:04.650Z",
       "sourcePoolItem": "The Colors of the Rainbow",
-      "viewCount": 46,
+      "viewCount": 47,
       "likeCount": 3,
       "commentCount": 0
     },
@@ -1547,7 +1547,7 @@
       "format": "short",
       "publishedAt": "2026-11-28T20:43:23.005Z",
       "sourcePoolItem": "Head, Shoulders, Knees and Toes",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1557,6 +1557,16 @@
       "format": "short",
       "publishedAt": "2026-11-29T21:07:53.280Z",
       "sourcePoolItem": "Humpty Dumpty",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/UeuKSWrCuVg",
+      "title": "This Little Piggy Went to Market",
+      "format": "short",
+      "publishedAt": "2026-12-01T03:28:42.750Z",
+      "sourcePoolItem": "This Little Piggy",
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0
