@@ -133,7 +133,8 @@
     "Days of the Week Song",
     "Head, Shoulders, Knees and Toes (Sing-Along Body Parts)",
     "Humpty Dumpty",
-    "This Little Piggy"
+    "This Little Piggy",
+    "Rain Rain Go Away"
   ],
   "videos": [
     {
@@ -1159,6 +1160,13 @@
       "format": "short",
       "publishedAt": "2026-12-01T03:28:42.750Z",
       "sourcePoolItem": "This Little Piggy"
+    },
+    {
+      "title": "Rain Rain Go Away! Let's Play Outside Today",
+      "url": "https://youtu.be/dkoFEcbwIdU",
+      "format": "short",
+      "publishedAt": "2026-12-02T11:32:40.148Z",
+      "sourcePoolItem": "Rain Rain Go Away"
     }
   ]
 }
