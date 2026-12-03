@@ -134,7 +134,8 @@
     "Head, Shoulders, Knees and Toes (Sing-Along Body Parts)",
     "Humpty Dumpty",
     "This Little Piggy",
-    "Rain Rain Go Away"
+    "Rain Rain Go Away",
+    "Pop Goes the Weasel"
   ],
   "videos": [
     {
@@ -1174,6 +1175,13 @@
       "format": "short",
       "publishedAt": "2026-12-03T15:33:16.744Z",
       "sourcePoolItem": "Learning the ABCs"
+    },
+    {
+      "title": "Pop Goes the Weasel: Let's Sing and Count",
+      "url": "https://youtu.be/HDC4ieVJZio",
+      "format": "long",
+      "publishedAt": "2026-12-03T16:14:13.084Z",
+      "sourcePoolItem": "Pop Goes the Weasel"
     }
   ]
 }
