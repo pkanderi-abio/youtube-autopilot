@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Fiji's Bioluminescent Bay Secrets",
-      "url": "https://youtu.be/e59Vvzwfh3Y",
-      "format": "short",
-      "publishedAt": "2026-08-03T23:05:22.529Z"
-    },
-    {
       "title": "Fiji's Best Hidden Beaches for 2026 Travelers",
       "url": "https://youtu.be/41G_czxI2nQ",
       "format": "short",
@@ -1513,6 +1507,13 @@
       "format": "short",
       "publishedAt": "2026-12-03T16:20:14.848Z",
       "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago"
+    },
+    {
+      "title": "Why lakes turn green to tea-brown (and sometimes pink) by season",
+      "url": "https://youtu.be/M9IyRq94O3U",
+      "format": "long",
+      "publishedAt": "2026-12-03T18:43:13.373Z",
+      "sourcePoolItem": "Some Lakes Change Color With the Seasons"
     }
   ]
 }
