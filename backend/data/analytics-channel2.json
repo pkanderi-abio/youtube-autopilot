@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T00:47:15.097Z",
+  "fetchedAt": "2026-12-03T05:57:35.137Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -767,7 +767,7 @@
       "format": "short",
       "publishedAt": "2026-08-30T17:13:28.801Z",
       "sourcePoolItem": "This Little Piggy",
-      "viewCount": 2,
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1087,7 +1087,7 @@
       "format": "short",
       "publishedAt": "2026-10-04T17:21:17.394Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
-      "viewCount": 281,
+      "viewCount": 282,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1127,7 +1127,7 @@
       "format": "short",
       "publishedAt": "2026-10-09T18:48:16.113Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
-      "viewCount": 154,
+      "viewCount": 155,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1227,7 +1227,7 @@
       "format": "long",
       "publishedAt": "2026-10-25T17:25:48.870Z",
       "sourcePoolItem": "Learning Shapes All Around Us",
-      "viewCount": 41,
+      "viewCount": 42,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1567,6 +1567,16 @@
       "format": "short",
       "publishedAt": "2026-12-01T03:28:42.750Z",
       "sourcePoolItem": "This Little Piggy",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/dkoFEcbwIdU",
+      "title": "Rain Rain Go Away! Let's Play Outside Today",
+      "format": "short",
+      "publishedAt": "2026-12-02T11:32:40.148Z",
+      "sourcePoolItem": "Rain Rain Go Away",
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0
