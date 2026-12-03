@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "a common misconception, debunked",
     "Did You Know: The World's Most Unexpected Travel Destination",
     "Did You Know: Travel Hacks",
     "volcano fire",
@@ -199,15 +198,10 @@
     "Why Bananas Are Technically Berries But Strawberries Aren't",
     "The Train Route With No Roads for 1,700 Miles",
     "The Village Where Every House Is Painted the Same Color",
-    "The Bridge That Disappears Underwater Twice a Day"
+    "The Bridge That Disappears Underwater Twice a Day",
+    "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago"
   ],
   "videos": [
-    {
-      "title": "Glenwood Springs: Uncovering the Ghost Town at the Continental Divide",
-      "url": "https://youtu.be/t28sYAQ0b9I",
-      "format": "long",
-      "publishedAt": "2026-08-03T18:58:49.920Z"
-    },
     {
       "title": "Fiji's Bioluminescent Bay Secrets",
       "url": "https://youtu.be/e59Vvzwfh3Y",
@@ -1512,6 +1506,13 @@
       "format": "short",
       "publishedAt": "2026-12-02T12:16:27.472Z",
       "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year"
+    },
+    {
+      "title": "Pripyat's Frozen Moment: 1986 Chernobyl Evacuation",
+      "url": "https://youtu.be/xOSRIEwA4Rc",
+      "format": "short",
+      "publishedAt": "2026-12-03T16:20:14.848Z",
+      "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago"
     }
   ]
 }
