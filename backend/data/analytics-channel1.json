@@ -1,26 +1,6 @@
 {
-  "fetchedAt": "2026-12-03T05:57:34.372Z",
+  "fetchedAt": "2026-12-04T06:37:57.198Z",
   "videos": [
-    {
-      "url": "https://youtu.be/t28sYAQ0b9I",
-      "title": "Glenwood Springs: Uncovering the Ghost Town at the Continental Divide",
-      "format": "long",
-      "publishedAt": "2026-08-03T18:58:49.920Z",
-      "sourcePoolItem": null,
-      "viewCount": 4,
-      "likeCount": 0,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/e59Vvzwfh3Y",
-      "title": "Fiji's Bioluminescent Bay Secrets",
-      "format": "short",
-      "publishedAt": "2026-08-03T23:05:22.529Z",
-      "sourcePoolItem": null,
-      "viewCount": 120,
-      "likeCount": 2,
-      "commentCount": 1
-    },
     {
       "url": "https://youtu.be/41G_czxI2nQ",
       "title": "Fiji's Best Hidden Beaches for 2026 Travelers",
@@ -227,7 +207,7 @@
       "format": "short",
       "publishedAt": "2026-08-14T16:45:04.632Z",
       "sourcePoolItem": null,
-      "viewCount": 294,
+      "viewCount": 295,
       "likeCount": 4,
       "commentCount": 0
     },
@@ -377,7 +357,7 @@
       "format": "short",
       "publishedAt": "2026-08-23T14:27:14.155Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 1476,
+      "viewCount": 1477,
       "likeCount": 28,
       "commentCount": 2
     },
@@ -537,7 +517,7 @@
       "format": "long",
       "publishedAt": "2026-08-31T22:03:14.043Z",
       "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year",
-      "viewCount": 19,
+      "viewCount": 20,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1677,7 +1657,7 @@
       "format": "short",
       "publishedAt": "2026-11-09T23:17:46.084Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
-      "viewCount": 47,
+      "viewCount": 48,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1907,7 +1887,7 @@
       "format": "short",
       "publishedAt": "2026-11-27T22:30:56.353Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "viewCount": 1130,
+      "viewCount": 1131,
       "likeCount": 32,
       "commentCount": 2
     },
@@ -1967,7 +1947,7 @@
       "format": "short",
       "publishedAt": "2026-11-30T03:10:01.957Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
-      "viewCount": 44,
+      "viewCount": 45,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1977,7 +1957,7 @@
       "format": "short",
       "publishedAt": "2026-12-01T04:27:39.942Z",
       "sourcePoolItem": "The Forest Where Every Tree Grows Sideways",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1987,7 +1967,7 @@
       "format": "long",
       "publishedAt": "2026-12-01T07:34:38.664Z",
       "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
-      "viewCount": 27,
+      "viewCount": 33,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1997,7 +1977,27 @@
       "format": "short",
       "publishedAt": "2026-12-02T12:16:27.472Z",
       "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year",
-      "viewCount": 1,
+      "viewCount": 8,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/xOSRIEwA4Rc",
+      "title": "Pripyat's Frozen Moment: 1986 Chernobyl Evacuation",
+      "format": "short",
+      "publishedAt": "2026-12-03T16:20:14.848Z",
+      "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
+      "viewCount": 4,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/M9IyRq94O3U",
+      "title": "Why lakes turn green to tea-brown (and sometimes pink) by season",
+      "format": "long",
+      "publishedAt": "2026-12-03T18:43:13.373Z",
+      "sourcePoolItem": "Some Lakes Change Color With the Seasons",
+      "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0
     }

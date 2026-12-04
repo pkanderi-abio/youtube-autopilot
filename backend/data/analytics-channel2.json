@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T05:57:35.137Z",
+  "fetchedAt": "2026-12-04T06:37:57.709Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -1578,6 +1578,26 @@
       "publishedAt": "2026-12-02T11:32:40.148Z",
       "sourcePoolItem": "Rain Rain Go Away",
       "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/18uA0y1q7Bk",
+      "title": "The Alphabet Song Bouncy Ball",
+      "format": "short",
+      "publishedAt": "2026-12-03T15:33:16.744Z",
+      "sourcePoolItem": "Learning the ABCs",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/HDC4ieVJZio",
+      "title": "Pop Goes the Weasel: Let's Sing and Count",
+      "format": "long",
+      "publishedAt": "2026-12-03T16:14:13.084Z",
+      "sourcePoolItem": "Pop Goes the Weasel",
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0
     }
