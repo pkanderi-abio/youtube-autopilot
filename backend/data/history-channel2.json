@@ -135,7 +135,8 @@
     "Humpty Dumpty",
     "This Little Piggy",
     "Rain Rain Go Away",
-    "Pop Goes the Weasel"
+    "Pop Goes the Weasel",
+    "Hickory Dickory Dock"
   ],
   "videos": [
     {
@@ -1182,6 +1183,13 @@
       "format": "long",
       "publishedAt": "2026-12-03T16:14:13.084Z",
       "sourcePoolItem": "Pop Goes the Weasel"
+    },
+    {
+      "title": "Hickory Dickory Dock The Mouse's Clock Strikes One",
+      "url": "https://youtu.be/RCJ7mllcGd4",
+      "format": "short",
+      "publishedAt": "2026-12-04T21:19:48.822Z",
+      "sourcePoolItem": "Hickory Dickory Dock"
     }
   ]
 }
