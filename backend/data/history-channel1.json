@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Did You Know: Travel Hacks",
     "volcano fire",
     "sofia vergara",
     "pirates",
@@ -199,15 +198,10 @@
     "The Village Where Every House Is Painted the Same Color",
     "The Bridge That Disappears Underwater Twice a Day",
     "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
-    "The Road That Floods Twice a Day and Still Gets Used"
+    "The Road That Floods Twice a Day and Still Gets Used",
+    "Venice Disappearing"
   ],
   "videos": [
-    {
-      "title": "World's Most Isolated Countries",
-      "url": "https://youtu.be/L2zD8BGQ0iY",
-      "format": "short",
-      "publishedAt": "2026-08-04T23:07:30.168Z"
-    },
     {
       "title": "The World's Largest Living Thing Is a Fungus",
       "url": "https://youtu.be/ZfspHPgdCWk",
@@ -1515,6 +1509,13 @@
       "format": "short",
       "publishedAt": "2026-12-04T10:56:55.221Z",
       "sourcePoolItem": "The Road That Floods Twice a Day and Still Gets Used"
+    },
+    {
+      "title": "Why Venice is Sinking",
+      "url": "https://youtu.be/p3AHiVrhYV0",
+      "format": "short",
+      "publishedAt": "2026-12-04T21:50:09.091Z",
+      "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea"
     }
   ]
 }
