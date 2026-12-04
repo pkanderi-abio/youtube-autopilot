@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "volcano fire",
     "sofia vergara",
     "pirates",
     "sabrina ionescu",
@@ -199,15 +198,10 @@
     "The Bridge That Disappears Underwater Twice a Day",
     "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
     "The Road That Floods Twice a Day and Still Gets Used",
-    "Venice Disappearing"
+    "Venice Disappearing",
+    "mars dust nasa perseverance rover"
   ],
   "videos": [
-    {
-      "title": "The World's Largest Living Thing Is a Fungus",
-      "url": "https://youtu.be/ZfspHPgdCWk",
-      "format": "short",
-      "publishedAt": "2026-08-05T16:07:16.714Z"
-    },
     {
       "title": "The Shortest War in History: What If Britain Had Lost?",
       "url": "https://youtu.be/G3nOMK9dn0s",
@@ -1516,6 +1510,12 @@
       "format": "short",
       "publishedAt": "2026-12-04T21:50:09.091Z",
       "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea"
+    },
+    {
+      "title": "NASA Perseverance Rover's Martian Dust Storm Test",
+      "url": "https://youtu.be/H-BZTll1EAI",
+      "format": "long",
+      "publishedAt": "2026-12-04T23:43:14.375Z"
     }
   ]
 }
