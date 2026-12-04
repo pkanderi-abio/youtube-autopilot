@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Did You Know: The World's Most Unexpected Travel Destination",
     "Did You Know: Travel Hacks",
     "volcano fire",
     "sofia vergara",
@@ -199,15 +198,10 @@
     "The Train Route With No Roads for 1,700 Miles",
     "The Village Where Every House Is Painted the Same Color",
     "The Bridge That Disappears Underwater Twice a Day",
-    "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago"
+    "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
+    "The Road That Floods Twice a Day and Still Gets Used"
   ],
   "videos": [
-    {
-      "title": "Fiji's Best Hidden Beaches for 2026 Travelers",
-      "url": "https://youtu.be/41G_czxI2nQ",
-      "format": "short",
-      "publishedAt": "2026-08-04T16:14:50.826Z"
-    },
     {
       "title": "World's Most Isolated Countries",
       "url": "https://youtu.be/L2zD8BGQ0iY",
@@ -1514,6 +1508,13 @@
       "format": "long",
       "publishedAt": "2026-12-03T18:43:13.373Z",
       "sourcePoolItem": "Some Lakes Change Color With the Seasons"
+    },
+    {
+      "title": "Cobbands Causeway Floods Daily",
+      "url": "https://youtu.be/lAHOFc2y3Os",
+      "format": "short",
+      "publishedAt": "2026-12-04T10:56:55.221Z",
+      "sourcePoolItem": "The Road That Floods Twice a Day and Still Gets Used"
     }
   ]
 }
