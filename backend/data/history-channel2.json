@@ -136,7 +136,8 @@
     "This Little Piggy",
     "Rain Rain Go Away",
     "Pop Goes the Weasel",
-    "Hickory Dickory Dock"
+    "Hickory Dickory Dock",
+    "Hot Cross Buns: Count & Color the Yummy Buns Song"
   ],
   "videos": [
     {
@@ -1190,6 +1191,13 @@
       "format": "short",
       "publishedAt": "2026-12-04T21:19:48.822Z",
       "sourcePoolItem": "Hickory Dickory Dock"
+    },
+    {
+      "title": "Hot Cross Buns Count & Color: Tap 1 2 3 4 Buns",
+      "url": "https://youtu.be/Rg-ujQZdLpE",
+      "format": "short",
+      "publishedAt": "2026-12-05T21:05:09.021Z",
+      "sourcePoolItem": "Hot Cross Buns"
     }
   ]
 }
