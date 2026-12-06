@@ -1,26 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T14:57:04.471Z",
+  "fetchedAt": "2026-12-06T14:56:09.642Z",
   "videos": [
-    {
-      "url": "https://youtu.be/aPU3lqyw3ag",
-      "title": "10 Cities to Visit for a Haunted History Lesson",
-      "format": "short",
-      "publishedAt": "2026-08-05T23:06:27.691Z",
-      "sourcePoolItem": null,
-      "viewCount": 249,
-      "likeCount": 4,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/yrkIvg2a-bs",
-      "title": "Fiji's Best Hidden Beaches for 2026 Travelers",
-      "format": "short",
-      "publishedAt": "2026-08-07T01:36:11.657Z",
-      "sourcePoolItem": null,
-      "viewCount": 642,
-      "likeCount": 9,
-      "commentCount": 0
-    },
     {
       "url": "https://youtu.be/gCQnvW-Jq8g",
       "title": "The Oldest Hotel in Europe: Estonia's Ancient Inn",
@@ -1397,7 +1377,7 @@
       "format": "short",
       "publishedAt": "2026-10-26T19:46:19.477Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
-      "viewCount": 45,
+      "viewCount": 46,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1627,7 +1607,7 @@
       "format": "long",
       "publishedAt": "2026-11-10T00:38:54.911Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 7,
+      "viewCount": 8,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1807,7 +1787,7 @@
       "format": "short",
       "publishedAt": "2026-11-24T01:30:27.030Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
-      "viewCount": 31,
+      "viewCount": 33,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1847,8 +1827,8 @@
       "format": "short",
       "publishedAt": "2026-11-27T22:30:56.353Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "viewCount": 1131,
-      "likeCount": 32,
+      "viewCount": 1133,
+      "likeCount": 33,
       "commentCount": 2
     },
     {
@@ -1857,7 +1837,7 @@
       "format": "long",
       "publishedAt": "2026-11-28T00:28:02.197Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
-      "viewCount": 8,
+      "viewCount": 9,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1967,7 +1947,7 @@
       "format": "short",
       "publishedAt": "2026-12-04T10:56:55.221Z",
       "sourcePoolItem": "The Road That Floods Twice a Day and Still Gets Used",
-      "viewCount": 4,
+      "viewCount": 5,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1977,7 +1957,7 @@
       "format": "short",
       "publishedAt": "2026-12-04T21:50:09.091Z",
       "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea",
-      "viewCount": 14,
+      "viewCount": 25,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1987,8 +1967,8 @@
       "format": "long",
       "publishedAt": "2026-12-04T23:43:14.375Z",
       "sourcePoolItem": null,
-      "viewCount": 2,
-      "likeCount": 0,
+      "viewCount": 37,
+      "likeCount": 1,
       "commentCount": 0
     },
     {
@@ -1997,8 +1977,28 @@
       "format": "short",
       "publishedAt": "2026-12-05T03:22:07.039Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
-      "viewCount": 25,
+      "viewCount": 35,
       "likeCount": 2,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/eWE2o2U9OIg",
+      "title": "Coober Pedy's Underground Homes",
+      "format": "short",
+      "publishedAt": "2026-12-05T21:44:48.445Z",
+      "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat",
+      "viewCount": 37,
+      "likeCount": 5,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/bp1t5RqmCCA",
+      "title": "Krakatoa's 1883 Volcanic Eruption: Loudest Sound Ever",
+      "format": "short",
+      "publishedAt": "2026-12-06T02:59:53.515Z",
+      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "viewCount": 18,
+      "likeCount": 0,
       "commentCount": 0
     }
   ]
