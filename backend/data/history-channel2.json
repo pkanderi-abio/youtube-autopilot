@@ -137,7 +137,8 @@
     "Rain Rain Go Away",
     "Pop Goes the Weasel",
     "Hickory Dickory Dock",
-    "Hot Cross Buns: Count & Color the Yummy Buns Song"
+    "Hot Cross Buns: Count & Color the Yummy Buns Song",
+    "Five Little Monkeys"
   ],
   "videos": [
     {
@@ -1198,6 +1199,13 @@
       "format": "short",
       "publishedAt": "2026-12-05T21:05:09.021Z",
       "sourcePoolItem": "Hot Cross Buns"
+    },
+    {
+      "title": "Five Little Monkeys Jumping on the Bed",
+      "url": "https://youtu.be/Mld01IvSr3Y",
+      "format": "short",
+      "publishedAt": "2026-12-06T21:03:36.596Z",
+      "sourcePoolItem": "Five Little Monkeys Jumping on the Bed"
     }
   ]
 }
