@@ -138,7 +138,8 @@
     "Pop Goes the Weasel",
     "Hickory Dickory Dock",
     "Hot Cross Buns: Count & Color the Yummy Buns Song",
-    "Five Little Monkeys"
+    "Five Little Monkeys",
+    "Row Row Row Your Boat"
   ],
   "videos": [
     {
@@ -1206,6 +1207,13 @@
       "format": "short",
       "publishedAt": "2026-12-06T21:03:36.596Z",
       "sourcePoolItem": "Five Little Monkeys Jumping on the Bed"
+    },
+    {
+      "title": "Row Row Row Your Boat: Sunny Lake Shapes",
+      "url": "https://youtu.be/-A0AsCpNzh8",
+      "format": "long",
+      "publishedAt": "2026-12-06T21:38:30.096Z",
+      "sourcePoolItem": "Row Row Row Your Boat"
     }
   ]
 }
