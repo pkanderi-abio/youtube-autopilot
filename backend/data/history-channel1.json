@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Fiji's Best Hidden Beaches for 2026 Travelers",
-      "url": "https://youtu.be/yrkIvg2a-bs",
-      "format": "short",
-      "publishedAt": "2026-08-07T01:36:11.657Z"
-    },
-    {
       "title": "The Oldest Hotel in Europe: Estonia's Ancient Inn",
       "url": "https://youtu.be/gCQnvW-Jq8g",
       "format": "long",
@@ -1518,6 +1512,13 @@
       "format": "short",
       "publishedAt": "2026-12-05T21:44:48.445Z",
       "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat"
+    },
+    {
+      "title": "Krakatoa's 1883 Volcanic Eruption: Loudest Sound Ever",
+      "url": "https://youtu.be/bp1t5RqmCCA",
+      "format": "short",
+      "publishedAt": "2026-12-06T02:59:53.515Z",
+      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away"
     }
   ]
 }
