@@ -1,26 +1,6 @@
 {
-  "fetchedAt": "2026-12-06T14:56:09.642Z",
+  "fetchedAt": "2026-12-07T17:58:04.674Z",
   "videos": [
-    {
-      "url": "https://youtu.be/gCQnvW-Jq8g",
-      "title": "The Oldest Hotel in Europe: Estonia's Ancient Inn",
-      "format": "long",
-      "publishedAt": "2026-08-07T18:05:55.237Z",
-      "sourcePoolItem": null,
-      "viewCount": 13,
-      "likeCount": 0,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/1KCDAK3BSNQ",
-      "title": "You can hear your heartbeat from space",
-      "format": "short",
-      "publishedAt": "2026-08-07T22:38:20.751Z",
-      "sourcePoolItem": null,
-      "viewCount": 45,
-      "likeCount": 1,
-      "commentCount": 0
-    },
     {
       "url": "https://youtu.be/_16JNh4i1m8",
       "title": "The Largest Snowflake Ever Recorded",
@@ -67,7 +47,7 @@
       "format": "short",
       "publishedAt": "2026-08-10T22:42:27.551Z",
       "sourcePoolItem": null,
-      "viewCount": 69,
+      "viewCount": 71,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -317,7 +297,7 @@
       "format": "short",
       "publishedAt": "2026-08-24T14:49:40.869Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
-      "viewCount": 177,
+      "viewCount": 178,
       "likeCount": 3,
       "commentCount": 0
     },
@@ -407,7 +387,7 @@
       "format": "short",
       "publishedAt": "2026-08-29T17:37:56.833Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 1050,
+      "viewCount": 1051,
       "likeCount": 10,
       "commentCount": 0
     },
@@ -1587,7 +1567,7 @@
       "format": "short",
       "publishedAt": "2026-11-08T18:41:45.644Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
-      "viewCount": 86,
+      "viewCount": 87,
       "likeCount": 4,
       "commentCount": 0
     },
@@ -1827,7 +1807,7 @@
       "format": "short",
       "publishedAt": "2026-11-27T22:30:56.353Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "viewCount": 1133,
+      "viewCount": 1135,
       "likeCount": 33,
       "commentCount": 2
     },
@@ -1867,7 +1847,7 @@
       "format": "short",
       "publishedAt": "2026-11-29T02:50:12.159Z",
       "sourcePoolItem": "The Village Where Every House Is Painted the Same Color",
-      "viewCount": 1052,
+      "viewCount": 1053,
       "likeCount": 39,
       "commentCount": 1
     },
@@ -1877,7 +1857,7 @@
       "format": "short",
       "publishedAt": "2026-11-29T21:36:31.129Z",
       "sourcePoolItem": "The Bridge That Disappears Underwater Twice a Day",
-      "viewCount": 102,
+      "viewCount": 103,
       "likeCount": 5,
       "commentCount": 0
     },
@@ -1957,7 +1937,7 @@
       "format": "short",
       "publishedAt": "2026-12-04T21:50:09.091Z",
       "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea",
-      "viewCount": 25,
+      "viewCount": 26,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1967,7 +1947,7 @@
       "format": "long",
       "publishedAt": "2026-12-04T23:43:14.375Z",
       "sourcePoolItem": null,
-      "viewCount": 37,
+      "viewCount": 70,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1977,7 +1957,7 @@
       "format": "short",
       "publishedAt": "2026-12-05T03:22:07.039Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
-      "viewCount": 35,
+      "viewCount": 36,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1987,7 +1967,7 @@
       "format": "short",
       "publishedAt": "2026-12-05T21:44:48.445Z",
       "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat",
-      "viewCount": 37,
+      "viewCount": 39,
       "likeCount": 5,
       "commentCount": 0
     },
@@ -1997,8 +1977,28 @@
       "format": "short",
       "publishedAt": "2026-12-06T02:59:53.515Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 18,
+      "viewCount": 29,
       "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/vczSyIKbOaE",
+      "title": "Venus' 243-Day Day",
+      "format": "short",
+      "publishedAt": "2026-12-06T21:39:16.851Z",
+      "sourcePoolItem": "A Day on Venus Is Longer Than Its Year",
+      "viewCount": 6,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/pnSUph4-OOw",
+      "title": "Earth's Tides with Two Moons",
+      "format": "short",
+      "publishedAt": "2026-12-07T03:01:50.385Z",
+      "sourcePoolItem": "What If Earth Had Two Moons Instead of One",
+      "viewCount": 14,
+      "likeCount": 1,
       "commentCount": 0
     }
   ]
