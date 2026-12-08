@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "The Largest Snowflake Ever Recorded",
-      "url": "https://youtu.be/_16JNh4i1m8",
-      "format": "short",
-      "publishedAt": "2026-08-08T14:36:00.009Z"
-    },
-    {
       "title": "Fiji's Best Hidden Beaches",
       "url": "https://youtu.be/VwfnEDJKQE8",
       "format": "short",
@@ -1521,6 +1515,13 @@
       "format": "short",
       "publishedAt": "2026-12-07T03:01:50.385Z",
       "sourcePoolItem": "What If Earth Had Two Moons Instead of One"
+    },
+    {
+      "title": "The Great Wall's Visibility Myth",
+      "url": "https://youtu.be/cWUZJ6_9RW8",
+      "format": "short",
+      "publishedAt": "2026-12-08T03:22:17.137Z",
+      "sourcePoolItem": "The Great Wall of China Isn't Actually Visible From Space"
     }
   ]
 }
