@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T17:58:05.312Z",
+  "fetchedAt": "2026-12-08T17:29:15.674Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -857,7 +857,7 @@
       "format": "long",
       "publishedAt": "2026-09-05T16:47:32.162Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
-      "viewCount": 18,
+      "viewCount": 19,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1127,7 +1127,7 @@
       "format": "short",
       "publishedAt": "2026-10-09T18:48:16.113Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
-      "viewCount": 156,
+      "viewCount": 158,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -1137,7 +1137,7 @@
       "format": "short",
       "publishedAt": "2026-10-10T17:40:05.928Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
-      "viewCount": 51,
+      "viewCount": 54,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1227,7 +1227,7 @@
       "format": "long",
       "publishedAt": "2026-10-25T17:25:48.870Z",
       "sourcePoolItem": "Learning Shapes All Around Us",
-      "viewCount": 46,
+      "viewCount": 45,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1607,7 +1607,7 @@
       "format": "short",
       "publishedAt": "2026-12-04T21:19:48.822Z",
       "sourcePoolItem": "Hickory Dickory Dock",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1637,6 +1637,16 @@
       "format": "long",
       "publishedAt": "2026-12-06T21:38:30.096Z",
       "sourcePoolItem": "Row Row Row Your Boat",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/7XpOf5GPnR0",
+      "title": "Five Little Ducks Quack on the Pond",
+      "format": "short",
+      "publishedAt": "2026-12-08T02:45:14.975Z",
+      "sourcePoolItem": "Five Little Ducks",
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0
