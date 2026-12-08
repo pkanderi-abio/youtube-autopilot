@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Fiji's Best Hidden Beaches",
-      "url": "https://youtu.be/VwfnEDJKQE8",
-      "format": "short",
-      "publishedAt": "2026-08-08T22:32:45.092Z"
-    },
-    {
       "title": "Ancient Myths Inspired by Real-Life Natural Phenomena",
       "url": "https://youtu.be/ORDY7VA92DM",
       "format": "short",
@@ -1522,6 +1516,13 @@
       "format": "short",
       "publishedAt": "2026-12-08T03:22:17.137Z",
       "sourcePoolItem": "The Great Wall of China Isn't Actually Visible From Space"
+    },
+    {
+      "title": "Bering Strait Ice Crossing",
+      "url": "https://youtu.be/A35EArg3Op4",
+      "format": "long",
+      "publishedAt": "2026-12-08T05:37:11.901Z",
+      "sourcePoolItem": "You Can Almost Walk From Alaska to Russia"
     }
   ]
 }
