@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Ancient Myths Inspired by Real-Life Natural Phenomena",
-      "url": "https://youtu.be/ORDY7VA92DM",
-      "format": "short",
-      "publishedAt": "2026-08-09T22:34:21.575Z"
-    },
-    {
       "title": "World's Most Polluted Cities to Avoid",
       "url": "https://youtu.be/alt5uPFVrS0",
       "format": "short",
@@ -1523,6 +1517,13 @@
       "format": "long",
       "publishedAt": "2026-12-08T05:37:11.901Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia"
+    },
+    {
+      "title": "Lop Lop Island Rabbit Overpopulation",
+      "url": "https://youtu.be/mtAYsZ9-5uY",
+      "format": "short",
+      "publishedAt": "2026-12-10T04:55:08.066Z",
+      "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1"
     }
   ]
 }
