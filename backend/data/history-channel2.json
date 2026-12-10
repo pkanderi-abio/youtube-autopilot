@@ -139,7 +139,8 @@
     "Hickory Dickory Dock",
     "Hot Cross Buns: Count & Color the Yummy Buns Song",
     "Five Little Monkeys",
-    "Row Row Row Your Boat"
+    "Row Row Row Your Boat",
+    "London Bridge Is Falling Down"
   ],
   "videos": [
     {
@@ -1221,6 +1222,13 @@
       "format": "short",
       "publishedAt": "2026-12-08T02:45:14.975Z",
       "sourcePoolItem": "Five Little Ducks"
+    },
+    {
+      "title": "London Bridge Is Falling Down Fixing with Blocks",
+      "url": "https://youtu.be/QCEACfipOdI",
+      "format": "short",
+      "publishedAt": "2026-12-10T03:52:59.126Z",
+      "sourcePoolItem": "London Bridge Is Falling Down"
     }
   ]
 }
