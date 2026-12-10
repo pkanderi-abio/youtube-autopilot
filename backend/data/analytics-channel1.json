@@ -1,16 +1,6 @@
 {
-  "fetchedAt": "2026-12-09T19:45:20.628Z",
+  "fetchedAt": "2026-12-10T21:40:57.585Z",
   "videos": [
-    {
-      "url": "https://youtu.be/ORDY7VA92DM",
-      "title": "Ancient Myths Inspired by Real-Life Natural Phenomena",
-      "format": "short",
-      "publishedAt": "2026-08-09T22:34:21.575Z",
-      "sourcePoolItem": null,
-      "viewCount": 642,
-      "likeCount": 10,
-      "commentCount": 0
-    },
     {
       "url": "https://youtu.be/alt5uPFVrS0",
       "title": "World's Most Polluted Cities to Avoid",
@@ -47,7 +37,7 @@
       "format": "short",
       "publishedAt": "2026-08-11T22:45:24.736Z",
       "sourcePoolItem": null,
-      "viewCount": 204,
+      "viewCount": 205,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -77,7 +67,7 @@
       "format": "short",
       "publishedAt": "2026-08-13T15:02:08.339Z",
       "sourcePoolItem": null,
-      "viewCount": 115,
+      "viewCount": 114,
       "likeCount": 2,
       "commentCount": 0
     },
@@ -227,7 +217,7 @@
       "format": "short",
       "publishedAt": "2026-08-21T22:27:59.558Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
-      "viewCount": 1144,
+      "viewCount": 1145,
       "likeCount": 23,
       "commentCount": 1
     },
@@ -257,7 +247,7 @@
       "format": "short",
       "publishedAt": "2026-08-23T14:27:14.155Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 1479,
+      "viewCount": 1480,
       "likeCount": 28,
       "commentCount": 2
     },
@@ -587,7 +577,7 @@
       "format": "short",
       "publishedAt": "2026-09-07T18:40:27.690Z",
       "sourcePoolItem": null,
-      "viewCount": 167,
+      "viewCount": 168,
       "likeCount": 3,
       "commentCount": 0
     },
@@ -1217,7 +1207,7 @@
       "format": "short",
       "publishedAt": "2026-10-19T13:34:42.405Z",
       "sourcePoolItem": null,
-      "viewCount": 30,
+      "viewCount": 32,
       "likeCount": 3,
       "commentCount": 0
     },
@@ -1547,7 +1537,7 @@
       "format": "short",
       "publishedAt": "2026-11-08T18:41:45.644Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
-      "viewCount": 88,
+      "viewCount": 89,
       "likeCount": 4,
       "commentCount": 0
     },
@@ -1557,7 +1547,7 @@
       "format": "short",
       "publishedAt": "2026-11-09T23:17:46.084Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
-      "viewCount": 48,
+      "viewCount": 49,
       "likeCount": 0,
       "commentCount": 0
     },
@@ -1927,7 +1917,7 @@
       "format": "long",
       "publishedAt": "2026-12-04T23:43:14.375Z",
       "sourcePoolItem": null,
-      "viewCount": 78,
+      "viewCount": 80,
       "likeCount": 1,
       "commentCount": 0
     },
@@ -1997,7 +1987,17 @@
       "format": "long",
       "publishedAt": "2026-12-08T05:37:11.901Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
-      "viewCount": 8,
+      "viewCount": 10,
+      "likeCount": 0,
+      "commentCount": 0
+    },
+    {
+      "url": "https://youtu.be/mtAYsZ9-5uY",
+      "title": "Lop Lop Island Rabbit Overpopulation",
+      "format": "short",
+      "publishedAt": "2026-12-10T04:55:08.066Z",
+      "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
+      "viewCount": 18,
       "likeCount": 0,
       "commentCount": 0
     }
