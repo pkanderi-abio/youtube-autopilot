@@ -1,5 +1,5 @@
-// xAI (Grok) is the only model provider. Text goes through the OpenAI-compatible
-// chat completions API; stills go through the image generations API.
+// xAI (Grok) is the only model provider. Text uses chat completions, stills
+// use image generations, and motion uses the async video generations API.
 // https://docs.x.ai
 //
 // XAI_API_KEY is required for a real run. 429 and 5xx are retried with
@@ -19,17 +19,35 @@ export const PRICE = {
   perImage: 0.04
 };
 
+// https://docs.x.ai/developers/pricing — dollars per second of output, plus the
+// source-image fee for image-to-video. 1080p is absent on grok-imagine-video.
+export const VIDEO_RATES = {
+  'grok-imagine-video-1.5': { '480p': 0.08, '720p': 0.14, '1080p': 0.25, image: 0.01 },
+  'grok-imagine-video-1.5-lite': { '480p': 0.02, '720p': 0.03, '1080p': 0.14, image: 0.01 },
+  'grok-imagine-video': { '480p': 0.05, '720p': 0.07, image: 0.002 }
+};
+
 export const DEFAULT_TEXT_MODEL = 'grok-4.7';
 export const DEFAULT_IMAGE_MODEL = 'grok-imagine-image-2.0';
+export const DEFAULT_VIDEO_MODEL = 'grok-imagine-video-1.5-lite';
+export const DEFAULT_VIDEO_RESOLUTION = '720p';
 export const DEFAULT_REASONING_EFFORT = 'low';
 export const MAX_ATTEMPTS = 4;
+export const VIDEO_POLL_INTERVAL_MS = 5_000;
+export const VIDEO_POLL_TIMEOUT_MS = 8 * 60 * 1000;
+export const VIDEO_MIN_SECONDS = 1;
+export const VIDEO_MAX_SECONDS = 15;
 
-export const usage = { inputTokens: 0, outputTokens: 0, images: 0, requests: 0 };
+export const usage = {
+  inputTokens: 0, outputTokens: 0, images: 0, requests: 0,
+  videoSeconds: 0, videoImages: 0, videoUsd: 0
+};
 
 export function estimatedCostUsd() {
   return usage.inputTokens / 1e6 * PRICE.inputPerMillion
     + usage.outputTokens / 1e6 * PRICE.outputPerMillion
-    + usage.images * PRICE.perImage;
+    + usage.images * PRICE.perImage
+    + usage.videoUsd;
 }
 
 export function textModel() {
@@ -42,6 +60,39 @@ export function imageModel() {
 
 export function reasoningEffort() {
   return process.env.GROK_REASONING_EFFORT || DEFAULT_REASONING_EFFORT;
+}
+
+export function videoModel() {
+  return process.env.GROK_VIDEO_MODEL || DEFAULT_VIDEO_MODEL;
+}
+
+export function videoResolution() {
+  const value = String(process.env.GROK_VIDEO_RESOLUTION || DEFAULT_VIDEO_RESOLUTION).toLowerCase();
+  return ['480p', '720p', '1080p'].includes(value) ? value : DEFAULT_VIDEO_RESOLUTION;
+}
+
+export function videoRate(model = videoModel(), resolution = videoResolution()) {
+  const table = VIDEO_RATES[model];
+  if (!table || table[resolution] == null) {
+    const fallback = VIDEO_RATES[DEFAULT_VIDEO_MODEL];
+    return { perSec: fallback[resolution] ?? fallback['720p'], perImage: fallback.image, known: false };
+  }
+  return { perSec: table[resolution], perImage: table.image, known: true };
+}
+
+export function clipRequestSeconds(sceneSeconds) {
+  const rounded = Math.round(Number(sceneSeconds) || 0);
+  if (!Number.isFinite(rounded)) return VIDEO_MIN_SECONDS;
+  return Math.min(VIDEO_MAX_SECONDS, Math.max(VIDEO_MIN_SECONDS, rounded));
+}
+
+function recordVideo(seconds, { image = false, model, resolution } = {}) {
+  const rate = videoRate(model, resolution);
+  const billed = Math.max(0, Number(seconds) || 0);
+  usage.videoSeconds += billed;
+  usage.requests += 1;
+  if (image) usage.videoImages += 1;
+  usage.videoUsd += billed * rate.perSec + (image ? rate.perImage : 0);
 }
 
 export class XaiError extends Error {
@@ -89,7 +140,9 @@ async function readBody(res) {
   return '';
 }
 
-export async function requestJson(path, body, {
+export async function callApi(path, {
+  method = 'POST',
+  body,
   fetchImpl = fetch,
   sleep = defaultSleep,
   maxAttempts = MAX_ATTEMPTS
@@ -100,12 +153,12 @@ export async function requestJson(path, body, {
     let res;
     try {
       res = await fetchImpl(`${BASE}${path}`, {
-        method: 'POST',
+        method,
         headers: {
           Authorization: `Bearer ${process.env.XAI_API_KEY}`,
-          'Content-Type': 'application/json'
+          ...(body == null ? {} : { 'Content-Type': 'application/json' })
         },
-        body: JSON.stringify(body),
+        ...(body == null ? {} : { body: JSON.stringify(body) }),
         signal: AbortSignal.timeout(180_000)
       });
     } catch (error) {
@@ -129,6 +182,14 @@ export async function requestJson(path, body, {
     await sleep(retryDelayMs(attempt, retryAfter));
   }
   throw last;
+}
+
+export function requestJson(path, body, opts = {}) {
+  return callApi(path, { ...opts, method: 'POST', body });
+}
+
+export function getJson(path, opts = {}) {
+  return callApi(path, { ...opts, method: 'GET' });
 }
 
 function recordTokens(data) {
@@ -163,11 +224,11 @@ export async function xaiChat(messages, {
   return typeof content === 'string' ? content : JSON.stringify(content);
 }
 
-async function downloadImage(url, fetchImpl) {
+async function downloadAsset(url, fetchImpl, timeoutMs) {
   let last;
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const res = await fetchImpl(url, { signal: AbortSignal.timeout(60_000) });
+      const res = await fetchImpl(url, { signal: AbortSignal.timeout(timeoutMs) });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return Buffer.from(await res.arrayBuffer());
     } catch (error) {
@@ -175,7 +236,7 @@ async function downloadImage(url, fetchImpl) {
       await defaultSleep(500 * (attempt + 1));
     }
   }
-  throw new XaiError(`[xai] image download failed: ${last.message}`, { retryable: true });
+  throw new XaiError(`[xai] download failed: ${last.message}`, { retryable: true });
 }
 
 export async function xaiImage(prompt, { aspectRatio = '16:9', request = requestJson, fetchImpl = fetch } = {}) {
@@ -190,10 +251,72 @@ export async function xaiImage(prompt, { aspectRatio = '16:9', request = request
   const item = data.data?.[0];
   let buffer;
   if (item?.b64_json) buffer = Buffer.from(item.b64_json, 'base64');
-  else if (item?.url) buffer = await downloadImage(item.url, fetchImpl);
+  else if (item?.url) buffer = await downloadAsset(item.url, fetchImpl, 60_000);
   else throw new XaiError('[xai] image response had no image', { retryable: false });
   if (!buffer?.length) throw new XaiError('[xai] image response was empty', { retryable: false });
   usage.images += 1;
   usage.requests += 1;
   return buffer;
+}
+
+// Image-to-video: POST /v1/videos/generations, then GET /v1/videos/{request_id}
+// until status is done, failed, or expired. The still is the first frame so
+// the clip stays on the scene that was just drawn. Aspect ratio follows that
+// still; the field is still sent for text-to-video.
+export async function xaiVideo({
+  prompt,
+  imageBuffer,
+  duration,
+  aspectRatio = '16:9',
+  resolution = videoResolution(),
+  request = requestJson,
+  get = getJson,
+  fetchImpl = fetch,
+  sleep = defaultSleep,
+  now = Date.now,
+  timeoutMs = Number(process.env.GROK_VIDEO_TIMEOUT_MS) || VIDEO_POLL_TIMEOUT_MS,
+  intervalMs = VIDEO_POLL_INTERVAL_MS
+} = {}) {
+  const seconds = clipRequestSeconds(duration);
+  const model = videoModel();
+  const started = await request('/videos/generations', {
+    model,
+    prompt,
+    duration: seconds,
+    aspect_ratio: aspectRatio,
+    resolution,
+    generate_audio: false,
+    ...(imageBuffer?.length
+      ? { image: { url: `data:image/jpeg;base64,${imageBuffer.toString('base64')}` } }
+      : {})
+  });
+  const id = started?.request_id;
+  if (!id) throw new XaiError('[xai] video start returned no request_id', { retryable: false });
+
+  const startedAt = now();
+  for (;;) {
+    if (now() - startedAt >= timeoutMs) {
+      throw new XaiError(`[xai] video ${id} timed out after ${Math.round(timeoutMs / 1000)}s`, { retryable: false });
+    }
+    const poll = await get(`/videos/${id}`);
+    const status = poll?.status;
+    if (status == null || status === 'pending' || status === 'processing' || status === 'queued' || status === 'in_progress') {
+      await sleep(intervalMs);
+      continue;
+    }
+    if (status === 'done') {
+      if (poll.video?.respect_moderation === false) {
+        throw new XaiError(`[xai] video ${id} blocked by moderation`, { retryable: false });
+      }
+      const url = poll.video?.url;
+      if (!url) throw new XaiError(`[xai] video ${id} completed without a url`, { retryable: false });
+      const buffer = await downloadAsset(url, fetchImpl, 120_000);
+      if (!buffer?.length) throw new XaiError(`[xai] video ${id} download was empty`, { retryable: false });
+      const billed = Number(poll.video?.duration) || seconds;
+      recordVideo(billed, { image: Boolean(imageBuffer?.length), model, resolution });
+      return { buffer, duration: billed, requestedSeconds: seconds };
+    }
+    const message = poll.error?.message || status;
+    throw new XaiError(`[xai] video ${id} ${status}: ${message}`, { retryable: false });
+  }
 }

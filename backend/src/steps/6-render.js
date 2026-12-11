@@ -8,6 +8,7 @@ import path from 'path';
 import { writeFile } from 'fs/promises';
 import { ffmpeg } from '../lib/ffmpeg.js';
 import { cameraExprs } from '../lib/editPlan.js';
+import { fitClip } from '../lib/videoClips.js';
 import { frameSize } from './5-visuals.js';
 
 const FPS = 30;
@@ -23,6 +24,21 @@ function edgeFade(transition, seconds, duration) {
   const outStart = Math.max(0, duration - d).toFixed(3);
   const colour = transition === 'dip' ? ':color=black' : '';
   return `,fade=t=in:st=0:d=${d.toFixed(3)}${colour},fade=t=out:st=${outStart}:d=${d.toFixed(3)}${colour}`;
+}
+
+async function clipSegment(clip, seconds, transition, transitionSeconds, { width, height }, out) {
+  const { stretch, copies } = fitClip(clip.duration, seconds);
+  const fade = edgeFade(transition, transitionSeconds, seconds);
+  const vf = `setpts=${stretch.toFixed(4)}*PTS,${coverScale(width, height)},fps=${FPS},format=yuv420p${fade}`;
+  const input = copies > 1
+    ? ['-stream_loop', String(copies - 1), '-i', clip.path]
+    : ['-i', clip.path];
+  await ffmpeg([
+    ...input,
+    '-vf', vf,
+    '-t', seconds.toFixed(3),
+    '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', out
+  ]);
 }
 
 async function stillSegment(image, seconds, camera, pace, transition, transitionSeconds, { width, height }, out) {
@@ -116,6 +132,15 @@ export async function renderVideo(channel, script, voice, workDir, plan) {
 
   for (const [i, scene] of scenes.entries()) {
     const base = path.join(workDir, `seg-${String(i).padStart(3, '0')}.mp4`);
+    if (scene.clip?.path) {
+      try {
+        await clipSegment(scene.clip, scene.duration, scene.transition, scene.transitionSeconds, size, base);
+        segments.push(base);
+        continue;
+      } catch (error) {
+        console.warn(`[render] scene ${scene.index} clip unusable (${error.message}) - camera move on the still`);
+      }
+    }
     await stillSegment(
       scene.image, scene.duration, scene.camera, scene.pace,
       scene.transition, scene.transitionSeconds, size, base

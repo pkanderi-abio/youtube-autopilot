@@ -1,10 +1,11 @@
 // Step 5 - one generated still per scene the edit plan kept, in the
 // channel's fixed `artStyle`, with the script's visualBible repeated so
-// characters stay consistent. Motion is a camera move applied at render,
-// chosen per scene by the edit plan.
+// characters stay consistent. Each still is then animated with Grok Imagine
+// (image-to-video). A clip that fails keeps the camera move on that still.
 import path from 'path';
 import { writeFile } from 'fs/promises';
 import { generateSceneImage } from '../lib/images.js';
+import { attachMotionClips } from '../lib/videoClips.js';
 
 const CONCURRENCY = Number(process.env.IMAGE_CONCURRENCY || 3);
 
@@ -51,5 +52,6 @@ export async function generateVisuals(channel, script, workDir, plan) {
     providers[provider] = (providers[provider] || 0) + 1;
   });
 
-  return { providers, count: todo.length };
+  const clips = await attachMotionClips(channel, script, plan);
+  return { providers, count: todo.length, clips };
 }

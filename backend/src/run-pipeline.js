@@ -13,7 +13,7 @@ import path from 'path';
 
 import { loadHistory, saveHistory } from './lib/state.js';
 import { resolveNurseryAudio, NURSERY_TARGET_DURATION } from './lib/nurseryAudio.js';
-import { assertXaiConfigured, estimatedCostUsd, textModel, usage as xaiUsage } from './lib/xai.js';
+import { assertXaiConfigured, estimatedCostUsd, textModel, usage as xaiUsage, videoModel, videoResolution } from './lib/xai.js';
 import { MOCK } from './lib/llm.js';
 import { planEdit } from './lib/editPlan.js';
 import { discoverTopic } from './steps/1-topic.js';
@@ -102,7 +102,8 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
 
     console.log('[5/8] generating AI visuals...');
     const visuals = await generateVisuals(channel, script, workDir, plan);
-    console.log(`   -> ${visuals.count} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')})`);
+    const stills = Math.max(0, visuals.count - visuals.clips);
+    console.log(`   -> ${visuals.count} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')}), ${visuals.clips} motion clips${stills ? `, ${stills} stills` : ''}`);
 
     console.log('[6/8] rendering video...');
     const videoPath = await renderVideo(channel, script, voice, workDir, plan);
@@ -149,14 +150,18 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     }
 
     const cost = estimatedCostUsd();
-    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, xAI ~$${cost.toFixed(2)} (${xaiUsage.images} images, ${xaiUsage.inputTokens} in / ${xaiUsage.outputTokens} out tokens, ${textModel()})`);
+    const videoNote = xaiUsage.videoSeconds
+      ? `, ${xaiUsage.videoSeconds.toFixed(0)}s video ($${xaiUsage.videoUsd.toFixed(2)}, ${videoModel()} ${videoResolution()})`
+      : '';
+    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, xAI ~$${cost.toFixed(2)} (${xaiUsage.images} images${videoNote}, ${xaiUsage.inputTokens} in / ${xaiUsage.outputTokens} out tokens, ${textModel()})`);
     await writeSummary([
       `### ${channel.name} (${channel.format})`,
       '',
       `- Topic: ${topicInfo.topic}`,
       `- Title: ${seo.title}`,
       `- Edit: ${plan.source}, ${plan.scenes.length} shots, energy ${plan.energy}`,
-      `- xAI estimate: $${cost.toFixed(2)} (${xaiUsage.images} images, model \`${textModel()}\`)`,
+      `- Motion clips: ${visuals.clips} of ${visuals.count}`,
+      `- xAI estimate: $${cost.toFixed(2)} (${xaiUsage.images} images${videoNote}, model \`${textModel()}\`)`,
       publishedUrl ? `- Published: ${publishedUrl}` : '- Upload skipped (dry run)'
     ].join('\n'));
   } catch (error) {

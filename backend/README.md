@@ -2,7 +2,7 @@
 
 A scheduled pipeline that writes, edits, and publishes a video with no human
 review. **Grok (xAI) is the only model provider**: topic, script, SEO,
-the edit decision, scene stills, and the long-form thumbnail still. Narration
+the edit decision, scene stills, a motion clip from each still, and the long-form thumbnail still. Narration
 is Edge TTS. ffmpeg renders the cut Grok asked for. YouTube upload sets the
 AI-content disclosure flag.
 
@@ -11,8 +11,8 @@ AI-content disclosure flag.
 2 script     Grok writes a STORYBOARD: [{ narration, visual prompt }] per scene
 3 seo        title / description / tags / hashtags / thumbnail text / first comment
 4 voice      Edge neural TTS per scene the edit kept (exact durations)
-5 visuals    one xAI still per kept scene (9:16 short, 16:9 long)
-6 render     ffmpeg executes Grok's edit plan (order, camera, fades, captions)
+5 visuals    one xAI still per kept scene, then a Grok Imagine clip from that still
+6 render     ffmpeg plays each clip to the voice; camera moves only if the clip is missing
 7 thumbnail  hook still on shorts; one extra xAI still on long videos + sharp text
 8 upload     YouTube Data API, AI-content disclosure, playlist, first comment
 ```
@@ -38,10 +38,8 @@ There is no second model.
 | Pause | Silence after the line (about 0.15–0.45s). |
 | Captions | Words per on-screen chunk, when the channel has captions on. |
 | Music cue | `calm`, `steady`, or `lift`. There is no separate score to mix. The cue scales camera energy. Nursery videos already play the sung recording. |
+| Motion | Each kept still is animated with Grok Imagine image-to-video. The edit plan still orders the shots and picks cuts and fades. The camera move runs only if that scene's clip fails. |
 | Title, description, tags, thumbnail text | The SEO call, same as before, now on Grok. |
-
-Motion clips (Kaggle LTX-Video and Pollinations video) are gone. Every shot
-moves because the camera move does.
 
 ## Cost
 
@@ -54,15 +52,37 @@ is an upper bound. `GROK_REASONING_EFFORT` defaults to `low` so reasoning
 tokens stay small. They are billed with output tokens when xAI reports them
 in `completion_tokens`.
 
-| Video | Text (rough) | Stills | Upper-bound total |
-|---|---|---|---|
-| Short, ~8 scenes, thumbnail reuses the hook | ~$0.04 | 8 × $0.04 | **~$0.40** |
-| Long, ~36 scenes + one thumbnail still | ~$0.12 | 37 × $0.04 | **~$1.60** |
+Motion is **grok-imagine-video-1.5-lite** at **720p**
+([video generation](https://docs.x.ai/developers/model-capabilities/video/generation),
+[pricing](https://docs.x.ai/developers/pricing)): $0.03 per second plus $0.01
+for the source still. The API allows 1–15 seconds. Each clip is the scene's
+spoken length, rounded, and capped at 15s. A shorter clip is slowed up to
+1.6× and then looped so it lasts as long as the voice. Shorts are 9:16 and
+longs are 16:9 because the still is, and image-to-video keeps that frame.
+`generate_audio` is off; Edge TTS is the soundtrack.
 
-A Wednesday (3 shorts + 2 longs) is about **$4.50**. Tuesday and Thursday
-(3 shorts) are about **$1.20**. Edge TTS and YouTube uploads are not xAI
-charges. The first real runs are the check: the pipeline prints
-`xAI ~$X.XX (N images, … tokens)`.
+The flagship `grok-imagine-video-1.5` is $0.14/sec at 720p and $0.25/sec at
+1080p. Lite is the default so a full video stays affordable. Set
+`GROK_VIDEO_MODEL` and `GROK_VIDEO_RESOLUTION` to move up.
+
+| Video | Text | Stills | Motion (lite, 720p) | Upper-bound total |
+|---|---|---|---|---|
+| Short, ~8 scenes, ~70s of clips, thumbnail reuses the hook | ~$0.04 | 8 × $0.04 | 70s × $0.03 + 8 × $0.01 | **~$2.60** |
+| Long, ~36 scenes, ~7 minutes of clips, plus one thumbnail still | ~$0.12 | 37 × $0.04 | 420s × $0.03 + 36 × $0.01 | **~$14** |
+
+A Wednesday (3 shorts + 2 longs) is about **$36**. Tuesday and Thursday
+(3 shorts) are about **$8**. `VIDEO_MODE=stills` skips motion and returns to
+the still-only totals (~$0.40 / ~$1.60). `GROK_VIDEO_MAX_CLIPS` defaults to
+40, which covers a normal long; lower it to spend less and leave the rest
+on camera moves. Edge TTS and YouTube uploads are not xAI charges.
+
+Clips are requested three at a time. A few seconds of 720p usually takes
+under a minute; the client gives up on one clip after 8 minutes and keeps
+that scene's still. A short therefore adds about **3–8 minutes**. A long
+adds about **15–30 minutes**, longer if the API is slow. The workflow job
+limit is 180 minutes.
+
+Each run logs `xAI ~$X.XX (N images, Ss video ($Y.YY, model resolution), … tokens)`.
 
 HTTP 429 and 5xx are retried up to 4 times with backoff. HTTP 402 and any
 insufficient-credit response are not retried. A missing `XAI_API_KEY` stops
@@ -80,6 +100,10 @@ the run before topic selection.
 |---|---|---|
 | `GROK_MODEL` | `grok-4.7` | Script, SEO, topic, edit plan |
 | `GROK_IMAGE_MODEL` | `grok-imagine-image-2.0` | Scene stills and the long-form thumbnail |
+| `GROK_VIDEO_MODEL` | `grok-imagine-video-1.5-lite` | Image-to-video clips. `grok-imagine-video-1.5` is the flagship |
+| `GROK_VIDEO_RESOLUTION` | `720p` | `480p`, `720p`, or `1080p` |
+| `GROK_VIDEO_MAX_CLIPS` | `40` | Cap on clips per video. Further scenes stay on the still |
+| `VIDEO_MODE` | `clips` | `stills` opts out of motion |
 | `GROK_REASONING_EFFORT` | `low` | `low`, `medium`, or `high` |
 
 ### 2. Google Cloud + YouTube API (per channel)
@@ -160,11 +184,12 @@ src/steps/1-topic.js     topic selection + pool cooldown
 src/steps/2-script.js    storyboard script (short: 1 call, long: outline + sections)
 src/steps/3-seo.js       metadata + vague/duplicate title guards
 src/steps/4-voice.js     per-scene Edge TTS for the shots the edit kept
-src/steps/5-visuals.js   xAI stills for those shots
-src/steps/6-render.js    ffmpeg executes the edit plan
+src/steps/5-visuals.js   xAI stills, then image-to-video clips
+src/steps/6-render.js    ffmpeg: clips fit to the voice, stills get the camera move
 src/steps/7-thumbnail.js sharp/SVG thumbnail, A/B variants
 src/steps/8-upload.js    YouTube upload + growth actions
-src/lib/xai.js           xAI chat + image client, retries, cost estimate
+src/lib/xai.js           xAI chat, image, and video client, retries, cost estimate
+src/lib/videoClips.js    which scenes get a clip, fit/loop, per-scene fallback
 src/lib/editPlan.js      Grok edit plan, validation, deterministic fallback
 src/lib/llm.js           JSON completion + repair, mock mode
 src/lib/images.js        xAI stills + blank-frame check

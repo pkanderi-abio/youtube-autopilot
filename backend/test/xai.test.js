@@ -11,7 +11,8 @@ import {
   retryDelayMs,
   usage,
   xaiChat,
-  xaiImage
+  xaiImage,
+  xaiVideo
 } from '../src/lib/xai.js';
 
 const saved = {
@@ -24,6 +25,9 @@ function restoreUsage() {
   usage.outputTokens = 0;
   usage.images = 0;
   usage.requests = 0;
+  usage.videoSeconds = 0;
+  usage.videoImages = 0;
+  usage.videoUsd = 0;
 }
 
 describe('xAI client', { concurrency: 1 }, () => {
@@ -154,5 +158,100 @@ describe('xAI client', { concurrency: 1 }, () => {
     assert.deepEqual([...fromUrl], [9, 9, 9]);
     assert.deepEqual(fetched, ['https://imgen.x.ai/example.jpg']);
     assert.equal(usage.images, 2);
+  });
+
+  it('starts an image-to-video job, polls, and bills the returned seconds', async () => {
+    delete process.env.GROK_VIDEO_MODEL;
+    delete process.env.GROK_VIDEO_RESOLUTION;
+    let t = 0;
+    const request = async (path, body) => {
+      assert.equal(path, '/videos/generations');
+      assert.equal(body.model, 'grok-imagine-video-1.5-lite');
+      assert.equal(body.duration, 8);
+      assert.equal(body.aspect_ratio, '9:16');
+      assert.equal(body.resolution, '720p');
+      assert.equal(body.generate_audio, false);
+      assert.match(body.image.url, /^data:image\/jpeg;base64,/);
+      return { request_id: 'req-1' };
+    };
+    let polls = 0;
+    const get = async (path) => {
+      assert.equal(path, '/videos/req-1');
+      polls += 1;
+      if (polls === 1) return { status: 'pending' };
+      return { status: 'done', video: { url: 'https://vidgen.x.ai/a.mp4', duration: 8, respect_moderation: true } };
+    };
+    const clip = await xaiVideo({
+      prompt: 'the boat moves',
+      imageBuffer: Buffer.from('still'),
+      duration: 7.6,
+      aspectRatio: '9:16',
+      request,
+      get,
+      fetchImpl: async (url) => {
+        assert.equal(url, 'https://vidgen.x.ai/a.mp4');
+        return { ok: true, arrayBuffer: async () => Uint8Array.from([1, 2, 3, 4]).buffer };
+      },
+      sleep: async () => { t += 5000; },
+      now: () => t,
+      timeoutMs: 60_000
+    });
+    assert.equal(polls, 2);
+    assert.equal(clip.duration, 8);
+    assert.equal(clip.requestedSeconds, 8);
+    assert.deepEqual([...clip.buffer], [1, 2, 3, 4]);
+    assert.equal(usage.videoSeconds, 8);
+    assert.equal(usage.videoImages, 1);
+    assert.equal(usage.videoUsd, 8 * 0.03 + 0.01);
+  });
+
+  it('does not poll when video start is out of credit', async () => {
+    let polls = 0;
+    await assert.rejects(
+      () => xaiVideo({
+        prompt: 'x',
+        imageBuffer: Buffer.from('still'),
+        duration: 4,
+        request: async () => { throw new XaiError('402 insufficient credits', { status: 402, credit: true }); },
+        get: async () => { polls += 1; return { status: 'done' }; },
+        sleep: async () => {}
+      }),
+      (error) => error.credit === true
+    );
+    assert.equal(polls, 0);
+    assert.equal(usage.videoSeconds, 0);
+  });
+
+  it('treats moderation and timeout as a failed clip, not a billing error', async () => {
+    await assert.rejects(
+      () => xaiVideo({
+        prompt: 'x',
+        imageBuffer: Buffer.from('still'),
+        duration: 4,
+        request: async () => ({ request_id: 'req-m' }),
+        get: async () => ({ status: 'failed', error: { code: 'invalid_argument', message: 'content blocked by moderation' } }),
+        sleep: async () => {},
+        now: () => 0,
+        timeoutMs: 60_000
+      }),
+      (error) => {
+        assert.equal(error.credit, false);
+        assert.match(error.message, /moderation/);
+        return true;
+      }
+    );
+    await assert.rejects(
+      () => xaiVideo({
+        prompt: 'x',
+        duration: 4,
+        request: async () => ({ request_id: 'req-t' }),
+        get: async () => { throw new Error('should not poll'); },
+        sleep: async () => {},
+        now: () => 0,
+        timeoutMs: 0
+      }),
+      /timed out/
+    );
+    assert.equal(usage.videoUsd, 0);
   });
 });

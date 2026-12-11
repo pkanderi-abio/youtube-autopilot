@@ -56,9 +56,9 @@ upper bound used in the log).
              long: outline + 6 section calls with previous tail
 3-seo        title/description/tags/hashtags/thumbnailText/commentCta + guards
 4-voice      Edge TTS for each scene the edit kept; pause comes from the plan
-5-visuals    xAI still per kept scene (artStyle + visualBible in every prompt)
-6-render     edit plan: order, camera, edge fade/dip or hard cut, pause,
-             optional ASS captions (libass in ffmpeg-static), mux audio.
+5-visuals    xAI still per kept scene, then image-to-video (VIDEO_MODE=stills skips clips)
+6-render     edit plan order/cuts/fades. Real clips are fit or looped to the
+             voice. Camera moves only if that scene has no clip.
              Invalid plan → rotating cameras, hard cuts, 0.3s pauses
 7-thumbnail  sharp + SVG text on AI hero image; A/B variants → CI artifact
 8-upload     videos.insert (containsSyntheticMedia: true) + thumbnail/playlist/comment

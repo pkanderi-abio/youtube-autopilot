@@ -84,8 +84,9 @@ jobs:
     needs: plan
     if: needs.plan.outputs.jobs != '[]'
     runs-on: ubuntu-latest
-    # Long videos are dozens of xAI stills plus an ffmpeg pass.
-    timeout-minutes: 90
+    # A long video is dozens of image-to-video clips. Each clip polls for up
+    # to 8 minutes; concurrency keeps a full long inside this budget.
+    timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
@@ -116,10 +117,14 @@ jobs:
       - name: Generate and publish ${{ matrix.channel }} (${{ matrix.format }})
         working-directory: backend
         env:
-          # xAI / Grok: script, SEO, edit decisions, scene stills, thumbnail stills
+          # xAI / Grok: script, SEO, edit decisions, stills, image-to-video clips
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           GROK_MODEL: ${{ vars.GROK_MODEL }}
           GROK_IMAGE_MODEL: ${{ vars.GROK_IMAGE_MODEL }}
+          GROK_VIDEO_MODEL: ${{ vars.GROK_VIDEO_MODEL }}
+          GROK_VIDEO_RESOLUTION: ${{ vars.GROK_VIDEO_RESOLUTION }}
+          GROK_VIDEO_MAX_CLIPS: ${{ vars.GROK_VIDEO_MAX_CLIPS }}
+          VIDEO_MODE: ${{ vars.VIDEO_MODE }}
           GROK_REASONING_EFFORT: ${{ vars.GROK_REASONING_EFFORT }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -127,7 +132,7 @@ jobs:
           YT_REFRESH_TOKEN_CHANNEL2: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL2 }}
         run: |
           # empty vars.* come through as "" - drop them so code defaults apply
-          for v in GROK_MODEL GROK_IMAGE_MODEL GROK_REASONING_EFFORT; do
+          for v in GROK_MODEL GROK_IMAGE_MODEL GROK_VIDEO_MODEL GROK_VIDEO_RESOLUTION GROK_VIDEO_MAX_CLIPS VIDEO_MODE GROK_REASONING_EFFORT; do
             [ -z "${!v}" ] && unset $v
           done
           node src/run-pipeline.js ${{ matrix.channel }} ${{ matrix.format }}
