@@ -1,5 +1,11 @@
 name: Autopilot pipeline (AI-generated videos)
 
+# One publish at a time. Overlapping scheduled runs used to open a second
+# pipeline-failure issue and spend two videos' worth of xAI credit at once.
+concurrency:
+  group: autopilot-pipeline
+  cancel-in-progress: false
+
 permissions:
   contents: write
   issues: write
@@ -78,8 +84,8 @@ jobs:
     needs: plan
     if: needs.plan.outputs.jobs != '[]'
     runs-on: ubuntu-latest
-    # AI motion clips render on a Kaggle GPU (up to ~75 min for a long video)
-    timeout-minutes: 120
+    # Long videos are dozens of xAI stills plus an ffmpeg pass.
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
@@ -89,6 +95,8 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '20'
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
       - name: Install dependencies
         working-directory: backend
         run: |
@@ -105,37 +113,21 @@ jobs:
           done
           echo "::error::npm ci failed after retries"
           exit 1
-      - name: Install Kaggle CLI (free GPU for AI motion clips)
-        # Best-effort: without it (or without the secrets) videos still
-        # publish using AI stills + camera motion. pipx is preinstalled on
-        # GitHub's Ubuntu runners - no apt-get involved.
-        # kaggle 2.x imports `six` without declaring it; on the runner's
-        # Python 3.14 that crashed every `kaggle datasets create` (0 clips).
-        run: |
-          { pipx install kaggle && pipx inject kaggle six; } \
-            || echo "::warning::kaggle CLI install failed - AI clips disabled for this run"
       - name: Generate and publish ${{ matrix.channel }} (${{ matrix.format }})
         working-directory: backend
         env:
-          # Free Cloudflare Workers AI account: script LLM + FLUX images + backup TTS
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          CF_TEXT_MODEL: ${{ vars.CF_TEXT_MODEL }}
-          CF_IMAGE_MODEL: ${{ vars.CF_IMAGE_MODEL }}
-          # Optional: Pollinations fallback images + AI motion clips
-          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
-          POLLINATIONS_VIDEO_MODEL: ${{ vars.POLLINATIONS_VIDEO_MODEL }}
-          # Optional: free Kaggle GPU renders real AI motion clips (LTX-Video)
-          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
-          LTX_STEPS: ${{ vars.LTX_STEPS }}
+          # xAI / Grok: script, SEO, edit decisions, scene stills, thumbnail stills
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          GROK_MODEL: ${{ vars.GROK_MODEL }}
+          GROK_IMAGE_MODEL: ${{ vars.GROK_IMAGE_MODEL }}
+          GROK_REASONING_EFFORT: ${{ vars.GROK_REASONING_EFFORT }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_CHANNEL1: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL1 }}
           YT_REFRESH_TOKEN_CHANNEL2: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL2 }}
         run: |
           # empty vars.* come through as "" - drop them so code defaults apply
-          for v in CF_TEXT_MODEL CF_IMAGE_MODEL POLLINATIONS_VIDEO_MODEL LTX_STEPS; do
+          for v in GROK_MODEL GROK_IMAGE_MODEL GROK_REASONING_EFFORT; do
             [ -z "${!v}" ] && unset $v
           done
           node src/run-pipeline.js ${{ matrix.channel }} ${{ matrix.format }}
@@ -199,6 +191,22 @@ jobs:
                   issue_number: openIssues[0].number,
                   body: `Another scheduled run failed: ${runUrl}`
                 });
+                // Keep a single tracking issue. A second open issue showed up
+                // when two runs failed close together and both saw an empty list.
+                for (const extra of openIssues.slice(1)) {
+                  await github.rest.issues.createComment({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: extra.number,
+                    body: `Closing as a duplicate of #${openIssues[0].number}.`
+                  });
+                  await github.rest.issues.update({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: extra.number,
+                    state: 'closed'
+                  });
+                }
               } else {
                 await github.rest.issues.create({
                   owner: context.repo.owner,

@@ -1,63 +1,40 @@
-// Step 6 - render. Each scene becomes its own video segment of exactly the
-// scene's narration length:
-//   - AI still  -> animated with a camera move (zoom in/out, pan) that
-//                  varies scene to scene, so nothing ever sits static
-//                  (a slow single background used to read as a frozen video)
-//   - AI clip   -> used as-is (cover-cropped), topped up with the still if
-//                  the clip is shorter than the narration
-// Segments are concatenated with hard cuts (the norm for Shorts), muxed
-// with the voice track, and optionally get burned-in captions.
+// Step 6 - render. The edit plan (Grok, or the deterministic default) picks
+// scene order, which scenes survive, the camera move, the transition, the
+// caption chunk size, and the breath between lines. Each kept scene becomes
+// a segment of exactly its narration plus that breath. Segments are hard-cut
+// or faded at their own edges (so the concat stays the same length as the
+// audio) and muxed with the voice track.
 import path from 'path';
 import { writeFile } from 'fs/promises';
 import { ffmpeg } from '../lib/ffmpeg.js';
+import { cameraExprs } from '../lib/editPlan.js';
 import { frameSize } from './5-visuals.js';
 
 const FPS = 30;
 const PRESCALE = 1.5; // render zoompan on a larger canvas to avoid sub-pixel jitter
 
-const MOVES = [
-  // [zoom expr, x expr, y expr]  - `p` = progress 0..1 is substituted below
-  ['1+0.18*p', 'iw/2-(iw/zoom/2)', 'ih/2-(ih/zoom/2)'], // slow push-in
-  ['1.18-0.18*p', 'iw/2-(iw/zoom/2)', 'ih/2-(ih/zoom/2)'], // pull-out
-  ['1.15', '(iw-iw/zoom)*p', 'ih/2-(ih/zoom/2)'], // pan left -> right
-  ['1.15', '(iw-iw/zoom)*(1-p)', 'ih/2-(ih/zoom/2)'], // pan right -> left
-  ['1.15', 'iw/2-(iw/zoom/2)', '(ih-ih/zoom)*(1-p)'], // tilt up
-  ['1+0.15*p', '(iw-iw/zoom)*0.3', '(ih-ih/zoom)*0.35'] // push-in off-centre
-];
-
 function coverScale(w, h) {
   return `scale=${w}:${h}:force_original_aspect_ratio=increase,crop=${w}:${h},setsar=1`;
 }
 
-async function stillSegment(image, seconds, index, { width, height }, out) {
+function edgeFade(transition, seconds, duration) {
+  const d = Math.min(seconds, duration / 4);
+  if (!(transition === 'fade' || transition === 'dip') || d < 0.05) return '';
+  const outStart = Math.max(0, duration - d).toFixed(3);
+  const colour = transition === 'dip' ? ':color=black' : '';
+  return `,fade=t=in:st=0:d=${d.toFixed(3)}${colour},fade=t=out:st=${outStart}:d=${d.toFixed(3)}${colour}`;
+}
+
+async function stillSegment(image, seconds, camera, pace, transition, transitionSeconds, { width, height }, out) {
   const frames = Math.max(1, Math.round(seconds * FPS));
-  const [z, x, y] = MOVES[index % MOVES.length].map((e) => e.replaceAll('p', `(on/${frames})`));
+  const [z, x, y] = cameraExprs(camera, frames, pace);
   const bw = Math.round(width * PRESCALE / 2) * 2;
   const bh = Math.round(height * PRESCALE / 2) * 2;
+  const fade = edgeFade(transition, transitionSeconds, frames / FPS);
   await ffmpeg([
-    // single input frame: zoompan emits `d` output frames from it
     '-i', image,
-    '-vf', `${coverScale(bw, bh)},zoompan=z='${z}':x='${x}':y='${y}':d=${frames}:s=${width}x${height}:fps=${FPS},format=yuv420p`,
+    '-vf', `${coverScale(bw, bh)},zoompan=z='${z}':x='${x}':y='${y}':d=${frames}:s=${width}x${height}:fps=${FPS},format=yuv420p${fade}`,
     '-frames:v', String(frames), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-an', out
-  ]);
-}
-
-// Plays an AI motion clip for the scene. A clip shorter than the narration
-// is slowed down (up to MAX_STRETCH, still natural-looking) so motion fills
-// the whole scene; anything left after that is topped up with the still.
-const MAX_STRETCH = 1.6;
-function clipPlan(clip, seconds) {
-  const stretch = Math.min(MAX_STRETCH, Math.max(1, seconds / clip.duration));
-  const covered = Math.min(seconds, clip.duration * stretch);
-  return { stretch, covered, rest: seconds - covered };
-}
-
-async function clipSegment(clip, seconds, { width, height }, out) {
-  const { stretch, covered } = clipPlan(clip, seconds);
-  await ffmpeg([
-    '-i', clip.path,
-    '-vf', `setpts=${stretch.toFixed(4)}*PTS,${coverScale(width, height)},fps=${FPS},format=yuv420p`,
-    '-t', covered.toFixed(3), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-an', out
   ]);
 }
 
@@ -69,18 +46,19 @@ function assTime(t) {
   return `${h}:${String(m).padStart(2, '0')}:${s}`;
 }
 
-function buildAss(scenes, { width, height }, vertical) {
+export function buildAss(scenes, { width, height }, vertical) {
   const size = vertical ? 88 : 64;
   const marginV = vertical ? Math.round(height * 0.28) : 70;
   const lines = [];
   let t = 0;
   for (const scene of scenes) {
     const text = scene.caption ?? scene.narration;
-    const speak = Math.max(0.5, scene.duration - (scene.caption != null ? 0 : 0.3));
+    const speak = Math.max(0.5, scene.duration - (scene.caption != null ? 0 : (scene.pauseSeconds ?? 0.3)));
     if (text) {
       const words = text.split(/\s+/).filter(Boolean);
+      const chunk = scene.captionWords || (vertical ? 3 : 6);
       const chunks = [];
-      for (let i = 0; i < words.length; i += vertical ? 3 : 6) chunks.push(words.slice(i, i + (vertical ? 3 : 6)).join(' '));
+      for (let i = 0; i < words.length; i += chunk) chunks.push(words.slice(i, i + chunk).join(' '));
       const totalChars = chunks.reduce((n, c) => n + c.length, 0) || 1;
       let ct = t;
       for (const c of chunks) {
@@ -107,24 +85,42 @@ ${lines.join('\n')}
 `;
 }
 
-export async function renderVideo(channel, script, audioPath, workDir) {
+function orderedScenes(script, plan) {
+  return plan.scenes.map((item) => {
+    const scene = script.scenes[item.index];
+    const duration = script.sung ? scene.duration : scene.speechDuration + item.pauseSeconds;
+    return { ...scene, ...item, duration };
+  });
+}
+
+async function assembleSpeech(scenes, workDir) {
+  const parts = [];
+  for (const [i, scene] of scenes.entries()) {
+    if (!scene.audioPath) throw new Error(`[render] scene ${scene.index} has no voice track`);
+    const padded = path.join(workDir, `vo-edit-${String(i).padStart(3, '0')}.wav`);
+    await ffmpeg(['-i', scene.audioPath, '-af', `apad=pad_dur=${scene.pauseSeconds.toFixed(3)}`, '-ar', '24000', '-ac', '1', padded]);
+    parts.push(padded);
+  }
+  const list = path.join(workDir, 'vo-list.txt');
+  await writeFile(list, parts.map((p) => `file '${p}'`).join('\n'));
+  const out = path.join(workDir, 'voice.m4a');
+  await ffmpeg(['-f', 'concat', '-safe', '0', '-i', list,
+    '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '160k', out]);
+  return out;
+}
+
+export async function renderVideo(channel, script, voice, workDir, plan) {
   const size = frameSize(channel.format);
+  const scenes = orderedScenes(script, plan);
   const segments = [];
 
-  for (const [i, scene] of script.scenes.entries()) {
-    const base = path.join(workDir, `seg-${String(i).padStart(3, '0')}`);
-    if (scene.clip) {
-      await clipSegment(scene.clip, scene.duration, size, `${base}-a.mp4`);
-      segments.push(`${base}-a.mp4`);
-      const { rest } = clipPlan(scene.clip, scene.duration);
-      if (rest > 0.4) {
-        await stillSegment(scene.image, rest, i + 1, size, `${base}-b.mp4`);
-        segments.push(`${base}-b.mp4`);
-      }
-    } else {
-      await stillSegment(scene.image, scene.duration, i, size, `${base}.mp4`);
-      segments.push(`${base}.mp4`);
-    }
+  for (const [i, scene] of scenes.entries()) {
+    const base = path.join(workDir, `seg-${String(i).padStart(3, '0')}.mp4`);
+    await stillSegment(
+      scene.image, scene.duration, scene.camera, scene.pace,
+      scene.transition, scene.transitionSeconds, size, base
+    );
+    segments.push(base);
   }
 
   const list = path.join(workDir, 'segments.txt');
@@ -132,11 +128,12 @@ export async function renderVideo(channel, script, audioPath, workDir) {
   const silent = path.join(workDir, 'visuals.mp4');
   await ffmpeg(['-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', silent]);
 
+  const audioPath = script.sung ? voice.audioPath : await assembleSpeech(scenes, workDir);
   const out = path.join(workDir, 'final.mp4');
   const args = ['-i', silent, '-i', audioPath, '-map', '0:v', '-map', '1:a'];
   if (channel.captions) {
     const assPath = path.join(workDir, 'captions.ass');
-    await writeFile(assPath, buildAss(script.scenes, size, channel.format === 'short'));
+    await writeFile(assPath, buildAss(scenes, size, channel.format === 'short'));
     args.push('-vf', `ass=${assPath}`, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20');
   } else {
     args.push('-c:v', 'copy');

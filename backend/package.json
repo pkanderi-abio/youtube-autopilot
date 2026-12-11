@@ -2,12 +2,13 @@
   "name": "youtube-autopilot",
   "version": "1.0.0",
   "private": true,
-  "description": "Free, fully AI-generated YouTube pipeline: topic -> AI storyboard script -> AI voice -> AI images/clips -> rendered video -> thumbnail -> upload",
+  "description": "YouTube pipeline: Grok writes the script, SEO, and edit, xAI stills, Edge TTS, ffmpeg render, YouTube upload",
   "type": "module",
   "scripts": {
     "run": "node src/run-pipeline.js",
     "dry-run": "node src/run-pipeline.js --dry-run",
     "mock": "MOCK_AI=1 node src/run-pipeline.js --dry-run",
+    "test": "node --test",
     "get-token": "node scripts/get-refresh-token.js",
     "fetch-analytics": "node scripts/fetch-analytics.js"
   },

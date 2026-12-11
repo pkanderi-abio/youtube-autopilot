@@ -177,7 +177,7 @@ async function build() {
       name: channel.name,
       niche: channel.niche,
       format: channel.format,
-      visualStyle: channel.aiClips?.enabled ? 'AI images + clips' : 'AI images',
+      visualStyle: 'AI images',
       madeForKids: Boolean(channel.madeForKids),
       totalVideos: videos.length,
       videosLast7Days,

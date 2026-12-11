@@ -62,7 +62,7 @@ export async function generateThumbnail(channel, script, seo, workDir) {
   } else {
     const prompt = `${script.scenes[0].visual}. Eye-catching YouTube thumbnail composition, main subject large and on the right third, `
       + `high contrast, vivid colors, clean empty area on the left. Style: ${channel.artStyle}. No text, no letters, no watermark.`;
-    base = (await generateSceneImage(prompt, { width: 1344, height: 768, model: channel.imageModel })).buffer;
+    base = (await generateSceneImage(prompt, { width: 1344, height: 768, aspectRatio: '16:9' })).buffer;
   }
   const text = seo.thumbnailText || seo.title.split(' ').slice(0, 4).join(' ');
   const primary = await compose(base, size, text, channel.brandColorB || '#ffd400', false, path.join(workDir, 'thumb-A.jpg'));

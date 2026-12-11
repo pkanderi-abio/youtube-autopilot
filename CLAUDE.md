@@ -4,10 +4,11 @@ Guidance for Claude Code when working in this repository.
 
 ## Project overview
 
-- **`backend/`** — scheduled pipeline that makes **fully AI-generated
-  videos for free** and publishes them with **no human review**: topic →
-  storyboard script → SEO → per-scene AI voice → per-scene AI images (+
-  optional AI motion clips) → ffmpeg render → AI thumbnail → YouTube upload.
+- **`backend/`** — scheduled pipeline that makes **AI-generated videos**
+ and publishes them with **no human review**. Grok (xAI) is the only model
+ provider: topic → storyboard script → SEO → edit plan → per-scene Edge
+ voice → per-scene xAI stills → ffmpeg render of that plan → thumbnail →
+ YouTube upload. Requires `XAI_API_KEY`.
   Two channels (`channel1` TeslaTravel facts, `channel2` Storytime Fables
   toddler content), each publishing `short` and `long` on its own cron.
   `analytics.yml` pulls view counts daily into `data/analytics-<id>.json`,
@@ -33,20 +34,19 @@ npm run get-token | npm run fetch-analytics
 No test suite/linter. Validate a change with `npm run mock` for both
 channels and both formats (4 runs) and look at frames from `out/`.
 
-## Free providers (all external calls)
+## Providers
 
-| | Primary | Fallback |
-|---|---|---|
-| LLM | Cloudflare Workers AI `llama-4-scout` | `llama-3.3-70b`, then Pollinations text once the daily quota is gone |
-| Images | Cloudflare `flux-1-schnell` | Pollinations FLUX |
-| Motion clips | LTX-Video 0.9.8 2B distilled on free Kaggle GPU (`kaggleClips.js` + `kaggle/ltx_clips.py`) | Pollinations (paid) → still + camera move |
-| Voice | Edge TTS (msedge-tts) | Cloudflare MeloTTS |
+| | Provider |
+|---|---|
+| LLM (topic, script, SEO, edit plan) | xAI chat completions, default `grok-4.7` (`GROK_MODEL`) |
+| Stills | xAI image generations, default `grok-imagine-image-2.0` (`GROK_IMAGE_MODEL`) |
+| Voice | Edge TTS (msedge-tts) only — an Edge outage fails the run |
+| Edit execution | ffmpeg. Invalid Grok JSON falls back to the deterministic cut, not another model |
 
-Cloudflare free tier = **10,000 neurons/day shared by every job**.
-`lib/cloudflare.js` tallies an estimate per run (logged at the end) and
-throws `QuotaExceededError` on the daily-allocation 429; images then switch
-to Pollinations for the rest of the run. Don't raise scene counts or swap to
-pricier models without redoing the budget in `backend/README.md`.
+`XAI_API_KEY` is required unless `MOCK_AI=1`. 429/5xx retry with backoff;
+HTTP 402 / insufficient credit does not. Don't raise scene counts without
+redoing the cost table in `backend/README.md` (images are $0.04 each at the
+upper bound used in the log).
 
 ## Architecture
 
@@ -55,12 +55,11 @@ pricier models without redoing the budget in `backend/README.md`.
 2-script     { visualBible, scenes:[{narration, visual}] }  short: 1 call;
              long: outline + 6 section calls with previous tail
 3-seo        title/description/tags/hashtags/thumbnailText/commentCta + guards
-4-voice      TTS per scene + 0.3s pause → scene.duration is exact
-5-visuals    image per scene (artStyle + visualBible in every prompt), then one
-             Kaggle GPU job animates them into LTX-Video clips (best-effort)
-6-render     clips slowed ≤1.6x to fit the scene, else zoompan camera move per
-             still (6 moves, rotating), hard cuts,
-             optional ASS captions (libass in ffmpeg-static), mux audio
+4-voice      Edge TTS for each scene the edit kept; pause comes from the plan
+5-visuals    xAI still per kept scene (artStyle + visualBible in every prompt)
+6-render     edit plan: order, camera, edge fade/dip or hard cut, pause,
+             optional ASS captions (libass in ffmpeg-static), mux audio.
+             Invalid plan → rotating cameras, hard cuts, 0.3s pauses
 7-thumbnail  sharp + SVG text on AI hero image; A/B variants → CI artifact
 8-upload     videos.insert (containsSyntheticMedia: true) + thumbnail/playlist/comment
 ```
@@ -90,34 +89,31 @@ publishedAt,sourcePoolItem?}]`), shared by both formats of a channel.
   warn-and-continue so history is never lost.
 - **History merge** (`scripts/merge-and-push-history.js`) resets to remote
   and re-merges idempotently. Do not "fix" it back to `git pull --rebase`.
-- **Static visuals read as frozen video** — every shot moves.
+- **Static visuals read as frozen video** — every shot moves. The edit plan
+  picks the camera move. There is no second video model.
 - **No apt-get in CI.** sharp and ffmpeg-static ship prebuilt binaries; text
   uses DejaVu Sans (preinstalled). A non-existent apt package
   (`fonts-noto-emoji`) once broke every run for 3 days. No emoji in rendered
   text. If you must add a system package, verify the exact name for the
   runner's Ubuntu release first.
-- **AI clips are best-effort, never blocking.** Any Kaggle problem (quota,
-  queue, model error) returns fewer/no clips and those scenes keep the still +
-  motion. The kernel checks a per-run `RUN_ID` against the dataset manifest so
-  a not-yet-processed dataset version can never produce clips for the wrong
-  video. Test the orchestration offline with a fake CLI via `KAGGLE_BIN` +
-  `KAGGLE_TEST=1`.
-- **Failures surface as a `pipeline-failure` issue** (auto-closed on the next
-  success) — check it before assuming scheduled runs are healthy.
+- **Failures surface as a single `pipeline-failure` issue** (auto-closed on
+  the next success; extra open copies are closed). Check it before assuming
+  scheduled runs are healthy. The workflow concurrency group keeps two
+  publishes from overlapping.
 
 ## Workflow scheduling
 
 `.github/workflows/pipeline.yml`: one cron line per (channel, format) and a
 matching case in the `plan` job; `workflow_dispatch` takes `channel` /
-`format`. Model overrides via repo **variables** `CF_TEXT_MODEL`,
-`CF_IMAGE_MODEL`, `POLLINATIONS_VIDEO_MODEL`.
+`format`. Model overrides via repo **variables** `GROK_MODEL`,
+`GROK_IMAGE_MODEL`, `GROK_REASONING_EFFORT`.
 
 ## Conventions
 
 - ES modules; paths resolved relative to `backend/` (`path.resolve('config/...')`).
-- `.env` is local only; CI uses repo secrets `CF_ACCOUNT_ID`, `CF_API_TOKEN`,
-  `POLLINATIONS_API_KEY` (optional), `KAGGLE_USERNAME` + `KAGGLE_API_TOKEN` (optional), `YT_CLIENT_ID`, `YT_CLIENT_SECRET`,
-  `YT_REFRESH_TOKEN_CHANNEL1/2`.
+- `.env` is local only; CI uses repo secret `XAI_API_KEY` plus `YT_CLIENT_ID`,
+ `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN_CHANNEL1/2`.
 - Every LLM call passes a `mock` so `MOCK_AI=1` keeps the whole pipeline
-  runnable offline — add one to any new call.
+ runnable offline — add one to any new call. Tests live in `backend/test` and
+ must not call xAI; `npm test` from `backend/`.
 - `channels.json` `name` doesn't rename the real YouTube channel.

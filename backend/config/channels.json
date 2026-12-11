@@ -7,21 +7,9 @@
       "format": "short",
       "artStyle": "cinematic photorealistic documentary still, dramatic natural lighting, shallow depth of field, rich color grading, 35mm film look, ultra detailed",
       "captions": true,
-      "aiClips": {
-        "enabled": true,
-        "provider": "auto",
-        "scenes": "all",
-        "maxClips": 10
-      },
       "formats": {
         "long": {
-          "captions": false,
-          "aiClips": {
-            "enabled": true,
-            "provider": "auto",
-            "scenes": "all",
-            "maxClips": 40
-          }
+          "captions": false
         }
       },
       "voice": "en-US-AndrewMultilingualNeural",
@@ -87,12 +75,6 @@
       "format": "long",
       "artStyle": "bright cheerful 3D animated cartoon for toddlers, soft rounded shapes, big friendly eyes, saturated pastel colors, simple clean background, soft studio lighting",
       "captions": false,
-      "aiClips": {
-        "enabled": true,
-        "provider": "auto",
-        "scenes": "all",
-        "maxClips": 10
-      },
       "voice": "en-US-AvaMultilingualNeural",
       "madeForKids": true,
       "contentStyle": "babyLearning",
@@ -144,17 +126,7 @@
         "Learning the ABCs",
         "Days of the Week Song",
         "Star Light Star Bright"
-      ],
-      "formats": {
-        "long": {
-          "aiClips": {
-            "enabled": true,
-            "provider": "auto",
-            "scenes": "all",
-            "maxClips": 40
-          }
-        }
-      }
+      ]
     }
   ]
 }

@@ -2,15 +2,13 @@
 
 Two parts:
 
-- **`backend/`** — the automation pipeline. Every video is **fully
-  AI-generated for free**: topic pick → AI storyboard script (Cloudflare
-  Workers AI free tier) → AI voice per scene (Edge neural TTS, MeloTTS
-  backup) → AI image per scene (FLUX on Cloudflare, Pollinations backup)
-  plus optional AI motion clips for the hook → ffmpeg render with camera
-  moves and captions → AI thumbnail → YouTube upload with AI disclosure.
-  Runs on GitHub Actions cron with zero paid APIs. Each channel publishes
-  short-form and long-form videos on their own cadence. Start here:
-  `backend/README.md`.
+- **`backend/`** — the automation pipeline. Every video is generated and
+  edited by **Grok (xAI)**: topic pick → storyboard script → SEO → edit
+  plan (order, cameras, fades, captions, pacing) → Edge TTS per kept scene
+  → an xAI still per scene → ffmpeg render of that plan → thumbnail →
+  YouTube upload with AI disclosure. Requires the `XAI_API_KEY` repo
+  secret. Each channel publishes short-form and long-form videos on its
+  own cadence. Start here: `backend/README.md`.
 - **`frontend/`** — a control-panel dashboard UI (`frontend/index.html`)
   showing real pipeline/channel state pulled from the backend (publish
   history, last run's actual per-stage status, recent workflow runs).
@@ -35,14 +33,14 @@ subgraph group_pipeline["Production Pipeline"]
   node_script["Generate script<br/>Pipeline stage"]
   node_seo["Optimize SEO<br/>Pipeline stage<br/>[3-seo.js]"]
   node_trends_api(("Trend sources<br/>External trends<br/>[trends.js]"))
-  node_ollama(("Cloudflare Workers AI<br/>LLM + FLUX images<br/>[cloudflare.js]"))
+  node_ollama(("xAI Grok<br/>LLM + images + edit plan<br/>[xai.js]"))
 end
 
 subgraph group_media["Media Runtime"]
   node_voice["Generate voice<br/>Pipeline stage"]
   node_background["Generate AI visuals<br/>Pipeline stage"]
   node_assembly["Render video<br/>Pipeline stage"]
-  node_stock_api(("AI images / clips<br/>FLUX + Pollinations<br/>[images.js]"))
+  node_stock_api(("xAI scene stills<br/>grok-imagine-image<br/>[images.js]"))
   node_media_tools(("Edge TTS + ffmpeg<br/>Voice and render"))
 end
 
@@ -99,7 +97,7 @@ click node_assembly "https://github.com/pkanderi-abio/youtube-autopilot/blob/mai
 click node_thumbnail "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/steps/7-thumbnail.js"
 click node_upload "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/steps/8-upload.js"
 click node_trends_api "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/trends.js"
-click node_ollama "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/cloudflare.js"
+click node_ollama "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/xai.js"
 click node_stock_api "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/images.js"
 click node_youtube_api "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/youtube.js"
 click node_analytics_fetch "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/scripts/fetch-analytics.js"
@@ -125,8 +123,8 @@ class node_dashboard_build,node_dashboard toneIndigo
 
 This repo is live: connected to GitHub, public, and running on its
 cron schedule (`.github/workflows/pipeline.yml`) with no human
-checkpoint. Being public means GitHub Actions minutes are unlimited and
-free regardless of schedule — no billing risk. To add a new channel or
+checkpoint. Being public means GitHub Actions minutes are unlimited.
+Model calls are billed by xAI (`XAI_API_KEY`); see `backend/README.md`
+for the per-video estimate and the full setup. To add a new channel or
 change cadence, edit `backend/config/channels.json` and the cron
-entries in the workflow file; see `backend/README.md` for the full
-setup/config reference.
+entries in the workflow file.
