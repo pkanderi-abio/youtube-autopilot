@@ -8,32 +8,47 @@ import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, searchIllustrations, searchVideos, stockKeys, takeUnused } from './stock.js';
 import { probeDuration } from './ffmpeg.js';
 import { withRetry } from './retry.js';
-import { CAMERA_NAMES } from './editPlan.js';
 
-export const SHOT_SECONDS = 3.5;
+export const SHOT_MIN = 3;
+export const SHOT_MAX = 6;
 
-// Visual cuts about every 3.5s, on a sentence boundary when the sentence
-// is already that short. The pieces always add up to the scene length.
+// Shots stay between 3 and 6 seconds. Sentence boundaries are kept when the
+// sentence already falls in that range; a longer sentence is split.
 export function planShots(narration, duration) {
   const total = Math.max(0.5, Number(duration) || 0.5);
   const sentences = String(narration || '').split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
-  const weights = (sentences.length ? sentences : ['']).map((sentence) => Math.max(1, sentence.split(/\s+/).filter(Boolean).length));
+  if (total <= SHOT_MAX) {
+    return [{ start: 0, duration: total, sentence: sentences[0] || '' }];
+  }
+  const weights = (sentences.length ? sentences : ['']).map((sentence) => Math.max(1, sentence.length));
   const weightSum = weights.reduce((sum, n) => sum + n, 0);
-  const pieces = [];
+  const split = [];
   weights.forEach((weight, i) => {
-    let span = total * weight / weightSum;
+    let left = total * weight / weightSum;
     const sentence = sentences[i] || '';
-    while (span > SHOT_SECONDS + 0.6) {
-      pieces.push({ duration: SHOT_SECONDS, sentence });
-      span -= SHOT_SECONDS;
+    while (left > SHOT_MAX + 0.05) {
+      let chunk = Math.min(SHOT_MAX, 4.5);
+      if (left - chunk < SHOT_MIN) chunk = left / 2;
+      split.push({ duration: chunk, sentence });
+      left -= chunk;
     }
-    if (span >= 0.8 || !pieces.length) pieces.push({ duration: Math.max(span, 0.4), sentence });
-    else pieces[pieces.length - 1].duration += span;
+    if (left > 0.05) split.push({ duration: left, sentence });
   });
+  const merged = [];
+  for (const piece of split) {
+    const prev = merged[merged.length - 1];
+    if (prev && piece.duration < SHOT_MIN && prev.duration + piece.duration <= SHOT_MAX) {
+      prev.duration += piece.duration;
+    } else {
+      merged.push({ ...piece });
+    }
+  }
+  if (merged.length > 1 && merged.at(-1).duration < SHOT_MIN && merged.at(-2).duration + merged.at(-1).duration <= SHOT_MAX) {
+    merged.at(-2).duration += merged.pop().duration;
+  }
   let cursor = 0;
-  return pieces.map((piece, index) => {
-    const isLast = index === pieces.length - 1;
-    const length = isLast ? Math.max(0.4, total - cursor) : piece.duration;
+  return merged.map((piece, index) => {
+    const length = index === merged.length - 1 ? Math.max(0.4, total - cursor) : piece.duration;
     const shot = { start: cursor, duration: length, sentence: piece.sentence };
     cursor += length;
     return shot;
@@ -113,7 +128,8 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
   }
   const queryFor = new Map(queries.map((row) => [row.index, row.query]));
   let clips = 0;
-  const suffixes = ['', 'close up', 'wide shot', 'detail'];
+  const GENTLE_CAMERAS = ['push-in', 'pan-right', 'pan-left', 'pull-out', 'tilt-up'];
+const suffixes = ['', 'close up', 'wide shot', 'detail'];
 
   async function findHit(query) {
     if (MOCK || (!keys.pexels && !keys.pixabay)) return null;
@@ -140,7 +156,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     await writeFile(file, buffer);
     providers.card = (providers.card || 0) + 1;
     sources.push({ provider: 'card', id: `${sceneIndex}-${shotIndex}`, kind: 'image' });
-    return { image: file, camera: CAMERA_NAMES[seed % CAMERA_NAMES.length], pace: 1 };
+    return { image: file, camera: GENTLE_CAMERAS[seed % GENTLE_CAMERAS.length], pace: 0.85 };
   }
 
   for (const item of plan.scenes) {
@@ -164,12 +180,12 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
             await writeFile(file, buffer);
             const duration = await probeDuration(file);
             if (duration < 0.4) throw new Error('clip too short');
-            visual = { clip: { path: file, duration }, camera: 'push-in', pace: 1 };
+            visual = { clip: { path: file, duration }, camera: 'push-in', pace: 0.85 };
             clips += 1;
           } else {
             const file = `${base}.jpg`;
             await writeFile(file, buffer);
-            visual = { image: file, camera: CAMERA_NAMES[(item.index + shotIndex) % CAMERA_NAMES.length], pace: 1 };
+            visual = { image: file, camera: GENTLE_CAMERAS[(item.index + shotIndex) % GENTLE_CAMERAS.length], pace: 0.85 };
           }
           used.add(`${hit.provider}:${hit.id}`);
           providers[hit.provider] = (providers[hit.provider] || 0) + 1;

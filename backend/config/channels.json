@@ -14,7 +14,9 @@
           "publish": false
         }
       },
-      "voice": "en-US-AndrewMultilingualNeural",
+      "voice": "en-GB-SoniaNeural",
+      "voiceRate": "-8%",
+      "audioBed": "tech",
       "madeForKids": false,
       "brandColorA": "#1b3a5c",
       "brandColorB": "#4f7dff",
@@ -346,6 +348,8 @@
       "captions": false,
       "videoMode": "free",
       "voice": "en-US-AvaMultilingualNeural",
+      "voiceRate": "-5%",
+      "audioBed": "gentle",
       "madeForKids": true,
       "contentStyle": "babyLearning",
       "brandColorA": "#ff6fae",

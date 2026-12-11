@@ -33,7 +33,7 @@ Rules:
 - Do not attach a fact to a country, city, or person it is not about. Name the real place or delete the place.
 - ${channel.contentStyle === 'babyLearning'
     ? 'Toddler video: public-domain lyrics only, nothing scary, and the mini-lesson must match the title.'
-    : 'Facts channel: the opening line must state the payoff. The last scene is only a binary A-or-B question plus a teaser.'}
+    : 'Facts channel: the opening line is a concrete number or measurable claim. The close is a factual conclusion, not a subscribe or like ask.'}
 - If everything checks out, return {"ok": true}.
 - If something is wrong, return {"ok": false, "problems": ["..."], "title": "...", "description": "...", "scenes": [{"narration": "...", "visual": "..."}]} with one entry per scene, corrected.
 

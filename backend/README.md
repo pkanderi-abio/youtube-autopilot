@@ -248,7 +248,8 @@ units plus thumbnail/comment/playlist calls).
 | `formats` | per-format overrides. `long.publish: false` pauses longs without deleting the cron |
 | `pillars` | `{ id, label, share, search, playlistId }`. Shares should add up to 1. `playlistId` is optional |
 | `topicPool` | `{ topic, pillar, hook, season? }`. `season: "december"` hides the item the rest of the year |
-| `voice`, `voiceRate` | Edge TTS voice name and rate (e.g. `"-5%"`) |
+| `voice`, `voiceRate` | Edge TTS voice and rate. TeslaTravel uses `en-GB-SoniaNeural` at `-8%` (calm British documentary). Storytime stays on `en-US-AvaMultilingualNeural` |
+| `audioBed` | `tech` (ducked synth pad, whoosh on cuts, soft click), `gentle` (pad only, for kids), or `none` |
 | `madeForKids`, `contentStyle: "babyLearning"` | toddler content rules + kids flag |
 | `closingStyle: "moral"` | story-lesson endings |
 | `topicPool`, `useLiveTrends` | curated topics (least-recently-used first; an item waits until ~60% of the pool has been used) and/or daily trends |
@@ -260,7 +261,16 @@ topic matches one in `audio/nursery-manifest.json`, with AI illustrations
 following the rhyme instead of narration. Grok cannot reorder those shots.
 
 Voice is Edge TTS only. An Edge outage fails the run (the old Cloudflare
-MeloTTS backup is gone).
+MeloTTS backup is gone). Sonia is the British female neural voice closest
+to a measured documentary read; Libby is brighter and more conversational,
+so Sonia is the TeslaTravel default. Change `voice` in `channels.json` to
+switch.
+
+Under the voice, ffmpeg mixes an original pad generated in
+`src/lib/audioBed.js`. The tones are CC0 (written for this repo, not taken
+from a recording). Tech beds duck under speech and add a short whoosh on
+each cut plus a click on every other cut. The kids bed is quieter and has
+no effects. Tracks rotate from the topic text. Nothing here is a paid API.
 
 ### 4. Deploy
 

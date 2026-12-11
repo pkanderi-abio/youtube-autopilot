@@ -9,6 +9,7 @@ import { writeFile } from 'fs/promises';
 import { ffmpeg } from '../lib/ffmpeg.js';
 import { cameraExprs } from '../lib/editPlan.js';
 import { fitClip } from '../lib/videoClips.js';
+import { bedKind, cutTimes, mixVoiceWithBed, pickBed } from '../lib/audioBed.js';
 import { frameSize } from './5-visuals.js';
 
 const FPS = 30;
@@ -116,7 +117,21 @@ export async function renderVideo(channel, script, voice, workDir, plan) {
   const silent = path.join(workDir, 'visuals.mp4');
   await ffmpeg(['-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', silent]);
 
-  const audioPath = script.sung ? voice.audioPath : await assembleSpeech(scenes, workDir);
+  let audioPath = script.sung ? voice.audioPath : await assembleSpeech(scenes, workDir);
+  const bed = script.sung ? null : pickBed(channel, script.narration || script.scenes?.[0]?.narration || channel.id);
+  if (bed) {
+    const mixed = path.join(workDir, 'bed-mix.m4a');
+    const info = await mixVoiceWithBed({
+      voicePath: audioPath,
+      outPath: mixed,
+      duration: scenes.reduce((sum, scene) => sum + scene.duration, 0),
+      cuts: cutTimes(scenes),
+      bed,
+      sfx: bedKind(channel) === 'tech'
+    });
+    audioPath = mixed;
+    console.log(`[audio] bed ${info.bedId} (${info.license})${info.sfx ? ' with whoosh and click' : ''}`);
+  }
   const out = path.join(workDir, 'final.mp4');
   const args = ['-i', silent, '-i', audioPath, '-map', '0:v', '-map', '1:a', '-c:v', 'copy'];
   args.push('-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out);

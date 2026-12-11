@@ -126,7 +126,9 @@ ${channel.contentStyle === 'babyLearning' ? `- Toddler titles: start with the rh
   Do not attach the fact to a place, country, or person it is not about.
   ${topicInfo.part > 1 ? `This pool item has already been used. One candidate must include "Part ${topicInfo.part}".` : ''}
   Must be a clearly DIFFERENT subject from every recent title - don't just add a year or reword one of them.
-- "description": 4-6 sentences. FIRST SENTENCE is the SEO hook (appears in search snippets) and MUST include the main keywords a viewer would type to find this video. Middle sentences give more context and mention 1-2 related things by name. LAST sentence is a subscribe/comment CTA. NO generic "Welcome to my channel" openers.
+- "description": 4-6 sentences. FIRST SENTENCE is the SEO hook (appears in search snippets) and MUST include the main keywords a viewer would type to find this video. Middle sentences give more context and mention 1-2 related things by name. ${channel.contentStyle === 'babyLearning'
+    ? 'LAST sentence invites a parent to sing it again. No "smash like" wording.'
+    : 'LAST sentence is a factual close. Do not ask for a subscribe, a like, or a follow.'} NO generic "Welcome to my channel" openers.
 - "tags": 3-6 specific search-relevant tags (not generic single words like "video" or "fun").
 - "hashtags": 3-5 hashtags based on the topic and channel niche.
 - "thumbnailText": 2-4 punchy words for the thumbnail overlay (not the full title; no emojis).

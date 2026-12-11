@@ -1,0 +1,62 @@
+import { describe, it } from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp, rm } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { readFileSync } from 'node:fs';
+import { ffmpeg, probeDuration } from '../src/lib/ffmpeg.js';
+import { bedKind, cutTimes, mixVoiceWithBed, pickBed } from '../src/lib/audioBed.js';
+
+describe('explainer audio bed', () => {
+  it('gives TeslaTravel a British voice and Storytime its existing voice', () => {
+    const { channels } = JSON.parse(readFileSync(new URL('../config/channels.json', import.meta.url), 'utf8'));
+    const facts = channels.find((channel) => channel.id === 'channel1');
+    const kids = channels.find((channel) => channel.id === 'channel2');
+    assert.equal(facts.voice, 'en-GB-SoniaNeural');
+    assert.equal(facts.voiceRate, '-8%');
+    assert.equal(facts.audioBed, 'tech');
+    assert.equal(kids.voice, 'en-US-AvaMultilingualNeural');
+    assert.equal(kids.audioBed, 'gentle');
+  });
+
+  it('rotates tech beds and keeps kids on a gentle bed with no requirement for sfx', () => {
+    const ids = new Set();
+    for (const seed of ['alpha', 'beta', 'gamma', 'delta', 'epsilon', 'zeta']) {
+      ids.add(pickBed({ audioBed: 'tech' }, seed).id);
+    }
+    assert.ok(ids.size >= 2);
+    assert.equal(pickBed({ madeForKids: true }, 'lullaby').kind, 'gentle');
+    assert.equal(bedKind({ audioBed: 'none' }), 'none');
+    assert.equal(pickBed({ audioBed: 'none' }, 'x'), null);
+  });
+
+  it('mixes a ducked tech bed under a short voice clip', async () => {
+    const dir = await mkdtemp(path.join(tmpdir(), 'bed-'));
+    try {
+      const voice = path.join(dir, 'voice.m4a');
+      await ffmpeg(['-f', 'lavfi', '-i', 'sine=frequency=220:duration=1.2', '-c:a', 'aac', voice]);
+      const out = path.join(dir, 'mix.m4a');
+      const info = await mixVoiceWithBed({
+        voicePath: voice,
+        outPath: out,
+        duration: 1.2,
+        cuts: [0.6],
+        bed: pickBed({ audioBed: 'tech' }, 'window'),
+        sfx: true
+      });
+      assert.equal(info.license, 'CC0-1.0');
+      assert.equal(info.sfx, true);
+      const duration = await probeDuration(out);
+      assert.ok(duration > 0.8 && duration < 2);
+    } finally {
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
+
+  it('marks a whoosh point at every shot change after the start', () => {
+    assert.deepEqual(cutTimes([
+      { duration: 8, shots: [{ duration: 4 }, { duration: 4 }] },
+      { duration: 3 }
+    ]), [4, 8]);
+  });
+});
