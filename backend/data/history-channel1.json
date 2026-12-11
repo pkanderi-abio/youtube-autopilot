@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "sabrina ionescu",
     "trace gallagher",
     "Daycare",
     "padres game",
@@ -199,15 +198,10 @@
     "Venice Disappearing",
     "mars dust nasa perseverance rover",
     "The Volcano That Burns Electric Blue at Night",
-    "The Falkirk Wheel Lifts Boats 24 Metres by Balancing Them"
+    "The Falkirk Wheel Lifts Boats 24 Metres by Balancing Them",
+    "The Town Where the Border Cuts Straight Through Living Rooms"
   ],
   "videos": [
-    {
-      "title": "The World's Oldest Amusement Park",
-      "url": "https://youtu.be/tCoVHJUdo44",
-      "format": "short",
-      "publishedAt": "2026-08-12T15:03:26.765Z"
-    },
     {
       "title": "Fiji's Best Hidden Beaches for 2024 Travelers",
       "url": "https://youtu.be/tqayghWs9Dg",
@@ -1619,6 +1613,182 @@
         },
         {
           "title": "Two Gondolas Balance Boats on a 24-Metre Scottish Wheel",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "One Front Door Decides the Country in Baarle's 22 Enclaves",
+      "url": "https://youtu.be/ZbSQUGWh49o",
+      "format": "short",
+      "publishedAt": "2026-12-11T18:41:18.980Z",
+      "sourcePoolItem": "The Town Where the Border Runs Through Living Rooms",
+      "pillar": "tinyPlaces",
+      "shortVariant": "standard",
+      "videoMode": "free",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 98200268,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Junior_Red_Cross_News_1920-10-_Vol_2_Iss_2_(IA_sim_american-red-cross-youth-news_1920-10_2_2).pdf",
+          "query": "red brick living room wooden floor",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 98200280,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Junior_Red_Cross_News_1920-11-_Vol_2_Iss_3_(IA_sim_american-red-cross-youth-news_1920-11_2_3).pdf",
+          "query": "red brick living room wooden floor",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 12915164,
+          "kind": "image",
+          "user": "Simon Carey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Street_-_geograph.org.uk_-_390331.jpg",
+          "query": "cobbled street red brick houses",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 93421685,
+          "kind": "image",
+          "user": "Lawrence, Robert Means, 1847-1935",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Park_street_and_its_vicinity_(IA_oldparkstreetits02lawr).pdf",
+          "query": "cobbled street red brick houses",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 14352996,
+          "kind": "image",
+          "user": "Bill Nicholls",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:St_Peter_and_St_Paul_in_the_doorway_-_geograph.org.uk_-_1598331.jpg",
+          "query": "open brick doorway interior view",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 81695651,
+          "kind": "image",
+          "user": "Acabashi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Copped_Hall_Winter_Garden_ruin_northeast_interior,_Epping,_Essex,_England.jpg",
+          "query": "open brick doorway interior view",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 77322682,
+          "kind": "image",
+          "user": "Tim Evanson from Cleveland Heights, Ohio, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Placing_wreath_02_-_Collinwood_Fire_Memorial_-_Lake_View_Cemetery_(40782422564).jpg",
+          "query": "brick hallway closed wooden door",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 77322685,
+          "kind": "image",
+          "user": "Tim Evanson from Cleveland Heights, Ohio, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Piper_02_-_Collinwood_Fire_Memorial_-_Lake_View_Cemetery_(40782430094).jpg",
+          "query": "brick hallway closed wooden door",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 114281476,
+          "kind": "image",
+          "user": "NPS",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New_wooden_door_frame_is_installed_into_the_stone_fortress._(423e56a6-d649-4ac0-9ab9-9b7efce0a6dd).jpg",
+          "query": "person installing wooden door",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 34269585,
+          "kind": "image",
+          "user": "Lowe, Jet, creator",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Machine_Shop_(Bldg._163)_north_bay_interior_looking_east,_with_a_250-ton_Shaw_bridge_crane_on_the_upper_rails_and_two_smaller_PandH_bridge_cranes_on_the_lower_rails._This_high-bay,_HAER_NM-12-C-8.tif",
+          "query": "overhead small shop interior",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 91588813,
+          "kind": "image",
+          "user": "Brasington, Clayton Furman, 1920- Hammons, Donald R United States. Agricultural Research Service",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Layout_guide_for_small_meat_plants_(IA_layoutguideforsm1057bras).pdf",
+          "query": "overhead small shop interior",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 15579887,
+          "kind": "image",
+          "user": "Don O'Brien",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Warner_Theater_Erie,_PA-2.jpg",
+          "query": "dusk street brick civic buildings",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 93345168,
+          "kind": "image",
+          "user": "Hawthorne, Nathaniel, 1804-1864",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Main-street_(IA_mainstreet00hawt).pdf",
+          "query": "dusk street brick civic buildings",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 93324886,
+          "kind": "image",
+          "user": "Rowe, Stuart Henry, 1869- [from old catalog]",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_lighting_of_school-rooms;_a_manual_for_school_boards,_architects,_superintendents_and_teachers_(IA_lightingofschool00rowe).pdf",
+          "query": "overhead connected rooms brick house",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 95143163,
+          "kind": "image",
+          "user": "Maxwell, William Henry Brown, John Thomas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_encyclop%C3%A6dia_of_municipal_and_sanitary_engineering;_a_handy_working_guide_in_all_matters_connected_with_municipal_and_sanitary_engineering_and_administration_(IA_encyclopdiaofm00maxwrich).pdf",
+          "query": "overhead connected rooms brick house",
+          "license": "Public domain"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "One Front Door Decides the Country in Baarle's 22 Enclaves",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Baarle: 22 Belgian Enclaves Cut Through Living Rooms",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 22 Belgian Enclaves Split Houses in a Dutch Town",
           "score": 6,
           "notes": [
             "over-30",
