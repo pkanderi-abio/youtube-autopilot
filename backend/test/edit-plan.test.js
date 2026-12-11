@@ -10,8 +10,8 @@ import {
   fallbackEditPlan,
   resolveEditPlan
 } from '../src/lib/editPlan.js';
+import { readFileSync } from 'node:fs';
 import { parseJsonLoose } from '../src/lib/llm.js';
-import { buildAss } from '../src/steps/6-render.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -123,17 +123,9 @@ describe('edit plan', () => {
     assert.match(faster, /min\(1\\,/);
   });
 
-  it('caption chunks follow the plan', () => {
-    const ass = buildAss([
-      { narration: 'one two three four five', duration: 5, pauseSeconds: 0.3, captionWords: 2 }
-    ], { width: 1080, height: 1920 }, true);
-    assert.match(ass, /one two/);
-    assert.match(ass, /three four/);
-    assert.match(ass, /five/);
-    const wide = buildAss([
-      { narration: 'alpha beta gamma delta epsilon zeta eta', duration: 8, pauseSeconds: 0.3 }
-    ], { width: 1920, height: 1080 }, false);
-    assert.match(wide, /alpha beta gamma delta epsilon zeta/);
+  it('does not burn captions into the render', () => {
+    const src = readFileSync(new URL('../src/steps/6-render.js', import.meta.url), 'utf8');
+    assert.doesNotMatch(src, /captions\.ass|ass=/);
   });
 
   it('repairs fenced JSON', () => {

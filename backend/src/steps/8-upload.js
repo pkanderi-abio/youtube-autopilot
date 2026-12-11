@@ -12,6 +12,7 @@
 // we warn and move on rather than dying and losing history tracking.
 import { getYoutubeClient } from '../lib/youtube.js';
 import { createReadStream } from 'fs';
+import { withRetry } from '../lib/retry.js';
 
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
@@ -91,7 +92,7 @@ export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title
     ? `${description}\n\n${hashtags.join(' ')}`
     : description;
 
-  const res = await youtube.videos.insert({
+  const res = await withRetry(() => youtube.videos.insert({
     part: ['snippet', 'status'],
     requestBody: {
       snippet: {
@@ -111,7 +112,7 @@ export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title
     media: {
       body: createReadStream(videoPath)
     }
-  });
+  }), { attempts: 4, label: 'youtube upload' });
 
   const videoId = res.data.id;
 

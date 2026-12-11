@@ -11,7 +11,9 @@ export const DEFAULT_MAX_CLIPS = 40;
 const MAX_STRETCH = 1.6;
 
 export function videoMode() {
-  return String(process.env.VIDEO_MODE || 'clips').toLowerCase() === 'stills' ? 'stills' : 'clips';
+  const value = String(process.env.VIDEO_MODE || 'clips').toLowerCase();
+  if (value === 'stills' || value === 'free') return value;
+  return 'clips';
 }
 
 export function maxClips() {
@@ -79,7 +81,7 @@ export async function attachMotionClips(channel, script, plan, {
   read = readFile,
   save
 } = {}) {
-  if (MOCK || videoMode() === 'stills') return 0;
+  if (MOCK || videoMode() !== 'clips') return 0;
   const vertical = channel.format === 'short';
   const aspectRatio = vertical ? '9:16' : '16:9';
   const wanted = new Set(selectClipIndexes(plan.scenes.map((s) => s.index)));
