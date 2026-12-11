@@ -1,75 +1,18 @@
 {
-  "fetchedAt": "2026-12-10T21:40:57.585Z",
+  "fetchedAt": "2026-12-11T22:42:13.688Z",
   "videos": [
-    {
-      "url": "https://youtu.be/alt5uPFVrS0",
-      "title": "World's Most Polluted Cities to Avoid",
-      "format": "short",
-      "publishedAt": "2026-08-10T15:01:57.075Z",
-      "sourcePoolItem": null,
-      "viewCount": 152,
-      "likeCount": 3,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/H5fJqnaCTAo",
-      "title": "The World's Most Remote Airport",
-      "format": "short",
-      "publishedAt": "2026-08-10T22:42:27.551Z",
-      "sourcePoolItem": null,
-      "viewCount": 71,
-      "likeCount": 1,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/8dSB1hHLXrs",
-      "title": "The Jellyfish That Can Outlast You",
-      "format": "short",
-      "publishedAt": "2026-08-11T15:01:53.101Z",
-      "sourcePoolItem": null,
-      "viewCount": 146,
-      "likeCount": 5,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/cKP905eiR6Y",
-      "title": "Brazil's longest flight route connects Rio de Janeiro and Lima",
-      "format": "short",
-      "publishedAt": "2026-08-11T22:45:24.736Z",
-      "sourcePoolItem": null,
-      "viewCount": 205,
-      "likeCount": 2,
-      "commentCount": 0
-    },
-    {
-      "url": "https://youtu.be/tCoVHJUdo44",
-      "title": "The World's Oldest Amusement Park",
-      "format": "short",
-      "publishedAt": "2026-08-12T15:03:26.765Z",
-      "sourcePoolItem": null,
-      "viewCount": 293,
-      "likeCount": 7,
-      "commentCount": 1
-    },
-    {
-      "url": "https://youtu.be/tqayghWs9Dg",
-      "title": "Fiji's Best Hidden Beaches for 2024 Travelers",
-      "format": "short",
-      "publishedAt": "2026-08-12T22:43:45.671Z",
-      "sourcePoolItem": null,
-      "viewCount": 324,
-      "likeCount": 3,
-      "commentCount": 0
-    },
     {
       "url": "https://youtu.be/8FqqHIyxoqU",
       "title": "The World's Most Expensive Volleyball Court",
       "format": "short",
       "publishedAt": "2026-08-13T15:02:08.339Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 114,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 114,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/pyuRcmVR-zc",
@@ -77,9 +20,12 @@
       "format": "short",
       "publishedAt": "2026-08-13T22:44:03.351Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 564,
       "likeCount": 7,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 564,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/0JDTe2s2Usw",
@@ -87,9 +33,12 @@
       "format": "short",
       "publishedAt": "2026-08-14T14:55:11.965Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 518,
       "likeCount": 12,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 518,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/u6MaGUDTv00",
@@ -97,9 +46,12 @@
       "format": "short",
       "publishedAt": "2026-08-14T16:45:04.632Z",
       "sourcePoolItem": null,
-      "viewCount": 296,
+      "pillar": null,
+      "viewCount": 297,
       "likeCount": 4,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 297,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/Jg1VpfebD8k",
@@ -107,9 +59,12 @@
       "format": "long",
       "publishedAt": "2026-08-14T16:56:46.019Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
+      "pillar": null,
       "viewCount": 18,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 18,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/vFBUXXI4468",
@@ -117,9 +72,12 @@
       "format": "short",
       "publishedAt": "2026-08-17T14:32:07.006Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 419,
       "likeCount": 8,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 419,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/BrxjN-p36CA",
@@ -127,9 +85,12 @@
       "format": "long",
       "publishedAt": "2026-08-17T17:46:42.152Z",
       "sourcePoolItem": "The Forest Where Every Tree Grows Sideways",
+      "pillar": null,
       "viewCount": 10,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 10,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/mDZozTLpyd8",
@@ -137,9 +98,12 @@
       "format": "short",
       "publishedAt": "2026-08-17T22:29:05.958Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
+      "pillar": null,
       "viewCount": 726,
       "likeCount": 12,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 726,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/M-Pk7C4P2Kc",
@@ -147,9 +111,12 @@
       "format": "short",
       "publishedAt": "2026-08-18T14:39:23.487Z",
       "sourcePoolItem": "Sharks Existed Before Trees",
+      "pillar": null,
       "viewCount": 727,
       "likeCount": 10,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 727,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/mdxmcDJYrE0",
@@ -157,9 +124,12 @@
       "format": "short",
       "publishedAt": "2026-08-19T14:37:43.282Z",
       "sourcePoolItem": "5 Foods That Are Illegal in Certain Countries",
+      "pillar": null,
       "viewCount": 133,
       "likeCount": 8,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 133,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/6NLyE3i-2Qk",
@@ -167,9 +137,12 @@
       "format": "long",
       "publishedAt": "2026-08-19T17:43:31.319Z",
       "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
+      "pillar": null,
       "viewCount": 86,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 86,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/4CsdPLwJwRY",
@@ -177,9 +150,12 @@
       "format": "short",
       "publishedAt": "2026-08-20T14:42:44.293Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "pillar": null,
       "viewCount": 113,
       "likeCount": 1,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 113,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/9L9byS8--A4",
@@ -187,9 +163,12 @@
       "format": "short",
       "publishedAt": "2026-08-20T22:30:49.997Z",
       "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat",
+      "pillar": null,
       "viewCount": 754,
       "likeCount": 8,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 754,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/jct55f6dWkY",
@@ -197,9 +176,12 @@
       "format": "short",
       "publishedAt": "2026-08-21T14:40:29.361Z",
       "sourcePoolItem": "The Great Wall of China Isn't Actually Visible From Space",
+      "pillar": null,
       "viewCount": 8,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 8,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/B7lPma7RHYE",
@@ -207,9 +189,12 @@
       "format": "long",
       "publishedAt": "2026-08-21T17:48:08.410Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
+      "pillar": null,
       "viewCount": 7,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 7,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/O7C5QUZMhLI",
@@ -217,9 +202,12 @@
       "format": "short",
       "publishedAt": "2026-08-21T22:27:59.558Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
+      "pillar": null,
       "viewCount": 1145,
       "likeCount": 23,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 1145,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/coTduEAmQUI",
@@ -227,9 +215,12 @@
       "format": "short",
       "publishedAt": "2026-08-22T14:26:16.866Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
+      "pillar": null,
       "viewCount": 184,
       "likeCount": 7,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 184,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/jcptgY3lcxw",
@@ -237,9 +228,12 @@
       "format": "short",
       "publishedAt": "2026-08-22T22:25:09.131Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
+      "pillar": null,
       "viewCount": 470,
       "likeCount": 5,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 470,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/XyYe_cKHBPA",
@@ -247,9 +241,12 @@
       "format": "short",
       "publishedAt": "2026-08-23T14:27:14.155Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 1480,
-      "likeCount": 28,
-      "commentCount": 2
+      "pillar": null,
+      "viewCount": 1482,
+      "likeCount": 29,
+      "commentCount": 2,
+      "viewsAt7d": 1482,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/_WtghY58HqQ",
@@ -257,9 +254,12 @@
       "format": "short",
       "publishedAt": "2026-08-23T22:26:17.454Z",
       "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
+      "pillar": null,
       "viewCount": 14,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 14,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/Up9XAnbAiYk",
@@ -267,9 +267,12 @@
       "format": "short",
       "publishedAt": "2026-08-24T14:49:40.869Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
+      "pillar": null,
       "viewCount": 178,
       "likeCount": 3,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 178,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/4TS1-Xtw4cQ",
@@ -277,9 +280,12 @@
       "format": "long",
       "publishedAt": "2026-08-24T17:48:16.596Z",
       "sourcePoolItem": "A Day on Venus Is Longer Than Its Year",
+      "pillar": null,
       "viewCount": 9,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 9,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/h0_nquMlFWQ",
@@ -287,9 +293,12 @@
       "format": "short",
       "publishedAt": "2026-08-24T22:31:23.376Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
+      "pillar": null,
       "viewCount": 135,
       "likeCount": 4,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 135,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/9PMh9bbq3p8",
@@ -297,9 +306,12 @@
       "format": "short",
       "publishedAt": "2026-08-25T14:50:35.874Z",
       "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
+      "pillar": null,
       "viewCount": 79,
       "likeCount": 6,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 79,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/1KuNelZOMOE",
@@ -307,9 +319,12 @@
       "format": "short",
       "publishedAt": "2026-08-25T22:31:43.358Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
+      "pillar": null,
       "viewCount": 1195,
       "likeCount": 28,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 1195,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/lJamhjgwxUQ",
@@ -317,9 +332,12 @@
       "format": "short",
       "publishedAt": "2026-08-26T14:49:03.703Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
+      "pillar": null,
       "viewCount": 1085,
       "likeCount": 18,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 1085,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/-erCx_8wQYE",
@@ -327,9 +345,12 @@
       "format": "long",
       "publishedAt": "2026-08-26T19:19:38.488Z",
       "sourcePoolItem": "Antarctica Is Technically Classified as a Desert",
+      "pillar": null,
       "viewCount": 10,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 10,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/O1RtiTbpPYk",
@@ -337,9 +358,12 @@
       "format": "short",
       "publishedAt": "2026-08-27T23:43:15.547Z",
       "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year",
+      "pillar": null,
       "viewCount": 289,
       "likeCount": 5,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 289,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/CXbrsXZRjpQ",
@@ -347,9 +371,12 @@
       "format": "short",
       "publishedAt": "2026-08-28T23:29:38.698Z",
       "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
+      "pillar": null,
       "viewCount": 78,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 78,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/RiXVFgHuWbQ",
@@ -357,9 +384,12 @@
       "format": "short",
       "publishedAt": "2026-08-29T17:37:56.833Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "pillar": null,
       "viewCount": 1050,
       "likeCount": 10,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 1050,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/vfOlHOv6K1M",
@@ -367,9 +397,12 @@
       "format": "short",
       "publishedAt": "2026-08-30T00:02:31.984Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
+      "pillar": null,
       "viewCount": 1129,
       "likeCount": 32,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 1129,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/_g783tOKHEE",
@@ -377,9 +410,12 @@
       "format": "short",
       "publishedAt": "2026-08-30T18:03:03.666Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
+      "pillar": null,
       "viewCount": 850,
       "likeCount": 24,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 850,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/V2fmIigZe-4",
@@ -387,9 +423,12 @@
       "format": "short",
       "publishedAt": "2026-08-31T00:17:49.581Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
+      "pillar": null,
       "viewCount": 270,
       "likeCount": 9,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 270,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/5JJOZHBQB8Q",
@@ -397,9 +436,12 @@
       "format": "short",
       "publishedAt": "2026-08-31T19:58:19.804Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
+      "pillar": null,
       "viewCount": 194,
       "likeCount": 7,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 194,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/D3F7ynTAF7E",
@@ -407,9 +449,12 @@
       "format": "long",
       "publishedAt": "2026-08-31T22:03:14.043Z",
       "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year",
+      "pillar": null,
       "viewCount": 20,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 20,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/BvEPz8egcyA",
@@ -417,9 +462,12 @@
       "format": "short",
       "publishedAt": "2026-09-01T01:08:36.459Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
+      "pillar": null,
       "viewCount": 355,
       "likeCount": 10,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 355,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/LHugW6QTniA",
@@ -427,9 +475,12 @@
       "format": "short",
       "publishedAt": "2026-09-01T17:44:15.358Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 985,
+      "pillar": null,
+      "viewCount": 986,
       "likeCount": 22,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 986,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/St7Dnsok34g",
@@ -437,9 +488,12 @@
       "format": "short",
       "publishedAt": "2026-09-01T23:56:20.318Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
+      "pillar": null,
       "viewCount": 1040,
       "likeCount": 24,
-      "commentCount": 2
+      "commentCount": 2,
+      "viewsAt7d": 1040,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/EuxpGx6uJfk",
@@ -447,9 +501,12 @@
       "format": "short",
       "publishedAt": "2026-09-02T17:50:16.678Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
+      "pillar": null,
       "viewCount": 1127,
       "likeCount": 51,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 1127,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/fySNyH4NcAI",
@@ -457,9 +514,12 @@
       "format": "long",
       "publishedAt": "2026-09-02T19:58:46.799Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
+      "pillar": null,
       "viewCount": 5,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 5,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/LrYPvxWozUs",
@@ -467,9 +527,12 @@
       "format": "short",
       "publishedAt": "2026-09-02T23:57:38.107Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
+      "pillar": null,
       "viewCount": 1088,
       "likeCount": 28,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 1088,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/eUCL-30cy-c",
@@ -477,9 +540,12 @@
       "format": "short",
       "publishedAt": "2026-09-03T17:37:59.374Z",
       "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
+      "pillar": null,
       "viewCount": 983,
       "likeCount": 16,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 983,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/RKguOc0_69g",
@@ -487,9 +553,12 @@
       "format": "short",
       "publishedAt": "2026-09-03T23:54:50.142Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
+      "pillar": null,
       "viewCount": 1189,
       "likeCount": 14,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 1189,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/JXDtcyN_2zc",
@@ -497,9 +566,12 @@
       "format": "short",
       "publishedAt": "2026-09-04T17:28:26.832Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/t2Z6gVPf5Y0",
@@ -507,9 +579,12 @@
       "format": "long",
       "publishedAt": "2026-09-04T19:33:58.769Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/EYXMLoRcQSI",
@@ -517,9 +592,12 @@
       "format": "short",
       "publishedAt": "2026-09-04T23:50:07.492Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/-vPMGirIm54",
@@ -527,9 +605,12 @@
       "format": "short",
       "publishedAt": "2026-09-05T16:38:14.527Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
+      "pillar": null,
       "viewCount": 383,
       "likeCount": 5,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 383,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/Zbzl_2-CQOM",
@@ -537,9 +618,12 @@
       "format": "short",
       "publishedAt": "2026-09-05T23:38:49.841Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/528bcqGz4vI",
@@ -547,9 +631,12 @@
       "format": "short",
       "publishedAt": "2026-09-06T16:48:58.735Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/_eACJxOjFrM",
@@ -557,9 +644,12 @@
       "format": "short",
       "publishedAt": "2026-09-06T23:35:09.454Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/GQvgMMpejnA",
@@ -567,9 +657,12 @@
       "format": "short",
       "publishedAt": "2026-09-07T03:26:56.886Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/GO6hR3wnX4A",
@@ -577,9 +670,12 @@
       "format": "short",
       "publishedAt": "2026-09-07T18:40:27.690Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 168,
       "likeCount": 3,
-      "commentCount": 0
+      "commentCount": null,
+      "viewsAt7d": 168,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/9d3XWgu5vJI",
@@ -587,9 +683,12 @@
       "format": "short",
       "publishedAt": "2026-09-08T23:54:36.968Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 1064,
       "likeCount": 19,
-      "commentCount": 2
+      "commentCount": 2,
+      "viewsAt7d": 1064,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/L8ERN8-ar54",
@@ -597,9 +696,12 @@
       "format": "short",
       "publishedAt": "2026-09-10T17:33:19.334Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 1157,
       "likeCount": 27,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 1157,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/UwA8vG9Z1Xw",
@@ -607,9 +709,12 @@
       "format": "short",
       "publishedAt": "2026-09-10T23:48:23.958Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 8,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": null,
+      "viewsAt7d": 8,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/eB0IPcSFBGE",
@@ -617,9 +722,12 @@
       "format": "short",
       "publishedAt": "2026-09-11T17:43:27.556Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 991,
-      "likeCount": 17,
-      "commentCount": 0
+      "likeCount": 16,
+      "commentCount": null,
+      "viewsAt7d": 991,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/ifL5KpvhpkY",
@@ -627,9 +735,12 @@
       "format": "short",
       "publishedAt": "2026-09-12T16:49:40.336Z",
       "sourcePoolItem": null,
-      "viewCount": 71,
+      "pillar": null,
+      "viewCount": 73,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": null,
+      "viewsAt7d": 73,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/qiTmDZj3Xzc",
@@ -637,9 +748,12 @@
       "format": "short",
       "publishedAt": "2026-09-12T23:47:34.354Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 102,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": null,
+      "viewsAt7d": 102,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/2Uz45U4ERYM",
@@ -647,9 +761,12 @@
       "format": "short",
       "publishedAt": "2026-09-13T17:19:16.782Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 68,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": null,
+      "viewsAt7d": 68,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/hx1lv0OgqJQ",
@@ -657,9 +774,12 @@
       "format": "short",
       "publishedAt": "2026-09-14T13:32:44.035Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/yN-vJgr1uV0",
@@ -667,9 +787,12 @@
       "format": "short",
       "publishedAt": "2026-09-14T13:40:30.426Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/u2FiSvg3oG8",
@@ -677,9 +800,12 @@
       "format": "short",
       "publishedAt": "2026-09-14T19:06:10.026Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/At4nruhjX28",
@@ -687,9 +813,12 @@
       "format": "short",
       "publishedAt": "2026-09-15T00:21:34.654Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/bb11_3cs-HY",
@@ -697,9 +826,12 @@
       "format": "short",
       "publishedAt": "2026-09-16T00:01:44.104Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/QuZuv4J0-F4",
@@ -707,9 +839,12 @@
       "format": "short",
       "publishedAt": "2026-09-16T18:03:18.442Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/BdRxgS-QBeI",
@@ -717,9 +852,12 @@
       "format": "short",
       "publishedAt": "2026-09-17T00:09:14.449Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/t3lM9t_Pw70",
@@ -727,9 +865,12 @@
       "format": "short",
       "publishedAt": "2026-09-17T18:00:11.261Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/8WYfBsmqyQg",
@@ -737,9 +878,12 @@
       "format": "short",
       "publishedAt": "2026-09-18T17:35:51.824Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/32YzzP5zbCA",
@@ -747,9 +891,12 @@
       "format": "long",
       "publishedAt": "2026-09-18T19:40:11.954Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/YxjC6gtyxuQ",
@@ -757,9 +904,12 @@
       "format": "short",
       "publishedAt": "2026-09-19T17:05:54.949Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/dKVdw8B3f54",
@@ -767,9 +917,12 @@
       "format": "short",
       "publishedAt": "2026-09-19T23:59:12.029Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/TXSE3qG3CQk",
@@ -777,9 +930,12 @@
       "format": "short",
       "publishedAt": "2026-09-20T17:23:37.276Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/YDrq-yuSnM8",
@@ -787,9 +943,12 @@
       "format": "short",
       "publishedAt": "2026-09-20T23:54:41.318Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/u7LG5J4fZGs",
@@ -797,9 +956,12 @@
       "format": "short",
       "publishedAt": "2026-09-21T19:11:06.146Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/QZ_QhJ0EyY0",
@@ -807,9 +969,12 @@
       "format": "short",
       "publishedAt": "2026-09-22T00:39:50.954Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/kYFlSp4Dvh8",
@@ -817,9 +982,12 @@
       "format": "short",
       "publishedAt": "2026-09-22T18:03:19.437Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/opuMN4cmkF8",
@@ -827,9 +995,12 @@
       "format": "short",
       "publishedAt": "2026-09-23T00:07:05.284Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/bf8GDlrDo2w",
@@ -837,9 +1008,12 @@
       "format": "short",
       "publishedAt": "2026-09-23T18:21:24.430Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/IfparZmiF54",
@@ -847,9 +1021,12 @@
       "format": "short",
       "publishedAt": "2026-09-24T00:18:46.303Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/ywcYu9Ap6M4",
@@ -857,9 +1034,12 @@
       "format": "short",
       "publishedAt": "2026-09-24T18:20:43.619Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/2cjg258AshY",
@@ -867,9 +1047,12 @@
       "format": "short",
       "publishedAt": "2026-09-25T00:25:27.038Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/gRkHMbUwZwM",
@@ -877,9 +1060,12 @@
       "format": "short",
       "publishedAt": "2026-09-25T18:24:14.661Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/gw7g8_Jf-H4",
@@ -887,9 +1073,12 @@
       "format": "short",
       "publishedAt": "2026-09-26T00:29:12.611Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/DqSnH-K8FRI",
@@ -897,9 +1086,12 @@
       "format": "short",
       "publishedAt": "2026-09-27T00:19:25.807Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/czvvPHrumgc",
@@ -907,9 +1099,12 @@
       "format": "short",
       "publishedAt": "2026-09-27T18:06:58.742Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/puwqulMJ5ss",
@@ -917,9 +1112,12 @@
       "format": "short",
       "publishedAt": "2026-09-28T00:20:53.525Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/r2EGI8PuQdI",
@@ -927,9 +1125,12 @@
       "format": "short",
       "publishedAt": "2026-09-29T01:33:03.728Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/aUESBdCgOm0",
@@ -937,9 +1138,12 @@
       "format": "short",
       "publishedAt": "2026-09-29T19:12:54.516Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/GJgjjYm6hKU",
@@ -947,9 +1151,12 @@
       "format": "short",
       "publishedAt": "2026-09-30T01:08:40.778Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/mH_00ekgioI",
@@ -957,9 +1164,12 @@
       "format": "short",
       "publishedAt": "2026-09-30T18:54:59.883Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/L_-O6cx3n5M",
@@ -967,9 +1177,12 @@
       "format": "short",
       "publishedAt": "2026-10-01T19:22:40.881Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/GYCKc9e-7a8",
@@ -977,9 +1190,12 @@
       "format": "short",
       "publishedAt": "2026-10-02T01:25:51.075Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/VzjVU6ttidc",
@@ -987,9 +1203,12 @@
       "format": "short",
       "publishedAt": "2026-10-02T19:04:58.226Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/e7uURZD6lSU",
@@ -997,9 +1216,12 @@
       "format": "short",
       "publishedAt": "2026-10-03T01:01:29.344Z",
       "sourcePoolItem": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/I4mPRPyVbO0",
@@ -1007,9 +1229,12 @@
       "format": "short",
       "publishedAt": "2026-10-03T17:51:04.922Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 1169,
       "likeCount": 10,
-      "commentCount": 0
+      "commentCount": null,
+      "viewsAt7d": 1169,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/RsmvI-z3eTA",
@@ -1017,9 +1242,12 @@
       "format": "short",
       "publishedAt": "2026-10-03T18:00:55.321Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 31,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": null,
+      "viewsAt7d": 31,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/34z9OkP3aNY",
@@ -1027,9 +1255,12 @@
       "format": "short",
       "publishedAt": "2026-10-04T00:28:02.311Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 1078,
       "likeCount": 7,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 1078,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/JKmRePqLZHY",
@@ -1037,9 +1268,12 @@
       "format": "short",
       "publishedAt": "2026-10-04T18:05:25.576Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 1106,
       "likeCount": 11,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 1106,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/hvXKgFjOzk8",
@@ -1047,9 +1281,12 @@
       "format": "short",
       "publishedAt": "2026-10-05T00:32:58.678Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 161,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 161,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/vhIuhF5W-J8",
@@ -1057,9 +1294,12 @@
       "format": "short",
       "publishedAt": "2026-10-05T21:34:46.643Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 121,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 121,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/RNOU5XYkSuQ",
@@ -1067,9 +1307,12 @@
       "format": "short",
       "publishedAt": "2026-10-06T02:12:50.828Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 8,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 8,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/4-HCqGueTjQ",
@@ -1077,9 +1320,12 @@
       "format": "short",
       "publishedAt": "2026-10-06T19:24:06.675Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 55,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 55,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/VNj43m7F6oI",
@@ -1087,9 +1333,12 @@
       "format": "short",
       "publishedAt": "2026-10-07T01:22:37.054Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 151,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 151,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/lCzBUfQFOc8",
@@ -1097,9 +1346,12 @@
       "format": "short",
       "publishedAt": "2026-10-07T19:53:24.239Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 140,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 140,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/CW95xAbsiGo",
@@ -1107,9 +1359,12 @@
       "format": "short",
       "publishedAt": "2026-10-08T01:41:01.415Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 42,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 42,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/t_ECjh6qric",
@@ -1117,9 +1372,12 @@
       "format": "short",
       "publishedAt": "2026-10-08T19:47:07.883Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 184,
       "likeCount": 4,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 184,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/YrqewA6w6IY",
@@ -1127,9 +1385,12 @@
       "format": "short",
       "publishedAt": "2026-10-09T01:52:59.414Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 2,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 2,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/0Qcx8q6i5J8",
@@ -1137,9 +1398,12 @@
       "format": "short",
       "publishedAt": "2026-10-09T19:21:13.896Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 29,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 29,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/5B32l0Nrn-8",
@@ -1147,9 +1411,12 @@
       "format": "short",
       "publishedAt": "2026-10-10T01:37:39.899Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 39,
       "likeCount": 3,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 39,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/0hDpnFNhbC8",
@@ -1157,9 +1424,12 @@
       "format": "short",
       "publishedAt": "2026-10-10T18:20:12.956Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 114,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 114,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/UDflTUMOxGM",
@@ -1167,9 +1437,12 @@
       "format": "short",
       "publishedAt": "2026-10-11T00:46:36.179Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 35,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 35,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/VEBKDU5D-NA",
@@ -1177,9 +1450,12 @@
       "format": "short",
       "publishedAt": "2026-10-11T18:43:39.807Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 31,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 31,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/DeM0IetBDis",
@@ -1187,9 +1463,12 @@
       "format": "short",
       "publishedAt": "2026-10-12T01:05:44.850Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 930,
       "likeCount": 10,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 930,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/Kf4xjT5X4ZA",
@@ -1197,9 +1476,12 @@
       "format": "short",
       "publishedAt": "2026-10-19T12:39:15.078Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 132,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 132,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/NZHkp2abE5M",
@@ -1207,9 +1489,12 @@
       "format": "short",
       "publishedAt": "2026-10-19T13:34:42.405Z",
       "sourcePoolItem": null,
+      "pillar": null,
       "viewCount": 32,
       "likeCount": 3,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 32,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/jQ67UakM2XM",
@@ -1217,9 +1502,12 @@
       "format": "short",
       "publishedAt": "2026-10-19T18:25:45.972Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
+      "pillar": null,
       "viewCount": 17,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 17,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/H94K0b_JvAk",
@@ -1227,9 +1515,12 @@
       "format": "long",
       "publishedAt": "2026-10-19T18:29:38.508Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "pillar": null,
       "viewCount": 8,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 8,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/j48tiEhbPzs",
@@ -1237,9 +1528,12 @@
       "format": "short",
       "publishedAt": "2026-10-21T01:00:51.091Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
+      "pillar": null,
       "viewCount": 11,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 11,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/pF2bdoMYL2k",
@@ -1247,9 +1541,12 @@
       "format": "short",
       "publishedAt": "2026-10-21T18:59:00.216Z",
       "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat",
+      "pillar": null,
       "viewCount": 30,
       "likeCount": 4,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 30,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/Q3phYgHdnfw",
@@ -1257,9 +1554,12 @@
       "format": "short",
       "publishedAt": "2026-10-22T18:53:33.514Z",
       "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
+      "pillar": null,
       "viewCount": 19,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 19,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/YVi-V12CBPE",
@@ -1267,9 +1567,12 @@
       "format": "short",
       "publishedAt": "2026-10-23T01:00:15.904Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
+      "pillar": null,
       "viewCount": 237,
       "likeCount": 8,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 237,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/rvHxEP7Uzdo",
@@ -1277,9 +1580,12 @@
       "format": "short",
       "publishedAt": "2026-10-23T19:23:01.533Z",
       "sourcePoolItem": "Sharks Existed Before Trees",
+      "pillar": null,
       "viewCount": 3,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 3,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/o6q4yOuaZMI",
@@ -1287,9 +1593,12 @@
       "format": "long",
       "publishedAt": "2026-10-23T20:18:34.230Z",
       "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea",
+      "pillar": null,
       "viewCount": 10,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 10,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/baprckTSyTw",
@@ -1297,9 +1606,12 @@
       "format": "short",
       "publishedAt": "2026-10-25T00:06:46.215Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
+      "pillar": null,
       "viewCount": 7,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 7,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/JAPU_kLhwTk",
@@ -1307,9 +1619,12 @@
       "format": "short",
       "publishedAt": "2026-10-25T17:27:45.862Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "pillar": null,
       "viewCount": 8,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 8,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/X1FmYfdN13M",
@@ -1317,9 +1632,12 @@
       "format": "short",
       "publishedAt": "2026-10-25T23:50:24.093Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
+      "pillar": null,
       "viewCount": 2,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 2,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/AT2qLxcgyiM",
@@ -1327,9 +1645,12 @@
       "format": "short",
       "publishedAt": "2026-10-26T19:46:19.477Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
+      "pillar": null,
       "viewCount": 46,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 46,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/B0Oy4qam_4Y",
@@ -1337,9 +1658,12 @@
       "format": "long",
       "publishedAt": "2026-10-26T21:24:52.834Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
+      "pillar": null,
       "viewCount": 29,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 29,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/1rWEYjo_5hQ",
@@ -1347,9 +1671,12 @@
       "format": "short",
       "publishedAt": "2026-10-27T01:09:42.175Z",
       "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
+      "pillar": null,
       "viewCount": 25,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 25,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/UKLqmZcbtpY",
@@ -1357,9 +1684,12 @@
       "format": "short",
       "publishedAt": "2026-10-28T00:59:54.572Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
+      "pillar": null,
       "viewCount": 6,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 6,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/hMPvewDVdR8",
@@ -1367,9 +1697,12 @@
       "format": "short",
       "publishedAt": "2026-10-28T19:21:19.770Z",
       "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year",
+      "pillar": null,
       "viewCount": 8,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 8,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/KmIUtXo1VxM",
@@ -1377,9 +1710,12 @@
       "format": "short",
       "publishedAt": "2026-10-29T01:34:19.015Z",
       "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
+      "pillar": null,
       "viewCount": 15,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 15,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/8OlzBVglmsE",
@@ -1387,9 +1723,12 @@
       "format": "short",
       "publishedAt": "2026-10-29T19:26:12.342Z",
       "sourcePoolItem": "Sharks Existed Before Trees",
+      "pillar": null,
       "viewCount": 3,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 3,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/BpQhMEH97oU",
@@ -1397,9 +1736,12 @@
       "format": "short",
       "publishedAt": "2026-10-30T01:34:06.600Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "pillar": null,
       "viewCount": 65,
       "likeCount": 4,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 65,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/7h2ueoDe1EM",
@@ -1407,9 +1749,12 @@
       "format": "short",
       "publishedAt": "2026-10-30T19:01:02.640Z",
       "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea",
+      "pillar": null,
       "viewCount": 41,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 41,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/O5AUVdAh_dI",
@@ -1417,9 +1762,12 @@
       "format": "long",
       "publishedAt": "2026-10-30T21:33:06.729Z",
       "sourcePoolItem": "Some Lakes Change Color With the Seasons",
+      "pillar": null,
       "viewCount": 3,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 3,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/L0N1sLeHOHg",
@@ -1427,9 +1775,12 @@
       "format": "short",
       "publishedAt": "2026-11-01T00:42:23.872Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
+      "pillar": null,
       "viewCount": 225,
       "likeCount": 9,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 225,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/pah30bYSb_g",
@@ -1437,9 +1788,12 @@
       "format": "short",
       "publishedAt": "2026-11-01T18:46:28.924Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
+      "pillar": null,
       "viewCount": 128,
       "likeCount": 11,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 128,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/vGKsSY1-6f8",
@@ -1447,9 +1801,12 @@
       "format": "short",
       "publishedAt": "2026-11-02T22:37:06.163Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
+      "pillar": null,
       "viewCount": 614,
       "likeCount": 22,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 614,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/AIgMb6kuenc",
@@ -1457,9 +1814,12 @@
       "format": "long",
       "publishedAt": "2026-11-02T23:51:21.162Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
+      "pillar": null,
       "viewCount": 11,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 11,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/U21Q8Rg-O3E",
@@ -1467,9 +1827,12 @@
       "format": "short",
       "publishedAt": "2026-11-04T01:54:55.222Z",
       "sourcePoolItem": "Sharks Existed Before Trees",
+      "pillar": null,
       "viewCount": 34,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 34,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/TG1keCSeqOw",
@@ -1477,9 +1840,12 @@
       "format": "short",
       "publishedAt": "2026-11-04T20:41:34.200Z",
       "sourcePoolItem": "What If Earth Had Two Moons Instead of One",
+      "pillar": null,
       "viewCount": 74,
       "likeCount": 6,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 74,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/fDhkzCu3-VI",
@@ -1487,9 +1853,12 @@
       "format": "short",
       "publishedAt": "2026-11-05T20:57:38.761Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "pillar": null,
       "viewCount": 95,
       "likeCount": 7,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 95,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/jFTg51Shxo8",
@@ -1497,9 +1866,12 @@
       "format": "short",
       "publishedAt": "2026-11-06T02:01:10.353Z",
       "sourcePoolItem": "A Day on Venus Is Longer Than Its Year",
+      "pillar": null,
       "viewCount": 237,
       "likeCount": 3,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 237,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/KjLmOh-inEA",
@@ -1507,9 +1879,12 @@
       "format": "short",
       "publishedAt": "2026-11-06T20:15:54.184Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
+      "pillar": null,
       "viewCount": 16,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 16,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/md4oEa2jWJ0",
@@ -1517,9 +1892,12 @@
       "format": "long",
       "publishedAt": "2026-11-06T22:01:49.842Z",
       "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea",
+      "pillar": null,
       "viewCount": 6,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 6,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/RGNUaw0T6lw",
@@ -1527,9 +1905,12 @@
       "format": "short",
       "publishedAt": "2026-11-08T01:07:07.726Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
+      "pillar": null,
       "viewCount": 32,
       "likeCount": 3,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 32,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/ewa06grMSTc",
@@ -1537,9 +1918,12 @@
       "format": "short",
       "publishedAt": "2026-11-08T18:41:45.644Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
+      "pillar": null,
       "viewCount": 89,
       "likeCount": 4,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 89,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/g6RJCCkM7zw",
@@ -1547,9 +1931,12 @@
       "format": "short",
       "publishedAt": "2026-11-09T23:17:46.084Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
+      "pillar": null,
       "viewCount": 49,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 49,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/N0X1WEoVIQM",
@@ -1557,9 +1944,12 @@
       "format": "long",
       "publishedAt": "2026-11-10T00:38:54.911Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "pillar": null,
       "viewCount": 8,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 8,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/gDrcwCFVUcM",
@@ -1567,9 +1957,12 @@
       "format": "short",
       "publishedAt": "2026-11-11T01:44:18.016Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
-      "viewCount": 83,
+      "pillar": null,
+      "viewCount": 84,
       "likeCount": 7,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 84,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/_mL-O3_CRYY",
@@ -1577,9 +1970,12 @@
       "format": "short",
       "publishedAt": "2026-11-11T21:05:17.307Z",
       "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat",
-      "viewCount": 46,
+      "pillar": null,
+      "viewCount": 47,
       "likeCount": 4,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 47,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/uuXsinP2FXw",
@@ -1587,9 +1983,12 @@
       "format": "short",
       "publishedAt": "2026-11-12T02:43:06.465Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
-      "viewCount": 104,
+      "pillar": null,
+      "viewCount": 105,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 105,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/NQwucrIjmF4",
@@ -1597,9 +1996,12 @@
       "format": "short",
       "publishedAt": "2026-11-13T02:24:47.437Z",
       "sourcePoolItem": "What If Earth Had Two Moons Instead of One",
-      "viewCount": 20,
+      "pillar": null,
+      "viewCount": 21,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 21,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/lepU8__1BMI",
@@ -1607,9 +2009,12 @@
       "format": "short",
       "publishedAt": "2026-11-13T20:47:23.196Z",
       "sourcePoolItem": "Sharks Existed Before Trees",
-      "viewCount": 16,
+      "pillar": null,
+      "viewCount": 17,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 17,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/7JzFSlH3dxc",
@@ -1617,9 +2022,12 @@
       "format": "long",
       "publishedAt": "2026-11-13T22:30:21.648Z",
       "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
+      "pillar": null,
       "viewCount": 18,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 18,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/UcKIoBEoHo0",
@@ -1627,9 +2035,12 @@
       "format": "short",
       "publishedAt": "2026-11-15T01:33:05.429Z",
       "sourcePoolItem": "A Day on Venus Is Longer Than Its Year",
-      "viewCount": 30,
+      "pillar": null,
+      "viewCount": 31,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 31,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/CiX422_pluU",
@@ -1637,9 +2048,12 @@
       "format": "short",
       "publishedAt": "2026-11-15T19:34:19.414Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
-      "viewCount": 15,
+      "pillar": null,
+      "viewCount": 16,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 16,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/PCzhK7txxY4",
@@ -1647,9 +2061,12 @@
       "format": "short",
       "publishedAt": "2026-11-16T23:13:51.478Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
-      "viewCount": 620,
+      "pillar": null,
+      "viewCount": 621,
       "likeCount": 14,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 621,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/y3y6vdxdWTY",
@@ -1657,9 +2074,12 @@
       "format": "long",
       "publishedAt": "2026-11-17T00:44:10.331Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+      "pillar": null,
       "viewCount": 7,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 7,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/chWSKWNQUjs",
@@ -1667,9 +2087,12 @@
       "format": "short",
       "publishedAt": "2026-11-18T21:44:40.433Z",
       "sourcePoolItem": null,
-      "viewCount": 34,
+      "pillar": null,
+      "viewCount": 35,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 35,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/JJAJq0EE19k",
@@ -1677,9 +2100,12 @@
       "format": "short",
       "publishedAt": "2026-11-19T22:03:26.041Z",
       "sourcePoolItem": "There's a Tree That Produces 40 Different Fruits",
-      "viewCount": 52,
+      "pillar": null,
+      "viewCount": 53,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 53,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/1wRl4UeR86c",
@@ -1687,9 +2113,12 @@
       "format": "short",
       "publishedAt": "2026-11-20T02:58:24.043Z",
       "sourcePoolItem": "Sharks Existed Before Trees",
-      "viewCount": 9,
+      "pillar": null,
+      "viewCount": 10,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 10,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/PkzPi-a2BYE",
@@ -1697,9 +2126,12 @@
       "format": "short",
       "publishedAt": "2026-11-20T21:44:09.682Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
-      "viewCount": 90,
+      "pillar": null,
+      "viewCount": 91,
       "likeCount": 6,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 91,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/om763n3WEpo",
@@ -1707,9 +2139,12 @@
       "format": "long",
       "publishedAt": "2026-11-20T23:08:39.644Z",
       "sourcePoolItem": "The Great Wall of China Isn't Actually Visible From Space",
+      "pillar": null,
       "viewCount": 3,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 3,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/PGs3Koyye4U",
@@ -1717,9 +2152,12 @@
       "format": "short",
       "publishedAt": "2026-11-22T01:57:47.602Z",
       "sourcePoolItem": "What If Earth Had Two Moons Instead of One",
-      "viewCount": 17,
+      "pillar": null,
+      "viewCount": 18,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 18,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/zK7NaJiUgD0",
@@ -1727,9 +2165,12 @@
       "format": "short",
       "publishedAt": "2026-11-22T20:38:16.363Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
-      "viewCount": 7,
+      "pillar": null,
+      "viewCount": 8,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 8,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/M5KbI7Ehrao",
@@ -1737,9 +2178,12 @@
       "format": "short",
       "publishedAt": "2026-11-24T01:30:27.030Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
-      "viewCount": 33,
+      "pillar": null,
+      "viewCount": 34,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 34,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/CGbwkUn1lro",
@@ -1747,9 +2191,12 @@
       "format": "long",
       "publishedAt": "2026-11-24T03:14:57.406Z",
       "sourcePoolItem": "Why Some Beaches Have Black or Pink Sand Instead of White",
-      "viewCount": 3,
+      "pillar": null,
+      "viewCount": 5,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 5,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/KWIkgf5GUmA",
@@ -1757,9 +2204,12 @@
       "format": "short",
       "publishedAt": "2026-11-25T22:57:57.139Z",
       "sourcePoolItem": "There's a Tree That Produces 40 Different Fruits",
-      "viewCount": 35,
+      "pillar": null,
+      "viewCount": 36,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 36,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/RrH3gLRXJmI",
@@ -1767,9 +2217,12 @@
       "format": "short",
       "publishedAt": "2026-11-26T22:49:30.046Z",
       "sourcePoolItem": "Sharks Existed Before Trees",
-      "viewCount": 15,
+      "pillar": null,
+      "viewCount": 16,
       "likeCount": 3,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 16,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/hb7lue9UOkM",
@@ -1777,9 +2230,12 @@
       "format": "short",
       "publishedAt": "2026-11-27T22:30:56.353Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "viewCount": 1135,
+      "pillar": null,
+      "viewCount": 1139,
       "likeCount": 33,
-      "commentCount": 2
+      "commentCount": 2,
+      "viewsAt7d": 1139,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/boP6cQW_ifY",
@@ -1787,9 +2243,12 @@
       "format": "long",
       "publishedAt": "2026-11-28T00:28:02.197Z",
       "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
+      "pillar": null,
       "viewCount": 9,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 9,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/c6qhp5vHuhc",
@@ -1797,9 +2256,12 @@
       "format": "short",
       "publishedAt": "2026-11-28T20:36:39.242Z",
       "sourcePoolItem": "The Train Route With No Roads for 1,700 Miles",
-      "viewCount": 143,
+      "pillar": null,
+      "viewCount": 144,
       "likeCount": 5,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 144,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/JbGUzQP7MOI",
@@ -1807,9 +2269,12 @@
       "format": "short",
       "publishedAt": "2026-11-28T21:33:40.442Z",
       "sourcePoolItem": "Antarctica Is Technically Classified as a Desert",
-      "viewCount": 142,
+      "pillar": null,
+      "viewCount": 143,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 143,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/QgvuZd9Xbfc",
@@ -1817,9 +2282,12 @@
       "format": "short",
       "publishedAt": "2026-11-29T02:50:12.159Z",
       "sourcePoolItem": "The Village Where Every House Is Painted the Same Color",
+      "pillar": null,
       "viewCount": 1053,
       "likeCount": 39,
-      "commentCount": 1
+      "commentCount": 1,
+      "viewsAt7d": 1053,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/oFSmXRYqse8",
@@ -1827,9 +2295,12 @@
       "format": "short",
       "publishedAt": "2026-11-29T21:36:31.129Z",
       "sourcePoolItem": "The Bridge That Disappears Underwater Twice a Day",
-      "viewCount": 103,
+      "pillar": null,
+      "viewCount": 104,
       "likeCount": 5,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 104,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/-76gbBnudyI",
@@ -1837,9 +2308,12 @@
       "format": "short",
       "publishedAt": "2026-11-30T03:10:01.957Z",
       "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
-      "viewCount": 45,
+      "pillar": null,
+      "viewCount": 46,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 46,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/dkQgfH2aeqo",
@@ -1847,9 +2321,12 @@
       "format": "short",
       "publishedAt": "2026-12-01T04:27:39.942Z",
       "sourcePoolItem": "The Forest Where Every Tree Grows Sideways",
-      "viewCount": 6,
+      "pillar": null,
+      "viewCount": 10,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 10,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/h9NU4mLAeUc",
@@ -1857,9 +2334,12 @@
       "format": "long",
       "publishedAt": "2026-12-01T07:34:38.664Z",
       "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
+      "pillar": null,
       "viewCount": 36,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 36,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/BfeqNJ6cah4",
@@ -1867,9 +2347,12 @@
       "format": "short",
       "publishedAt": "2026-12-02T12:16:27.472Z",
       "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year",
-      "viewCount": 9,
+      "pillar": null,
+      "viewCount": 10,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 10,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/xOSRIEwA4Rc",
@@ -1877,9 +2360,12 @@
       "format": "short",
       "publishedAt": "2026-12-03T16:20:14.848Z",
       "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
-      "viewCount": 5,
+      "pillar": null,
+      "viewCount": 7,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 7,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/M9IyRq94O3U",
@@ -1887,9 +2373,12 @@
       "format": "long",
       "publishedAt": "2026-12-03T18:43:13.373Z",
       "sourcePoolItem": "Some Lakes Change Color With the Seasons",
+      "pillar": null,
       "viewCount": 0,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 0,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/lAHOFc2y3Os",
@@ -1897,9 +2386,12 @@
       "format": "short",
       "publishedAt": "2026-12-04T10:56:55.221Z",
       "sourcePoolItem": "The Road That Floods Twice a Day and Still Gets Used",
-      "viewCount": 5,
+      "pillar": null,
+      "viewCount": 7,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 7,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/p3AHiVrhYV0",
@@ -1907,9 +2399,12 @@
       "format": "short",
       "publishedAt": "2026-12-04T21:50:09.091Z",
       "sourcePoolItem": "Why Venice Is Slowly Disappearing Into the Sea",
-      "viewCount": 26,
+      "pillar": null,
+      "viewCount": 27,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": 27,
+      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
     },
     {
       "url": "https://youtu.be/H-BZTll1EAI",
@@ -1917,9 +2412,12 @@
       "format": "long",
       "publishedAt": "2026-12-04T23:43:14.375Z",
       "sourcePoolItem": null,
-      "viewCount": 80,
+      "pillar": null,
+      "viewCount": 81,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Yxf8TGozCm0",
@@ -1927,9 +2425,12 @@
       "format": "short",
       "publishedAt": "2026-12-05T03:22:07.039Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
-      "viewCount": 36,
+      "pillar": null,
+      "viewCount": 37,
       "likeCount": 2,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/eWE2o2U9OIg",
@@ -1937,9 +2438,12 @@
       "format": "short",
       "publishedAt": "2026-12-05T21:44:48.445Z",
       "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat",
-      "viewCount": 39,
+      "pillar": null,
+      "viewCount": 40,
       "likeCount": 5,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/bp1t5RqmCCA",
@@ -1947,9 +2451,12 @@
       "format": "short",
       "publishedAt": "2026-12-06T02:59:53.515Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "viewCount": 29,
+      "pillar": null,
+      "viewCount": 30,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/vczSyIKbOaE",
@@ -1957,9 +2464,12 @@
       "format": "short",
       "publishedAt": "2026-12-06T21:39:16.851Z",
       "sourcePoolItem": "A Day on Venus Is Longer Than Its Year",
-      "viewCount": 6,
+      "pillar": null,
+      "viewCount": 7,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/pnSUph4-OOw",
@@ -1967,9 +2477,12 @@
       "format": "short",
       "publishedAt": "2026-12-07T03:01:50.385Z",
       "sourcePoolItem": "What If Earth Had Two Moons Instead of One",
-      "viewCount": 16,
+      "pillar": null,
+      "viewCount": 17,
       "likeCount": 1,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/cWUZJ6_9RW8",
@@ -1977,9 +2490,12 @@
       "format": "short",
       "publishedAt": "2026-12-08T03:22:17.137Z",
       "sourcePoolItem": "The Great Wall of China Isn't Actually Visible From Space",
-      "viewCount": 10,
+      "pillar": null,
+      "viewCount": 12,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/A35EArg3Op4",
@@ -1987,9 +2503,12 @@
       "format": "long",
       "publishedAt": "2026-12-08T05:37:11.901Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
-      "viewCount": 10,
+      "pillar": null,
+      "viewCount": 11,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/mtAYsZ9-5uY",
@@ -1997,9 +2516,90 @@
       "format": "short",
       "publishedAt": "2026-12-10T04:55:08.066Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
-      "viewCount": 18,
+      "pillar": null,
+      "viewCount": 25,
+      "likeCount": 1,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/VyCiBXmjQ6w",
+      "title": "Meet Octopuses: 3 Hearts, Blue Blood",
+      "format": "short",
+      "publishedAt": "2026-12-11T06:59:02.309Z",
+      "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
+      "pillar": null,
+      "viewCount": 2,
       "likeCount": 0,
-      "commentCount": 0
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/PP3P8lrB4oE",
+      "title": "Sharks Hunted 50 Million Years Before the First Tree",
+      "format": "short",
+      "publishedAt": "2026-12-11T14:09:20.129Z",
+      "sourcePoolItem": "Sharks Existed Before Trees",
+      "pillar": null,
+      "viewCount": 3,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/Zw2A91SbZLw",
+      "title": "Kawah Ijen Burns Electric Blue at Night",
+      "format": "short",
+      "publishedAt": "2026-12-11T14:43:35.287Z",
+      "sourcePoolItem": "The Volcano That Glows Blue at Night",
+      "pillar": null,
+      "viewCount": 8,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/_XmlVUbkgWI",
+      "title": "The Falkirk Wheel Lifts Boats 24 Metres on Kettle Power",
+      "format": "short",
+      "publishedAt": "2026-12-11T17:08:08.971Z",
+      "sourcePoolItem": "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
+      "pillar": "howItWorks",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/ZbSQUGWh49o",
+      "title": "One Front Door Decides the Country in Baarle's 22 Enclaves",
+      "format": "short",
+      "publishedAt": "2026-12-11T18:41:18.980Z",
+      "sourcePoolItem": "The Town Where the Border Runs Through Living Rooms",
+      "pillar": "tinyPlaces",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/9Mv_n8VTJVw",
+      "title": "How 4 Arresting Cables Stop a Jet in About 2 Seconds",
+      "format": "short",
+      "publishedAt": "2026-12-11T20:53:30.364Z",
+      "sourcePoolItem": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
+      "pillar": "howItWorks",
+      "viewCount": 1,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     }
   ]
 }
