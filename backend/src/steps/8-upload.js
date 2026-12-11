@@ -148,7 +148,7 @@ export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title
       const hint = /insufficient permission/i.test(error.message)
         ? ' - the refresh token lacks the youtube.force-ssl scope; re-run `npm run get-token` and update the channel\'s YT_REFRESH_TOKEN secret'
         : '';
-      console.warn(`[upload] first comment failed on ${videoId}: ${error.message}${hint}`);
+      console.warn(`[upload] first comment failed (non-fatal) on ${videoId}: ${error.message}${hint}`);
     }
   }
 

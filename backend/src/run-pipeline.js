@@ -26,6 +26,9 @@ import { generateThumbnail } from './steps/7-thumbnail.js';
 import { uploadToYoutube } from './steps/8-upload.js';
 import { factCheckPackage } from './steps/fact-check.js';
 import { chooseShortVariant, resolveVideoMode, normalizePool } from './lib/poolPolicy.js';
+import { attributionLine } from './lib/stock.js';
+import { assessGate, sceneRows } from './lib/quality.js';
+import { probeDuration, probeMaxVolumeDb } from './lib/ffmpeg.js';
 
 const SECONDS_PER_SUNG_SCENE = 6;
 
@@ -128,13 +131,17 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     const stills = Math.max(0, visuals.count - visuals.clips);
     console.log(`   -> ${visuals.count} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')}), ${visuals.clips} video clips${stills ? `, ${stills} animated stills` : ''}`);
     if (visuals.sources?.length) {
-      const credit = visuals.sources
+      const credited = [...new Set(visuals.sources.map(attributionLine).filter(Boolean))];
+      const listed = visuals.sources
         .filter((source) => source.provider !== 'card')
         .map((source) => `${source.provider} ${source.kind || 'image'} ${source.id}${source.user ? ` (${source.user})` : ''}`)
         .join(', ');
-      if (credit) {
-        seo.description = `${seo.description || ''}\n\nVisual sources (no attribution required): ${credit}`.trim();
-        console.log(`[stock] ${credit}`);
+      const blocks = [];
+      if (credited.length) blocks.push(`Visual attribution (CC BY / CC BY-SA):\n${credited.join('\n')}`);
+      if (listed) blocks.push(`Visual sources: ${listed}`);
+      if (blocks.length) {
+        seo.description = `${seo.description || ''}\n\n${blocks.join('\n\n')}`.trim();
+        console.log(`[stock] ${listed || credited.join('; ')}`);
       }
       script.sources = visuals.sources;
     }
@@ -143,6 +150,22 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     const videoPath = await renderVideo(channel, script, voice, workDir, plan);
     const dissolves = plan.scenes.filter((s) => s.transition !== 'cut').length;
     console.log(`   -> ${plan.source} edit, ${dissolves} dissolves, rendered ${path.basename(videoPath)}`);
+
+    const videoSeconds = await probeDuration(videoPath);
+    const maxVolumeDb = await probeMaxVolumeDb(videoPath);
+    const gate = assessGate({
+      scenes: plan.scenes.map((item) => script.scenes[item.index]),
+      audioSeconds: runtime,
+      videoSeconds,
+      maxVolumeDb
+    });
+    console.log(`[gate] imagery ${gate.real}/${gate.total}, max ${maxVolumeDb.toFixed(1)} dB, video ${videoSeconds.toFixed(1)}s vs audio ${runtime.toFixed(1)}s`);
+    if (!gate.ok) {
+      const message = `[gate] refusing to publish: ${gate.reasons.join('; ')}`;
+      const enforce = !MOCK || process.env.CI_GATE === '1';
+      if (enforce) throw new Error(message);
+      console.warn(`${message} (not enforced under MOCK_AI without CI_GATE=1)`);
+    }
 
     console.log('[7/8] generating thumbnail...');
     const thumbnail = await generateThumbnail(channel, script, seo, workDir);
@@ -202,8 +225,13 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       `- Title: ${seo.title}`,
       `- Edit: ${plan.source}, ${plan.scenes.length} shots, energy ${plan.energy}`,
       `- Motion clips: ${visuals.clips} of ${visuals.count}`,
+      `- Quality gate: ${gate.ok ? 'passed' : 'failed'} (${gate.real}/${gate.total} real scenes, max ${maxVolumeDb.toFixed(1)} dB, ${videoSeconds.toFixed(1)}s)`,
       `- xAI estimate: $${cost.toFixed(2)} (${xaiUsage.images} images${videoNote}, model \`${textModel()}\`)`,
-      publishedUrl ? `- Published: ${publishedUrl}` : '- Upload skipped (dry run)'
+      publishedUrl ? `- Published: ${publishedUrl}` : '- Upload skipped (dry run)',
+      '',
+      '#### Imagery',
+      '',
+      sceneRows(visuals.sceneLog || [])
     ].join('\n'));
   } catch (error) {
     await writeSummary([

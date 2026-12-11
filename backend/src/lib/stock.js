@@ -1,11 +1,16 @@
-// Free footage and illustrations. Pexels first for video, Pixabay first for
-// kid illustrations. Neither site requires attribution. Missing keys and
-// failed requests return no hits so the caller can use another free source.
+// Free footage and illustrations. Facts try Pexels, Pixabay, Wikimedia
+// Commons, Openverse, then NASA. Storytime stays on illustrations and skips
+// NASA. CC BY and CC BY-SA need a description credit; NC and ND are dropped.
+// Missing keys and failed requests return no hits so the next source is tried.
 
 import { withRetry } from './retry.js';
 
 const PEXELS = 'https://api.pexels.com';
 const PIXABAY = 'https://pixabay.com/api';
+const COMMONS = 'https://commons.wikimedia.org/w/api.php';
+const OPENVERSE = 'https://api.openverse.org/v1/images/';
+const NASA = 'https://images-api.nasa.gov/search';
+export const STOCK_USER_AGENT = 'YouTubeAutopilot/1.0 (https://github.com/pkanderi-abio/youtube-autopilot)';
 
 export function stockKeys() {
   return {
@@ -104,19 +109,132 @@ export function normalizePexelsPhotos(payload) {
 }
 
 export function takeUnused(hits, used) {
-  return (hits || []).find((hit) => hit?.url && !used.has(`${hit.provider}:${hit.id}`)) || null;
+  return (hits || []).find((hit) => hit?.url && !used.has(`${hit.provider}:${hit.id}`) && bigEnough(hit.width, hit.height)) || null;
+}
+
+export function bigEnough(width, height) {
+  const w = Number(width) || 0;
+  const h = Number(height) || 0;
+  if (!w || !h) return true;
+  return Math.max(w, h) >= 1080 || (w >= 800 && h >= 800);
+}
+
+export function stripTags(value) {
+  return String(value || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+}
+
+export function licenseAllowed(name) {
+  const text = String(name || '').toLowerCase();
+  if (!text) return false;
+  if (/non-?commercial|\bnc\b|no ?deriv|\bnd\b/.test(text)) return false;
+  return /cc0|cc-?zero|public domain|\bpd\b|cc[- ]by-sa|cc[- ]by|by-sa|\bby\b/.test(text);
+}
+
+export function needsAttribution(license) {
+  const text = String(license || '').toLowerCase();
+  if (!text || /cc0|public domain|\bpd\b|pexels|pixabay/.test(text)) return false;
+  if (/non-?commercial|\bnc\b|\bnd\b/.test(text)) return false;
+  return /by-sa|\bby\b/.test(text);
+}
+
+export function attributionLine(source) {
+  if (!needsAttribution(source?.license)) return '';
+  const who = source.user || 'Unknown author';
+  const where = source.pageUrl || source.url || '';
+  return `${who}, ${source.license}${where ? `, ${where}` : ''}`;
+}
+
+export function broadenQuery(query) {
+  const words = String(query || '').split(/\s+/).filter(Boolean);
+  const out = [];
+  if (words.length) out.push(words.join(' '));
+  if (words.length > 2) out.push(words.slice(0, 2).join(' '));
+  if (words.length > 1) out.push(words[0]);
+  return [...new Set(out)];
+}
+
+export function normalizeCommons(payload) {
+  const pages = Object.values(payload?.query?.pages || {});
+  return pages.map((page) => {
+    const info = page.imageinfo?.[0];
+    if (!info?.url && !info?.thumburl) return null;
+    const meta = info.extmetadata || {};
+    const license = stripTags(meta.LicenseShortName?.value || meta.License?.value || '');
+    if (!licenseAllowed(license)) return null;
+    const mime = info.mime || '';
+    const kind = mime.startsWith('video/') ? 'video' : 'image';
+    return {
+      provider: 'commons',
+      kind,
+      id: page.pageid || page.title,
+      url: info.thumburl || info.url,
+      pageUrl: info.descriptionurl || '',
+      user: stripTags(meta.Artist?.value || ''),
+      license,
+      width: info.thumbwidth || info.width,
+      height: info.thumbheight || info.height
+    };
+  }).filter(Boolean);
+}
+
+export function normalizeOpenverse(payload) {
+  return (payload?.results || []).map((item) => {
+    const license = item.license === 'by-sa'
+      ? `CC BY-SA ${item.license_version || ''}`.trim()
+      : item.license === 'by'
+        ? `CC BY ${item.license_version || ''}`.trim()
+        : item.license === 'cc0' || item.license === 'pdm' ? 'CC0' : '';
+    if (!license || !licenseAllowed(license)) return null;
+    return {
+      provider: 'openverse',
+      kind: 'image',
+      id: item.id,
+      url: item.url,
+      pageUrl: item.foreign_landing_url || item.url,
+      user: item.creator || '',
+      license,
+      width: item.width,
+      height: item.height
+    };
+  }).filter((hit) => hit?.url);
+}
+
+export function normalizeNasa(payload) {
+  return (payload?.collection?.items || []).map((item) => {
+    const link = (item.links || []).find((entry) => /jpe?g|png/i.test(entry.href || ''));
+    if (!link) return null;
+    return {
+      provider: 'nasa',
+      kind: 'image',
+      id: item.data?.[0]?.nasa_id || link.href,
+      url: link.href,
+      pageUrl: link.href,
+      user: item.data?.[0]?.photographer || 'NASA',
+      license: 'Public domain',
+      width: 0,
+      height: 0
+    };
+  }).filter(Boolean);
 }
 
 async function getJson(url, headers, fetchImpl) {
   return withRetry(async () => {
-    const res = await fetchImpl(url, { headers, signal: AbortSignal.timeout(30_000) });
+    const res = await fetchImpl(url, {
+      headers: { 'User-Agent': STOCK_USER_AGENT, Accept: 'application/json', ...headers },
+      signal: AbortSignal.timeout(30_000)
+    });
+    if (res.status === 429) {
+      const error = new Error('HTTP 429');
+      error.retryable = true;
+      throw error;
+    }
     if (!res.ok) {
       const error = new Error(`HTTP ${res.status}`);
-      error.retryable = res.status === 429 || res.status >= 500;
+      error.retryable = res.status >= 500;
       throw error;
     }
     return res.json();
-  }, { attempts: 3, label: 'stock search' });
+  }, { attempts: 4, label: 'stock search' });
 }
 
 export async function searchVideos(query, { vertical = true, fetchImpl = fetch } = {}) {
@@ -167,6 +285,60 @@ export async function searchIllustrations(query, { vertical = true, kids = false
       hits.push(...normalizePexelsPhotos(payload));
     } catch (error) {
       console.warn(`[stock] pexels photo search failed (${error.message})`);
+    }
+  }
+  return hits;
+}
+
+async function searchCommons(query, { video = false, fetchImpl }) {
+  const params = new URLSearchParams({
+    action: 'query',
+    format: 'json',
+    generator: 'search',
+    gsrsearch: video ? `filetype:video ${query}` : query,
+    gsrnamespace: '6',
+    gsrlimit: '8',
+    prop: 'imageinfo',
+    iiprop: 'url|size|mime|extmetadata',
+    iiurlwidth: '1280',
+    origin: '*'
+  });
+  const payload = await getJson(`${COMMONS}?${params}`, {}, fetchImpl);
+  return normalizeCommons(payload).filter((hit) => (video ? hit.kind === 'video' : hit.kind === 'image'));
+}
+
+async function searchOpenverse(query, fetchImpl) {
+  const params = new URLSearchParams({ q: query, license_type: 'commercial,modification', page_size: '10' });
+  return normalizeOpenverse(await getJson(`${OPENVERSE}?${params}`, {}, fetchImpl));
+}
+
+async function searchNasa(query, fetchImpl) {
+  const params = new URLSearchParams({ q: query, media_type: 'image' });
+  return normalizeNasa(await getJson(`${NASA}?${params}`, {}, fetchImpl));
+}
+
+// Facts: keyed video, then keyless video, then stills. Kids stay on illustrations.
+export async function searchFree(query, { vertical = true, kids = false, fetchImpl = fetch } = {}) {
+  const steps = kids
+    ? [
+      () => searchIllustrations(query, { vertical, kids: true, fetchImpl }),
+      () => searchOpenverse(`${query} illustration`, fetchImpl),
+      () => searchCommons(`${query} drawing`, { video: false, fetchImpl })
+    ]
+    : [
+      () => searchVideos(query, { vertical, fetchImpl }),
+      () => searchCommons(query, { video: true, fetchImpl }),
+      () => searchIllustrations(query, { vertical, kids: false, fetchImpl }),
+      () => searchCommons(query, { video: false, fetchImpl }),
+      () => searchOpenverse(query, fetchImpl),
+      () => searchNasa(query, fetchImpl)
+    ];
+  const hits = [];
+  for (const step of steps) {
+    try {
+      hits.push(...await step());
+    } catch (error) {
+      console.warn(`[stock] source failed (${error.message})`);
     }
   }
   return hits;

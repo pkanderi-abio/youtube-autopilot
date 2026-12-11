@@ -82,7 +82,7 @@ image API or the video API.
 
 | Mode | Visuals | Text (Grok) | Short total |
 |---|---|---|---|
-| `free` | $0. Pexels video for TeslaTravel. Pixabay illustrations (Pexels photos as backup) for Storytime, animated with ffmpeg | about **$0.05** | **about $0.05** |
+| `free` | $0. Pexels, Pixabay, then Wikimedia Commons, Openverse, and NASA. Storytime stays on illustrations. ffmpeg animates stills | about **$0.05** | **about $0.05** |
 | `stills` | Grok stills, about $0.32 | about $0.05 | about $0.40 |
 | `clips` | Grok stills plus Grok video | about $0.05 | about $2.60 |
 
@@ -91,26 +91,36 @@ free shorts (14 TeslaTravel + 7 Storytime) is about **$1**, plus $0 for
 pictures. The old half-and-half Storytime clips experiment is no longer the
 default. Set `VIDEO_MODE` to `clips` or `stills` to turn it back on.
 
-TeslaTravel searches Pexels videos, then Pixabay videos, then a free still.
-Storytime stays on illustrations so stock footage of real places does not
-land in a cartoon for ages 1–4. A long scene is cut about every 3.5 seconds, on a sentence boundary when
-that sentence is already short. Each cut is a different stock hit. The same
-clip or photo is not reused in one video. A miss tries a wider query, then
-a free still, then a generated moving background with no words on it. Keys
-are optional. With neither key the run still publishes: each shot is its
-own moving background.
+TeslaTravel searches, in order, Pexels video, Pixabay video, Wikimedia
+Commons video, keyed stills, Commons images, Openverse, then NASA. Storytime
+searches Pixabay illustrations and vectors, then Openverse, then Commons
+drawings. NASA and stock video are skipped for ages 1–4. Grok writes two or
+three concrete search terms per scene (`Falkirk Wheel`, `canal boat`,
+`gears`). Each term is tried, then shortened, before that shot becomes a
+generated card. A card is only that shot. The same asset is not reused.
 
-Pexels and Pixabay do not require attribution. The run log and the
-description still list `provider id (creator)` when a hit is used.
-Spoken-word captions are not burned into the picture in any mode.
+Before upload the run measures the finished file. It aborts, and does not
+publish, when fewer than 80% of scenes have a real photo or clip, when the
+audio peaks below -50 dB, or when the video length is off from the voice by
+more than 2.5 seconds or 12%. More than two card scenes also logs a warning.
+The GitHub job summary lists scene, source, and query. `MOCK_AI=1` without
+`CI_GATE=1` still finishes so a local mock can be all cards. The CI dry-run
+sets `STOCK_FIXTURE=1` and `CI_GATE=1` and renders `channel1 short` with no
+upload.
 
-Stock search, stock download, Edge TTS, Grok, and the YouTube upload each
-retry transient failures with backoff. A stock miss tries another query,
-then a free still, then a generated moving background. It does not fail
-the run. The publish matrix does not cancel the other channel when one
-fails. These still stop a run, because retrying cannot fix them: a missing
-`XAI_API_KEY`, an xAI 402, Edge TTS down after four attempts, and a YouTube
-upload that is unauthorized or out of quota.
+Commons and Openverse keep CC0, public domain, CC BY, and CC BY-SA, and
+drop NC and ND. CC BY and CC BY-SA are written into the YouTube description
+with author, license, and source URL. Pexels and Pixabay do not require
+attribution; they are still listed. Spoken-word captions are not burned
+into the picture in any mode.
+
+Every network call retries transient failures, including HTTP 429 from Edge
+TTS, with backoff. A first comment that fails because the refresh token
+lacks `youtube.force-ssl` is logged and the upload still counts. The publish
+matrix does not cancel the other channel when one fails. These still stop a
+run, because retrying cannot fix them: a missing `XAI_API_KEY`, an xAI 402,
+Edge TTS down after four attempts, a YouTube upload that is unauthorized or
+out of quota, and a video that fails the quality gate.
 
 Create free keys at [pexels.com/api](https://www.pexels.com/api/) and
 [pixabay.com/api/docs](https://pixabay.com/api/docs/), then add repo secrets
@@ -213,7 +223,7 @@ the run before topic selection.
 | `GROK_VIDEO_MODEL` | `grok-imagine-video-1.5-lite` | Image-to-video clips. `grok-imagine-video-1.5` is the flagship |
 | `GROK_VIDEO_RESOLUTION` | `720p` | `480p`, `720p`, or `1080p` |
 | `GROK_VIDEO_MAX_CLIPS` | `40` | Cap on clips per video. Further scenes stay on the still |
-| `VIDEO_MODE` | `free` (also `channels.json` `videoMode`) | `free` uses Pexels and Pixabay only. `clips` is paid Grok video. `stills` is paid Grok images plus camera moves |
+| `VIDEO_MODE` | `free` (also `channels.json` `videoMode`) | `free` uses Pexels, Pixabay, Commons, Openverse, and NASA. `clips` is paid Grok video. `stills` is paid Grok images plus camera moves |
 | `GROK_REASONING_EFFORT` | `low` | `low`, `medium`, or `high` |
 
 ### 2. Google Cloud + YouTube API (per channel)
