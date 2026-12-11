@@ -73,18 +73,20 @@ export function shotSearchQueries(queries, entity) {
     if (!text || out.includes(text)) return;
     out.push(text);
   };
-  for (const query of queries || []) {
+  const list = (queries || []).map((query) => String(query || '').replace(/\s+/g, ' ').trim()).filter(Boolean);
+  if (list[0]) push(list[0]);
+  push(entity);
+  for (const query of list) {
     push(query);
-    const words = String(query || '').split(/\s+/).filter(Boolean);
+    const words = query.split(/\s+/).filter(Boolean);
     if (words.length > 4) push(words.slice(0, 4).join(' '));
     if (words.length > 2) push(words.slice(0, 3).join(' '));
   }
-  push(entity);
   for (const extra of spacedCompounds(entity)) push(extra);
-  for (const query of queries || []) {
+  for (const query of list) {
     for (const extra of spacedCompounds(query)) push(extra);
   }
-  return out.slice(0, 5);
+  return out.slice(0, 6);
 }
 
 function hayText(value) {
@@ -191,6 +193,33 @@ export function keywordOverlap(entity, hit) {
   return { score, ok, reason: ok ? reason : `missing ${missing || lead}` };
 }
 
+// Used when the model answer is missing. Category membership is not required:
+// title, description, or categories may overlap the entity or the scene query
+// ("aircraft carrier", "arrested landing").
+export function keywordFallbackOk(entity, hit) {
+  const check = keywordOverlap(entity, hit);
+  if (check.ok) return check;
+  const tokens = [...new Set(distinctiveTokens([entity, hit?.query].filter(Boolean).join(' ')))];
+  if (tokens.length < 2 || tokenHitRate(entity, hit) <= 0) return check;
+  const matched = tokens.filter((token) => tokenPresent(token, hit));
+  const score = matched.length / tokens.length;
+  const ok = matched.length >= 2 && score >= RELEVANCE_THRESHOLD;
+  return { score: Math.max(score, check.score), ok, reason: ok ? 'keyword overlap' : check.reason };
+}
+
+const ACTION = /\b(land(?:ing|ings)?|launch(?:es|ed)?|take-?off|bolter|snag(?:ging|s)?|arrest(?:ed|ing|s)?|catapult|trap(?:ped|ping)?|recover(?:y|ing|s)?|overhead|reeve[sd]?|snapping|catch(?:es|ing)?|caught)\b/i;
+const STATIC_SHOT = /\b(museum|exhibit|on display|static display|preserved|air\s?expo|airshow)\b/i;
+
+// A query about a landing or bolter should outrank a museum close-up of the part.
+export function actionBias(query, hit) {
+  if (!ACTION.test(String(query || ''))) return 0;
+  const hay = hayText(hit);
+  let bias = 0;
+  if (ACTION.test(hay)) bias += 0.4;
+  if (STATIC_SHOT.test(hay)) bias -= 0.5;
+  return bias;
+}
+
 export function commonsCategoryFromEntity(entity) {
   const direct = entity?.claims?.P373?.[0]?.mainsnak?.datavalue?.value;
   if (typeof direct === 'string' && direct.trim()) return direct.replace(/^Category:/, '').trim();
@@ -210,24 +239,25 @@ export function chooseRelevant(entity, groups, verdicts = [], used = new Set()) 
   for (const group of groups) {
     const options = (group.candidates || []).map((candidate, index) => {
       const check = keywordOverlap(entity, candidate);
+      const fallback = keywordFallbackOk(entity, candidate);
       const verdict = verdicts.find((item) => Number(item.shot) === group.shot && Number(item.index) === index);
       const stockWithoutText = (candidate.provider === 'pexels' || candidate.provider === 'pixabay') && !descriptiveText(candidate);
-      const sceneStrong = check.ok && Number(candidate.sceneScore) >= 0.99;
+      const sceneStrong = fallback.ok && Number(candidate.sceneScore) >= 0.99;
       const grokNo = verdict?.yes === false && !stockWithoutText;
+      const grokYes = verdict?.yes === true;
       if (grokNo && !sceneStrong) {
         return { ...candidate, score: check.score, relevant: false, reason: verdict.reason || 'grok rejected' };
       }
-      const grokYes = verdict?.yes === true;
-      if (!check.ok && !grokYes) return null;
-      if (candidate.needsGrok && !grokYes) return null;
+      if (!grokYes && !fallback.ok) return null;
       return {
         ...candidate,
-        score: Math.max(check.score, RELEVANCE_THRESHOLD),
+        score: Math.max(fallback.score, check.score, RELEVANCE_THRESHOLD),
         relevant: true,
-        reason: (grokYes && verdict.reason) || check.reason
+        reason: (grokYes && verdict.reason) || fallback.reason || check.reason
       };
     }).filter((hit) => hit?.relevant && !taken.has(`${hit.provider}:${hit.id}`));
-    options.sort((a, b) => (Number(b.sceneScore) || 0) - (Number(a.sceneScore) || 0)
+    const rank = (hit) => (Number(hit.sceneScore) || 0) + actionBias(hit.query, hit);
+    options.sort((a, b) => rank(b) - rank(a)
       || Number(b.kind === 'video') - Number(a.kind === 'video')
       || b.score - a.score
       || Number(b.origin === 'category') - Number(a.origin === 'category'));
@@ -237,6 +267,8 @@ export function chooseRelevant(entity, groups, verdicts = [], used = new Set()) 
   }
   return chosen;
 }
+
+const RELEVANCE_BATCH = 4;
 
 const RELEVANCE_SCHEMA = {
   type: 'object',
@@ -248,26 +280,30 @@ const RELEVANCE_SCHEMA = {
       items: {
         type: 'object',
         additionalProperties: false,
-        required: ['shot', 'index', 'yes', 'reason'],
+        required: ['id', 'ok'],
         properties: {
-          shot: { type: 'integer' },
-          index: { type: 'integer' },
-          yes: { type: 'boolean' },
-          reason: { type: 'string' }
+          id: { type: 'integer' },
+          ok: { type: 'boolean' }
         }
       }
     }
   }
 };
 
+function flag(value) {
+  if (value === true || value === 'true') return true;
+  if (value === false || value === 'false') return false;
+  return null;
+}
+
 export function normalizeRelevanceAnswers(answers) {
   if (!Array.isArray(answers)) return [];
   return answers.map((item) => ({
-    shot: Number(item?.shot),
-    index: Number(item?.index),
-    yes: item?.yes === true || item?.yes === 'true',
+    shot: item?.shot == null ? 0 : Number(item.shot),
+    index: Number(item?.index ?? item?.id),
+    yes: flag(item?.yes) ?? flag(item?.ok),
     reason: String(item?.reason || '').slice(0, 240)
-  })).filter((item) => Number.isInteger(item.shot) && Number.isInteger(item.index) && item.shot >= 0 && item.index >= 0);
+  })).filter((item) => Number.isInteger(item.shot) && Number.isInteger(item.index) && item.shot >= 0 && item.index >= 0 && item.yes != null);
 }
 
 function salvageRelevanceAnswers(text) {
@@ -275,13 +311,17 @@ function salvageRelevanceAnswers(text) {
   for (const block of String(text || '').match(/\{[^{}]*\}/g) || []) {
     const shot = /"shot"\s*:\s*(\d+)/.exec(block);
     const index = /"index"\s*:\s*(\d+)/.exec(block);
+    const id = /"id"\s*:\s*(\d+)/.exec(block);
     const yes = /"yes"\s*:\s*(true|false)/.exec(block);
-    if (!shot || !index || !yes) continue;
+    const ok = /"ok"\s*:\s*(true|false)/.exec(block);
+    const picked = yes || ok;
+    const at = index || id;
+    if (!at || !picked) continue;
     const reason = /"reason"\s*:\s*"((?:\\.|[^"\\])*)"/.exec(block);
     found.push({
-      shot: Number(shot[1]),
-      index: Number(index[1]),
-      yes: yes[1] === 'true',
+      shot: shot ? Number(shot[1]) : 0,
+      index: Number(at[1]),
+      yes: picked[1] === 'true',
       reason: reason ? reason[1] : ''
     });
   }
@@ -302,41 +342,67 @@ export function extractRelevanceAnswers(text) {
   return salvageRelevanceAnswers(raw);
 }
 
-export async function judgeRelevance(sceneText, entity, groups) {
-  const rows = [];
-  for (const group of groups) {
-    (group.candidates || []).forEach((candidate, index) => {
-      rows.push({ shot: group.shot, index, candidate });
-    });
-  }
-  if (!rows.length || MOCK) return [];
-  const prompt = `
+function relevancePrompt(sceneText, entity, batch) {
+  return `
 You check whether a stock photo or clip matches one scene. You only see text. No vision.
 Subject: ${entity}
 Scene: ${sceneText}
-The subject may be a place, a vehicle, a machine, or a part of one. A specific example counts: a named ship is an aircraft carrier, and a jet catching a wire is an arrested landing.
-Say yes when the title, description, or categories show that subject. Say no for a scanned page, a map, a list, a diagram, a portrait, or a different subject. A shuttle carrier aircraft is not a navy aircraft carrier.
+Say ok when the title, description, or categories show this subject, including a named ship for an aircraft carrier or a jet catching a wire for an arrested landing.
+Say not ok for a scanned page, a map, a list, a diagram, a portrait, or a different subject.
 Candidates:
-${rows.map((row) => `${row.shot}.${row.index} ${row.candidate.provider} query=${row.candidate.query || ''} ${[row.candidate.title, row.candidate.categories, row.candidate.description].filter(Boolean).join(' | ').slice(0, 280)}`).join('\n')}
-Pexels and Pixabay rows often have no description. Say yes for those when the query names the subject and the title does not name a different one.
-Return JSON: {"answers":[{"shot":0,"index":0,"yes":true,"reason":"short reason"}]}
+${batch.map((row, id) => `${id} ${[row.candidate.title, row.candidate.categories, row.candidate.description].filter(Boolean).join(' | ').slice(0, 140)}`).join('\n')}
+Return JSON only: {"answers":[{"id":0,"ok":true}]}
 `.trim();
+}
+
+async function askRelevance(prompt) {
   try {
     const out = await completeJSON(prompt, {
-      maxTokens: 1600,
+      maxTokens: 1000,
       temperature: 0,
       schema: RELEVANCE_SCHEMA,
       schemaName: 'relevance',
       mock: () => ({ answers: [] })
     });
-    return normalizeRelevanceAnswers(out?.answers);
+    const answers = normalizeRelevanceAnswers(out?.answers);
+    if (answers.length) return answers;
+    return extractRelevanceAnswers(JSON.stringify(out || ''));
   } catch (error) {
     const salvaged = extractRelevanceAnswers(error.raw || '');
     if (salvaged.length) {
       console.warn(`[stock] relevance JSON repaired (${error.message}) - kept ${salvaged.length} answers`);
       return salvaged;
     }
-    console.warn(`[stock] relevance check failed (${error.message}) - using keyword overlap`);
-    return [];
+    throw error;
   }
+}
+
+export async function judgeRelevance(sceneText, entity, groups) {
+  const verdicts = [];
+  if (MOCK) return verdicts;
+  for (const group of groups) {
+    const rows = (group.candidates || []).map((candidate, index) => ({ shot: group.shot, index, candidate }));
+    for (let start = 0; start < rows.length; start += RELEVANCE_BATCH) {
+      const batch = rows.slice(start, start + RELEVANCE_BATCH);
+      const prompt = relevancePrompt(sceneText, entity, batch);
+      let answers = [];
+      try {
+        answers = await askRelevance(prompt);
+      } catch (error) {
+        console.warn(`[stock] relevance check failed (${error.message}) - retrying`);
+        try {
+          answers = await askRelevance(prompt);
+        } catch (retryError) {
+          console.warn(`[stock] relevance check failed (${retryError.message}) - using keyword overlap`);
+          answers = [];
+        }
+      }
+      for (const answer of answers) {
+        const row = batch[answer.index];
+        if (!row) continue;
+        verdicts.push({ shot: row.shot, index: row.index, yes: answer.yes, reason: answer.reason || '' });
+      }
+    }
+  }
+  return verdicts;
 }

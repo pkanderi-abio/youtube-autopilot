@@ -11,7 +11,7 @@ import {
   searchForShot,
   searchFree
 } from '../src/lib/stock.js';
-import { anchorQueries, chooseRelevant, extractRelevanceAnswers, keywordOverlap, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { anchorQueries, chooseRelevant, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
 import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
 import { isTransientError } from '../src/lib/retry.js';
@@ -481,8 +481,38 @@ describe('imagery relevance', () => {
       height: 720
     }), '');
     assert.equal(shotSearchQueries(['aircraft carrier jet landing tailhook'], 'tailhook')[0], 'aircraft carrier jet landing tailhook');
+    assert.equal(shotSearchQueries(['aircraft carrier arrested landing overhead'], 'aircraft carrier')[1], 'aircraft carrier');
     assert.ok(shotSearchQueries(['aircraft carrier jet landing tailhook'], 'tailhook').includes('aircraft carrier jet landing'));
     assert.ok(shotSearchQueries(['tailhook'], 'tailhook').includes('tail hook'));
+    const overhead = {
+      provider: 'commons',
+      id: 50,
+      kind: 'image',
+      title: 'File:Overhead arrested landing.jpg',
+      description: 'An aircraft makes an arrested landing',
+      categories: 'Aircraft landings',
+      query: 'aircraft carrier arrested landing overhead'
+    };
+    assert.equal(keywordFallbackOk('aircraft carrier', overhead).ok, true);
+    assert.notEqual(overhead.origin, 'category');
+    const actionPick = chooseRelevant('tailhook', [{
+      shot: 0,
+      candidates: [
+        {
+          provider: 'commons', id: 60, kind: 'image', sceneScore: 0.5,
+          title: 'File:Air Expo T-28 Tailhook.jpg',
+          description: 'Tailhook on display at the air expo',
+          query: 'tailhook arrested landing'
+        },
+        {
+          provider: 'commons', id: 61, kind: 'image', sceneScore: 0.5,
+          title: 'File:Hornet landing.jpg',
+          description: 'The tailhook catches the wire during an arrested landing',
+          query: 'tailhook arrested landing'
+        }
+      ]
+    }], []);
+    assert.equal(actionPick.get(0).id, 61);
     assert.equal(usableWikidataHit('bolter', { label: 'Bolter', description: 'family name' }), false);
     assert.equal(usableWikidataHit('aircraft carrier', { label: 'Aircraft Carrier Survival', description: '2022 video game' }), false);
     assert.equal(usableWikidataHit('aircraft carrier', { label: 'aircraft carrier', description: 'warship that launches and recovers aircraft' }), true);
@@ -503,5 +533,14 @@ describe('imagery relevance', () => {
     const salvaged = extractRelevanceAnswers('not json {"shot":3,"index":0,"yes":false,"reason":"different ship"} trailing');
     assert.equal(salvaged[0].yes, false);
     assert.equal(salvaged[0].shot, 3);
+    const compact = '{"answers":[{"id":0,"ok":true} {"id":1,"ok":false}]}';
+    const compactParsed = parseJsonLoose(compact);
+    assert.equal(compactParsed.answers[0].ok, true);
+    assert.equal(compactParsed.answers[1].ok, false);
+    const compactCut = '{"answers":[{"id":2,"ok":true},{"id":3,"ok":fal';
+    const compactAnswers = extractRelevanceAnswers(compactCut);
+    assert.equal(compactAnswers.length, 1);
+    assert.equal(compactAnswers[0].index, 2);
+    assert.equal(compactAnswers[0].yes, true);
   });
 });

@@ -105,12 +105,15 @@ does not crowd out a deck photo.
 A hit is dropped when it is a PDF, DjVu, or TIFF, a page scan, an Internet
 Archive book, a country list, an AI-generated file, the wrong shape, or too
 small. Maps and diagrams are dropped unless the query asks for one. A closed
-compound matches the spaced form (`tailhook` and `tail hook`). One Grok text
-call per scene, constrained by a JSON schema, says yes or no from the title
-and description. There is no vision call. A truncated or comma-broken answer
-is repaired; if nothing can be read, keyword overlap decides. A shot whose
-text already contains every scene word still counts when the model says no.
-Otherwise a miss becomes a card. Storytime stays on illustrations. NASA and stock video
+compound matches the spaced form (`tailhook` and `tail hook`). Each shot is
+judged in a short batch with a JSON schema that returns `{id, ok}` only. A
+broken answer is repaired and the batch is retried once; keyword overlap then
+decides from the title, description, or categories, and does not require a
+Commons category. The entity alone is searched before a card. A landing or
+bolter query prefers an in-action photo over a museum close-up. Commons video
+search logs how many webm, ogv, and mp4 files came back. There is no vision
+call. A shot whose text already contains every scene word still counts when the
+model says no. Otherwise a miss becomes a card. Storytime stays on illustrations. NASA and stock video
 are skipped for ages 1–4. Downloaded clips are cut to at most 6 seconds and
 the render keeps each shot between 3 and 6 seconds.
 

@@ -5,7 +5,9 @@
 
 import { withRetry } from './retry.js';
 import {
+  actionBias,
   commonsCategoryFromEntity,
+  keywordFallbackOk,
   keywordOverlap,
   rejectionReason,
   shotSearchQueries,
@@ -384,10 +386,24 @@ function commonsParams(extra) {
   });
 }
 
-async function searchCommons(query, { video = false, fetchImpl }) {
-  // A parenthesized group such as "(filetype:bitmap)" matches nothing on
-  // Commons. filetype:video covers webm, ogv, and mp4; filetype:webm does not.
-  const gsrsearch = video ? `${query} filetype:video` : `${query} filetype:bitmap`;
+function videoMimeCounts(hits) {
+  const counts = { webm: 0, ogv: 0, mp4: 0, other: 0 };
+  for (const hit of hits || []) {
+    const mime = `${hit?.mime || ''} ${hit?.title || ''}`.toLowerCase();
+    if (mime.includes('webm')) counts.webm += 1;
+    else if (mime.includes('ogv') || mime.includes('ogg')) counts.ogv += 1;
+    else if (mime.includes('mp4')) counts.mp4 += 1;
+    else counts.other += 1;
+  }
+  return counts;
+}
+
+function logVideoCounts(query, label, hits) {
+  const counts = videoMimeCounts(hits);
+  console.log(`[stock] commons video "${query}" ${label}: ${hits.length} (webm:${counts.webm} ogv:${counts.ogv} mp4:${counts.mp4})`);
+}
+
+async function commonsFileSearch(gsrsearch, { video = false, fetchImpl }) {
   const params = commonsParams({
     generator: 'search',
     gsrsearch,
@@ -396,6 +412,28 @@ async function searchCommons(query, { video = false, fetchImpl }) {
   });
   const payload = await getJson(`${COMMONS}?${params}`, {}, fetchImpl);
   return normalizeCommons(payload).filter((hit) => (video ? hit.kind === 'video' : hit.kind === 'image'));
+}
+
+async function searchCommons(query, { video = false, fetchImpl }) {
+  // A parenthesized group such as "(filetype:bitmap)" matches nothing on
+  // Commons. filetype:webm also matches nothing; filetype:video returns webm, ogv, and mp4.
+  if (!video) return commonsFileSearch(`${query} filetype:bitmap`, { video: false, fetchImpl });
+  const hits = await commonsFileSearch(`${query} filetype:video`, { video: true, fetchImpl });
+  logVideoCounts(query, 'filetype:video', hits);
+  if (hits.length) return hits;
+  const extra = [];
+  for (const mime of ['video/webm', 'video/ogg']) {
+    const more = await commonsFileSearch(`${query} filemime:${mime}`, { video: true, fetchImpl });
+    logVideoCounts(query, `filemime:${mime}`, more);
+    extra.push(...more);
+  }
+  const seen = new Set();
+  return extra.filter((hit) => {
+    const key = `${hit.provider}:${hit.id}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
 }
 
 export async function searchCommonsCategory(category, { video = false, fetchImpl = fetch } = {}) {
@@ -504,22 +542,24 @@ function addHits(pool, hits, query, { entity, sceneQuery, seen }) {
     if (seen.has(key)) continue;
     const tagged = { ...hit, query };
     const check = keywordOverlap(entity, tagged);
+    const fallback = keywordFallbackOk(entity, tagged);
     const sceneScore = tokenHitRate(sceneQuery || query, tagged);
-    if (!check.ok && hit.origin !== 'category' && sceneScore < 0.34) continue;
-    if (!check.ok && pool.filter((item) => item.needsGrok).length >= 4) continue;
+    if (!fallback.ok && hit.origin !== 'category' && sceneScore < 0.34) continue;
+    if (!fallback.ok && pool.filter((item) => item.needsGrok).length >= 4) continue;
     seen.add(key);
     pool.push({
       ...tagged,
-      score: check.score,
-      reason: check.reason,
-      needsGrok: !check.ok,
+      score: Math.max(fallback.score, check.score),
+      reason: fallback.ok ? fallback.reason : check.reason,
+      needsGrok: !fallback.ok,
       sceneScore
     });
   }
 }
 
-function rankPool(pool, limit) {
-  return [...pool].sort((a, b) => b.sceneScore - a.sceneScore
+function rankPool(pool, limit, sceneQuery) {
+  const rank = (hit) => (Number(hit.sceneScore) || 0) + actionBias(sceneQuery || hit.query, hit);
+  return [...pool].sort((a, b) => rank(b) - rank(a)
     || Number(b.kind === 'video') - Number(a.kind === 'video')
     || b.score - a.score
     || Number(b.origin === 'category') - Number(a.origin === 'category')).slice(0, limit);
@@ -586,5 +626,8 @@ export async function searchForShot({
       console.warn(`[stock] still search failed (${error.message})`);
     }
   }
-  return rankPool(pool, limit);
+  const ranked = rankPool(pool, limit, sceneQuery);
+  const videos = ranked.filter((hit) => hit.kind === 'video').length;
+  console.log(`[stock] kept ${ranked.length} candidates (${videos} video, ${ranked.length - videos} stills) for "${sceneQuery}"`);
+  return ranked;
 }
