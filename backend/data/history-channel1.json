@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "sofia vergara",
     "pirates",
     "sabrina ionescu",
     "trace gallagher",
@@ -199,15 +198,10 @@
     "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
     "The Road That Floods Twice a Day and Still Gets Used",
     "Venice Disappearing",
-    "mars dust nasa perseverance rover"
+    "mars dust nasa perseverance rover",
+    "The Volcano That Burns Electric Blue at Night"
   ],
   "videos": [
-    {
-      "title": "The Jellyfish That Can Outlast You",
-      "url": "https://youtu.be/8dSB1hHLXrs",
-      "format": "short",
-      "publishedAt": "2026-08-11T15:01:53.101Z"
-    },
     {
       "title": "Brazil's longest flight route connects Rio de Janeiro and Lima",
       "url": "https://youtu.be/cKP905eiR6Y",
@@ -1526,6 +1520,13 @@
       "format": "short",
       "publishedAt": "2026-12-11T14:09:20.129Z",
       "sourcePoolItem": "Sharks Existed Before Trees"
+    },
+    {
+      "title": "Kawah Ijen Burns Electric Blue at Night",
+      "url": "https://youtu.be/Zw2A91SbZLw",
+      "format": "short",
+      "publishedAt": "2026-12-11T14:43:35.287Z",
+      "sourcePoolItem": "The Volcano That Glows Blue at Night"
     }
   ]
 }
