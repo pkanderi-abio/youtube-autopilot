@@ -11,6 +11,9 @@ backend/.env
 backend/.env.*
 !backend/.env.example
 
+# Rendered videos and thumbnails (CI artifact only, never committed)
+backend/out/
+
 # Logs
 *.log
 npm-debug.log*

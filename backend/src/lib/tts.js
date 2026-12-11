@@ -1,10 +1,8 @@
-// Free AI voice. Primary: Microsoft Edge neural TTS via msedge-tts (no key,
-// best quality, unofficial endpoint). Backup: Cloudflare MeloTTS on the
-// same free Workers AI account, so an Edge outage (the 2026-10-12 403
-// incident paused channel1 for a week) no longer stops publishing.
+// Narration voice. Microsoft Edge neural TTS via msedge-tts (no key, unofficial
+// endpoint). There is no second voice provider: if Edge is down the run fails
+// rather than publishing silence or a mismatched backup voice.
 import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts';
 import { writeFile } from 'fs/promises';
-import { melotts, cloudflareConfigured } from './cloudflare.js';
 import { ffmpeg } from './ffmpeg.js';
 import { MOCK } from './llm.js';
 
@@ -29,8 +27,6 @@ async function edgeOnce(text, voice, rate) {
   return buf;
 }
 
-let edgeDown = false;
-
 // Writes speech for `text` to outPath (mp3). Returns the provider used.
 export async function synthesize(text, outPath, { voice = DEFAULT_VOICE, rate = DEFAULT_RATE } = {}) {
   if (MOCK) {
@@ -42,30 +38,14 @@ export async function synthesize(text, outPath, { voice = DEFAULT_VOICE, rate = 
   }
 
   const errors = [];
-  if (!edgeDown) {
-    for (let attempt = 0; attempt < 3; attempt++) {
-      try {
-        await writeFile(outPath, await edgeOnce(text, voice, rate));
-        return 'edge';
-      } catch (error) {
-        errors.push(`edge: ${error.message}`);
-        await sleep(2000 * (attempt + 1));
-      }
-    }
-    edgeDown = true; // don't spend 3 retries on every remaining scene
-    console.warn(`[tts] Edge TTS failing (${errors.at(-1)}) - switching to Cloudflare MeloTTS`);
-  }
-
-  if (cloudflareConfigured()) {
+  for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const raw = await melotts(text);
-      const tmp = `${outPath}.raw`;
-      await writeFile(tmp, raw);
-      await ffmpeg(['-i', tmp, '-ar', '24000', '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '64k', outPath]);
-      return 'melotts';
+      await writeFile(outPath, await edgeOnce(text, voice, rate));
+      return 'edge';
     } catch (error) {
-      errors.push(`melotts: ${error.message}`);
+      errors.push(`edge: ${error.message}`);
+      await sleep(2000 * (attempt + 1));
     }
   }
-  throw new Error(`[tts] all voices failed:\n${errors.join('\n')}`);
+  throw new Error(`[tts] Edge TTS failed:\n${errors.join('\n')}`);
 }

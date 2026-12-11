@@ -2,7 +2,7 @@ name: Analytics pull
 
 # Pulls real view/like/comment counts for every published video and
 # commits data/analytics-<channelId>.json - separate from pipeline.yml
-# since this is read-only/auxiliary (no Ollama, no upload) and runs on
+# since this is read-only/auxiliary (no video generation, no upload) and runs on
 # its own cadence rather than per-publish. Scheduled well outside the
 # publish windows in pipeline.yml so it never competes for the same
 # runner minute.
@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '20'
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
       - name: Install dependencies
         working-directory: backend
         run: npm ci

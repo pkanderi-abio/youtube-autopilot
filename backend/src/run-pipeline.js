@@ -7,14 +7,15 @@
 // Log markers "[N/8] ...", "-> ..." and "published:" are parsed by
 // frontend/build-data.js - keep their shape.
 import 'dotenv/config';
-import { mkdtemp, rm, mkdir, copyFile, readFile, writeFile } from 'fs/promises';
+import { mkdtemp, rm, mkdir, copyFile, readFile, writeFile, appendFile } from 'fs/promises';
 import { tmpdir } from 'os';
 import path from 'path';
 
 import { loadHistory, saveHistory } from './lib/state.js';
 import { resolveNurseryAudio, NURSERY_TARGET_DURATION } from './lib/nurseryAudio.js';
-import { usage, todayNeuronUsage, markQuotaExhausted, DAILY_FREE_NEURONS } from './lib/cloudflare.js';
+import { assertXaiConfigured, estimatedCostUsd, textModel, usage as xaiUsage } from './lib/xai.js';
 import { MOCK } from './lib/llm.js';
+import { planEdit } from './lib/editPlan.js';
 import { discoverTopic } from './steps/1-topic.js';
 import { generateScript } from './steps/2-script.js';
 import { optimizeSeo } from './steps/3-seo.js';
@@ -38,36 +39,37 @@ async function loadChannel(channelId, formatOverride) {
   return { ...base, ...(base.formats?.[format] || {}), format };
 }
 
-// Rough per-run need (see BUDGET in README); a long that starts with less
-// than this left would run dry halfway through anyway.
-const RUN_NEURONS = { short: 900, long: 3200 };
+async function writeSummary(markdown) {
+  const file = process.env.GITHUB_STEP_SUMMARY;
+  if (!file || !markdown) return;
+  await appendFile(file, markdown.endsWith('\n') ? markdown : `${markdown}\n`);
+}
 
-async function checkCloudflareBudget(channel) {
-  const today = await todayNeuronUsage();
-  if (!today) return;
-  const left = DAILY_FREE_NEURONS - today.total;
-  const top = Object.entries(today.byModel).sort((a, b) => b[1] - a[1]).slice(0, 6)
-    .map(([m, n]) => `${m.replace(/^@cf\//, '')}=${n}`).join(', ');
-  console.log(`[pipeline] Cloudflare neurons used today (whole account): ${today.total}/${DAILY_FREE_NEURONS}${top ? ` [${top}]` : ''}`);
-  if (left < RUN_NEURONS[channel.format] && process.env.POLLINATIONS_API_KEY) {
-    console.warn(`[pipeline] only ~${Math.max(0, left)} neurons left today - using Pollinations for text and images this run`);
-    markQuotaExhausted();
-  }
+function plannedSeconds(script, plan, voice) {
+  if (script.sung) return voice.duration;
+  return plan.scenes.reduce((sum, item) => {
+    const scene = script.scenes[item.index];
+    return sum + scene.speechDuration + item.pauseSeconds;
+  }, 0);
 }
 
 async function run(channelId, formatOverride, dryRun, topicArg) {
+  // A missing key used to fall through to other providers and fail deep in
+  // the run. Stop before any generation so the Actions log says why.
+  if (!MOCK) assertXaiConfigured();
+
   const channel = await loadChannel(channelId, formatOverride);
   console.log(`[pipeline] ${channel.name} (${channel.id}, ${channel.format})${dryRun ? ' DRY RUN' : ''}${MOCK ? ' MOCK AI' : ''}`);
   const history = await loadHistory(channel.id);
   const workDir = await mkdtemp(path.join(tmpdir(), `autopilot-${channel.id}-`));
   const started = Date.now();
+  let topicInfo;
 
   try {
-    if (!MOCK) await checkCloudflareBudget(channel);
     console.log('[1/8] discovering topic...');
     // TOPIC="..." (or --topic=...) forces a specific topic, e.g. for a manual run.
     const forced = topicArg || process.env.TOPIC;
-    const topicInfo = forced
+    topicInfo = forced
       ? { topic: forced, angle: '', sourcePoolItem: channel.topicPool?.includes(forced) ? forced : null, trend: null }
       : await discoverTopic(channel, history);
     console.log('   ->', topicInfo.topic);
@@ -86,19 +88,26 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     console.log('   ->', seo.title);
 
     console.log('[4/8] generating voiceover...');
-    const voice = await generateVoice(channel, script, workDir, { nursery });
-    console.log(`   -> ${voice.duration.toFixed(1)}s via ${voice.provider}`);
-    if (channel.format === 'short' && voice.duration > 175) {
-      throw new Error(`short is ${voice.duration.toFixed(0)}s - over the 3-minute Shorts limit`);
+    const plan = await planEdit(channel, script);
+    console.log(`[edit] ${plan.source}: ${plan.scenes.length}/${script.scenes.length} shots, energy ${plan.energy}`);
+    const voice = await generateVoice(channel, script, workDir, {
+      nursery,
+      keep: plan.scenes.map((s) => s.index)
+    });
+    const runtime = plannedSeconds(script, plan, voice);
+    console.log(`   -> ${runtime.toFixed(1)}s via ${voice.provider}`);
+    if (channel.format === 'short' && runtime > 175) {
+      throw new Error(`short is ${runtime.toFixed(0)}s - over the 3-minute Shorts limit`);
     }
 
     console.log('[5/8] generating AI visuals...');
-    const visuals = await generateVisuals(channel, script, workDir);
-    console.log(`   -> ${script.scenes.length} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')}), ${visuals.clips} AI clips`);
+    const visuals = await generateVisuals(channel, script, workDir, plan);
+    console.log(`   -> ${visuals.count} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')})`);
 
     console.log('[6/8] rendering video...');
-    const videoPath = await renderVideo(channel, script, voice.audioPath, workDir);
-    console.log('   -> rendered', path.basename(videoPath));
+    const videoPath = await renderVideo(channel, script, voice, workDir, plan);
+    const dissolves = plan.scenes.filter((s) => s.transition !== 'cut').length;
+    console.log(`   -> ${plan.source} edit, ${dissolves} dissolves, rendered ${path.basename(videoPath)}`);
 
     console.log('[7/8] generating thumbnail...');
     const thumbnail = await generateThumbnail(channel, script, seo, workDir);
@@ -107,13 +116,16 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     const outDir = path.resolve('out', channel.id);
     await mkdir(outDir, { recursive: true });
     const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+    let publishedUrl = '';
 
     if (dryRun) {
       console.log('[8/8] upload skipped (dry run)...');
       await copyFile(videoPath, path.join(outDir, `${stamp}-${channel.format}.mp4`));
       await copyFile(thumbnail.primary, path.join(outDir, `${stamp}-${channel.format}-thumb-A.jpg`));
       await copyFile(thumbnail.variantB, path.join(outDir, `${stamp}-${channel.format}-thumb-B.jpg`));
-      await writeFile(path.join(outDir, `${stamp}-${channel.format}.json`), JSON.stringify({ topicInfo, seo, script }, null, 2));
+      await writeFile(path.join(outDir, `${stamp}-${channel.format}.json`), JSON.stringify({
+        topicInfo, seo, edit: plan, script
+      }, null, 2));
       console.log(`   -> saved to out/${channel.id}/${stamp}-${channel.format}.mp4`);
     } else {
       console.log('[8/8] uploading to YouTube...');
@@ -122,6 +134,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
         title: seo.title, description: seo.description, tags: seo.tags,
         hashtags: seo.hashtags || [], commentCta: seo.commentCta || ''
       });
+      publishedUrl = upload.url;
       console.log('   -> published:', upload.url);
       // thumbnail variants are uploaded as a CI artifact (never committed)
       await copyFile(thumbnail.primary, path.join(outDir, `${upload.videoId}-A.jpg`));
@@ -135,7 +148,28 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       await saveHistory(channel.id, history);
     }
 
-    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, ~${Math.round(usage.neurons)} Cloudflare neurons (free: 10,000/day)`);
+    const cost = estimatedCostUsd();
+    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, xAI ~$${cost.toFixed(2)} (${xaiUsage.images} images, ${xaiUsage.inputTokens} in / ${xaiUsage.outputTokens} out tokens, ${textModel()})`);
+    await writeSummary([
+      `### ${channel.name} (${channel.format})`,
+      '',
+      `- Topic: ${topicInfo.topic}`,
+      `- Title: ${seo.title}`,
+      `- Edit: ${plan.source}, ${plan.scenes.length} shots, energy ${plan.energy}`,
+      `- xAI estimate: $${cost.toFixed(2)} (${xaiUsage.images} images, model \`${textModel()}\`)`,
+      publishedUrl ? `- Published: ${publishedUrl}` : '- Upload skipped (dry run)'
+    ].join('\n'));
+  } catch (error) {
+    await writeSummary([
+      `### ${channel.name} (${channel.format}) failed`,
+      '',
+      topicInfo ? `Topic: ${topicInfo.topic}` : 'Failed before a topic was chosen.',
+      '',
+      '```',
+      String(error.message || error).slice(0, 1500),
+      '```'
+    ].join('\n'));
+    throw error;
   } finally {
     if (process.env.KEEP_WORKDIR === '1') console.log(`[pipeline] work dir kept: ${workDir}`);
     else await rm(workDir, { recursive: true, force: true });

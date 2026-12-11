@@ -1,42 +1,9 @@
-// AI still images for every scene. Provider chain, all free:
-//   1. Cloudflare Workers AI FLUX (default flux-1-schnell, ~58 neurons/image)
-//   2. Pollinations.ai FLUX (needs POLLINATIONS_API_KEY - keyless calls get 401)
-// If every provider fails the run aborts - we never ship a video of
-// blank/placeholder frames (the old "silent gradient fallback" incident).
+// One still per scene, from xAI's image API. A blank or near-uniform frame
+// is rejected and generated once more; if it is still blank the run aborts.
+// Placeholder art used to ship for weeks when a provider failed quietly.
 import sharp from 'sharp';
-import { generateImage as cfImage, cloudflareConfigured, QuotaExceededError } from './cloudflare.js';
+import { xaiImage, XaiError } from './xai.js';
 import { MOCK } from './llm.js';
-
-const CF_MODEL = process.env.CF_IMAGE_MODEL || '@cf/black-forest-labs/flux-1-schnell';
-const POLLINATIONS_KEY = process.env.POLLINATIONS_API_KEY;
-const POLLINATIONS_MODEL = process.env.POLLINATIONS_IMAGE_MODEL || 'flux';
-
-let cloudflareExhausted = false;
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
-async function pollinationsImage(prompt, { width, height, seed }) {
-  const params = new URLSearchParams({
-    model: POLLINATIONS_MODEL, width: String(width), height: String(height),
-    seed: String(seed ?? Math.floor(Math.random() * 1e9)), nologo: 'true', enhance: 'false'
-  });
-  const url = `https://gen.pollinations.ai/image/${encodeURIComponent(prompt.slice(0, 1500))}?${params}`;
-  let lastError;
-  for (let attempt = 0; attempt < 3; attempt++) {
-    try {
-      const res = await fetch(url, {
-        headers: POLLINATIONS_KEY ? { Authorization: `Bearer ${POLLINATIONS_KEY}` } : {},
-        signal: AbortSignal.timeout(180_000)
-      });
-      const type = res.headers.get('content-type') || '';
-      if (res.ok && type.startsWith('image/')) return Buffer.from(await res.arrayBuffer());
-      throw new Error(`pollinations ${res.status} ${type} ${(await res.text().catch(() => '')).slice(0, 200)}`);
-    } catch (error) {
-      lastError = error;
-      await sleep(5000 * (attempt + 1));
-    }
-  }
-  throw lastError;
-}
 
 async function mockImage(prompt, { width, height, seed = 1 }) {
   const hue = (seed * 47) % 360;
@@ -59,30 +26,16 @@ async function looksBlank(buffer) {
   return avgStdev < 6;
 }
 
-export async function generateSceneImage(prompt, { width = 1024, height = 1024, seed, model } = {}) {
+export async function generateSceneImage(prompt, { width = 1024, height = 1024, seed, aspectRatio } = {}) {
   if (MOCK) return { buffer: await mockImage(prompt, { width, height, seed }), provider: 'mock' };
-
-  const attempts = [];
-  if (cloudflareConfigured() && !cloudflareExhausted) {
-    attempts.push(['cloudflare', () => cfImage(model || CF_MODEL, prompt, { width, height, seed })]);
-  }
-  // Pollinations now rejects keyless requests (401), so only try it with a key.
-  if (POLLINATIONS_KEY) attempts.push(['pollinations', () => pollinationsImage(prompt, { width, height, seed })]);
-  if (!attempts.length) throw new Error('[images] no image provider configured (set CF_ACCOUNT_ID/CF_API_TOKEN)');
-
-  const errors = [];
-  for (const [name, fn] of attempts) {
-    try {
-      const buf = await fn();
-      if (await looksBlank(buf)) throw new Error('image was blank/uniform (likely safety-filtered)');
-      return { buffer: buf, provider: name };
-    } catch (error) {
-      if (error instanceof QuotaExceededError) {
-        cloudflareExhausted = true;
-        console.warn('[images] Cloudflare free daily allocation used up - switching to Pollinations for the rest of this run');
-      }
-      errors.push(`${name}: ${error.message}`);
+  const ratio = aspectRatio || (height > width ? '9:16' : '16:9');
+  let buffer = await xaiImage(prompt, { aspectRatio: ratio });
+  if (await looksBlank(buffer)) {
+    console.warn('[images] blank frame, regenerating once');
+    buffer = await xaiImage(prompt, { aspectRatio: ratio });
+    if (await looksBlank(buffer)) {
+      throw new XaiError(`[images] blank/uniform frame for "${prompt.slice(0, 80)}"`, { retryable: false });
     }
   }
-  throw new Error(`[images] all providers failed for "${prompt.slice(0, 80)}":\n${errors.join('\n')}`);
+  return { buffer, provider: 'xai' };
 }
