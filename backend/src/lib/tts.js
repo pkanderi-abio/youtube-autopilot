@@ -5,10 +5,10 @@ import { MsEdgeTTS, OUTPUT_FORMAT } from 'msedge-tts';
 import { writeFile } from 'fs/promises';
 import { ffmpeg } from './ffmpeg.js';
 import { MOCK } from './llm.js';
+import { withRetry } from './retry.js';
 
 const DEFAULT_VOICE = 'en-US-AndrewMultilingualNeural';
 const DEFAULT_RATE = '-5%';
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function edgeOnce(text, voice, rate) {
   const tts = new MsEdgeTTS();
@@ -37,15 +37,12 @@ export async function synthesize(text, outPath, { voice = DEFAULT_VOICE, rate = 
     return 'mock';
   }
 
-  const errors = [];
-  for (let attempt = 0; attempt < 3; attempt++) {
-    try {
+  try {
+    await withRetry(async () => {
       await writeFile(outPath, await edgeOnce(text, voice, rate));
-      return 'edge';
-    } catch (error) {
-      errors.push(`edge: ${error.message}`);
-      await sleep(2000 * (attempt + 1));
-    }
+    }, { attempts: 4, label: 'edge tts' });
+    return 'edge';
+  } catch (error) {
+    throw new Error(`[tts] Edge TTS failed: ${error.message}`);
   }
-  throw new Error(`[tts] Edge TTS failed:\n${errors.join('\n')}`);
 }

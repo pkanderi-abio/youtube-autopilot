@@ -5,7 +5,8 @@
 import path from 'path';
 import { writeFile } from 'fs/promises';
 import { generateSceneImage } from '../lib/images.js';
-import { attachMotionClips } from '../lib/videoClips.js';
+import { attachMotionClips, videoMode } from '../lib/videoClips.js';
+import { generateFreeVisuals } from '../lib/freeVisuals.js';
 
 const CONCURRENCY = Number(process.env.IMAGE_CONCURRENCY || 3);
 
@@ -35,6 +36,7 @@ async function mapLimit(items, limit, fn) {
 }
 
 export async function generateVisuals(channel, script, workDir, plan) {
+  if (videoMode() === 'free') return generateFreeVisuals(channel, script, workDir, plan);
   const vertical = channel.format === 'short';
   const gen = vertical
     ? { width: 768, height: 1344, aspectRatio: '9:16' }

@@ -6,7 +6,8 @@
       "niche": "quick surprising-fact videos in the Zack D Films / 'Did You Know' style: the most interesting current trending subjects plus bite-sized science, history, nature, technology, culture, and occasional defense/current-affairs explainers. Format is a punchy fact or promise up front, one payoff per video. Cover any current trend with a factual explainer angle; do not force travel, destinations, lifestyle, or defense into unrelated trends. Defense topics must stay factual, non-graphic, and focused on technology, history, or publicly reported capabilities.",
       "format": "short",
       "artStyle": "cinematic photorealistic documentary still, dramatic natural lighting, shallow depth of field, rich color grading, 35mm film look, ultra detailed",
-      "captions": true,
+      "captions": false,
+      "videoMode": "free",
       "formats": {
         "long": {
           "captions": false,
@@ -343,6 +344,7 @@
       "format": "long",
       "artStyle": "bright cheerful 3D animated cartoon for toddlers, soft rounded shapes, big friendly eyes, saturated pastel colors, simple clean background, soft studio lighting",
       "captions": false,
+      "videoMode": "free",
       "voice": "en-US-AvaMultilingualNeural",
       "madeForKids": true,
       "contentStyle": "babyLearning",

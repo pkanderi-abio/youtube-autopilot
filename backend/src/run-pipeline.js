@@ -25,7 +25,7 @@ import { renderVideo } from './steps/6-render.js';
 import { generateThumbnail } from './steps/7-thumbnail.js';
 import { uploadToYoutube } from './steps/8-upload.js';
 import { factCheckPackage } from './steps/fact-check.js';
-import { chooseShortVariant, storytimeVideoMode, normalizePool } from './lib/poolPolicy.js';
+import { chooseShortVariant, resolveVideoMode, normalizePool } from './lib/poolPolicy.js';
 
 const SECONDS_PER_SUNG_SCENE = 6;
 
@@ -119,14 +119,25 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       throw new Error(`short is ${runtime.toFixed(0)}s - over the 3-minute Shorts limit`);
     }
 
-    const modeChoice = storytimeVideoMode(channel, history);
-    if (!process.env.VIDEO_MODE) process.env.VIDEO_MODE = modeChoice;
+    const modeChoice = resolveVideoMode(channel);
+    process.env.VIDEO_MODE = modeChoice;
     console.log(`[pipeline] video mode ${process.env.VIDEO_MODE}`);
 
     console.log('[5/8] generating AI visuals...');
     const visuals = await generateVisuals(channel, script, workDir, plan);
     const stills = Math.max(0, visuals.count - visuals.clips);
-    console.log(`   -> ${visuals.count} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')}), ${visuals.clips} motion clips${stills ? `, ${stills} stills` : ''}`);
+    console.log(`   -> ${visuals.count} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')}), ${visuals.clips} video clips${stills ? `, ${stills} animated stills` : ''}`);
+    if (visuals.sources?.length) {
+      const credit = visuals.sources
+        .filter((source) => source.provider !== 'card')
+        .map((source) => `${source.provider} ${source.kind || 'image'} ${source.id}${source.user ? ` (${source.user})` : ''}`)
+        .join(', ');
+      if (credit) {
+        seo.description = `${seo.description || ''}\n\nVisual sources (no attribution required): ${credit}`.trim();
+        console.log(`[stock] ${credit}`);
+      }
+      script.sources = visuals.sources;
+    }
 
     console.log('[6/8] rendering video...');
     const videoPath = await renderVideo(channel, script, voice, workDir, plan);
@@ -172,7 +183,8 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
         ...(topicInfo.pillar ? { pillar: topicInfo.pillar } : {}),
         ...(topicInfo.part > 1 ? { part: topicInfo.part } : {}),
         shortVariant: shortVariant.id,
-        videoMode: process.env.VIDEO_MODE || 'clips',
+        videoMode: process.env.VIDEO_MODE || 'free',
+        ...(script.sources ? { sources: script.sources } : {}),
         titleCandidates: seo.titleCandidates || []
       });
       await saveHistory(channel.id, history);
@@ -181,7 +193,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     const cost = estimatedCostUsd();
     const videoNote = xaiUsage.videoSeconds
       ? `, ${xaiUsage.videoSeconds.toFixed(0)}s video ($${xaiUsage.videoUsd.toFixed(2)}, ${videoModel()} ${videoResolution()})`
-      : '';
+      : (process.env.VIDEO_MODE === 'free' ? ', free visuals $0' : '');
     console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, xAI ~$${cost.toFixed(2)} (${xaiUsage.images} images${videoNote}, ${xaiUsage.inputTokens} in / ${xaiUsage.outputTokens} out tokens, ${textModel()})`);
     await writeSummary([
       `### ${channel.name} (${channel.format})`,

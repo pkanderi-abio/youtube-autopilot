@@ -58,7 +58,7 @@ export function contextFor(channel, script) {
   return {
     sceneCount: script.scenes.length,
     vertical: channel.format === 'short',
-    captions: Boolean(channel.captions),
+    captions: false,
     sung,
     baby: channel.contentStyle === 'babyLearning',
     // A sung track is one continuous recording, so nothing can be dropped.
@@ -156,7 +156,7 @@ function editPrompt(channel, script, ctx) {
     : `You may drop at most ${ctx.maxDrop} scene(s), and only when a scene repeats information already said. Always keep index 0 and index ${ctx.sceneCount - 1}.`;
   return `Edit this ${channel.format} video for "${channel.name}" (${channel.niche}).
 ${ctx.baby ? 'Audience is toddlers: gentle pacing, no harsh jumpiness.' : 'Audience is general: a strong opening, then a clean payoff.'}
-Burned-in captions: ${ctx.captions ? 'on' : 'off'}.
+Do not burn in captions or karaoke text. The picture has no subtitles.
 ${selection}
 
 Scenes:

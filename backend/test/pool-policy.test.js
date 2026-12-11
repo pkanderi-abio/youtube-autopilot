@@ -90,9 +90,9 @@ describe('pool policy', () => {
     assert.equal(chooseShortVariant(facts, { videos: [] }).id, 'standard');
     assert.equal(chooseShortVariant(facts, { videos: [video({})] }).id, 'brief');
     assert.equal(chooseShortVariant(facts, { videos: [] }, { SHORT_TARGET_SECONDS: '30' }).id, 'override');
-    const story = { id: 'channel2', format: 'short', contentStyle: 'babyLearning' };
-    assert.equal(storytimeVideoMode(story, { videos: [] }, {}), 'clips');
-    assert.equal(storytimeVideoMode(story, { videos: [video({})] }, {}), 'stills');
+    const story = { id: 'channel2', format: 'short', contentStyle: 'babyLearning', videoMode: 'free' };
+    assert.equal(storytimeVideoMode(story, { videos: [] }, {}), 'free');
+    assert.equal(storytimeVideoMode({ ...story, videoMode: 'stills' }, { videos: [video({})] }, {}), 'stills');
     assert.equal(storytimeVideoMode(story, { videos: [] }, { VIDEO_MODE: 'clips' }), 'clips');
   });
 

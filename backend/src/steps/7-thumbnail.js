@@ -57,8 +57,8 @@ export async function generateThumbnail(channel, script, seo, workDir) {
   const vertical = channel.format === 'short';
   const size = vertical ? { width: 1080, height: 1920 } : { width: 1280, height: 720 };
   let base;
-  if (vertical) {
-    base = await readFile(script.scenes[0].image); // reuse the hook image - saves free quota
+  if (vertical || process.env.VIDEO_MODE === 'free') {
+    base = await readFile(script.scenes[0].image);
   } else {
     const prompt = `${script.scenes[0].visual}. Eye-catching YouTube thumbnail composition, main subject large and on the right third, `
       + `high contrast, vivid colors, clean empty area on the left. Style: ${channel.artStyle}. No text, no letters, no watermark.`;

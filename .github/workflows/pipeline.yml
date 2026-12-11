@@ -89,6 +89,8 @@ jobs:
     # A long video is dozens of image-to-video clips. Each clip polls for up
     # to 8 minutes; concurrency keeps a full long inside this budget.
     timeout-minutes: 180
+    # fail-fast is off so a TeslaTravel failure does not cancel Storytime,
+    # and the other way around. notify-on-failure still opens one issue.
     strategy:
       fail-fast: false
       matrix:
@@ -127,6 +129,9 @@ jobs:
           GROK_VIDEO_RESOLUTION: ${{ vars.GROK_VIDEO_RESOLUTION }}
           GROK_VIDEO_MAX_CLIPS: ${{ vars.GROK_VIDEO_MAX_CLIPS }}
           VIDEO_MODE: ${{ vars.VIDEO_MODE }}
+          # Free stock. Empty until the owner adds the keys. Free mode then uses title cards.
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           GROK_REASONING_EFFORT: ${{ vars.GROK_REASONING_EFFORT }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

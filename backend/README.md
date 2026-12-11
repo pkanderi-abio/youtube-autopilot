@@ -36,7 +36,7 @@ There is no second model.
 | Camera | One of push-in, pull-out, pan-right, pan-left, tilt-up, push-off-centre on that still. |
 | Transition | `cut`, or a fade / dip-to-black at the edges of the shot so the picture stays the same length as the voice. |
 | Pause | Silence after the line (about 0.15–0.45s). |
-| Captions | Words per on-screen chunk, when the channel has captions on. |
+| Picture | No burned-in captions. The voice is the only spoken track. |
 | Music cue | `calm`, `steady`, or `lift`. There is no separate score to mix. The cue scales camera energy. Nursery videos already play the sung recording. |
 | Motion | Each kept still is animated with Grok Imagine image-to-video. The edit plan still orders the shots and picks cuts and fades. The camera move runs only if that scene's clip fails. |
 | Title, description, tags, thumbnail text | The SEO call, same as before, now on Grok. |
@@ -70,11 +70,52 @@ The flagship `grok-imagine-video-1.5` is $0.14/sec at 720p and $0.25/sec at
 | Short, ~8 scenes, ~70s of clips, thumbnail reuses the hook | ~$0.04 | 8 × $0.04 | 70s × $0.03 + 8 × $0.01 | **~$2.60** |
 | Long, ~36 scenes, ~7 minutes of clips, plus one thumbnail still | ~$0.12 | 37 × $0.04 | 420s × $0.03 + 36 × $0.01 | **~$14** |
 
-A Wednesday (3 shorts + 2 longs) is about **$36**. Tuesday and Thursday
-(3 shorts) are about **$8**. `VIDEO_MODE=stills` skips motion and returns to
-the still-only totals (~$0.40 / ~$1.60). `GROK_VIDEO_MAX_CLIPS` defaults to
-40, which covers a normal long; lower it to spend less and leave the rest
-on camera moves. Edge TTS and YouTube uploads are not xAI charges.
+A Wednesday of paid clips (3 shorts + 2 longs) is about **$36**. Tuesday and Thursday
+of paid clips (3 shorts) are about **$8**. `VIDEO_MODE=stills` is paid Grok
+images plus camera moves (~$0.40 / ~$1.60). `GROK_VIDEO_MAX_CLIPS` caps paid
+clips. Edge TTS is not an xAI charge.
+
+### Free motion (`VIDEO_MODE=free`)
+
+This is the default (`videoMode` on both channels). It does not call the
+image API or the video API.
+
+| Mode | Visuals | Text (Grok) | Short total |
+|---|---|---|---|
+| `free` | $0. Pexels video for TeslaTravel. Pixabay illustrations (Pexels photos as backup) for Storytime, animated with ffmpeg | about **$0.05** | **about $0.05** |
+| `stills` | Grok stills, about $0.32 | about $0.05 | about $0.40 |
+| `clips` | Grok stills plus Grok video | about $0.05 | about $2.60 |
+
+One small keyword call covers every scene. Reasoning stays `low`. A week of
+free shorts (14 TeslaTravel + 7 Storytime) is about **$1**, plus $0 for
+pictures. The old half-and-half Storytime clips experiment is no longer the
+default. Set `VIDEO_MODE` to `clips` or `stills` to turn it back on.
+
+TeslaTravel searches Pexels videos, then Pixabay videos, then a free still.
+Storytime stays on illustrations so stock footage of real places does not
+land in a cartoon for ages 1–4. A long scene is cut about every 3.5 seconds, on a sentence boundary when
+that sentence is already short. Each cut is a different stock hit. The same
+clip or photo is not reused in one video. A miss tries a wider query, then
+a free still, then a generated moving background with no words on it. Keys
+are optional. With neither key the run still publishes: each shot is its
+own moving background.
+
+Pexels and Pixabay do not require attribution. The run log and the
+description still list `provider id (creator)` when a hit is used.
+Spoken-word captions are not burned into the picture in any mode.
+
+Stock search, stock download, Edge TTS, Grok, and the YouTube upload each
+retry transient failures with backoff. A stock miss tries another query,
+then a free still, then a generated moving background. It does not fail
+the run. The publish matrix does not cancel the other channel when one
+fails. These still stop a run, because retrying cannot fix them: a missing
+`XAI_API_KEY`, an xAI 402, Edge TTS down after four attempts, and a YouTube
+upload that is unauthorized or out of quota.
+
+Create free keys at [pexels.com/api](https://www.pexels.com/api/) and
+[pixabay.com/api/docs](https://pixabay.com/api/docs/), then add repo secrets
+`PEXELS_API_KEY` and `PIXABAY_API_KEY`. Leave `VIDEO_MODE` unset to keep
+`free`, or set the variable to `clips` or `stills`.
 
 Clips are requested three at a time. A few seconds of 720p usually takes
 under a minute; the client gives up on one clip after 8 minutes and keeps
@@ -88,9 +129,9 @@ Long videos are paused on both channels (`formats.long.publish` is `false`).
 The cron still fires, then the job exits before any model call. Six longs a
 week at about $14 each is about **$84 a week** not spent. Set `publish` to
 `true` to turn them back on, or run once with `FORCE_FORMAT=1`. With longs
-paused, and half of Storytime shorts on stills, a week of shorts is about
-**$47** (14 TeslaTravel shorts at about $2.60, plus about 3.5 Storytime
-clip shorts and 3.5 still shorts).
+paused. With the default free mode, a week of shorts is about **$1** in
+Grok text and **$0** in pictures and motion. Paid `clips` mode would still
+be about $47 for those same shorts.
 
 ## Topic strategy
 
@@ -115,8 +156,9 @@ stored on the history entry. A second use of the same item is titled Part N.
 Shorts alternate 50/50 between the current length and a 25–35 second cut
 (`brief`: about 80–100 words on TeslaTravel, 40–60 on Storytime, because
 toddler speech is slower). `SHORT_TARGET_SECONDS` forces the brief length.
-The variant is stored on the history entry. Storytime shorts also alternate
-clips and stills when `VIDEO_MODE` is unset.
+The variant is stored on the history entry. Visual mode is `videoMode` on
+the channel, overridden by the `VIDEO_MODE` variable (`free`, `clips`, or
+`stills`).
 
 Before voice or stills, Grok fact-checks the script, title, and description.
 A wrong place is corrected. A second failure aborts the run. The old
@@ -171,7 +213,7 @@ the run before topic selection.
 | `GROK_VIDEO_MODEL` | `grok-imagine-video-1.5-lite` | Image-to-video clips. `grok-imagine-video-1.5` is the flagship |
 | `GROK_VIDEO_RESOLUTION` | `720p` | `480p`, `720p`, or `1080p` |
 | `GROK_VIDEO_MAX_CLIPS` | `40` | Cap on clips per video. Further scenes stay on the still |
-| `VIDEO_MODE` | `clips` | `stills` opts out of motion |
+| `VIDEO_MODE` | `free` (also `channels.json` `videoMode`) | `free` uses Pexels and Pixabay only. `clips` is paid Grok video. `stills` is paid Grok images plus camera moves |
 | `GROK_REASONING_EFFORT` | `low` | `low`, `medium`, or `high` |
 
 ### 2. Google Cloud + YouTube API (per channel)
@@ -202,7 +244,7 @@ units plus thumbnail/comment/playlist calls).
 | `id`, `name`, `niche` | identity + what Grok writes about (`name` doesn't rename the real channel) |
 | `format` | default `short` (vertical, ≤ 3 min) or `long` (16:9, ~7 min) |
 | `artStyle` | appended to every image prompt — the channel's visual identity |
-| `captions` | burn word-chunk captions into the video |
+| `captions` | ignored. Spoken-word captions are not burned into the video |
 | `formats` | per-format overrides. `long.publish: false` pauses longs without deleting the cron |
 | `pillars` | `{ id, label, share, search, playlistId }`. Shares should add up to 1. `playlistId` is optional |
 | `topicPool` | `{ topic, pillar, hook, season? }`. `season: "december"` hides the item the rest of the year |
