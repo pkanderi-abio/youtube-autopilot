@@ -4,11 +4,14 @@
 // Missing keys and failed requests return no hits so the next source is tried.
 
 import { withRetry } from './retry.js';
+import { commonsCategoryFromEntity, keywordOverlap, rejectionReason } from './relevance.js';
 
 const PEXELS = 'https://api.pexels.com';
 const PIXABAY = 'https://pixabay.com/api';
 const COMMONS = 'https://commons.wikimedia.org/w/api.php';
+const WIKIDATA = 'https://www.wikidata.org/w/api.php';
 const OPENVERSE = 'https://api.openverse.org/v1/images/';
+const OPENVERSE_VIDEO = 'https://api.openverse.org/v1/videos/';
 const NASA = 'https://images-api.nasa.gov/search';
 export const STOCK_USER_AGENT = 'YouTubeAutopilot/1.0 (https://github.com/pkanderi-abio/youtube-autopilot)';
 
@@ -55,6 +58,8 @@ export function normalizePexelsVideos(payload, vertical) {
       url: file.link,
       pageUrl: video.url,
       user: video.user?.name || '',
+      title: video.url || '',
+      mime: 'video/mp4',
       width: file.width,
       height: file.height
     };
@@ -76,6 +81,8 @@ export function normalizePixabayVideos(payload, vertical) {
       url: file.url || file.link,
       pageUrl: hit.pageURL,
       user: hit.user || '',
+      title: hit.tags || '',
+      mime: 'video/mp4',
       width: file.width,
       height: file.height
     };
@@ -90,6 +97,8 @@ export function normalizePixabayImages(payload) {
     url: hit.largeImageURL || hit.webformatURL,
     pageUrl: hit.pageURL,
     user: hit.user || '',
+    title: hit.tags || '',
+    mime: 'image/jpeg',
     width: hit.imageWidth,
     height: hit.imageHeight
   })).filter((hit) => hit.url);
@@ -103,6 +112,8 @@ export function normalizePexelsPhotos(payload) {
     url: photo.src?.large2x || photo.src?.large || photo.src?.original,
     pageUrl: photo.url,
     user: photo.photographer || '',
+    title: photo.alt || '',
+    mime: 'image/jpeg',
     width: photo.width,
     height: photo.height
   })).filter((hit) => hit.url);
@@ -163,17 +174,29 @@ export function normalizeCommons(payload) {
     if (!licenseAllowed(license)) return null;
     const mime = info.mime || '';
     const kind = mime.startsWith('video/') ? 'video' : 'image';
-    return {
+    const categories = [
+      ...(page.categories || []).map((cat) => String(cat.title || '').replace(/^Category:/, '')),
+      stripTags(meta.Categories?.value || '')
+    ].filter(Boolean).join('|');
+    const hit = {
       provider: 'commons',
       kind,
       id: page.pageid || page.title,
-      url: info.thumburl || info.url,
+      title: page.title || '',
+      url: kind === 'video' ? (info.url || info.thumburl) : (info.thumburl || info.url),
       pageUrl: info.descriptionurl || '',
       user: stripTags(meta.Artist?.value || ''),
+      description: stripTags(meta.ImageDescription?.value || ''),
+      caption: stripTags(meta.ObjectName?.value || ''),
+      categories,
       license,
-      width: info.thumbwidth || info.width,
-      height: info.thumbheight || info.height
+      mime,
+      width: info.width || info.thumbwidth,
+      height: info.height || info.thumbheight,
+      origin: page.origin || ''
     };
+    if (rejectionReason(hit)) return null;
+    return hit;
   }).filter(Boolean);
 }
 
@@ -185,18 +208,65 @@ export function normalizeOpenverse(payload) {
         ? `CC BY ${item.license_version || ''}`.trim()
         : item.license === 'cc0' || item.license === 'pdm' ? 'CC0' : '';
     if (!license || !licenseAllowed(license)) return null;
-    return {
+    const tags = (item.tags || []).map((tag) => tag.name || tag).join('|');
+    const hit = {
       provider: 'openverse',
       kind: 'image',
       id: item.id,
+      title: item.title || '',
       url: item.url,
       pageUrl: item.foreign_landing_url || item.url,
       user: item.creator || '',
+      description: item.attribution || '',
+      categories: tags,
       license,
+      mime: mimeFromName(item.filetype || item.url, 'image'),
       width: item.width,
       height: item.height
     };
+    if (rejectionReason(hit)) return null;
+    return hit;
   }).filter((hit) => hit?.url);
+}
+
+export function normalizeOpenverseVideos(payload) {
+  return (payload?.results || []).map((item) => {
+    const license = item.license === 'by-sa'
+      ? `CC BY-SA ${item.license_version || ''}`.trim()
+      : item.license === 'by'
+        ? `CC BY ${item.license_version || ''}`.trim()
+        : item.license === 'cc0' || item.license === 'pdm' ? 'CC0' : '';
+    if (!license || !licenseAllowed(license)) return null;
+    if (item.audio_set || item.has_audio) return null;
+    const hit = {
+      provider: 'openverse',
+      kind: 'video',
+      id: item.id,
+      title: item.title || '',
+      url: item.url,
+      pageUrl: item.foreign_landing_url || item.url,
+      user: item.creator || '',
+      description: item.attribution || '',
+      categories: (item.tags || []).map((tag) => tag.name || tag).join('|'),
+      license,
+      mime: mimeFromName(item.filetype || item.url, 'video'),
+      width: item.width,
+      height: item.height
+    };
+    if (rejectionReason(hit)) return null;
+    return hit;
+  }).filter((hit) => hit?.url);
+}
+
+function mimeFromName(name, kind) {
+  const text = String(name || '').toLowerCase();
+  if (text.includes('png')) return 'image/png';
+  if (text.includes('webp')) return 'image/webp';
+  if (text.includes('webm')) return 'video/webm';
+  if (text.includes('ogv') || text.includes('ogg')) return 'video/ogg';
+  if (text.includes('mp4')) return 'video/mp4';
+  if (text.includes('jpg') || text.includes('jpeg')) return 'image/jpeg';
+  return kind === 'video' ? 'video/mp4' : 'image/jpeg';
 }
 
 export function normalizeNasa(payload) {
@@ -211,6 +281,9 @@ export function normalizeNasa(payload) {
       pageUrl: link.href,
       user: item.data?.[0]?.photographer || 'NASA',
       license: 'Public domain',
+      title: item.data?.[0]?.title || '',
+      description: item.data?.[0]?.description || '',
+      mime: 'image/jpeg',
       width: 0,
       height: 0
     };
@@ -290,26 +363,95 @@ export async function searchIllustrations(query, { vertical = true, kids = false
   return hits;
 }
 
-async function searchCommons(query, { video = false, fetchImpl }) {
-  const params = new URLSearchParams({
+function commonsParams(extra) {
+  return new URLSearchParams({
     action: 'query',
     format: 'json',
-    generator: 'search',
-    gsrsearch: video ? `filetype:video ${query}` : query,
-    gsrnamespace: '6',
-    gsrlimit: '8',
-    prop: 'imageinfo',
+    prop: 'imageinfo|categories',
     iiprop: 'url|size|mime|extmetadata',
     iiurlwidth: '1280',
-    origin: '*'
+    cllimit: '20',
+    clshow: '!hidden',
+    origin: '*',
+    ...extra
+  });
+}
+
+async function searchCommons(query, { video = false, fetchImpl }) {
+  const gsrsearch = video
+    ? `${query} (filetype:webm OR filetype:ogv OR filetype:mp4)`
+    : `${query} (filetype:bitmap)`;
+  const params = commonsParams({
+    generator: 'search',
+    gsrsearch,
+    gsrnamespace: '6',
+    gsrlimit: '8'
   });
   const payload = await getJson(`${COMMONS}?${params}`, {}, fetchImpl);
   return normalizeCommons(payload).filter((hit) => (video ? hit.kind === 'video' : hit.kind === 'image'));
 }
 
+export async function searchCommonsCategory(category, { video = false, fetchImpl = fetch } = {}) {
+  const title = `Category:${String(category || '').replace(/ /g, '_').replace(/^Category:/, '')}`;
+  if (!category) return [];
+  const params = commonsParams({
+    generator: 'categorymembers',
+    gcmtitle: title,
+    gcmtype: 'file',
+    gcmlimit: '12',
+    gcmnamespace: '6'
+  });
+  const payload = await getJson(`${COMMONS}?${params}`, {}, fetchImpl);
+  return normalizeCommons({
+    query: {
+      pages: Object.fromEntries(Object.entries(payload?.query?.pages || {}).map(([id, page]) => [id, { ...page, origin: 'category' }]))
+    }
+  }).filter((hit) => (video ? hit.kind === 'video' : hit.kind === 'image'));
+}
+
+export async function commonsCategoryFor(entity, fetchImpl = fetch) {
+  const name = String(entity || '').trim();
+  if (!name) return '';
+  try {
+    const searchParams = new URLSearchParams({
+      action: 'wbsearchentities',
+      search: name,
+      language: 'en',
+      format: 'json',
+      type: 'item',
+      limit: '1'
+    });
+    const search = await getJson(`${WIKIDATA}?${searchParams}`, {}, fetchImpl);
+    const id = search?.search?.[0]?.id;
+    if (!id) return '';
+    const entityParams = new URLSearchParams({
+      action: 'wbgetentities',
+      ids: id,
+      props: 'claims|sitelinks',
+      format: 'json'
+    });
+    const payload = await getJson(`${WIKIDATA}?${entityParams}`, {}, fetchImpl);
+    return commonsCategoryFromEntity(payload?.entities?.[id]);
+  } catch (error) {
+    console.warn(`[stock] wikidata category lookup failed (${error.message})`);
+    return '';
+  }
+}
+
 async function searchOpenverse(query, fetchImpl) {
   const params = new URLSearchParams({ q: query, license_type: 'commercial,modification', page_size: '10' });
   return normalizeOpenverse(await getJson(`${OPENVERSE}?${params}`, {}, fetchImpl));
+}
+
+async function searchOpenverseVideos(query, fetchImpl) {
+  const params = new URLSearchParams({ q: query, license_type: 'commercial,modification', page_size: '8' });
+  try {
+    const payload = await getJson(`${OPENVERSE_VIDEO}?${params}`, {}, fetchImpl);
+    return normalizeOpenverseVideos(payload);
+  } catch (error) {
+    if (/404/.test(error.message)) return [];
+    throw error;
+  }
 }
 
 async function searchNasa(query, fetchImpl) {
@@ -342,4 +484,84 @@ export async function searchFree(query, { vertical = true, kids = false, fetchIm
     }
   }
   return hits;
+}
+
+function remember(found, hits, query, { entity, limit, seen }) {
+  for (const hit of hits || []) {
+    if (found.filter((item) => !item.needsGrok).length >= limit) return;
+    if (rejectionReason(hit, { query })) continue;
+    const key = `${hit.provider}:${hit.id}`;
+    if (seen.has(key)) continue;
+    const tagged = { ...hit, query };
+    const check = keywordOverlap(entity, tagged);
+    if (!check.ok && hit.origin !== 'category') continue;
+    if (!check.ok && found.filter((item) => item.needsGrok).length >= 4) continue;
+    seen.add(key);
+    found.push({
+      ...tagged,
+      score: check.score,
+      reason: check.reason,
+      needsGrok: !check.ok
+    });
+  }
+}
+
+// Video first, then stills. Category members are searched before text search.
+export async function searchForShot({
+  queries = [],
+  entity = '',
+  category = '',
+  kids = false,
+  vertical = true,
+  fetchImpl = fetch,
+  used = new Set(),
+  limit = 6
+} = {}) {
+  const found = [];
+  const seen = new Set(used);
+  const list = queries.length ? queries : [entity].filter(Boolean);
+  if (!kids && category) {
+    try {
+      remember(found, await searchCommonsCategory(category, { video: true, fetchImpl }), entity, { entity, limit, seen });
+    } catch (error) {
+      console.warn(`[stock] category video search failed (${error.message})`);
+    }
+  }
+  if (!kids) {
+    for (const query of list) {
+      if (found.length >= limit) break;
+      try {
+        remember(found, await searchCommons(query, { video: true, fetchImpl }), query, { entity, limit, seen });
+        remember(found, await searchOpenverseVideos(query, fetchImpl), query, { entity, limit, seen });
+        remember(found, await searchVideos(query, { vertical, fetchImpl }), query, { entity, limit, seen });
+      } catch (error) {
+        console.warn(`[stock] video search failed (${error.message})`);
+      }
+    }
+  }
+  if (!kids && category && found.length < limit) {
+    try {
+      remember(found, await searchCommonsCategory(category, { video: false, fetchImpl }), entity, { entity, limit, seen });
+    } catch (error) {
+      console.warn(`[stock] category image search failed (${error.message})`);
+    }
+  }
+  for (const query of list) {
+    if (found.length >= limit) break;
+    try {
+      if (kids) {
+        remember(found, await searchIllustrations(query, { vertical, kids: true, fetchImpl }), query, { entity, limit, seen });
+        remember(found, await searchOpenverse(`${query} illustration`, fetchImpl), query, { entity, limit, seen });
+        remember(found, await searchCommons(`${query} drawing`, { video: false, fetchImpl }), query, { entity, limit, seen });
+      } else {
+        remember(found, await searchIllustrations(query, { vertical, kids: false, fetchImpl }), query, { entity, limit, seen });
+        remember(found, await searchCommons(query, { video: false, fetchImpl }), query, { entity, limit, seen });
+        remember(found, await searchOpenverse(query, fetchImpl), query, { entity, limit, seen });
+        remember(found, await searchNasa(query, fetchImpl), query, { entity, limit, seen });
+      }
+    } catch (error) {
+      console.warn(`[stock] still search failed (${error.message})`);
+    }
+  }
+  return found;
 }

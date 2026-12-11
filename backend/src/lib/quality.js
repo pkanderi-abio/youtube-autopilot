@@ -3,7 +3,7 @@
 
 export function assessGate({ scenes = [], audioSeconds = 0, videoSeconds = 0, maxVolumeDb = null } = {}) {
   const total = scenes.length;
-  const real = scenes.filter((scene) => scene?.imagery === 'real').length;
+  const real = scenes.filter((scene) => scene?.imagery === 'real' && scene?.relevant === true).length;
   const cards = total - real;
   const ratio = total ? real / total : 0;
   const reasons = [];
@@ -26,9 +26,12 @@ export function assessGate({ scenes = [], audioSeconds = 0, videoSeconds = 0, ma
 }
 
 export function sceneRows(sceneLog = []) {
-  const header = '| Scene | Shot | Source | Query | Imagery |';
-  const rule = '| --- | --- | --- | --- | --- |';
-  const rows = sceneLog.map((row) =>
-    `| ${row.scene} | ${row.shot} | ${row.provider} | ${String(row.query || '').replace(/\|/g, '/')} | ${row.real ? 'real' : 'card'} |`);
+  const header = '| Scene | Shot | Source | Query | Score | Reason | Imagery |';
+  const rule = '| --- | --- | --- | --- | --- | --- | --- |';
+  const rows = sceneLog.map((row) => {
+    const cell = (value) => String(value ?? '').replace(/\|/g, '/').replace(/\n/g, ' ');
+    const score = Number.isFinite(Number(row.score)) ? Number(row.score).toFixed(2) : '';
+    return `| ${row.scene} | ${row.shot} | ${cell(row.provider)} | ${cell(row.query)} | ${score} | ${cell(row.reason)} | ${row.real ? 'real' : 'card'} |`;
+  });
   return [header, rule, ...rows].join('\n');
 }

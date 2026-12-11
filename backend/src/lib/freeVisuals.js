@@ -5,8 +5,9 @@ import path from 'path';
 import { writeFile } from 'fs/promises';
 import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
-import { broadenQuery, cleanQuery, searchFree, STOCK_USER_AGENT, takeUnused } from './stock.js';
-import { probeDuration } from './ffmpeg.js';
+import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
+import { anchorQueries, chooseRelevant, cleanEntity, judgeRelevance } from './relevance.js';
+import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { withRetry } from './retry.js';
 
 export const SHOT_MIN = 3;
@@ -59,6 +60,14 @@ function localQuery(scene, kids) {
   return cleanQuery(scene.visual || scene.narration || scene.caption || '', { kids });
 }
 
+export function entityFromScene(scene) {
+  const raw = `${scene?.visual || ''} ${scene?.narration || ''}`;
+  const hyphenated = raw.match(/\b[A-Z][a-z]+(?:-[A-Z][a-z]+)+\b/);
+  const multi = raw.match(/\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,3}\b/);
+  const found = [hyphenated?.[0], multi?.[0]].filter(Boolean).sort((a, b) => b.length - a.length);
+  return cleanEntity(found[0] || '');
+}
+
 export function fallbackQueries(scene, kids) {
   const primary = localQuery(scene, kids);
   const words = primary.split(/\s+/).filter((word) => word !== 'cartoon');
@@ -69,31 +78,35 @@ export function fallbackQueries(scene, kids) {
 
 export async function stockQueries(channel, script, plan) {
   const kids = Boolean(channel.madeForKids || channel.contentStyle === 'babyLearning');
-  const local = plan.scenes.map((item) => ({
-    index: item.index,
-    queries: fallbackQueries(script.scenes[item.index], kids)
-  }));
+  const local = plan.scenes.map((item) => {
+    const scene = script.scenes[item.index];
+    const queries = fallbackQueries(scene, kids);
+    return { index: item.index, entity: entityFromScene(scene) || queries[0], queries };
+  });
   if (MOCK) return local;
   try {
     const out = await completeJSON(`
-For each scene write 2 or 3 search terms that will find a real photograph or illustration.
-Use concrete nouns a stock library already has, such as "Falkirk Wheel", "canal boat", "gears".
-${kids ? 'Ages 1-4. Cartoon objects and animals only. No people, no scary subjects, no text in the picture.' : 'Documentary. No logos and no captions.'}
+For each scene name the specific place, machine, or creature the picture must show, then write search queries.
+The entity is a proper name from the narration, such as "Baarle-Nassau" or "Falkirk Wheel". Never a generic word like door, building, or street.
+The first two queries must include that entity ("Baarle-Nassau border marking", "Baarle-Hertog street"). The third may be a broader fallback that still names the entity when the scene is about a place.
+${kids ? 'Ages 1-4. Cartoon objects and animals only. No people, no scary subjects, no text in the picture.' : 'Documentary photograph or clip. No logos, no book pages, no diagrams unless the scene is about a map.'}
 Scenes:
-${local.map((row) => `${row.index}. ${script.scenes[row.index].visual || row.queries[0]}`).join('\n')}
-Return JSON: {"scenes": [{"index": 0, "queries": ["...", "..."]}]}
+${local.map((row) => {
+    const scene = script.scenes[row.index];
+    return `${row.index}. ${scene.narration || ''} | ${scene.visual || row.queries[0]}`;
+  }).join('\n')}
+Return JSON: {"scenes": [{"index": 0, "entity": "...", "queries": ["...", "...", "..."]}]}
 `.trim(), {
-      maxTokens: 700,
+      maxTokens: 900,
       temperature: 0.2,
       mock: () => ({ scenes: local })
     });
-    const byIndex = new Map((out.scenes || []).map((row) => [Number(row.index), row.queries]));
+    const byIndex = new Map((out.scenes || []).map((row) => [Number(row.index), row]));
     return local.map((row) => {
-      const queries = (byIndex.get(row.index) || row.queries)
-        .map((query) => cleanQuery(query, { kids }))
-        .filter(Boolean)
-        .slice(0, 3);
-      return { index: row.index, queries: queries.length ? queries : row.queries };
+      const source = byIndex.get(row.index) || {};
+      const entity = cleanEntity(source.entity) || row.entity;
+      const queries = anchorQueries(entity, (source.queries || row.queries).map((query) => cleanQuery(query, { kids })), kids);
+      return { index: row.index, entity, queries };
     });
   } catch (error) {
     console.warn(`[stock] keyword call failed (${error.message}) - using scene words`);
@@ -138,24 +151,28 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
   const sceneLog = [];
   const used = new Set();
   const queries = (MOCK && process.env.STOCK_FIXTURE !== '1')
-    ? plan.scenes.map((item) => ({ index: item.index, queries: fallbackQueries(script.scenes[item.index], kids) }))
+    ? plan.scenes.map((item) => {
+      const scene = script.scenes[item.index];
+      const list = fallbackQueries(scene, kids);
+      return { index: item.index, entity: entityFromScene(scene) || list[0], queries: list };
+    })
     : await stockQueries(channel, script, plan);
-  const queryFor = new Map(queries.map((row) => [row.index, row.queries]));
+  const queryFor = new Map(queries.map((row) => {
+    const entity = row.entity || row.queries?.[0] || '';
+    return [row.index, { entity, queries: anchorQueries(entity, row.queries || [], kids) }];
+  }));
   let clips = 0;
   const GENTLE_CAMERAS = ['push-in', 'pan-right', 'pan-left', 'pull-out', 'tilt-up'];
   const suffixes = ['close up', 'wide shot', 'detail'];
+  const categoryCache = new Map();
 
-  async function findHit(queriesForShot) {
-    if (process.env.STOCK_FIXTURE === '1') return null;
-    if (MOCK) return null;
-    const tries = [];
-    for (const query of queriesForShot) tries.push(...broadenQuery(query));
-    for (const attempt of [...new Set(tries)]) {
-      const hits = await searchFree(attempt, { vertical, kids, fetchImpl });
-      const hit = takeUnused(hits, used);
-      if (hit) return { ...hit, query: attempt };
-    }
-    return null;
+  async function categoryFor(entity) {
+    if (kids || !entity || MOCK) return '';
+    if (categoryCache.has(entity)) return categoryCache.get(entity);
+    const category = await commonsCategoryFor(entity, fetchImpl);
+    categoryCache.set(entity, category);
+    if (category) console.log(`[stock] commons category for "${entity}": Category:${category}`);
+    return category;
   }
 
   async function motionCard(sceneIndex, shotIndex) {
@@ -165,7 +182,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     await writeFile(file, buffer);
     providers.card = (providers.card || 0) + 1;
     sources.push({ provider: 'card', id: `${sceneIndex}-${shotIndex}`, kind: 'image', license: '' });
-    return { image: file, camera: GENTLE_CAMERAS[seed % GENTLE_CAMERAS.length], pace: 0.85, real: false };
+    return { image: file, camera: GENTLE_CAMERAS[seed % GENTLE_CAMERAS.length], pace: 0.85, real: false, relevant: false, score: 0, reason: 'no relevant image' };
   }
 
   async function fixtureStill(sceneIndex, shotIndex, query) {
@@ -178,7 +195,38 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       license: 'CC0', query, user: '', pageUrl: ''
     };
     sources.push(source);
-    return { image: file, camera: GENTLE_CAMERAS[seed % GENTLE_CAMERAS.length], pace: 0.85, real: true, source };
+    return {
+      image: file, camera: GENTLE_CAMERAS[seed % GENTLE_CAMERAS.length], pace: 0.85,
+      real: true, relevant: true, score: 1, reason: 'fixture', source
+    };
+  }
+
+  async function materialize(item, shotIndex, hit) {
+    const buffer = await download(hit.url, fetchImpl);
+    const base = path.join(workDir, `scene-${String(item.index).padStart(3, '0')}-${shotIndex}`);
+    let visual;
+    if (hit.kind === 'video') {
+      const raw = `${base}-src.mp4`;
+      const file = `${base}.mp4`;
+      await writeFile(raw, buffer);
+      await ffmpeg(['-i', raw, '-t', '6', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', file]);
+      const duration = await probeDuration(file);
+      if (duration < 0.4) throw new Error('clip too short');
+      visual = { clip: { path: file, duration: Math.min(duration, SHOT_MAX) }, camera: 'push-in', pace: 0.85 };
+      clips += 1;
+    } else {
+      const file = `${base}.jpg`;
+      await writeFile(file, buffer);
+      visual = { image: file, camera: GENTLE_CAMERAS[(item.index + shotIndex) % GENTLE_CAMERAS.length], pace: 0.85 };
+    }
+    used.add(`${hit.provider}:${hit.id}`);
+    providers[hit.provider] = (providers[hit.provider] || 0) + 1;
+    sources.push({
+      provider: hit.provider, id: hit.id, kind: hit.kind, user: hit.user || '',
+      pageUrl: hit.pageUrl || '', query: hit.query, license: hit.license || ''
+    });
+    console.log(`[stock] scene ${item.index} shot ${shotIndex}: ${hit.provider} ${hit.kind} ${hit.id} "${hit.query}" score ${Number(hit.score).toFixed(2)} (${hit.reason})`);
+    return { ...visual, real: true, relevant: true, score: hit.score, reason: hit.reason };
   }
 
   for (const item of plan.scenes) {
@@ -186,71 +234,74 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     const seconds = scene.speechDuration
       ? scene.speechDuration + (item.pauseSeconds ?? 0.3)
       : (scene.duration || 4);
-    const queriesForScene = queryFor.get(item.index) || fallbackQueries(scene, kids);
+    const meta = queryFor.get(item.index) || { entity: entityFromScene(scene), queries: fallbackQueries(scene, kids) };
     const planned = planShots(scene.narration || scene.caption || '', seconds);
-    const shots = [];
+    const category = process.env.STOCK_FIXTURE === '1' ? '' : await categoryFor(meta.entity);
+    const groups = [];
     for (const [shotIndex, plannedShot] of planned.entries()) {
       const shotQueries = shotIndex === 0
-        ? queriesForScene
-        : [...queriesForScene, `${queriesForScene[0]} ${suffixes[shotIndex % suffixes.length]}`];
+        ? meta.queries
+        : [...meta.queries, `${meta.entity} ${suffixes[shotIndex % suffixes.length]}`.trim()];
+      groups.push({ shot: shotIndex, duration: plannedShot.duration, queries: shotQueries, candidates: [] });
+    }
+    if (process.env.STOCK_FIXTURE !== '1' && !MOCK) {
+      for (const group of groups) {
+        group.candidates = await searchForShot({
+          queries: group.queries,
+          entity: meta.entity,
+          category,
+          kids,
+          vertical,
+          fetchImpl,
+          used
+        });
+      }
+      const verdicts = await judgeRelevance(`${scene.narration || ''} ${scene.visual || ''}`, meta.entity, groups);
+      const picked = chooseRelevant(meta.entity, groups, verdicts, used);
+      for (const group of groups) group.hit = picked.get(group.shot) || null;
+    }
+    const shots = [];
+    for (const group of groups) {
       let visual = null;
       if (process.env.STOCK_FIXTURE === '1') {
-        visual = await fixtureStill(item.index, shotIndex, shotQueries[0]);
-      } else {
+        visual = await fixtureStill(item.index, group.shot, group.queries[0]);
+      } else if (group.hit) {
         try {
-          const hit = await findHit(shotQueries);
-          if (hit) {
-            const buffer = await download(hit.url, fetchImpl);
-            const base = path.join(workDir, `scene-${String(item.index).padStart(3, '0')}-${shotIndex}`);
-            if (hit.kind === 'video') {
-              const file = `${base}.mp4`;
-              await writeFile(file, buffer);
-              const duration = await probeDuration(file);
-              if (duration < 0.4) throw new Error('clip too short');
-              visual = { clip: { path: file, duration }, camera: 'push-in', pace: 0.85, real: true };
-              clips += 1;
-            } else {
-              const file = `${base}.jpg`;
-              await writeFile(file, buffer);
-              visual = { image: file, camera: GENTLE_CAMERAS[(item.index + shotIndex) % GENTLE_CAMERAS.length], pace: 0.85, real: true };
-            }
-            used.add(`${hit.provider}:${hit.id}`);
-            providers[hit.provider] = (providers[hit.provider] || 0) + 1;
-            sources.push({
-              provider: hit.provider, id: hit.id, kind: hit.kind, user: hit.user || '',
-              pageUrl: hit.pageUrl || '', query: hit.query, license: hit.license || ''
-            });
-            console.log(`[stock] scene ${item.index} shot ${shotIndex}: ${hit.provider} ${hit.kind} ${hit.id} "${hit.query}"`);
-          }
+          visual = await materialize(item, group.shot, group.hit);
         } catch (error) {
-          console.warn(`[stock] scene ${item.index} shot ${shotIndex} failed (${error.message}) - generated motion`);
+          console.warn(`[stock] scene ${item.index} shot ${group.shot} failed (${error.message}) - generated motion`);
         }
       }
-      if (!visual) visual = await motionCard(item.index, shotIndex);
+      if (!visual) visual = await motionCard(item.index, group.shot);
       sceneLog.push({
         scene: item.index,
-        shot: shotIndex,
-        provider: visual.real ? (sources.at(-1)?.provider || 'real') : 'card',
-        query: shotQueries[0] || '',
-        real: Boolean(visual.real)
+        shot: group.shot,
+        provider: visual.relevant ? (sources.at(-1)?.provider || 'real') : 'card',
+        query: group.queries[0] || '',
+        score: visual.score,
+        reason: visual.reason,
+        real: Boolean(visual.relevant)
       });
       console.log(JSON.stringify({
         event: 'imagery',
         scene: item.index,
-        shot: shotIndex,
+        shot: group.shot,
         provider: sceneLog.at(-1).provider,
         query: sceneLog.at(-1).query,
+        score: visual.score,
+        reason: visual.reason,
         real: sceneLog.at(-1).real
       }));
       shots.push({
         ...visual,
-        duration: plannedShot.duration,
-        transition: shotIndex === 0 ? (item.transition || 'cut') : 'fade',
-        transitionSeconds: shotIndex === 0 ? (item.transitionSeconds || 0) : 0.2
+        duration: group.duration,
+        transition: group.shot === 0 ? (item.transition || 'cut') : 'fade',
+        transitionSeconds: group.shot === 0 ? (item.transitionSeconds || 0) : 0.2
       });
     }
     scene.shots = shots;
-    scene.imagery = shots.some((shot) => shot.real) ? 'real' : 'card';
+    scene.relevant = shots.some((shot) => shot.relevant);
+    scene.imagery = scene.relevant ? 'real' : 'card';
     scene.image = shots.find((shot) => shot.image)?.image || shots[0].image;
     if (!scene.image && shots[0].clip) {
       scene.image = path.join(workDir, `scene-${String(item.index).padStart(3, '0')}-poster.jpg`);
