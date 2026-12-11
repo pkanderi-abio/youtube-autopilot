@@ -86,9 +86,9 @@ export async function stockQueries(channel, script, plan) {
   if (MOCK) return local;
   try {
     const out = await completeJSON(`
-For each scene name the specific place, machine, or creature the picture must show, then write search queries.
-The entity is a proper name from the narration, such as "Baarle-Nassau" or "Falkirk Wheel". Never a generic word like door, building, or street.
-The first two queries must include that entity ("Baarle-Nassau border marking", "Baarle-Hertog street"). The third may be a broader fallback that still names the entity when the scene is about a place.
+For each scene name the subject the picture must show, then write search queries.
+The entity is a place, vehicle, machine, or part, such as "Baarle-Nassau", "Falkirk Wheel", "aircraft carrier", or "tailhook". Never a vague word like door, building, street, view, or scene.
+The first two queries must include that entity. The third is a shorter fallback that still names the entity.
 ${kids ? 'Ages 1-4. Cartoon objects and animals only. No people, no scary subjects, no text in the picture.' : 'Documentary photograph or clip. No logos, no book pages, no diagrams unless the scene is about a map.'}
 Scenes:
 ${local.map((row) => {

@@ -4,7 +4,16 @@
 // Missing keys and failed requests return no hits so the next source is tried.
 
 import { withRetry } from './retry.js';
-import { commonsCategoryFromEntity, keywordOverlap, rejectionReason } from './relevance.js';
+import {
+  actionBias,
+  commonsCategoryFromEntity,
+  keywordFallbackOk,
+  keywordOverlap,
+  rejectionReason,
+  shotSearchQueries,
+  tokenHitRate,
+  usableWikidataHit
+} from './relevance.js';
 
 const PEXELS = 'https://api.pexels.com';
 const PIXABAY = 'https://pixabay.com/api';
@@ -195,7 +204,7 @@ export function normalizeCommons(payload) {
       height: info.height || info.thumbheight,
       origin: page.origin || ''
     };
-    if (rejectionReason(hit)) return null;
+    if (rejectionReason(hit, { mediaOnly: true })) return null;
     return hit;
   }).filter(Boolean);
 }
@@ -224,7 +233,7 @@ export function normalizeOpenverse(payload) {
       width: item.width,
       height: item.height
     };
-    if (rejectionReason(hit)) return null;
+    if (rejectionReason(hit, { mediaOnly: true })) return null;
     return hit;
   }).filter((hit) => hit?.url);
 }
@@ -253,7 +262,7 @@ export function normalizeOpenverseVideos(payload) {
       width: item.width,
       height: item.height
     };
-    if (rejectionReason(hit)) return null;
+    if (rejectionReason(hit, { mediaOnly: true })) return null;
     return hit;
   }).filter((hit) => hit?.url);
 }
@@ -377,10 +386,24 @@ function commonsParams(extra) {
   });
 }
 
-async function searchCommons(query, { video = false, fetchImpl }) {
-  const gsrsearch = video
-    ? `${query} (filetype:webm OR filetype:ogv OR filetype:mp4)`
-    : `${query} (filetype:bitmap)`;
+function videoMimeCounts(hits) {
+  const counts = { webm: 0, ogv: 0, mp4: 0, other: 0 };
+  for (const hit of hits || []) {
+    const mime = `${hit?.mime || ''} ${hit?.title || ''}`.toLowerCase();
+    if (mime.includes('webm')) counts.webm += 1;
+    else if (mime.includes('ogv') || mime.includes('ogg')) counts.ogv += 1;
+    else if (mime.includes('mp4')) counts.mp4 += 1;
+    else counts.other += 1;
+  }
+  return counts;
+}
+
+function logVideoCounts(query, label, hits) {
+  const counts = videoMimeCounts(hits);
+  console.log(`[stock] commons video "${query}" ${label}: ${hits.length} (webm:${counts.webm} ogv:${counts.ogv} mp4:${counts.mp4})`);
+}
+
+async function commonsFileSearch(gsrsearch, { video = false, fetchImpl }) {
   const params = commonsParams({
     generator: 'search',
     gsrsearch,
@@ -391,6 +414,28 @@ async function searchCommons(query, { video = false, fetchImpl }) {
   return normalizeCommons(payload).filter((hit) => (video ? hit.kind === 'video' : hit.kind === 'image'));
 }
 
+async function searchCommons(query, { video = false, fetchImpl }) {
+  // A parenthesized group such as "(filetype:bitmap)" matches nothing on
+  // Commons. filetype:webm also matches nothing; filetype:video returns webm, ogv, and mp4.
+  if (!video) return commonsFileSearch(`${query} filetype:bitmap`, { video: false, fetchImpl });
+  const hits = await commonsFileSearch(`${query} filetype:video`, { video: true, fetchImpl });
+  logVideoCounts(query, 'filetype:video', hits);
+  if (hits.length) return hits;
+  const extra = [];
+  for (const mime of ['video/webm', 'video/ogg']) {
+    const more = await commonsFileSearch(`${query} filemime:${mime}`, { video: true, fetchImpl });
+    logVideoCounts(query, `filemime:${mime}`, more);
+    extra.push(...more);
+  }
+  const seen = new Set();
+  return extra.filter((hit) => {
+    const key = `${hit.provider}:${hit.id}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 export async function searchCommonsCategory(category, { video = false, fetchImpl = fetch } = {}) {
   const title = `Category:${String(category || '').replace(/ /g, '_').replace(/^Category:/, '')}`;
   if (!category) return [];
@@ -398,15 +443,19 @@ export async function searchCommonsCategory(category, { video = false, fetchImpl
     generator: 'categorymembers',
     gcmtitle: title,
     gcmtype: 'file',
-    gcmlimit: '12',
+    gcmlimit: '30',
     gcmnamespace: '6'
   });
   const payload = await getJson(`${COMMONS}?${params}`, {}, fetchImpl);
+  const label = String(category || '').replace(/_/g, ' ').replace(/^Category:/, '');
   return normalizeCommons({
     query: {
       pages: Object.fromEntries(Object.entries(payload?.query?.pages || {}).map(([id, page]) => [id, { ...page, origin: 'category' }]))
     }
-  }).filter((hit) => (video ? hit.kind === 'video' : hit.kind === 'image'));
+  }).map((hit) => ({
+    ...hit,
+    categories: [label, hit.categories].filter(Boolean).join('|')
+  })).filter((hit) => (video ? hit.kind === 'video' : hit.kind === 'image'));
 }
 
 export async function commonsCategoryFor(entity, fetchImpl = fetch) {
@@ -419,10 +468,10 @@ export async function commonsCategoryFor(entity, fetchImpl = fetch) {
       language: 'en',
       format: 'json',
       type: 'item',
-      limit: '1'
+      limit: '4'
     });
     const search = await getJson(`${WIKIDATA}?${searchParams}`, {}, fetchImpl);
-    const id = search?.search?.[0]?.id;
+    const id = (search?.search || []).find((item) => usableWikidataHit(name, item))?.id;
     if (!id) return '';
     const entityParams = new URLSearchParams({
       action: 'wbgetentities',
@@ -486,27 +535,38 @@ export async function searchFree(query, { vertical = true, kids = false, fetchIm
   return hits;
 }
 
-function remember(found, hits, query, { entity, limit, seen }) {
+function addHits(pool, hits, query, { entity, sceneQuery, seen }) {
   for (const hit of hits || []) {
-    if (found.filter((item) => !item.needsGrok).length >= limit) return;
     if (rejectionReason(hit, { query })) continue;
     const key = `${hit.provider}:${hit.id}`;
     if (seen.has(key)) continue;
     const tagged = { ...hit, query };
     const check = keywordOverlap(entity, tagged);
-    if (!check.ok && hit.origin !== 'category') continue;
-    if (!check.ok && found.filter((item) => item.needsGrok).length >= 4) continue;
+    const fallback = keywordFallbackOk(entity, tagged);
+    const sceneScore = tokenHitRate(sceneQuery || query, tagged);
+    if (!fallback.ok && hit.origin !== 'category' && sceneScore < 0.34) continue;
+    if (!fallback.ok && pool.filter((item) => item.needsGrok).length >= 4) continue;
     seen.add(key);
-    found.push({
+    pool.push({
       ...tagged,
-      score: check.score,
-      reason: check.reason,
-      needsGrok: !check.ok
+      score: Math.max(fallback.score, check.score),
+      reason: fallback.ok ? fallback.reason : check.reason,
+      needsGrok: !fallback.ok,
+      sceneScore
     });
   }
 }
 
-// Video first, then stills. Category members are searched before text search.
+function rankPool(pool, limit, sceneQuery) {
+  const rank = (hit) => (Number(hit.sceneScore) || 0) + actionBias(sceneQuery || hit.query, hit);
+  return [...pool].sort((a, b) => rank(b) - rank(a)
+    || Number(b.kind === 'video') - Number(a.kind === 'video')
+    || b.score - a.score
+    || Number(b.origin === 'category') - Number(a.origin === 'category')).slice(0, limit);
+}
+
+// Video first, then stills. Text search and the Commons category are ranked
+// together, so an alphabetical map does not crowd out a landing photo.
 export async function searchForShot({
   queries = [],
   entity = '',
@@ -517,51 +577,57 @@ export async function searchForShot({
   used = new Set(),
   limit = 6
 } = {}) {
-  const found = [];
+  const pool = [];
   const seen = new Set(used);
-  const list = queries.length ? queries : [entity].filter(Boolean);
+  const list = shotSearchQueries(queries, entity);
+  const sceneQuery = queries[0] || entity;
+  const context = { entity, sceneQuery, seen };
+  const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsGrok).length >= Math.min(3, limit);
   if (!kids && category) {
     try {
-      remember(found, await searchCommonsCategory(category, { video: true, fetchImpl }), entity, { entity, limit, seen });
+      addHits(pool, await searchCommonsCategory(category, { video: true, fetchImpl }), entity, context);
     } catch (error) {
       console.warn(`[stock] category video search failed (${error.message})`);
     }
   }
   if (!kids) {
     for (const query of list) {
-      if (found.length >= limit) break;
+      if (filled()) break;
       try {
-        remember(found, await searchCommons(query, { video: true, fetchImpl }), query, { entity, limit, seen });
-        remember(found, await searchOpenverseVideos(query, fetchImpl), query, { entity, limit, seen });
-        remember(found, await searchVideos(query, { vertical, fetchImpl }), query, { entity, limit, seen });
+        addHits(pool, await searchCommons(query, { video: true, fetchImpl }), query, context);
+        addHits(pool, await searchOpenverseVideos(query, fetchImpl), query, context);
+        addHits(pool, await searchVideos(query, { vertical, fetchImpl }), query, context);
       } catch (error) {
         console.warn(`[stock] video search failed (${error.message})`);
       }
     }
   }
-  if (!kids && category && found.length < limit) {
+  if (!kids && category && !filled()) {
     try {
-      remember(found, await searchCommonsCategory(category, { video: false, fetchImpl }), entity, { entity, limit, seen });
+      addHits(pool, await searchCommonsCategory(category, { video: false, fetchImpl }), entity, context);
     } catch (error) {
       console.warn(`[stock] category image search failed (${error.message})`);
     }
   }
   for (const query of list) {
-    if (found.length >= limit) break;
+    if (filled()) break;
     try {
       if (kids) {
-        remember(found, await searchIllustrations(query, { vertical, kids: true, fetchImpl }), query, { entity, limit, seen });
-        remember(found, await searchOpenverse(`${query} illustration`, fetchImpl), query, { entity, limit, seen });
-        remember(found, await searchCommons(`${query} drawing`, { video: false, fetchImpl }), query, { entity, limit, seen });
+        addHits(pool, await searchIllustrations(query, { vertical, kids: true, fetchImpl }), query, context);
+        addHits(pool, await searchOpenverse(`${query} illustration`, fetchImpl), query, context);
+        addHits(pool, await searchCommons(`${query} drawing`, { video: false, fetchImpl }), query, context);
       } else {
-        remember(found, await searchIllustrations(query, { vertical, kids: false, fetchImpl }), query, { entity, limit, seen });
-        remember(found, await searchCommons(query, { video: false, fetchImpl }), query, { entity, limit, seen });
-        remember(found, await searchOpenverse(query, fetchImpl), query, { entity, limit, seen });
-        remember(found, await searchNasa(query, fetchImpl), query, { entity, limit, seen });
+        addHits(pool, await searchIllustrations(query, { vertical, kids: false, fetchImpl }), query, context);
+        addHits(pool, await searchCommons(query, { video: false, fetchImpl }), query, context);
+        addHits(pool, await searchOpenverse(query, fetchImpl), query, context);
+        addHits(pool, await searchNasa(query, fetchImpl), query, context);
       }
     } catch (error) {
       console.warn(`[stock] still search failed (${error.message})`);
     }
   }
-  return found;
+  const ranked = rankPool(pool, limit, sceneQuery);
+  const videos = ranked.filter((hit) => hit.kind === 'video').length;
+  console.log(`[stock] kept ${ranked.length} candidates (${videos} video, ${ranked.length - videos} stills) for "${sceneQuery}"`);
+  return ranked;
 }

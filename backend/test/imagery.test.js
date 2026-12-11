@@ -11,7 +11,8 @@ import {
   searchForShot,
   searchFree
 } from '../src/lib/stock.js';
-import { anchorQueries, chooseRelevant, keywordOverlap, rejectionReason } from '../src/lib/relevance.js';
+import { anchorQueries, chooseRelevant, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
 import { isTransientError } from '../src/lib/retry.js';
 
@@ -311,8 +312,235 @@ describe('imagery relevance', () => {
     assert.equal(hits.some((hit) => hit.id === 98200268), false);
     const decoded = urls.map((url) => decodeURIComponent(url));
     assert.match(decoded[0], /categorymembers/);
-    assert.ok(decoded.some((url) => url.includes('filetype:webm')));
+    assert.equal(decoded.some((url) => url.includes('(filetype:')), false);
+    assert.ok(decoded.some((url) => url.includes('filetype:video')));
     assert.ok(decoded.some((url) => url.includes('/v1/videos/')));
-    assert.ok(decoded.findIndex((url) => url.includes('filetype:webm')) < decoded.findIndex((url) => url.includes('filetype:bitmap')));
+    assert.ok(decoded.findIndex((url) => url.includes('filetype:video')) < decoded.findIndex((url) => url.includes('filetype:bitmap')));
+  });
+
+  it('keeps an arrested-landing photo for a carrier subject and drops scans, lists, and other places', async () => {
+    const landing = {
+      pageid: 42,
+      title: 'File:F-18 Hornet arrested landing aboard the aircraft carrier.jpg',
+      imageinfo: [{
+        url: 'https://upload.wikimedia.org/landing.jpg',
+        mime: 'image/jpeg',
+        width: 3000,
+        height: 2000,
+        descriptionurl: 'https://commons.wikimedia.org/wiki/File:Landing.jpg',
+        extmetadata: {
+          LicenseShortName: { value: 'Public domain' },
+          ImageDescription: { value: 'An F/A-18 catches the arresting cable with its tail hook on the flight deck' },
+          Categories: { value: 'Aircraft landings on aircraft carriers' }
+        }
+      }]
+    };
+    const clip = {
+      pageid: 43,
+      title: 'File:F-35C carrier landing.webm',
+      imageinfo: [{
+        url: 'https://upload.wikimedia.org/landing.webm',
+        mime: 'video/webm',
+        width: 1280,
+        height: 720,
+        extmetadata: {
+          LicenseShortName: { value: 'Public domain' },
+          ImageDescription: { value: 'F-35C arrested landing on an aircraft carrier with the tail hook down' }
+        }
+      }]
+    };
+    const fetchImpl = async (url) => {
+      const target = decodeURIComponent(String(url));
+      const pages = {};
+      if (target.includes('categorymembers')) {
+        pages[98200268] = {
+          pageid: 98200268,
+          title: BAARLE_SCANS[5][1],
+          imageinfo: [{
+            url: 'https://upload.wikimedia.org/scan.pdf',
+            mime: 'application/pdf',
+            width: 1200,
+            height: 1600,
+            extmetadata: { LicenseShortName: { value: 'Public domain' }, ImageDescription: { value: 'aircraft carrier' } }
+          }]
+        };
+        pages[7] = {
+          pageid: 7,
+          title: 'File:Countries who are currently, or have in the past, operated aircraft carriers.png',
+          imageinfo: [{
+            url: 'https://upload.wikimedia.org/countries.png',
+            mime: 'image/png',
+            width: 1357,
+            height: 628,
+            extmetadata: { LicenseShortName: { value: 'CC BY-SA 4.0' }, Categories: { value: 'Aircraft carriers' } }
+          }]
+        };
+        pages[8] = {
+          pageid: 8,
+          title: 'File:Ai generated speculative new chinese aircraft carrier.jpg',
+          imageinfo: [{
+            url: 'https://upload.wikimedia.org/ai.jpg',
+            mime: 'image/jpeg',
+            width: 1376,
+            height: 768,
+            extmetadata: { LicenseShortName: { value: 'Public domain' } }
+          }]
+        };
+      } else if (target.includes('filetype:video')) {
+        pages[43] = clip;
+      } else if (target.includes('filetype:bitmap')) {
+        pages[42] = landing;
+        pages[99] = {
+          pageid: 99,
+          title: 'File:Door in Essex, Ohio.jpg',
+          imageinfo: [{
+            url: 'https://upload.wikimedia.org/door.jpg',
+            mime: 'image/jpeg',
+            width: 2000,
+            height: 2000,
+            extmetadata: { LicenseShortName: { value: 'CC0' }, ImageDescription: { value: 'A door on a house' } }
+          }]
+        };
+      }
+      if (target.includes('/v1/videos/')) return { ok: false, status: 404, json: async () => ({}) };
+      return { ok: true, status: 200, json: async () => ({ query: { pages }, results: [], hits: [], videos: [], collection: { items: [] } }) };
+    };
+    const hits = await searchForShot({
+      queries: ['aircraft carrier jet landing tailhook', 'tailhook flight deck'],
+      entity: 'aircraft carrier',
+      category: 'Aircraft carriers',
+      fetchImpl
+    });
+    assert.equal(hits.some((hit) => [98200268, 7, 8, 99].includes(hit.id)), false);
+    assert.equal(hits[0].kind, 'video');
+    assert.equal(hits[0].id, 43);
+    assert.ok(hits.some((hit) => hit.id === 42));
+    const tailhook = keywordOverlap('tailhook', {
+      provider: 'commons',
+      origin: 'category',
+      title: 'File:A-6E VA-34 landing on USS America (CV-66) 1983.JPEG',
+      categories: 'Tail hooks (aircraft)|Aircraft landings on aircraft carriers',
+      description: 'landing on the aircraft carrier USS America'
+    });
+    assert.equal(tailhook.ok, true);
+    assert.ok(tailhook.score >= 0.5);
+    const rescued = chooseRelevant('tailhook', [{
+      shot: 0,
+      candidates: [{ provider: 'commons', id: 20009693, kind: 'image', title: 'File:A-6E landing.JPEG', needsGrok: true }]
+    }], [{ shot: 0, index: 0, yes: true, reason: 'deck approach' }]);
+    assert.equal(rescued.get(0).relevant, true);
+    assert.ok(rescued.get(0).score >= 0.5);
+    const kept = chooseRelevant('aircraft carrier', [{
+      shot: 0,
+      candidates: [{
+        provider: 'commons',
+        id: 42,
+        kind: 'image',
+        title: landing.title,
+        description: 'An F/A-18 catches the arresting cable with its tail hook on the flight deck',
+        categories: 'Aircraft landings on aircraft carriers',
+        sceneScore: 1,
+        query: 'aircraft carrier jet landing tailhook'
+      }]
+    }], [{ shot: 0, index: 0, yes: false, reason: 'generic object' }]);
+    assert.equal(kept.get(0).id, 42);
+    const shuttle = chooseRelevant('aircraft carrier', [{
+      shot: 0,
+      candidates: [{
+        provider: 'commons',
+        id: 9,
+        kind: 'video',
+        title: 'File:Shuttle Carrier Aircraft.webm',
+        description: 'NASA 747 ferrying the space shuttle',
+        sceneScore: 0.5
+      }]
+    }], [{ shot: 0, index: 0, yes: false, reason: 'shuttle carrier' }]);
+    assert.equal(shuttle.size, 0);
+    assert.equal(keywordOverlap('aircraft carrier', { title: 'File:Boeing 737 airliner.jpg', description: 'A commercial airplane' }).ok, false);
+    assert.equal(keywordOverlap('hydraulic engines', { title: 'Arresting gear engine', description: 'Hydraulic arresting gear below the deck' }).ok, true);
+    assert.match(rejectionReason({
+      provider: 'commons',
+      title: 'File:Countries who are currently, or have in the past, operated aircraft carriers.png',
+      mime: 'image/png',
+      width: 1357,
+      height: 628
+    }), /map or diagram/);
+    assert.equal(rejectionReason({
+      provider: 'commons',
+      title: 'File:Ai generated speculative new chinese aircraft carrier.jpg',
+      mime: 'image/jpeg',
+      width: 1376,
+      height: 768
+    }), 'generated image');
+    assert.equal(rejectionReason({
+      provider: 'commons',
+      kind: 'video',
+      title: 'File:Cable snap.webm',
+      mime: 'video/webm',
+      width: 960,
+      height: 720
+    }), '');
+    assert.equal(shotSearchQueries(['aircraft carrier jet landing tailhook'], 'tailhook')[0], 'aircraft carrier jet landing tailhook');
+    assert.equal(shotSearchQueries(['aircraft carrier arrested landing overhead'], 'aircraft carrier')[1], 'aircraft carrier');
+    assert.ok(shotSearchQueries(['aircraft carrier jet landing tailhook'], 'tailhook').includes('aircraft carrier jet landing'));
+    assert.ok(shotSearchQueries(['tailhook'], 'tailhook').includes('tail hook'));
+    const overhead = {
+      provider: 'commons',
+      id: 50,
+      kind: 'image',
+      title: 'File:Overhead arrested landing.jpg',
+      description: 'An aircraft makes an arrested landing',
+      categories: 'Aircraft landings',
+      query: 'aircraft carrier arrested landing overhead'
+    };
+    assert.equal(keywordFallbackOk('aircraft carrier', overhead).ok, true);
+    assert.notEqual(overhead.origin, 'category');
+    const actionPick = chooseRelevant('tailhook', [{
+      shot: 0,
+      candidates: [
+        {
+          provider: 'commons', id: 60, kind: 'image', sceneScore: 0.5,
+          title: 'File:Air Expo T-28 Tailhook.jpg',
+          description: 'Tailhook on display at the air expo',
+          query: 'tailhook arrested landing'
+        },
+        {
+          provider: 'commons', id: 61, kind: 'image', sceneScore: 0.5,
+          title: 'File:Hornet landing.jpg',
+          description: 'The tailhook catches the wire during an arrested landing',
+          query: 'tailhook arrested landing'
+        }
+      ]
+    }], []);
+    assert.equal(actionPick.get(0).id, 61);
+    assert.equal(usableWikidataHit('bolter', { label: 'Bolter', description: 'family name' }), false);
+    assert.equal(usableWikidataHit('aircraft carrier', { label: 'Aircraft Carrier Survival', description: '2022 video game' }), false);
+    assert.equal(usableWikidataHit('aircraft carrier', { label: 'aircraft carrier', description: 'warship that launches and recovers aircraft' }), true);
+    assert.equal(usableWikidataHit('tailhook', { label: 'tailhook', description: '' }), false);
+  });
+
+  it('reads a relevance answer that is missing a comma or cut off mid-array', () => {
+    const missingComma = '{"answers":[{"shot":0,"index":0,"yes":true,"reason":"tail hook on the deck"} {"shot":1,"index":0,"yes":false,"reason":"country list"}]}';
+    const parsed = parseJsonLoose(missingComma);
+    assert.equal(parsed.answers[0].yes, true);
+    assert.equal(parsed.answers[1].yes, false);
+    const truncated = '{"answers":[{"shot":0,"index":1,"yes":true,"reason":"arrested landing"},{"shot":2,"index":0,"yes":false,"reason":"map of cou';
+    const answers = extractRelevanceAnswers(truncated);
+    assert.equal(answers.length, 1);
+    assert.equal(answers[0].shot, 0);
+    assert.equal(answers[0].index, 1);
+    assert.equal(answers[0].yes, true);
+    const salvaged = extractRelevanceAnswers('not json {"shot":3,"index":0,"yes":false,"reason":"different ship"} trailing');
+    assert.equal(salvaged[0].yes, false);
+    assert.equal(salvaged[0].shot, 3);
+    const compact = '{"answers":[{"id":0,"ok":true} {"id":1,"ok":false}]}';
+    const compactParsed = parseJsonLoose(compact);
+    assert.equal(compactParsed.answers[0].ok, true);
+    assert.equal(compactParsed.answers[1].ok, false);
+    const compactCut = '{"answers":[{"id":2,"ok":true},{"id":3,"ok":fal';
+    const compactAnswers = extractRelevanceAnswers(compactCut);
+    assert.equal(compactAnswers.length, 1);
+    assert.equal(compactAnswers[0].index, 2);
+    assert.equal(compactAnswers[0].yes, true);
   });
 });
