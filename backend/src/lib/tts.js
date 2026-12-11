@@ -19,7 +19,16 @@ async function edgeOnce(text, voice, rate) {
     const timer = setTimeout(() => reject(new Error('edge tts timed out')), 60_000);
     audioStream.on('data', (c) => chunks.push(c));
     audioStream.on('end', () => { clearTimeout(timer); resolve(); });
-    audioStream.on('error', (e) => { clearTimeout(timer); reject(e); });
+    audioStream.on('error', (e) => {
+      clearTimeout(timer);
+      if (/429|too many requests/i.test(String(e?.message || e))) {
+        const error = new Error(`edge tts HTTP 429: ${e.message || e}`);
+        error.retryable = true;
+        reject(error);
+        return;
+      }
+      reject(e);
+    });
   });
   tts.close?.();
   const buf = Buffer.concat(chunks);

@@ -30,3 +30,21 @@ export async function probeDuration(file) {
   if (!Number.isFinite(d) || d <= 0) throw new Error(`could not read duration of ${file}`);
   return d;
 }
+
+export function probeMaxVolumeDb(file) {
+  return new Promise((resolve, reject) => {
+    const p = spawn(FFMPEG, ['-hide_banner', '-i', file, '-af', 'volumedetect', '-f', 'null', '-']);
+    let stderr = '';
+    p.stderr.on('data', (d) => { stderr += d; });
+    p.on('error', reject);
+    p.on('close', () => {
+      const match = stderr.match(/max_volume:\s*(-?(?:\d+(?:\.\d+)?|inf))\s*dB/i);
+      if (!match) {
+        reject(new Error(`could not measure loudness of ${file}`));
+        return;
+      }
+      const raw = match[1].toLowerCase();
+      resolve(raw === '-inf' || raw === 'inf' ? -99 : Number(raw));
+    });
+  });
+}

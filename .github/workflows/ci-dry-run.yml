@@ -1,0 +1,37 @@
+name: CI dry run
+
+# Renders one short offline and checks the quality gate. No upload, no
+# secrets, and no schedule. Do not dispatch this by hand from a pull request.
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - name: Install
+        working-directory: backend
+        run: npm ci
+      - name: Unit tests
+        working-directory: backend
+        run: npm test
+      - name: Render channel1 short and enforce the gate
+        working-directory: backend
+        env:
+          MOCK_AI: '1'
+          STOCK_FIXTURE: '1'
+          CI_GATE: '1'
+          DRY_RUN: '1'
+        run: node src/run-pipeline.js channel1 short --dry-run
