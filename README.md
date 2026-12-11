@@ -5,7 +5,8 @@ Two parts:
 - **`backend/`** — the automation pipeline. Every video is generated and
   edited by **Grok (xAI)**: topic pick → storyboard script → SEO → edit
   plan (order, cameras, fades, captions, pacing) → Edge TTS per kept scene
-  → an xAI still per scene → ffmpeg render of that plan → thumbnail →
+  → an xAI still per scene, animated with Grok Imagine video → ffmpeg
+  render of that plan → thumbnail →
   YouTube upload with AI disclosure. Requires the `XAI_API_KEY` repo
   secret. Each channel publishes short-form and long-form videos on its
   own cadence. Start here: `backend/README.md`.
