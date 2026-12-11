@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "World's Most Polluted Cities to Avoid",
-      "url": "https://youtu.be/alt5uPFVrS0",
-      "format": "short",
-      "publishedAt": "2026-08-10T15:01:57.075Z"
-    },
-    {
       "title": "The World's Most Remote Airport",
       "url": "https://youtu.be/H5fJqnaCTAo",
       "format": "short",
@@ -1524,6 +1518,13 @@
       "format": "short",
       "publishedAt": "2026-12-10T04:55:08.066Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1"
+    },
+    {
+      "title": "Meet Octopuses: 3 Hearts, Blue Blood",
+      "url": "https://youtu.be/VyCiBXmjQ6w",
+      "format": "short",
+      "publishedAt": "2026-12-11T06:59:02.309Z",
+      "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood"
     }
   ]
 }
