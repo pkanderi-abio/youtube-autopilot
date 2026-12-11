@@ -130,17 +130,18 @@ export function resolveEditPlan(raw, ctx) {
     });
   }
   if (scenes.length === 0) return { source: 'defaults', plan: defaults, reason: 'empty scene list' };
-  const dropped = ctx.sceneCount - scenes.length;
-  if (dropped > ctx.maxDrop) {
-    return { source: 'defaults', plan: defaults, reason: `drops ${dropped} scenes; limit is ${ctx.maxDrop}` };
-  }
-  if (!seen.has(0) || (ctx.sceneCount > 1 && !seen.has(ctx.sceneCount - 1))) {
-    return { source: 'defaults', plan: defaults, reason: 'the hook and the final scene must stay' };
-  }
   if (ctx.sung && !scenes.every((s, i) => s.index === i)) {
     return { source: 'defaults', plan: defaults, reason: 'sung videos stay in rhyme order' };
   }
-  return { source: 'grok', plan: { source: 'grok', energy, scenes } };
+  const filled = [];
+  for (let index = 0; index < ctx.sceneCount; index++) {
+    if (seen.has(index)) continue;
+    const fallback = defaults.scenes[index];
+    const at = scenes.findIndex((scene) => scene.index > index);
+    scenes.splice(at === -1 ? scenes.length : at, 0, fallback);
+    filled.push(index);
+  }
+  return { source: 'grok', plan: { source: 'grok', energy, scenes, filled }, filled };
 }
 
 function sceneLine(scene, index) {
@@ -153,7 +154,7 @@ function editPrompt(channel, script, ctx) {
   const lines = script.scenes.map(sceneLine).join('\n');
   const selection = ctx.sung
     ? 'This video is a continuous sung nursery recording. Return every index in original order. Do not drop or reorder scenes.'
-    : `You may drop at most ${ctx.maxDrop} scene(s), and only when a scene repeats information already said. Always keep index 0 and index ${ctx.sceneCount - 1}.`;
+    : `Return every index from 0 through ${ctx.sceneCount - 1}. Do not drop or skip a scene.`;
   return `Edit this ${channel.format} video for "${channel.name}" (${channel.niche}).
 ${ctx.baby ? 'Audience is toddlers: gentle pacing, no harsh jumpiness.' : 'Audience is general: a strong opening, then a clean payoff.'}
 Do not burn in captions or karaoke text. The picture has no subtitles.
@@ -190,6 +191,9 @@ export async function planEdit(channel, script) {
     if (resolved.source !== 'grok') {
       console.warn(`[edit] Grok plan rejected (${resolved.reason}) - using deterministic defaults`);
       return resolved.plan;
+    }
+    if (resolved.filled?.length) {
+      console.log(`[edit] filled missing scene ${resolved.filled.join(', ')} with the default shot`);
     }
     return resolved.plan;
   } catch (error) {

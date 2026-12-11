@@ -22,13 +22,14 @@ that scene's narration plus the breath the edit plan chose.
 
 ## What Grok controls
 
-Before any still is generated, Grok returns a structured edit plan. The
-renderer accepts it only when every index is in range, the hook and the last
-scene are still there, and a short drops at most one scene (a long at most
-two). An invalid plan is discarded and the historical deterministic cut is
-used instead: scenes in script order, the six camera moves rotating, hard
-cuts, 0.3s breaths, caption chunks of 3 words (vertical) or 6 (horizontal).
-There is no second model.
+Before any still is generated, Grok returns a structured edit plan. Every
+scene index has to be covered. If the plan omits one, that scene is filled
+with the default shot (rotating camera, hard cut, 0.3s breath) and the rest
+of the plan is kept. An invalid plan is discarded and the historical
+deterministic cut is used instead: scenes in script order, the six camera
+moves rotating, hard cuts, 0.3s breaths, caption chunks of 3 words (vertical)
+or 6 (horizontal). There is no second model. A sung nursery video still
+cannot be reordered.
 
 | Decision | What the renderer does |
 |---|---|
@@ -105,9 +106,11 @@ does not crowd out a deck photo.
 A hit is dropped when it is a PDF, DjVu, or TIFF, a page scan, an Internet
 Archive book, a country list, an AI-generated file, the wrong shape, or too
 small. Maps and diagrams are dropped unless the query asks for one. A closed
-compound matches the spaced form (`tailhook` and `tail hook`). Each shot is
-judged in a short batch with a JSON schema that returns `{id, ok}` only. A
-broken answer is repaired and the batch is retried once; keyword overlap then
+compound matches the spaced form (`tailhook` and `tail hook`). Category members and strong keyword matches are accepted without a model
+call. Anything still uncertain goes in one video-level call on
+`GROK_RELEVANCE_MODEL` (`grok-4.3` unless overridden). The call sends an id,
+an 80-character title, and three categories, and the schema returns `{id, ok}`
+only. A broken answer is repaired and the call is retried once; keyword overlap then
 decides from the title, description, or categories, and does not require a
 Commons category. The entity alone is searched before a card. A landing or
 bolter query prefers an in-action photo over a museum close-up. Commons video
@@ -237,6 +240,7 @@ the run before topic selection.
 | Variable | Default | Role |
 |---|---|---|
 | `GROK_MODEL` | `grok-4.7` | Script, SEO, topic, edit plan |
+| `GROK_RELEVANCE_MODEL` | `grok-4.3` | The one relevance check. Cheapest public text model ($1.25 / $2.50 per 1M). No mini model is on the price list |
 | `GROK_IMAGE_MODEL` | `grok-imagine-image-2.0` | Scene stills and the long-form thumbnail |
 | `GROK_VIDEO_MODEL` | `grok-imagine-video-1.5-lite` | Image-to-video clips. `grok-imagine-video-1.5` is the flagship |
 | `GROK_VIDEO_RESOLUTION` | `720p` | `480p`, `720p`, or `1080p` |
