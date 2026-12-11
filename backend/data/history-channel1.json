@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "trace gallagher",
     "Daycare",
     "padres game",
     "giants game",
@@ -199,15 +198,10 @@
     "mars dust nasa perseverance rover",
     "The Volcano That Burns Electric Blue at Night",
     "The Falkirk Wheel Lifts Boats 24 Metres by Balancing Them",
-    "The Town Where the Border Cuts Straight Through Living Rooms"
+    "The Town Where the Border Cuts Straight Through Living Rooms",
+    "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds"
   ],
   "videos": [
-    {
-      "title": "Fiji's Best Hidden Beaches for 2024 Travelers",
-      "url": "https://youtu.be/tqayghWs9Dg",
-      "format": "short",
-      "publishedAt": "2026-08-12T22:43:45.671Z"
-    },
     {
       "title": "The World's Most Expensive Volleyball Court",
       "url": "https://youtu.be/8FqqHIyxoqU",
@@ -1789,6 +1783,164 @@
         },
         {
           "title": "How 22 Belgian Enclaves Split Houses in a Dutch Town",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 4 Arresting Cables Stop a Jet in About 2 Seconds",
+      "url": "https://youtu.be/9Mv_n8VTJVw",
+      "format": "short",
+      "publishedAt": "2026-12-11T20:53:30.364Z",
+      "sourcePoolItem": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
+      "pillar": "howItWorks",
+      "shortVariant": "standard",
+      "videoMode": "free",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 8169844,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer’s Mate 3rd Class Sabrina A. Day.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_021205-N-7265D-501_inspecting_arresting_wires_before_flight_operations.jpg",
+          "query": "tailhook snagging arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8162673,
+          "kind": "image",
+          "user": "U.S. Navy Photo by Photographer's Mate 2nd Class James A. Farrally II.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_020123-N-2722F-050_F-A-18_Makes_Carrier_Landing.jpg",
+          "query": "tailhook catching arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8207429,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer's Mate Airman Daniel J. McLain.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_010816-N-0295M-003_An_arresting_wire_falls_away_from_an_S-3B_Viking%27s_tail_hook_as_it_stops_after_landing_aboard_the_aircraft_carrier_USS_Constellation_(CV_64).jpg",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 54064519,
+          "kind": "image",
+          "user": "Official U.S. Navy Page from United States of America",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sailors_reeve_an_arresting_gear_engine._(8341898447).jpg",
+          "query": "arresting engine",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 53860889,
+          "kind": "image",
+          "user": "William J Blees",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Nimitz_Sailor_performs_on_arresting_gear_151130-N-QY316-015.jpg",
+          "query": "arresting engine cylinders",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 53762204,
+          "kind": "video",
+          "user": "U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:F-35C_First_Carrier_Landing_1.webm",
+          "query": "aircraft carrier arrested landing",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 96768332,
+          "kind": "image",
+          "user": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:An_F-14A_Tomcat_aircraft_from_Fighter_Squadron_21_is_stopped_by_the_arresting_cable_during_a_landing_aboard_the_aircraft_carrier_USS_CONSTELLATION_(CV_64)._In_the_foreground_is_an_M_-_DPLA_-_10e727f6c9c78fd23de5b1aca449dca3.jpeg",
+          "query": "aircraft carrier arrested landing fighter stopped",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8229356,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer's Mate Airman Charlie Whetstine",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_040921-N-7732W-151_Sparks_fly_from_the_tail_hook_of_an_F-A-18C_Hornet_as_full_power_is_applied_after_making_a_bolter_aboard_the_Nimitz-class_aircraft_carrier_USS_John_C._Stennis_(CVN_74).jpg",
+          "query": "aircraft carrier bolter fighter",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8363805,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist Seaman Oliver Cole",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_090723-N-9132C-033_An_F-A-18F_Super_Hornet,_assigned_to_the_Fighting_Redcocks_of_Strike_Fighter_Squadron_(VFA)_22_bolters_on_the_flight_deck_of_the_aircraft_carrier_USS_Ronald_Reagan_(CVN_76).jpg",
+          "query": "aircraft carrier bolter fighter",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 4229775,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer's Mate Airman Charlie Whetstine",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:FD_F-18C_VFA-113_CVN-74_26Sep2004.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 6406889,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist 2nd Class Jesse Dick/Released",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:C-2A_Greyhound_090331-N-6107D-045.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 20801544,
+          "kind": "image",
+          "user": "Airman Ron Reeves, U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_040727-N-0684R-143.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 30583581,
+          "kind": "image",
+          "user": "RAF-YYC from Calgary, Canada",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Eagle_grabbing_the_cable_on_13R_(2797911675).jpg",
+          "query": "arresting cable",
+          "license": "CC BY-SA 2.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 4 Arresting Cables Stop a Jet in About 2 Seconds",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "An Aircraft Carrier Stops a Landing Jet in 2 Seconds",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "A Tailhook and 4 Cables Halt a Jet in 2 Seconds",
           "score": 6,
           "notes": [
             "over-30",
