@@ -83,7 +83,7 @@ function defaultCta(channel) {
     // outer try/catch swallows it.
     return `More sing-alongs for little ones coming up! 🎵`;
   }
-  return `Which one surprised you the most? 👀 Drop it in the replies — and hit subscribe for more like this every day.`;
+  return 'Which detail in the explanation was the surprising part?';
 }
 
 export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title, description, tags, hashtags = [], commentCta }) {

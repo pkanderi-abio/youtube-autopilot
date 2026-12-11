@@ -51,20 +51,18 @@ function voiceRules(channel) {
 - For a nursery rhyme topic, include the traditional public-domain lyrics.
 - End with a happy goodbye and an invitation to sing again.`;
   }
-  const closing = channel.closingStyle === 'moral'
-    ? '- End with a one-line lesson that follows naturally from the story.'
-    : '- End with a short payoff line, then one natural line inviting viewers to follow for more.';
   const brief = channel.shortVariant?.id === 'brief' || channel.shortVariant?.id === 'override'
     ? `\n- Spoken length about ${channel.shortVariant.seconds || '25-35'} seconds. Do not pad.`
     : '';
-  return `- The FIRST sentence states the payoff: the number or the object itself.
-  Never open with "In this video", "Today we", "Let's explore" or "Did you know".
-- Conversational, present tense, "you" often, contractions, varied sentence length.
+  return `- Shape, in this order:
+  1. The first sentence is a big concrete number or measurable claim, spoken in the first 3 seconds. No intro, no "did you know", no hype.
+  2. Explain how or why it works, one step at a time, with one simple metaphor.
+  3. Add the surprising caveat or the context that complicates the headline.
+  4. End on a crisp factual conclusion. A short question is allowed only when it follows from the fact. Do not ask viewers to subscribe, like, or follow.
+- Objective documentary tone. Present tense, clear, no exclamation marks.
 - Only claims you are confident are true; no invented statistics or precise numbers you can't back.
 - Do not attach a fact to a place or country it is not about.
-- Write only spoken words: no stage directions, labels, emojis or parentheticals.
-- The LAST scene is one binary question ("A or B?") plus a one-line teaser. Nothing else.
-${closing}${brief}`;
+- Write only spoken words: no stage directions, labels, emojis or parentheticals.${brief}`;
 }
 
 function visualRules(channel) {

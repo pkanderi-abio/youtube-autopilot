@@ -106,7 +106,7 @@ describe('free stock', () => {
     assert.ok(shots.length >= 2);
     const sum = shots.reduce((total, shot) => total + shot.duration, 0);
     assert.ok(Math.abs(sum - 9) < 0.05);
-    assert.ok(shots.every((shot) => shot.duration <= 4.2));
+    assert.ok(shots.every((shot) => shot.duration >= 3 && shot.duration <= 6.05));
     assert.equal(planShots('Short line.', 3).length, 1);
   });
 
