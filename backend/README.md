@@ -91,22 +91,28 @@ free shorts (14 TeslaTravel + 7 Storytime) is about **$1**, plus $0 for
 pictures. The old half-and-half Storytime clips experiment is no longer the
 default. Set `VIDEO_MODE` to `clips` or `stills` to turn it back on.
 
-TeslaTravel searches video before stills. Grok names the scene's entity
-(`Baarle-Nassau`) and writes queries that include it (`Baarle-Nassau border
-marking`, `Baarle-Hertog street`) plus a broader fallback. Commons category
-members for that entity come from Wikidata P373 or the Commons sitelink, and
-they are preferred. Then Commons video (`webm`/`ogv`/`mp4`), Openverse video
-when that API answers, Pexels and Pixabay video, then stills, then NASA.
-Storytime stays on illustrations. NASA and stock video are skipped for ages
-1–4. Downloaded clips are cut to at most 6 seconds and the render keeps each
-shot between 3 and 6 seconds.
+TeslaTravel searches video before stills. Grok names the scene's subject,
+which can be a place, a vehicle, a machine, or a part (`Baarle-Nassau`,
+`aircraft carrier`, `tailhook`), and writes queries that include it. A shorter
+fallback is searched before a shot becomes a card. Commons text search uses
+`filetype:video` and `filetype:bitmap` beside the words. A parenthesized
+filetype filter matches nothing, and `filetype:webm` matches nothing either.
+Wikidata P373 or the Commons sitelink supplies the category. Disambiguation
+pages, family names, and video games are skipped. Category files are ranked
+with the text hits by how many scene words they share, so a list of countries
+does not crowd out a deck photo.
 
 A hit is dropped when it is a PDF, DjVu, or TIFF, a page scan, an Internet
-Archive book, the wrong shape, or too small. Maps and diagrams are dropped
-unless the query asks for one. Remaining hits need the entity in the title,
-description, categories, or caption. One Grok text call per scene then says
-yes or no from that text. There is no vision call. A miss broadens the query
-and, if nothing relevant remains, that shot becomes a card.
+Archive book, a country list, an AI-generated file, the wrong shape, or too
+small. Maps and diagrams are dropped unless the query asks for one. A closed
+compound matches the spaced form (`tailhook` and `tail hook`). One Grok text
+call per scene, constrained by a JSON schema, says yes or no from the title
+and description. There is no vision call. A truncated or comma-broken answer
+is repaired; if nothing can be read, keyword overlap decides. A shot whose
+text already contains every scene word still counts when the model says no.
+Otherwise a miss becomes a card. Storytime stays on illustrations. NASA and stock video
+are skipped for ages 1–4. Downloaded clips are cut to at most 6 seconds and
+the render keeps each shot between 3 and 6 seconds.
 
 Before upload the run measures the finished file. It aborts, and does not
 publish, when fewer than 80% of scenes have a relevant photo or clip, when
