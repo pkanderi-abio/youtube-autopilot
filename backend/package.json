@@ -10,7 +10,8 @@
     "mock": "MOCK_AI=1 node src/run-pipeline.js --dry-run",
     "test": "node --test",
     "get-token": "node scripts/get-refresh-token.js",
-    "fetch-analytics": "node scripts/fetch-analytics.js"
+    "fetch-analytics": "node scripts/fetch-analytics.js",
+    "refresh-pool": "node scripts/refresh-pool.js"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

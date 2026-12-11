@@ -21,7 +21,14 @@ const BABY_LIMITS = {
   short: { minWords: 50, targetWords: '80-110', scenes: '8-10', sceneSentences: '2-3 very short' },
   long: { minWords: 300, sectionWords: '90-130', sectionMin: 45, sectionScenes: '6-8', sections: 6 }
 };
-const limitsFor = (channel, format) => (channel.contentStyle === 'babyLearning' ? BABY_LIMITS : LIMITS)[format];
+function limitsFor(channel, format) {
+  const base = (channel.contentStyle === 'babyLearning' ? BABY_LIMITS : LIMITS)[format];
+  const variant = channel.shortVariant;
+  if (format === 'short' && variant?.targetWords) {
+    return { ...base, minWords: variant.minWords, targetWords: variant.targetWords, scenes: variant.scenes || base.scenes };
+  }
+  return base;
+}
 
 const words = (t) => String(t || '').split(/\s+/).filter(Boolean).length;
 const totalWords = (scenes) => scenes.reduce((n, s) => n + words(s.narration), 0);
@@ -29,10 +36,12 @@ const totalWords = (scenes) => scenes.reduce((n, s) => n + words(s.narration), 0
 function voiceRules(channel) {
   if (channel.contentStyle === 'babyLearning') {
     return `Audience: babies and toddlers (ages 1-4), watched with a parent.
-- Greet the child directly and say what THIS video is about, by name.
+- The first sentence names this video's song or object. No "welcome to the video".
 - Very short sentences (4-8 words), simple words, lots of gentle repetition.
 - Interactive prompts built from THIS topic's own characters and objects
   (ask the child to copy an action, name something, or sing a line).
+- This video is ONE mini-lesson or mini-story, not a generic counting loop.
+  Count only when the topic itself is a counting song.
 - Stay on the topic's own skill: only count if the topic is about counting,
   only teach colors/shapes/animal sounds if the topic is about those.
 - Use the rhyme's own characters. Do not invent a host, farmer or narrator
@@ -45,12 +54,17 @@ function voiceRules(channel) {
   const closing = channel.closingStyle === 'moral'
     ? '- End with a one-line lesson that follows naturally from the story.'
     : '- End with a short payoff line, then one natural line inviting viewers to follow for more.';
-  return `- The FIRST sentence is the hook: a specific surprising fact, number, or promise about THIS topic.
+  const brief = channel.shortVariant?.id === 'brief' || channel.shortVariant?.id === 'override'
+    ? `\n- Spoken length about ${channel.shortVariant.seconds || '25-35'} seconds. Do not pad.`
+    : '';
+  return `- The FIRST sentence states the payoff: the number or the object itself.
   Never open with "In this video", "Today we", "Let's explore" or "Did you know".
 - Conversational, present tense, "you" often, contractions, varied sentence length.
 - Only claims you are confident are true; no invented statistics or precise numbers you can't back.
+- Do not attach a fact to a place or country it is not about.
 - Write only spoken words: no stage directions, labels, emojis or parentheticals.
-${closing}`;
+- The LAST scene is one binary question ("A or B?") plus a one-line teaser. Nothing else.
+${closing}${brief}`;
 }
 
 function visualRules(channel) {
@@ -60,6 +74,7 @@ function visualRules(channel) {
 - Repeat key character/place details from "visualBible" so images stay consistent.
 - No text, letters, numbers, captions, logos, watermarks or split panels in the image.
 - No real identifiable people's faces, no gore, nothing unsafe for ${channel.madeForKids ? 'young children' : 'a general audience'}.
+- The FIRST scene shows the payoff's subject large in the frame. No presenter and no title card.
 - Vary shots (wide, close-up, overhead, low angle) across scenes.`;
 }
 
@@ -100,7 +115,7 @@ Write a YouTube Short for "${channel.name}" (${channel.niche}).
 Topic: ${topicInfo.topic}
 Angle: ${topicInfo.angle}
 
-Narration rules (total ${L.targetWords} words, about 50 seconds spoken):
+Narration rules (total ${L.targetWords} words${channel.shortVariant?.seconds ? `, about ${channel.shortVariant.seconds} seconds spoken` : ', about 50 seconds spoken'}):
 ${voiceRules(channel)}
 
 Split it into ${L.scenes} scenes of ${L.sceneSentences} sentences each.

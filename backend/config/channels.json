@@ -9,7 +9,8 @@
       "captions": true,
       "formats": {
         "long": {
-          "captions": false
+          "captions": false,
+          "publish": false
         }
       },
       "voice": "en-US-AndrewMultilingualNeural",
@@ -31,47 +32,314 @@
       ],
       "useLiveTrends": true,
       "topicPool": [
-        "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-        "The Country With More Islands Than Any Other Nation on Earth",
-        "A Day on Venus Is Longer Than Its Year",
-        "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
-        "Why Bananas Are Technically Berries But Strawberries Aren't",
-        "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
-        "Octopuses Have Three Hearts and Blue Blood",
-        "The Hotel Built Entirely From Salt in the Middle of a Desert",
-        "You Can Almost Walk From Alaska to Russia",
-        "The City That Sinks a Few Millimeters Every Year",
-        "Honey Never Spoils, Even After 3,000 Years",
-        "The Train Route With No Roads for 1,700 Miles",
-        "5 Countries You Can Visit Without a Passport Stamp",
-        "The Volcano That Glows Blue at Night",
-        "There's a Tree That Produces 40 Different Fruits",
-        "The Island Where Rabbits Outnumber People 100 to 1",
-        "Why Venice Is Slowly Disappearing Into the Sea",
-        "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
-        "Some Lakes Change Color With the Seasons",
-        "The Town Built Entirely Underground to Escape the Desert Heat",
-        "5 Foods That Are Illegal in Certain Countries",
-        "A Group of Flamingos Is Called a Flamboyance",
-        "The Bridge That Disappears Underwater Twice a Day",
-        "What If Earth Had Two Moons Instead of One",
-        "The Forest Where Every Tree Grows Sideways",
-        "The Great Wall of China Isn't Actually Visible From Space",
-        "The Smallest Country You Could Walk Across in 20 Minutes",
-        "Why Some Beaches Have Black or Pink Sand Instead of White",
-        "The Abandoned Amusement Park Reclaimed by Nature",
-        "Sharks Existed Before Trees",
-        "The Village Where Every House Is Painted the Same Color",
-        "5 Record-Breaking Animals You've Never Heard Of",
-        "The Road That Floods Twice a Day and Still Gets Used",
-        "Antarctica Is Technically Classified as a Desert",
-        "The Restaurant You Can Only Reach by Boat or Cable Car"
+        {
+          "topic": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "The Country With More Islands Than Any Other Nation on Earth",
+          "pillar": "tinyPlaces",
+          "hook": ""
+        },
+        {
+          "topic": "A Day on Venus Is Longer Than Its Year",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "Why Bananas Are Technically Berries But Strawberries Aren't",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "Octopuses Have Three Hearts and Blue Blood",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Hotel Built Entirely From Salt in the Middle of a Desert",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "You Can Almost Walk From Alaska to Russia",
+          "pillar": "tinyPlaces",
+          "hook": ""
+        },
+        {
+          "topic": "The City That Sinks a Few Millimeters Every Year",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "Honey Never Spoils, Even After 3,000 Years",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Train Route With No Roads for 1,700 Miles",
+          "pillar": "howItWorks",
+          "hook": ""
+        },
+        {
+          "topic": "5 Countries You Can Visit Without a Passport Stamp",
+          "pillar": "tinyPlaces",
+          "hook": ""
+        },
+        {
+          "topic": "The Volcano That Glows Blue at Night",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "There's a Tree That Produces 40 Different Fruits",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Island Where Rabbits Outnumber People 100 to 1",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "Why Venice Is Slowly Disappearing Into the Sea",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
+          "pillar": "howItWorks",
+          "hook": ""
+        },
+        {
+          "topic": "Some Lakes Change Color With the Seasons",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "The Town Built Entirely Underground to Escape the Desert Heat",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "5 Foods That Are Illegal in Certain Countries",
+          "pillar": "tinyPlaces",
+          "hook": ""
+        },
+        {
+          "topic": "A Group of Flamingos Is Called a Flamboyance",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Bridge That Disappears Underwater Twice a Day",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "What If Earth Had Two Moons Instead of One",
+          "pillar": "whatIfBody",
+          "hook": ""
+        },
+        {
+          "topic": "The Forest Where Every Tree Grows Sideways",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "The Great Wall of China Isn't Actually Visible From Space",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Smallest Country You Could Walk Across in 20 Minutes",
+          "pillar": "tinyPlaces",
+          "hook": ""
+        },
+        {
+          "topic": "Why Some Beaches Have Black or Pink Sand Instead of White",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "The Abandoned Amusement Park Reclaimed by Nature",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "Sharks Existed Before Trees",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Village Where Every House Is Painted the Same Color",
+          "pillar": "tinyPlaces",
+          "hook": ""
+        },
+        {
+          "topic": "5 Record-Breaking Animals You've Never Heard Of",
+          "pillar": "animalsSpace",
+          "hook": ""
+        },
+        {
+          "topic": "The Road That Floods Twice a Day and Still Gets Used",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "Antarctica Is Technically Classified as a Desert",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "The Restaurant You Can Only Reach by Boat or Cable Car",
+          "pillar": "extremeNature",
+          "hook": ""
+        },
+        {
+          "topic": "Why Airplane Windows Have a Tiny Hole in Them",
+          "pillar": "howItWorks",
+          "hook": "The tiny hole in the inner pane equalizes pressure so the outer pane carries the load."
+        },
+        {
+          "topic": "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
+          "pillar": "howItWorks",
+          "hook": "The wheel lifts boats 24 metres. The two gondolas balance, so the motors use about as much energy as boiling a kettle. It is not 85 feet and it is not pumpless."
+        },
+        {
+          "topic": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
+          "pillar": "howItWorks",
+          "hook": "Arresting cables stop a jet in roughly two seconds over a few hundred feet."
+        },
+        {
+          "topic": "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
+          "pillar": "howItWorks",
+          "hook": "A 660-metric-ton tuned mass damper sways out of phase with the tower so the building moves less. It does not freeze the tower in place."
+        },
+        {
+          "topic": "The Eiffel Tower Grows Up to 6 Inches Every Summer",
+          "pillar": "howItWorks",
+          "hook": "Thermal expansion can add about 15 centimetres, around 6 inches, on a hot day."
+        },
+        {
+          "topic": "Why You Can't Open a Plane Door Mid-Flight",
+          "pillar": "howItWorks",
+          "hook": "Cabin pressure pushes the plug door shut with thousands of pounds of force."
+        },
+        {
+          "topic": "How Tesla Cast a Car's Rear Body in One Piece",
+          "pillar": "howItWorks",
+          "hook": "Giga-casting pours the Model Y rear underbody as a single aluminum piece."
+        },
+        {
+          "topic": "Monaco Is Smaller Than Central Park",
+          "pillar": "tinyPlaces",
+          "hook": "Monaco is about 2 square kilometres. Central Park is about 3.4."
+        },
+        {
+          "topic": "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
+          "pillar": "tinyPlaces",
+          "hook": "Tuvalu's highest ground is only about 4.6 metres, roughly 15 feet."
+        },
+        {
+          "topic": "The Town Where the Border Runs Through Living Rooms",
+          "pillar": "tinyPlaces",
+          "hook": "In Baarle, the Belgium-Netherlands border cuts through houses."
+        },
+        {
+          "topic": "Saudi Arabia Is the Largest Country With No Permanent River",
+          "pillar": "tinyPlaces",
+          "hook": "Saudi Arabia has wadis, not a year-round river, and it is larger than Libya, the other country often named."
+        },
+        {
+          "topic": "At Point Nemo the Nearest People Are Often Astronauts Overhead",
+          "pillar": "extremeNature",
+          "hook": "Point Nemo is the ocean point farthest from land. When the space station passes, its crew is closer than anyone on Earth."
+        },
+        {
+          "topic": "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface",
+          "pillar": "extremeNature",
+          "hook": "A bolt can reach about 30,000 kelvin. The Sun's surface is about 5,800."
+        },
+        {
+          "topic": "What Would Happen to a Person at the Bottom of the Mariana Trench",
+          "pillar": "whatIfBody",
+          "hook": "The pressure is about 1,000 atmospheres. A person would be crushed. This is a what-if, not a survival story."
+        },
+        {
+          "topic": "The Animal That Survived the Vacuum of Space",
+          "pillar": "animalsSpace",
+          "hook": "Tardigrades lived through the vacuum on a 2007 European exposure experiment. Radiation, not the vacuum, killed many of them."
+        },
+        {
+          "topic": "Axolotls Can Regrow Heart Tissue After an Injury",
+          "pillar": "animalsSpace",
+          "hook": "Axolotls regenerate damaged heart muscle. They do not grow a spare heart from nothing."
+        },
+        {
+          "topic": "What Would Happen If Earth Suddenly Stopped Spinning",
+          "pillar": "whatIfBody",
+          "hook": "The atmosphere and oceans would keep their speed. This is a what-if, not a recorded event."
+        },
+        {
+          "topic": "A Teaspoon of Neutron Star Weighs About a Billion Tons",
+          "pillar": "animalsSpace",
+          "hook": "A teaspoon is on the order of a billion tons, not many separate billions."
+        }
+      ],
+      "pillars": [
+        {
+          "id": "howItWorks",
+          "label": "How it works",
+          "share": 0.3,
+          "search": "how airplanes ships engines machines work",
+          "playlistId": ""
+        },
+        {
+          "id": "tinyPlaces",
+          "label": "Tiny countries and borders",
+          "share": 0.25,
+          "search": "smallest country border size comparison",
+          "playlistId": ""
+        },
+        {
+          "id": "extremeNature",
+          "label": "Extreme places and nature",
+          "share": 0.2,
+          "search": "extreme nature record place",
+          "playlistId": ""
+        },
+        {
+          "id": "whatIfBody",
+          "label": "What-if and body mechanics",
+          "share": 0.15,
+          "search": "what if human body physics",
+          "playlistId": ""
+        },
+        {
+          "id": "animalsSpace",
+          "label": "Animals and space",
+          "share": 0.1,
+          "search": "animal fact space record",
+          "playlistId": ""
+        }
       ]
     },
     {
       "id": "channel2",
       "name": "Storytime Fables",
-      "niche": "counting, colors, shapes, ABCs, animal sounds, and simple sing-along nursery rhymes for babies and toddlers (ages 1-4). Style is CoComelon / Little Baby Bum / ChuChu TV: warm, highly repetitive, direct address to the child, heavy use of familiar public-domain nursery rhymes, and calm cheerful encouragement throughout",
+      "niche": "counting, colors, shapes, ABCs, animal sounds, and simple sing-along nursery rhymes for babies and toddlers (ages 1-4). Style is CoComelon / Little Baby Bum / ChuChu TV: warm, highly repetitive, direct address to the child, familiar public-domain nursery rhymes, and one distinct mini-lesson or mini-story per video rather than counting alone. Calm cheerful encouragement throughout",
       "format": "long",
       "artStyle": "bright cheerful 3D animated cartoon for toddlers, soft rounded shapes, big friendly eyes, saturated pastel colors, simple clean background, soft studio lighting",
       "captions": false,
@@ -93,40 +361,298 @@
         "sing along"
       ],
       "topicPool": [
-        "Twinkle Twinkle Little Star",
-        "Old MacDonald Had a Farm",
-        "Mary Had a Little Lamb",
-        "The Alphabet Song with Animal Friends",
-        "Hot Cross Buns",
-        "London Bridge Is Falling Down",
-        "Itsy Bitsy Spider",
-        "Pop Goes the Weasel",
-        "Little Bo Peep",
-        "Three Blind Mice",
-        "Row Row Row Your Boat",
-        "Five Little Ducks",
-        "The Wheels on the Bus",
-        "Five Little Monkeys Jumping on the Bed",
-        "Counting from 1 to 10",
-        "Animal Sounds for Toddlers",
-        "The Colors of the Rainbow",
-        "Head, Shoulders, Knees and Toes",
-        "If You're Happy and You Know It",
-        "Baa Baa Black Sheep",
-        "Jack and Jill Went Up the Hill",
-        "Humpty Dumpty",
-        "This Little Piggy",
-        "Hickory Dickory Dock",
-        "The Muffin Man",
-        "Rain Rain Go Away",
-        "Ring Around the Rosie",
-        "One Two Buckle My Shoe",
-        "Learning Shapes All Around Us",
-        "Counting Farm Animals",
-        "Learning the ABCs",
-        "Days of the Week Song",
-        "Star Light Star Bright"
-      ]
+        {
+          "topic": "Twinkle Twinkle Little Star",
+          "pillar": "seasonalRoutine",
+          "hook": ""
+        },
+        {
+          "topic": "Old MacDonald Had a Farm",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Mary Had a Little Lamb",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "The Alphabet Song with Animal Friends",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "Hot Cross Buns",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "London Bridge Is Falling Down",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Itsy Bitsy Spider",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Pop Goes the Weasel",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Little Bo Peep",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Three Blind Mice",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Row Row Row Your Boat",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Five Little Ducks",
+          "pillar": "countQuiz",
+          "hook": ""
+        },
+        {
+          "topic": "The Wheels on the Bus",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "Five Little Monkeys Jumping on the Bed",
+          "pillar": "countQuiz",
+          "hook": ""
+        },
+        {
+          "topic": "Counting from 1 to 10",
+          "pillar": "countQuiz",
+          "hook": ""
+        },
+        {
+          "topic": "Animal Sounds for Toddlers",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "The Colors of the Rainbow",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "Head, Shoulders, Knees and Toes",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "If You're Happy and You Know It",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "Baa Baa Black Sheep",
+          "pillar": "countQuiz",
+          "hook": ""
+        },
+        {
+          "topic": "Jack and Jill Went Up the Hill",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Humpty Dumpty",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "This Little Piggy",
+          "pillar": "countQuiz",
+          "hook": ""
+        },
+        {
+          "topic": "Hickory Dickory Dock",
+          "pillar": "countQuiz",
+          "hook": ""
+        },
+        {
+          "topic": "The Muffin Man",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "Rain Rain Go Away",
+          "pillar": "seasonalRoutine",
+          "hook": ""
+        },
+        {
+          "topic": "Ring Around the Rosie",
+          "pillar": "unusedRhymes",
+          "hook": ""
+        },
+        {
+          "topic": "One Two Buckle My Shoe",
+          "pillar": "countQuiz",
+          "hook": ""
+        },
+        {
+          "topic": "Learning Shapes All Around Us",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "Counting Farm Animals",
+          "pillar": "countQuiz",
+          "hook": ""
+        },
+        {
+          "topic": "Learning the ABCs",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "Days of the Week Song",
+          "pillar": "learning",
+          "hook": ""
+        },
+        {
+          "topic": "Star Light Star Bright",
+          "pillar": "seasonalRoutine",
+          "hook": ""
+        },
+        {
+          "topic": "If You're Happy and You Know It: Pick the Happy Animal!",
+          "pillar": "learning",
+          "hook": "The child picks which animal looks happy. Public-domain singing game."
+        },
+        {
+          "topic": "Baa Baa Black Sheep: Count the 3 Bags of Wool",
+          "pillar": "countQuiz",
+          "hook": "The rhyme names three bags. Public domain."
+        },
+        {
+          "topic": "Five Little Ducks: Count Them Swimming Away!",
+          "pillar": "countQuiz",
+          "hook": "Count down as each duck leaves. Public domain."
+        },
+        {
+          "topic": "The Colors of the Rainbow: Which Color Is Missing?",
+          "pillar": "learning",
+          "hook": "One color is missing and the child names it."
+        },
+        {
+          "topic": "Animal Sounds for Toddlers: Guess Who Says Moo!",
+          "pillar": "learning",
+          "hook": "A sound plays and the child guesses the animal."
+        },
+        {
+          "topic": "The Alphabet Song: A Is for Alligator, B Is for Bear",
+          "pillar": "learning",
+          "hook": "Traditional alphabet song, one animal per letter for A and B only as the hook."
+        },
+        {
+          "topic": "The Wheels on the Bus: Pick the Right Color Bus",
+          "pillar": "learning",
+          "hook": "Public-domain bus song with a color choice."
+        },
+        {
+          "topic": "Opposites for Toddlers: Big and Small",
+          "pillar": "learning",
+          "hook": "Original lesson. One pair of opposites, acted out."
+        },
+        {
+          "topic": "First Words for Toddlers: Ball, Cup, Dog",
+          "pillar": "learning",
+          "hook": "Original lesson. Three first words, each shown once."
+        },
+        {
+          "topic": "Shapes for Toddlers: Find the Circle",
+          "pillar": "learning",
+          "hook": "Original lesson. Find the circle among other shapes."
+        },
+        {
+          "topic": "Ten in the Bed: Roll Over and Count Down",
+          "pillar": "countQuiz",
+          "hook": "Public-domain rhyme. Count down from ten."
+        },
+        {
+          "topic": "Five Little Speckled Frogs: Jump and Count",
+          "pillar": "countQuiz",
+          "hook": "Public-domain rhyme. Frogs jump off the log."
+        },
+        {
+          "topic": "Jingle Bells: Count the Reindeer",
+          "pillar": "seasonalRoutine",
+          "hook": "Public domain, 1857. December only.",
+          "season": "december"
+        },
+        {
+          "topic": "Twinkle Twinkle Little Star: Bedtime Lullaby",
+          "pillar": "seasonalRoutine",
+          "hook": "Public-domain lullaby. A bedtime routine, not a counting drill."
+        },
+        {
+          "topic": "Hickory Dickory Dock: Count the Clock Strikes to 12",
+          "pillar": "countQuiz",
+          "hook": "Public domain. The clock strikes and the child counts."
+        },
+        {
+          "topic": "This Is the Way We Brush Our Teeth",
+          "pillar": "seasonalRoutine",
+          "hook": "A brushing verse in the public-domain \"this is the way we\" singing game."
+        },
+        {
+          "topic": "Head, Shoulders, Knees and Toes: Fast and Slow",
+          "pillar": "learning",
+          "hook": "Public domain. The same song once fast and once slow."
+        },
+        {
+          "topic": "Little Bo Peep: Find the Lost Sheep",
+          "pillar": "unusedRhymes",
+          "hook": "Public domain. The child looks for the sheep."
+        }
+      ],
+      "pillars": [
+        {
+          "id": "countQuiz",
+          "label": "Count and quiz songs",
+          "share": 0.4,
+          "search": "toddler counting song quiz",
+          "playlistId": ""
+        },
+        {
+          "id": "learning",
+          "label": "Learning lessons",
+          "share": 0.25,
+          "search": "toddler opposites shapes first words",
+          "playlistId": ""
+        },
+        {
+          "id": "unusedRhymes",
+          "label": "Public-domain rhymes",
+          "share": 0.2,
+          "search": "nursery rhyme for toddlers",
+          "playlistId": ""
+        },
+        {
+          "id": "seasonalRoutine",
+          "label": "Seasonal and routine songs",
+          "share": 0.15,
+          "search": "toddler bedtime routine song",
+          "playlistId": ""
+        }
+      ],
+      "formats": {
+        "long": {
+          "publish": false
+        }
+      }
     }
   ]
 }

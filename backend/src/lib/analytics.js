@@ -1,18 +1,14 @@
-// Best-effort read of data/analytics-<channelId>.json (written by
-// scripts/fetch-analytics.js on its own daily schedule, via the YouTube
-// Data API) to fold real view-count signal back into topic selection -
-// the analytics-feedback-loop piece this pipeline otherwise lacked
-// entirely. Missing/stale analytics data is the normal case for a young
-// channel or before the first analytics run has happened, so every
-// failure here is silently absorbed into "no hint" rather than blocking
-// topic discovery.
+// Best-effort read of data/analytics-<channelId>.json. The hint Grok sees
+// uses the last 60 days only, age-normalized to views at 7 days. Missing
+// stats stay null and are left out of the medians.
 import { readFile } from 'fs/promises';
 import path from 'path';
+import { median, viewsAt7Days, normalizePool } from './poolPolicy.js';
 
 const DATA_DIR = path.resolve('data');
-const MIN_ITEMS_FOR_HINT = 6; // too few distinct pool items to be a meaningful signal
+const WINDOW_DAYS = 60;
 
-async function loadAnalytics(channelId) {
+export async function loadAnalytics(channelId) {
   try {
     const raw = await readFile(path.join(DATA_DIR, `analytics-${channelId}.json`), 'utf8');
     return JSON.parse(raw);
@@ -21,39 +17,66 @@ async function loadAnalytics(channelId) {
   }
 }
 
-// Groups analytics rows by the evergreen pool item that sourced them,
-// averages views per item, and returns a short prompt-ready block naming
-// the best/worst performing items so the model can lean into angles that
-// have worked and give a fresher spin on ones that haven't - grounded in
-// real performance data instead of a guess. Returns '' when there isn't
-// enough data yet (trending-mode channels, or too few analytics points).
-export async function poolPerformanceHint(channelId, history, isTrending) {
-  if (isTrending) return '';
+function aged(video, now) {
+  const views = viewsAt7Days(video, now);
+  if (views == null) return null;
+  return { ...video, views };
+}
 
+export function buildPerformanceHint({ videos = [], pool = [], now = new Date() } = {}) {
+  const cutoff = now.getTime() - WINDOW_DAYS * 86400000;
+  const recent = videos
+    .filter((v) => Date.parse(v.publishedAt) >= cutoff)
+    .map((v) => aged(v, now))
+    .filter(Boolean);
+  if (recent.length < 4) return '';
+
+  const byPillar = new Map(pool.map((item) => [item.topic, item.pillar]));
+  const pillarViews = new Map();
+  const itemViews = new Map();
+  const longTitles = [];
+  const shortTitles = [];
+  for (const video of recent) {
+    const pillar = video.pillar || byPillar.get(video.sourcePoolItem) || 'unknown';
+    const list = pillarViews.get(pillar) || [];
+    list.push(video.views);
+    pillarViews.set(pillar, list);
+    if (video.sourcePoolItem) {
+      const items = itemViews.get(video.sourcePoolItem) || [];
+      items.push(video.views);
+      itemViews.set(video.sourcePoolItem, items);
+    }
+    (String(video.title || '').length > 30 ? longTitles : shortTitles).push(video.views);
+  }
+
+  const pillarLine = [...pillarViews.entries()]
+    .map(([pillar, views]) => `${pillar} median ${Math.round(median(views))} (${views.length})`)
+    .join('; ');
+
+  const ranked = [...itemViews.entries()]
+    .filter(([, views]) => views.length >= 2)
+    .map(([item, views]) => ({ item, median: median(views), uses: views.length }))
+    .sort((a, b) => b.median - a.median);
+  const top = ranked.slice(0, 5);
+  const bottom = ranked.slice(-5).reverse();
+  const fmt = (row) => `${row.item} (${Math.round(row.median)} views at 7d, ${row.uses} uses)`;
+
+  const longMed = median(longTitles);
+  const shortMed = median(shortTitles);
+  return `
+Performance from the last 60 days, using views at 7 days (not lifetime totals). Unknown stats are excluded.
+Pillars: ${pillarLine || '(none)'}
+Title length: over 30 characters median ${longMed == null ? 'n/a' : Math.round(longMed)} (${longTitles.length} videos); 30 or fewer median ${shortMed == null ? 'n/a' : Math.round(shortMed)} (${shortTitles.length}).
+Top items with at least 2 uses: ${top.length ? top.map(fmt).join('; ') : '(not enough repeats)'}
+Bottom items with at least 2 uses: ${bottom.length ? bottom.map(fmt).join('; ') : '(not enough repeats)'}
+Stop doing: titles of 30 characters or fewer; pinning a fact on the wrong place or country; repeating a pool item that is already in the bottom list.`;
+}
+
+export async function poolPerformanceHint(channelId, history, isTrending, { pool = [] } = {}) {
+  if (isTrending) return '';
   const analytics = await loadAnalytics(channelId);
   if (!analytics?.videos?.length) return '';
-
-  const byItem = new Map();
-  for (const v of analytics.videos) {
-    if (!v.sourcePoolItem) continue;
-    const entry = byItem.get(v.sourcePoolItem) || { totalViews: 0, count: 0 };
-    entry.totalViews += v.viewCount || 0;
-    entry.count += 1;
-    byItem.set(v.sourcePoolItem, entry);
-  }
-  if (byItem.size < MIN_ITEMS_FOR_HINT) return '';
-
-  const ranked = [...byItem.entries()]
-    .map(([item, { totalViews, count }]) => ({ item, avgViews: totalViews / count }))
-    .sort((a, b) => b.avgViews - a.avgViews);
-
-  const best = ranked.slice(0, 3).map(r => r.item);
-  const worst = ranked.slice(-3).map(r => r.item);
-
-  return `
-Real view-count data from this channel's past videos (use this to inform
-your pick - lean toward angles similar to what's worked, and give a
-fresher spin on items that haven't):
-- Best-performing topics recently: ${best.join('; ')}
-- Weakest-performing topics recently: ${worst.join('; ')}`;
+  return buildPerformanceHint({ videos: analytics.videos, pool, now: new Date() });
 }
+
+export { normalizePool };

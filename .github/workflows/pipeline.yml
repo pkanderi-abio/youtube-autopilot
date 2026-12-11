@@ -31,9 +31,11 @@ on:
     # GitHub Actions cron is 5-15 min drifty - factor that in when
     # comparing against actual observed publish times.
     - cron: '0 14,22 * * *'  # channel1 (TeslaTravel) short: 10am + 6pm ET
-    - cron: '0 17 * * 1,3,5' # channel1 (TeslaTravel) long: 1pm ET Mon/Wed/Fri
+    # Longs stay on the calendar but formats.long.publish is false, so the
+    # job exits before any model call. Set that flag to true to resume.
+    - cron: '0 17 * * 1,3,5' # channel1 (TeslaTravel) long: PAUSED
     - cron: '0 13 * * *'     # channel2 (Storytime Fables) short: 9am ET
-    - cron: '0 14 * * 3,6,0' # channel2 (Storytime Fables) long: 10am ET Wed/Sat/Sun
+    - cron: '0 14 * * 3,6,0' # channel2 (Storytime Fables) long: PAUSED
   workflow_dispatch:
     inputs:
       channel:
