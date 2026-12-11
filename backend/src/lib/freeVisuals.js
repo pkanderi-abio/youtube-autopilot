@@ -6,7 +6,8 @@ import { writeFile } from 'fs/promises';
 import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
-import { anchorQueries, chooseRelevant, cleanEntity, judgeRelevance } from './relevance.js';
+import { anchorQueries, autoAccept, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeRelevance } from './relevance.js';
+import { setUsageStage } from './xai.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { withRetry } from './retry.js';
 
@@ -84,6 +85,7 @@ export async function stockQueries(channel, script, plan) {
     return { index: item.index, entity: entityFromScene(scene) || queries[0], queries };
   });
   if (MOCK) return local;
+  setUsageStage('keywords');
   try {
     const out = await completeJSON(`
 For each scene name the subject the picture must show, then write search queries.
@@ -229,6 +231,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     return { ...visual, real: true, relevant: true, score: hit.score, reason: hit.reason };
   }
 
+  const blocks = [];
   for (const item of plan.scenes) {
     const scene = script.scenes[item.index];
     const seconds = scene.speechDuration
@@ -246,20 +249,63 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     }
     if (process.env.STOCK_FIXTURE !== '1' && !MOCK) {
       for (const group of groups) {
-        group.candidates = await searchForShot({
+        group.candidates = (await searchForShot({
           queries: group.queries,
           entity: meta.entity,
           category,
           kids,
           vertical,
           fetchImpl,
-          used
+          used,
+          limit: CANDIDATES_PER_SHOT
+        })).slice(0, CANDIDATES_PER_SHOT);
+      }
+    }
+    blocks.push({ item, scene, meta, groups });
+  }
+  const pending = [];
+  let auto = 0;
+  for (const block of blocks) {
+    for (const group of block.groups) {
+      group.candidates.forEach((candidate, index) => {
+        if (autoAccept(block.meta.entity, candidate)) {
+          auto += 1;
+          return;
+        }
+        pending.push({
+          id: pending.length,
+          entity: block.meta.entity,
+          candidate,
+          scene: block.item.index,
+          shot: group.shot,
+          index
+        });
+      });
+    }
+  }
+  if (pending.length) {
+    console.log(`[stock] relevance auto-accepted ${auto}, checking ${pending.length}`);
+  } else if (auto) {
+    console.log(`[stock] relevance auto-accepted ${auto}, no model call`);
+  }
+  const answers = await judgeRelevance(pending);
+  const yesById = new Map(answers.map((answer) => [Number(answer.id), answer.yes === true]));
+  for (const block of blocks) {
+    if (process.env.STOCK_FIXTURE !== '1' && !MOCK) {
+      const verdicts = [];
+      for (const group of block.groups) {
+        group.candidates.forEach((candidate, index) => {
+          const row = pending.find((item) => item.scene === block.item.index && item.shot === group.shot && item.index === index);
+          if (!row || !yesById.has(row.id)) return;
+          verdicts.push({ shot: group.shot, index, yes: yesById.get(row.id), reason: '' });
         });
       }
-      const verdicts = await judgeRelevance(`${scene.narration || ''} ${scene.visual || ''}`, meta.entity, groups);
-      const picked = chooseRelevant(meta.entity, groups, verdicts, used);
-      for (const group of groups) group.hit = picked.get(group.shot) || null;
+      const picked = chooseRelevant(block.meta.entity, block.groups, verdicts, used);
+      for (const group of block.groups) group.hit = picked.get(group.shot) || null;
     }
+  }
+  for (const block of blocks) {
+    const { item, scene, groups } = block;
     const shots = [];
     for (const group of groups) {
       let visual = null;

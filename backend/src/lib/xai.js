@@ -40,14 +40,47 @@ export const VIDEO_MAX_SECONDS = 15;
 
 export const usage = {
   inputTokens: 0, outputTokens: 0, images: 0, requests: 0,
-  videoSeconds: 0, videoImages: 0, videoUsd: 0
+  videoSeconds: 0, videoImages: 0, videoUsd: 0,
+  textUsd: 0,
+  stage: 'other',
+  stages: {}
 };
 
+// Public text rates, https://docs.x.ai/developers/pricing (December 2026).
+// grok-4.3 is the cheapest text model on that list. There is no mini model.
+export const TEXT_RATES = {
+  'grok-4.7': { input: 2, output: 6 },
+  'grok-4.6': { input: 2, output: 6 },
+  'grok-4.5': { input: 2, output: 6 },
+  'grok-4.3': { input: 1.25, output: 2.5 }
+};
+
+export const DEFAULT_RELEVANCE_MODEL = 'grok-4.3';
+
+export function textRate(model = textModel()) {
+  return TEXT_RATES[model] || TEXT_RATES[DEFAULT_TEXT_MODEL];
+}
+
+export function relevanceModel() {
+  return process.env.GROK_RELEVANCE_MODEL || DEFAULT_RELEVANCE_MODEL;
+}
+
+export function setUsageStage(stage) {
+  usage.stage = stage || 'other';
+}
+
 export function estimatedCostUsd() {
-  return usage.inputTokens / 1e6 * PRICE.inputPerMillion
+  const tokenUsd = usage.textUsd || (
+    usage.inputTokens / 1e6 * PRICE.inputPerMillion
     + usage.outputTokens / 1e6 * PRICE.outputPerMillion
-    + usage.images * PRICE.perImage
-    + usage.videoUsd;
+  );
+  return tokenUsd + usage.images * PRICE.perImage + usage.videoUsd;
+}
+
+export function usageLines() {
+  return Object.entries(usage.stages).map(([name, stage]) => (
+    `${name} ${stage.input}/${stage.output} ($${stage.usd.toFixed(3)})`
+  )).join('; ');
 }
 
 export function textModel() {
@@ -192,10 +225,21 @@ export function getJson(path, opts = {}) {
   return callApi(path, { ...opts, method: 'GET' });
 }
 
-function recordTokens(data) {
+function recordTokens(data, model) {
+  const input = data?.usage?.prompt_tokens || data?.usage?.input_tokens || 0;
+  const output = data?.usage?.completion_tokens || data?.usage?.output_tokens || 0;
+  const rate = textRate(model);
+  const usd = input / 1e6 * rate.input + output / 1e6 * rate.output;
   usage.requests += 1;
-  usage.inputTokens += data?.usage?.prompt_tokens || data?.usage?.input_tokens || 0;
-  usage.outputTokens += data?.usage?.completion_tokens || data?.usage?.output_tokens || 0;
+  usage.inputTokens += input;
+  usage.outputTokens += output;
+  usage.textUsd += usd;
+  const stage = usage.stages[usage.stage] || { input: 0, output: 0, requests: 0, usd: 0 };
+  stage.input += input;
+  stage.output += output;
+  stage.requests += 1;
+  stage.usd += usd;
+  usage.stages[usage.stage] = stage;
 }
 
 export async function xaiChat(messages, {
@@ -203,20 +247,22 @@ export async function xaiChat(messages, {
   temperature = 0.7,
   schema,
   schemaName = 'result',
+  model = textModel(),
+  reasoning = reasoningEffort(),
   request = requestJson
 } = {}) {
   const response_format = schema
     ? { type: 'json_schema', json_schema: { name: schemaName, strict: true, schema } }
     : { type: 'json_object' };
   const data = await request('/chat/completions', {
-    model: textModel(),
+    model,
     messages,
     max_tokens: maxTokens,
     temperature,
-    reasoning_effort: reasoningEffort(),
+    reasoning_effort: reasoning,
     response_format
   });
-  recordTokens(data);
+  recordTokens(data, model);
   const content = data.choices?.[0]?.message?.content;
   if (content == null || content === '') {
     throw new XaiError('[xai] chat returned no content', { retryable: false });

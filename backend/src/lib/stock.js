@@ -575,7 +575,7 @@ export async function searchForShot({
   vertical = true,
   fetchImpl = fetch,
   used = new Set(),
-  limit = 6
+  limit = 4
 } = {}) {
   const pool = [];
   const seen = new Set(used);
