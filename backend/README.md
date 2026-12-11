@@ -84,6 +84,74 @@ limit is 180 minutes.
 
 Each run logs `xAI ~$X.XX (N images, Ss video ($Y.YY, model resolution), … tokens)`.
 
+Long videos are paused on both channels (`formats.long.publish` is `false`).
+The cron still fires, then the job exits before any model call. Six longs a
+week at about $14 each is about **$84 a week** not spent. Set `publish` to
+`true` to turn them back on, or run once with `FORCE_FORMAT=1`. With longs
+paused, and half of Storytime shorts on stills, a week of shorts is about
+**$47** (14 TeslaTravel shorts at about $2.60, plus about 3.5 Storytime
+clip shorts and 3.5 still shorts).
+
+## Topic strategy
+
+Each pool item has a `pillar`. Step 1 picks the pillar furthest under its
+target share, then a pool item from that pillar.
+
+| Channel | Mix |
+|---|---|
+| TeslaTravel | How it works 30%, tiny countries and borders 25%, extreme places 20%, what-if and body 15%, animals and space 10% |
+| Storytime | Count and quiz songs 40%, learning lessons 25%, public-domain rhymes 20%, seasonal and routine 15% |
+
+A pool item can be used at most twice in 75 days. An item whose median
+views at 7 days stay under 25 after 3 or more uses is retired and the run
+logs that. `Jingle Bells` is December only.
+
+Titles: Grok writes 3 candidates. A rubric prefers one number, a concrete
+noun, and more than 30 characters. Storytime also wants a digit or
+Which/Pick/Guess/Find, plus an exclamation mark, and "Count" is penalized
+once 40% of recent titles already say it. The candidates and the winner are
+stored on the history entry. A second use of the same item is titled Part N.
+
+Shorts alternate 50/50 between the current length and a 25–35 second cut
+(`brief`: about 80–100 words on TeslaTravel, 40–60 on Storytime, because
+toddler speech is slower). `SHORT_TARGET_SECONDS` forces the brief length.
+The variant is stored on the history entry. Storytime shorts also alternate
+clips and stills when `VIDEO_MODE` is unset.
+
+Before voice or stills, Grok fact-checks the script, title, and description.
+A wrong place is corrected. A second failure aborts the run. The old
+instruction that banned the word Fiji is gone. The rule is: do not attach a
+fact to a place it is not about.
+
+Storytime scripts are one mini-lesson or mini-story, not a counting loop.
+Nursery lines stay public domain.
+
+### Playlists
+
+Each pillar has a `playlistId`. When it is non-empty, the upload is added
+to that playlist (otherwise `playlistId` on the channel, if set). Create
+the playlist in YouTube Studio, copy the ID from the URL
+(`list=PL...`), and paste it into that pillar in `config/channels.json`.
+
+### Monthly pool refresh
+
+`.github/workflows/pool-refresh.yml` runs on the first of the month. Grok
+proposes about 20 items per pillar, fact-checks them, and commits
+`data/pending-pool-<channel>.json`. Nothing in that file is live until
+someone copies the keepers into `topicPool`.
+
+### Re-authorize YouTube
+
+`npm run get-token` now requests `youtube.upload`, `youtube`,
+`youtube.force-ssl`, and `yt-analytics.readonly` in one consent. Enable
+**YouTube Analytics API** on the same Google Cloud project, run
+`npm run get-token` once per channel, and replace
+`YT_REFRESH_TOKEN_CHANNEL1` and `YT_REFRESH_TOKEN_CHANNEL2`. Until then,
+uploads keep working and the analytics job logs one warning and skips
+subscribers gained, average view percentage, and traffic source. The
+force-ssl scope is what the first comment needs. A token minted without
+it still uploads.
+
 HTTP 429 and 5xx are retried up to 4 times with backoff. HTTP 402 and any
 insufficient-credit response are not retried. A missing `XAI_API_KEY` stops
 the run before topic selection.
@@ -115,14 +183,14 @@ the run before topic selection.
    repo secret `YT_REFRESH_TOKEN_CHANNEL1`. Repeat for channel 2.
 5. Add `YT_CLIENT_ID` / `YT_CLIENT_SECRET` as repo secrets.
 
-`npm run get-token` requests three scopes: `youtube.upload`, `youtube`, and
-`youtube.force-ssl`. The force-ssl scope is what `commentThreads.insert`
-needs for the pinned first comment. A refresh token minted without it still
-uploads, and the log says `first comment failed … refresh token lacks the
-youtube.force-ssl scope`. Fix it by running `npm run get-token` again for
-that channel (the consent screen must be approved, not an existing session
-that hides the new scope) and replacing that channel's
-`YT_REFRESH_TOKEN_CHANNEL*` secret. Do not reuse the old token.
+`npm run get-token` requests `youtube.upload`, `youtube`, `youtube.force-ssl`,
+and `yt-analytics.readonly` together. Approve the consent screen (do not
+reuse an old session that hides the new scopes) and replace that channel's
+`YT_REFRESH_TOKEN_CHANNEL*` secret. Also enable the YouTube Analytics API
+on the project. Without `yt-analytics.readonly`, the daily stats job skips
+the audience report after one warning. Without `youtube.force-ssl`, the
+upload still works and the log says the first comment failed for lack of
+that scope.
 
 Default quota (10,000 units/day) covers ~5 uploads/day (an upload ≈ 1,600
 units plus thumbnail/comment/playlist calls).
@@ -135,7 +203,9 @@ units plus thumbnail/comment/playlist calls).
 | `format` | default `short` (vertical, ≤ 3 min) or `long` (16:9, ~7 min) |
 | `artStyle` | appended to every image prompt — the channel's visual identity |
 | `captions` | burn word-chunk captions into the video |
-| `formats` | per-format overrides, e.g. `{ "long": { "captions": false } }` |
+| `formats` | per-format overrides. `long.publish: false` pauses longs without deleting the cron |
+| `pillars` | `{ id, label, share, search, playlistId }`. Shares should add up to 1. `playlistId` is optional |
+| `topicPool` | `{ topic, pillar, hook, season? }`. `season: "december"` hides the item the rest of the year |
 | `voice`, `voiceRate` | Edge TTS voice name and rate (e.g. `"-5%"`) |
 | `madeForKids`, `contentStyle: "babyLearning"` | toddler content rules + kids flag |
 | `closingStyle: "moral"` | story-lesson endings |

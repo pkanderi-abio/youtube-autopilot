@@ -1,32 +1,32 @@
-// Free, keyless trend source: Google's public "Daily Search Trends" RSS
-// feed. (The google-trends-api npm package this used to call scrapes an
-// older internal endpoint that Google has since removed entirely - every
-// method on it now 404s, not just dailyTrends - so this talks to the RSS
-// feed directly instead.) The fallback list keeps the pipeline running
-// if this breaks too.
-const TRENDS_RSS_URL = 'https://trends.google.com/trending/rss';
+// Niche trends: the most-viewed YouTube Shorts from the last 14 days for
+// the pillar's search phrase. The generic Google daily-trends list pulled
+// the channel off its pillars, so a search failure returns no trends
+// rather than an unrelated seed list.
+import { getYoutubeClient } from './youtube.js';
 
-const FALLBACK_SEEDS = [
-  'a viral moment people are talking about today',
-  'a surprising everyday life hack',
-  'a strange but true fact',
-  'something oddly satisfying',
-  'a common misconception, debunked',
-  'a "did you know" style curiosity'
-];
-
-export async function fetchDailyTrends(geo = 'US') {
+export async function fetchPillarShorts(channel, pillar) {
+  const query = pillar?.search || pillar?.label;
+  if (!query || !channel?.refreshTokenEnv || !process.env[channel.refreshTokenEnv]) return [];
   try {
-    const res = await fetch(`${TRENDS_RSS_URL}?geo=${encodeURIComponent(geo)}`);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-
-    const xml = await res.text();
-    const titles = [...xml.matchAll(/<item>[\s\S]*?<title>([^<]+)<\/title>/g)].map(m => m[1].trim());
-    if (!titles.length) throw new Error('no <item> titles found in RSS feed');
-
-    return titles.slice(0, 20);
-  } catch (err) {
-    console.warn('[trends] Google Trends RSS failed, using fallback seeds:', err.message);
-    return FALLBACK_SEEDS;
+    const youtube = getYoutubeClient(channel);
+    const publishedAfter = new Date(Date.now() - 14 * 86400000).toISOString();
+    const res = await youtube.search.list({
+      part: ['snippet'],
+      q: query,
+      type: ['video'],
+      videoDuration: 'short',
+      order: 'viewCount',
+      publishedAfter,
+      maxResults: 5,
+      relevanceLanguage: 'en',
+      safeSearch: channel.madeForKids ? 'strict' : 'moderate'
+    });
+    return (res.data.items || [])
+      .map((item) => item.snippet?.title)
+      .filter(Boolean)
+      .slice(0, 5);
+  } catch (error) {
+    console.warn(`[trends] YouTube Shorts search failed (${error.message}) - continuing with the pool only`);
+    return [];
   }
 }

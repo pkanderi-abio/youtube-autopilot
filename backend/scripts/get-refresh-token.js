@@ -23,12 +23,16 @@ async function main() {
   const authUrl = oauth2.generateAuthUrl({
     access_type: 'offline',
     prompt: 'consent', // forces a refresh_token every time
-    // youtube.force-ssl is required by commentThreads.insert (first comment);
-    // without it every first comment failed with "Insufficient Permission".
+    // youtube.force-ssl is required by commentThreads.insert (first comment).
+    // yt-analytics.readonly is required for subscribers gained, average view
+    // percentage, and traffic source. Both are requested together so one
+    // re-consent covers comments and analytics. Old tokens keep working for
+    // upload until you replace them; analytics is skipped until you do.
     scope: [
       'https://www.googleapis.com/auth/youtube.upload',
       'https://www.googleapis.com/auth/youtube',
-      'https://www.googleapis.com/auth/youtube.force-ssl'
+      'https://www.googleapis.com/auth/youtube.force-ssl',
+      'https://www.googleapis.com/auth/yt-analytics.readonly'
     ]
   });
 

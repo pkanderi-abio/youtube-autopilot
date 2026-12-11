@@ -1,22 +1,13 @@
-// Step 1 - pick the topic. Channels with a curated `topicPool` draw from it
-// (with a cooldown so the same item can't recur within POOL_COOLDOWN
-// videos); `useLiveTrends` channels mix in Google's daily trends RSS.
-//
-// Lessons kept from production:
-// - The model returns `sourceIndex` (an integer) instead of echoing the
-//   candidate text back. Text echo silently broke the cooldown whenever the
-//   model paraphrased - an index is much harder to get wrong.
-// - Pool candidates are pre-curated, so the model gets NO "invent something
-//   else" escape hatch there (it used to freelance unrelated topics).
-import { fetchDailyTrends } from '../lib/trends.js';
+// Step 1 - pick the topic from the pillar that is most under its target
+// share. The model returns sourceIndex, not a paraphrased pool string.
+// Pool items get no "invent something else" escape hatch.
+import { fetchPillarShorts } from '../lib/trends.js';
 import { completeJSON } from '../lib/llm.js';
-import { poolPerformanceHint } from '../lib/analytics.js';
+import { poolPerformanceHint, loadAnalytics } from '../lib/analytics.js';
+import {
+  eligiblePool, pickPillar, retirementList, partNumber, normalizePool
+} from '../lib/poolPolicy.js';
 
-// An item can't recur until at least this share of the pool has been used
-// since (6 was the old fixed cooldown: with ~35 items the model kept
-// cycling the same handful every ~7 videos).
-const POOL_COOLDOWN_SHARE = 0.6;
-const MIN_POOL_COOLDOWN = 6;
 const MAX_CANDIDATES = 12;
 
 const STOP = new Set('the a an of to in on and or is are was its it that this with for from by at as be you your why how what if than but'.split(' '));
@@ -32,77 +23,74 @@ function overlap(a, b) {
   return n;
 }
 
-// Pool items ordered least-recently-used first (never-used items first of
-// all), with everything used inside the cooldown window removed.
-export function candidatePool(channel, history) {
-  const items = channel.topicPool || [];
-  if (!items.length) return [];
-  const videos = history.videos || [];
-  const cooldown = Math.min(items.length - 1, Math.max(MIN_POOL_COOLDOWN, Math.floor(items.length * POOL_COOLDOWN_SHARE)));
-  const lastUsed = new Map();
-  videos.forEach((v, i) => { if (v.sourcePoolItem) lastUsed.set(v.sourcePoolItem, i); });
-  const recent = new Set(videos.slice(-cooldown).map((v) => v.sourcePoolItem).filter(Boolean));
-  const lru = (list) => list
-    .map((t) => ({ t, at: lastUsed.get(t) ?? -1, r: Math.random() }))
-    .sort((a, b) => a.at - b.at || a.r - b.r)
-    .map((x) => x.t);
-  const fresh = items.filter((t) => !recent.has(t));
-  return lru(fresh.length ? fresh : items.filter((t) => t !== videos.at(-1)?.sourcePoolItem));
+export function candidatePool(channel, history, options) {
+  return eligiblePool(channel, history, options).map((item) => item.topic);
 }
 
-export async function discoverTopic(channel, history) {
-  const pool = candidatePool(channel, history);
-  let trends = [];
-  if (channel.useLiveTrends || !pool.length) {
-    trends = (await fetchDailyTrends()).filter((t) => !history.usedTopics.includes(t)).slice(0, 12);
+function leastRecent(items, videos) {
+  const lastUsed = new Map();
+  (videos || []).forEach((v, i) => { if (v.sourcePoolItem) lastUsed.set(v.sourcePoolItem, i); });
+  return [...items].sort((a, b) => (lastUsed.get(a.topic) ?? -1) - (lastUsed.get(b.topic) ?? -1));
+}
+
+export async function discoverTopic(channel, history, now = new Date()) {
+  const analytics = await loadAnalytics(channel.id);
+  const retired = retirementList(analytics?.videos || [], now);
+  for (const item of retired) {
+    console.warn(`[topic] retired "${item.topic}" — median ${Math.round(item.median)} views at 7 days over ${item.uses} uses`);
   }
-  // Offer only the least-recently-used items, shuffled so the model doesn't
-  // always favour the top of the list.
-  const shuffled = pool.slice(0, MAX_CANDIDATES).sort(() => Math.random() - 0.5);
+  const pool = normalizePool(channel);
+  const eligible = eligiblePool(channel, history, { retired, now });
+  const pillar = pickPillar(channel, history, pool);
+  let inPillar = pillar ? eligible.filter((item) => item.pillar === pillar.id) : eligible;
+  if (inPillar.length < 4) inPillar = eligible;
+  const ordered = leastRecent(inPillar, history.videos).slice(0, MAX_CANDIDATES);
+
+  let trends = [];
+  if (channel.useLiveTrends && pillar) {
+    trends = await fetchPillarShorts(channel, pillar);
+  }
   const candidates = [
-    ...shuffled.map((text) => ({ text, kind: 'pool' })),
-    ...trends.map((text) => ({ text, kind: 'trend' }))
+    ...ordered.map((item) => ({ ...item, text: item.topic, kind: 'pool' })),
+    ...trends.map((text) => ({ text, kind: 'trend', topic: text, pillar: pillar?.id || '', hook: '' }))
   ];
   if (!candidates.length) throw new Error('[topic] no candidates (empty pool and no trends)');
 
-  const hint = await poolPerformanceHint(channel.id, history, false);
-  const recentTitles = history.videos.slice(-12).map((v) => v.title);
+  const hint = await poolPerformanceHint(channel.id, history, false, { pool });
+  const recentTitles = (history.videos || []).slice(-12).map((v) => v.title);
+  const mix = (channel.pillars || []).map((p) => `${p.label} ${Math.round(p.share * 100)}%`).join(', ');
 
   const picked = await completeJSON(`
 You are the content strategist for the YouTube channel "${channel.name}".
 Niche: ${channel.niche}
-Format: ${channel.format === 'short' ? 'YouTube Short (under 60 seconds, vertical)' : 'long-form video (6-9 minutes)'}
+Format: ${channel.format === 'short' ? 'YouTube Short (vertical)' : 'long-form video'}
+Target pillar for THIS video: ${pillar ? `${pillar.label} (${pillar.id})` : 'any'}
+Pillar mix for the channel: ${mix || '(none)'}
 
-Candidates (P = hand-picked for this niche, T = today's trending search):
-${candidates.map((c, i) => `${i + 1}. [${c.kind === 'pool' ? 'P' : 'T'}] ${c.text}`).join('\n')}
+Candidates (P = from the pool, T = a recent highly viewed Short in this pillar):
+${candidates.map((c, i) => `${i + 1}. [${c.kind === 'pool' ? 'P' : 'T'}] ${c.text}${c.hook ? ` — hook: ${c.hook}` : ''}`).join('\n')}
 ${hint}
 
 Recently published (do not repeat these subjects):
 ${recentTitles.map((t) => `- ${t}`).join('\n') || '(none)'}
 
 Rules:
-- [P] candidates already fit the niche. If you pick one, your topic MUST be
-  about the same specific subject - sharpen the hook, do not swap subjects.
-- [T] candidates are raw search terms. Only pick one if there is a genuine,
-  factual angle that fits the niche (no gossip, politics, or score recaps).
-- The topic must be visual: something an illustrator could depict scene by scene.${channel.contentStyle === 'babyLearning'
-    ? '\n- Toddler channel: keep the topic and angle on the rhyme/lesson itself. Do not bolt on\n  counting, farm animals or a named host character unless the candidate is about them.'
+- Prefer the target pillar. A [P] pick must stay on that candidate's specific subject. Sharpen the hook. Do not swap in a different subject.
+- A [T] pick is only allowed when it genuinely fits the target pillar. No gossip, politics, or score recaps.
+- The topic must be visual.${channel.contentStyle === 'babyLearning'
+    ? '\n- Toddler channel: one distinct mini-lesson or mini-story. Do not turn every video into counting.'
     : ''}
 
 Return JSON: {"sourceIndex": <integer from the list>, "topic": "...", "angle": "one sentence on the hook"}
 `.trim(), {
-    maxTokens: 300,
+    maxTokens: 400,
     temperature: 0.7,
-    mock: () => ({ sourceIndex: 1, topic: candidates[0].text, angle: `A quick visual look at ${candidates[0].text}` })
+    mock: () => ({ sourceIndex: 1, topic: candidates[0].text, angle: candidates[0].hook || `A quick visual look at ${candidates[0].text}` })
   });
 
   const idx = Number(picked.sourceIndex);
   let chosen = Number.isInteger(idx) && idx >= 1 && idx <= candidates.length ? candidates[idx - 1] : null;
   const topic = String(picked.topic || chosen?.text || '').trim();
-  // Cross-check the index against the topic the model actually wrote: it
-  // sometimes gives the index of one candidate and writes about another
-  // (e.g. index of "Why Venice..." with topic "Sweden's 24,000 Islands"),
-  // which put the wrong item on cooldown and let the real one repeat.
   if (topic) {
     const best = candidates
       .map((c) => ({ c, score: overlap(c.text, topic) }))
@@ -114,10 +102,13 @@ Return JSON: {"sourceIndex": <integer from the list>, "topic": "...", "angle": "
     }
   }
   if (!topic) throw new Error('[topic] model returned no topic');
+  const sourcePoolItem = chosen?.kind === 'pool' ? chosen.text : null;
   return {
     topic,
-    angle: String(picked.angle || '').trim(),
-    sourcePoolItem: chosen?.kind === 'pool' ? chosen.text : null,
+    angle: String(picked.angle || chosen?.hook || '').trim(),
+    sourcePoolItem,
+    pillar: chosen?.pillar || pillar?.id || '',
+    part: partNumber(history.videos, sourcePoolItem),
     trend: chosen?.kind === 'trend' ? chosen.text : null
   };
 }

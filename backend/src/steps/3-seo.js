@@ -7,6 +7,8 @@
 // the single-call approach used to do) produces metadata that actually
 // matches what the video says.
 import { completeJSON } from '../lib/llm.js';
+import { pickTitle } from '../lib/titles.js';
+import { countTitleShare } from '../lib/poolPolicy.js';
 
 // Mechanical safety net for the "no clickbait ALL CAPS" instruction,
 // which a small local model doesn't reliably follow (observed directly:
@@ -118,32 +120,41 @@ Recently published titles on this channel - DO NOT reuse the same subject/angle 
 ${recentTitles.length ? recentTitles.map(t => `- ${t}`).join('\n') : '(no prior videos yet)'}
 
 Requirements:
-${channel.contentStyle === 'babyLearning' ? `- Toddler channel title rule (overrides the title guidance below): start with the rhyme/song/lesson name
-  exactly as parents search for it, then a short specific hook from THIS video. Do not add counting,
-  farm animals or a named host/character unless this video is actually about them.
-` : ''}- "title": under 90 characters, no ALL-CAPS words. MUST name something specific FROM THIS VIDEO'S OWN TOPIC/SCRIPT ABOVE: a real place, number, year, or concrete thing - not abstract nouns like "Beauty", "Chemistry", "Influence", "Journey", "Story", "Bliss".
-  These examples show the FORMAT ONLY (specific > abstract) - they are unrelated to this video's topic and must never be copied, reworded, or reused as the actual title regardless of what the topic is:
-  Bad: "The Beauty of Influence" (abstract). Good shape: "5 Cities to Visit This Winter" (place+number) or "The 1987 Storm That Grounded Every Flight in Texas" (year+event) or "Why Octopuses Have Three Hearts" (concrete fact).
-  Do NOT write about Fiji, beaches, or travel unless this video's actual topic above is about one of those things.
-  Must be a clearly DIFFERENT subject/angle from every title listed above - don't just add a year or reword one of them.
+${channel.contentStyle === 'babyLearning' ? `- Toddler titles: start with the rhyme or lesson parents search for, then a specific hook. Prefer a digit or a quiz word (Which, Pick, Guess, Find) and an exclamation mark.
+  Do not put "Count" in the title when the recent titles below are already full of counting.
+` : ''}- "titles": exactly 3 different title candidates, each under 90 characters, no ALL-CAPS words. Each must name something specific FROM THIS VIDEO: a real place, number, or concrete thing. Longer than 30 characters. Include one number when the video has one.
+  Do not attach the fact to a place, country, or person it is not about.
+  ${topicInfo.part > 1 ? `This pool item has already been used. One candidate must include "Part ${topicInfo.part}".` : ''}
+  Must be a clearly DIFFERENT subject from every recent title - don't just add a year or reword one of them.
 - "description": 4-6 sentences. FIRST SENTENCE is the SEO hook (appears in search snippets) and MUST include the main keywords a viewer would type to find this video. Middle sentences give more context and mention 1-2 related things by name. LAST sentence is a subscribe/comment CTA. NO generic "Welcome to my channel" openers.
 - "tags": 3-6 specific search-relevant tags (not generic single words like "video" or "fun").
 - "hashtags": 3-5 hashtags based on the topic and channel niche.
 - "thumbnailText": 2-4 punchy words for the thumbnail overlay (not the full title; no emojis).
 - "commentCta": one-sentence question or hook to post as the FIRST COMMENT on the video (from the channel owner). Should invite replies. Keep under 140 chars.
 
-Return JSON: { "title": "...", "description": "...", "tags": ["..."], "hashtags": ["#..."], "thumbnailText": "...", "commentCta": "..." }
+Return JSON: { "titles": ["...", "...", "..."], "description": "...", "tags": ["..."], "hashtags": ["#..."], "thumbnailText": "...", "commentCta": "..." }
 `.trim();
 
   const result = await completeJSON(prompt, {
     maxTokens: 700,
     mock: () => ({
-      title: `${topicInfo.topic} (mock ${Date.now() % 1000})`,
+      titles: [
+        `${topicInfo.topic} in 50 Seconds`,
+        `Why ${topicInfo.topic} Takes 2 Seconds`,
+        `${topicInfo.topic} Part ${topicInfo.part || 1}`
+      ],
       description: `${topicInfo.topic}. ${topicInfo.angle} Subscribe for more.`,
       tags: ['mock', 'test'], hashtags: ['#shorts'], thumbnailText: 'Wait For It', commentCta: 'Did this surprise you?'
     })
   });
-  result.title = fixAllCapsTitle((result.title || '').trim());
+  const recentForCount = (history.videos || []).slice(-20).map((v) => v.title);
+  const choice = pickTitle(result.titles?.length ? result.titles : [result.title], {
+    baby: channel.contentStyle === 'babyLearning',
+    countShare: countTitleShare(recentForCount)
+  });
+  result.titleCandidates = choice.scored;
+  result.title = fixAllCapsTitle((choice.winner?.title || topicInfo.topic || '').trim());
+  console.log(`[seo] titles: ${choice.scored.map((row) => `"${row.title}" ${row.score}`).join(' | ')} -> "${result.title}"`);
 
   // Up to two corrective rewrite passes for a vague/abstract title or one
   // that's too similar to something recently published. Cheaper than

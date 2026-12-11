@@ -24,6 +24,8 @@ import { generateVisuals } from './steps/5-visuals.js';
 import { renderVideo } from './steps/6-render.js';
 import { generateThumbnail } from './steps/7-thumbnail.js';
 import { uploadToYoutube } from './steps/8-upload.js';
+import { factCheckPackage } from './steps/fact-check.js';
+import { chooseShortVariant, storytimeVideoMode, normalizePool } from './lib/poolPolicy.js';
 
 const SECONDS_PER_SUNG_SCENE = 6;
 
@@ -56,9 +58,12 @@ function plannedSeconds(script, plan, voice) {
 async function run(channelId, formatOverride, dryRun, topicArg) {
   // A missing key used to fall through to other providers and fail deep in
   // the run. Stop before any generation so the Actions log says why.
-  if (!MOCK) assertXaiConfigured();
-
   const channel = await loadChannel(channelId, formatOverride);
+  if (channel.publish === false && process.env.FORCE_FORMAT !== '1') {
+    console.log(`[pipeline] ${channel.id} ${channel.format} is paused (formats.${channel.format}.publish is false). Set publish to true, or FORCE_FORMAT=1 for a one-off run.`);
+    return;
+  }
+  if (!MOCK) assertXaiConfigured();
   console.log(`[pipeline] ${channel.name} (${channel.id}, ${channel.format})${dryRun ? ' DRY RUN' : ''}${MOCK ? ' MOCK AI' : ''}`);
   const history = await loadHistory(channel.id);
   const workDir = await mkdtemp(path.join(tmpdir(), `autopilot-${channel.id}-`));
@@ -70,11 +75,22 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     // TOPIC="..." (or --topic=...) forces a specific topic, e.g. for a manual run.
     const forced = topicArg || process.env.TOPIC;
     topicInfo = forced
-      ? { topic: forced, angle: '', sourcePoolItem: channel.topicPool?.includes(forced) ? forced : null, trend: null }
+      ? {
+        topic: forced,
+        angle: '',
+        sourcePoolItem: normalizePool(channel).some((item) => item.topic === forced) ? forced : null,
+        pillar: normalizePool(channel).find((item) => item.topic === forced)?.pillar || '',
+        part: 1,
+        trend: null
+      }
       : await discoverTopic(channel, history);
     console.log('   ->', topicInfo.topic);
 
     const nursery = channel.contentStyle === 'babyLearning' ? await resolveNurseryAudio(topicInfo.sourcePoolItem) : null;
+
+    const shortVariant = chooseShortVariant(channel, history);
+    channel.shortVariant = shortVariant;
+    if (channel.format === 'short') console.log(`[pipeline] short variant ${shortVariant.id}`);
 
     console.log('[2/8] generating script...');
     const sungSceneCount = nursery
@@ -86,6 +102,9 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     console.log('[3/8] optimizing SEO...');
     const seo = await optimizeSeo(channel, topicInfo, script, history);
     console.log('   ->', seo.title);
+    const checked = await factCheckPackage(channel, script, seo);
+    Object.assign(script, checked.script);
+    Object.assign(seo, checked.seo);
 
     console.log('[4/8] generating voiceover...');
     const plan = await planEdit(channel, script);
@@ -99,6 +118,10 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     if (channel.format === 'short' && runtime > 175) {
       throw new Error(`short is ${runtime.toFixed(0)}s - over the 3-minute Shorts limit`);
     }
+
+    const modeChoice = storytimeVideoMode(channel, history);
+    if (!process.env.VIDEO_MODE) process.env.VIDEO_MODE = modeChoice;
+    console.log(`[pipeline] video mode ${process.env.VIDEO_MODE}`);
 
     console.log('[5/8] generating AI visuals...');
     const visuals = await generateVisuals(channel, script, workDir, plan);
@@ -130,7 +153,8 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       console.log(`   -> saved to out/${channel.id}/${stamp}-${channel.format}.mp4`);
     } else {
       console.log('[8/8] uploading to YouTube...');
-      const upload = await uploadToYoutube(channel, {
+      const pillarPlaylist = (channel.pillars || []).find((p) => p.id === topicInfo.pillar)?.playlistId;
+      const upload = await uploadToYoutube({ ...channel, playlistId: pillarPlaylist || channel.playlistId }, {
         videoPath, thumbnailPath: thumbnail.primary,
         title: seo.title, description: seo.description, tags: seo.tags,
         hashtags: seo.hashtags || [], commentCta: seo.commentCta || ''
@@ -144,7 +168,12 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       history.usedTopics.push(topicInfo.trend || topicInfo.topic);
       history.videos.push({
         title: seo.title, url: upload.url, format: channel.format, publishedAt: new Date().toISOString(),
-        ...(topicInfo.sourcePoolItem ? { sourcePoolItem: topicInfo.sourcePoolItem } : {})
+        ...(topicInfo.sourcePoolItem ? { sourcePoolItem: topicInfo.sourcePoolItem } : {}),
+        ...(topicInfo.pillar ? { pillar: topicInfo.pillar } : {}),
+        ...(topicInfo.part > 1 ? { part: topicInfo.part } : {}),
+        shortVariant: shortVariant.id,
+        videoMode: process.env.VIDEO_MODE || 'clips',
+        titleCandidates: seo.titleCandidates || []
       });
       await saveHistory(channel.id, history);
     }
