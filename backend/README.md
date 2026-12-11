@@ -91,22 +91,31 @@ free shorts (14 TeslaTravel + 7 Storytime) is about **$1**, plus $0 for
 pictures. The old half-and-half Storytime clips experiment is no longer the
 default. Set `VIDEO_MODE` to `clips` or `stills` to turn it back on.
 
-TeslaTravel searches, in order, Pexels video, Pixabay video, Wikimedia
-Commons video, keyed stills, Commons images, Openverse, then NASA. Storytime
-searches Pixabay illustrations and vectors, then Openverse, then Commons
-drawings. NASA and stock video are skipped for ages 1–4. Grok writes two or
-three concrete search terms per scene (`Falkirk Wheel`, `canal boat`,
-`gears`). Each term is tried, then shortened, before that shot becomes a
-generated card. A card is only that shot. The same asset is not reused.
+TeslaTravel searches video before stills. Grok names the scene's entity
+(`Baarle-Nassau`) and writes queries that include it (`Baarle-Nassau border
+marking`, `Baarle-Hertog street`) plus a broader fallback. Commons category
+members for that entity come from Wikidata P373 or the Commons sitelink, and
+they are preferred. Then Commons video (`webm`/`ogv`/`mp4`), Openverse video
+when that API answers, Pexels and Pixabay video, then stills, then NASA.
+Storytime stays on illustrations. NASA and stock video are skipped for ages
+1–4. Downloaded clips are cut to at most 6 seconds and the render keeps each
+shot between 3 and 6 seconds.
+
+A hit is dropped when it is a PDF, DjVu, or TIFF, a page scan, an Internet
+Archive book, the wrong shape, or too small. Maps and diagrams are dropped
+unless the query asks for one. Remaining hits need the entity in the title,
+description, categories, or caption. One Grok text call per scene then says
+yes or no from that text. There is no vision call. A miss broadens the query
+and, if nothing relevant remains, that shot becomes a card.
 
 Before upload the run measures the finished file. It aborts, and does not
-publish, when fewer than 80% of scenes have a real photo or clip, when the
-audio peaks below -50 dB, or when the video length is off from the voice by
-more than 2.5 seconds or 12%. More than two card scenes also logs a warning.
-The GitHub job summary lists scene, source, and query. `MOCK_AI=1` without
-`CI_GATE=1` still finishes so a local mock can be all cards. The CI dry-run
-sets `STOCK_FIXTURE=1` and `CI_GATE=1` and renders `channel1 short` with no
-upload.
+publish, when fewer than 80% of scenes have a relevant photo or clip, when
+the audio peaks below -50 dB, or when the video length is off from the voice
+by more than 2.5 seconds or 12%. A scene counts only when a shot passed that
+relevance check. The job summary lists the source, query, score, and reason
+for every shot. `MOCK_AI=1` without `CI_GATE=1` still finishes so a local
+mock can be all cards. The CI dry-run sets `STOCK_FIXTURE=1` and `CI_GATE=1`
+and renders `channel1 short` with no upload.
 
 Commons and Openverse keep CC0, public domain, CC BY, and CC BY-SA, and
 drop NC and ND. CC BY and CC BY-SA are written into the YouTube description
