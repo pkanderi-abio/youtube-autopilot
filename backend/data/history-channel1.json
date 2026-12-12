@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Daycare",
     "padres game",
     "giants game",
     "Exploring Kuwait's Hidden Beaches and Food Scene",
@@ -199,15 +198,10 @@
     "The Volcano That Burns Electric Blue at Night",
     "The Falkirk Wheel Lifts Boats 24 Metres by Balancing Them",
     "The Town Where the Border Cuts Straight Through Living Rooms",
-    "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds"
+    "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
+    "The 660-Ton Ball That Steadies Taipei 101 in the Wind"
   ],
   "videos": [
-    {
-      "title": "The World's Most Expensive Volleyball Court",
-      "url": "https://youtu.be/8FqqHIyxoqU",
-      "format": "short",
-      "publishedAt": "2026-08-13T15:02:08.339Z"
-    },
     {
       "title": "If Tesla Had Invented Gasoline-Powered Cars First",
       "url": "https://youtu.be/pyuRcmVR-zc",
@@ -1941,6 +1935,167 @@
         },
         {
           "title": "A Tailhook and 4 Cables Halt a Jet in 2 Seconds",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Taipei 101's 660-Metric-Ton Ball Swings Against the Tower",
+      "url": "https://youtu.be/D0GL0gn88lM",
+      "format": "short",
+      "publishedAt": "2026-12-12T07:00:48.579Z",
+      "sourcePoolItem": "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
+      "pillar": "howItWorks",
+      "shortVariant": "standard",
+      "videoMode": "free",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 10591308,
+          "kind": "image",
+          "user": "Armand du Plessis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_Tuned_Mass_Damper_2010.jpg",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 136463078,
+          "kind": "image",
+          "user": "Johan Jönsson ( Julle )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_tuned_mass_damper_01.jpg",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 177980579,
+          "kind": "image",
+          "user": "Cycy.12",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_2025.jpg",
+          "query": "Taipei 101",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 103166966,
+          "kind": "image",
+          "user": "Lokseng01",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:View_of_Taipei_101,_a_skyscraper_under_construction,_apartment_buildings,_and_a_temple_at_Wufenpu.jpg",
+          "query": "Taipei 101 skyscraper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 136463079,
+          "kind": "image",
+          "user": "Johan Jönsson ( Julle )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_tuned_mass_damper_02.jpg",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 136463080,
+          "kind": "image",
+          "user": "Johan Jönsson ( Julle )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_tuned_mass_damper_03.jpg",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 136463082,
+          "kind": "image",
+          "user": "Johan Jönsson ( Julle )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_tuned_mass_damper_04.jpg",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 136463084,
+          "kind": "image",
+          "user": "Johan Jönsson ( Julle )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_tuned_mass_damper_06.jpg",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "card",
+          "id": "4-0",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "card",
+          "id": "4-1",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 136463089,
+          "kind": "image",
+          "user": "Johan Jönsson ( Julle )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_tuned_mass_damper_07.jpg",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 136463090,
+          "kind": "image",
+          "user": "Johan Jönsson ( Julle )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Taipei_101_tuned_mass_damper_08.jpg",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "da93475a-c496-4547-8d8f-80bcd00ac614",
+          "kind": "image",
+          "user": "Armand du Plessis",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=10591308",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "da4674b3-11aa-4de3-abe0-e9e3db5ef3ae",
+          "kind": "image",
+          "user": "Johan Jönsson (Julle)",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=136463082",
+          "query": "Taipei 101 tuned mass damper",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Taipei 101's 660-Metric-Ton Ball Swings Against the Tower",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 660-Ton Damper That Shrinks Taipei 101's Wind Sway",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why a 660-Ton Sphere Steadies Taipei 101 in the Wind",
           "score": 6,
           "notes": [
             "over-30",
