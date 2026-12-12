@@ -6,7 +6,7 @@ import { writeFile } from 'fs/promises';
 import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
-import { anchorQueries, chooseRelevant, cleanEntity, judgeRelevance } from './relevance.js';
+import { anchorQueries, chooseRelevant, cleanEntity, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { withRetry } from './retry.js';
 
@@ -69,11 +69,32 @@ export function entityFromScene(scene) {
 }
 
 export function fallbackQueries(scene, kids) {
+  if (kids) {
+    const text = `${scene?.visual || ''} ${scene?.narration || ''} ${scene?.caption || ''}`;
+    return kidsSearchQueries('', [text]);
+  }
   const primary = localQuery(scene, kids);
   const words = primary.split(/\s+/).filter((word) => word !== 'cartoon');
   const extra = words.slice(0, 2).join(' ');
-  const broad = words[0] || (kids ? 'animal' : 'landscape');
+  const broad = words[0] || 'landscape';
   return [...new Set([primary, extra, broad].filter(Boolean))].slice(0, 3);
+}
+
+export function kidsEntityFromText(text) {
+  const queries = kidsSearchQueries('', [text]);
+  return queries.find((query) => !/\bclipart\b/i.test(query)) || queries[0] || 'animal';
+}
+
+// A later shot may reuse a picture already accepted for this video when it
+// shows the same object. A shoe buckle does not stand in for a hen.
+export function reusableIllustration(entity, accepted, kids = false) {
+  for (const item of accepted || []) {
+    if (!item?.image && !item?.clip) continue;
+    if (rejectionReason(item, { kids, entity, query: item.query || '' })) continue;
+    if (!keywordOverlap(entity, item, { kids }).ok) continue;
+    return item;
+  }
+  return null;
 }
 
 export async function stockQueries(channel, script, plan) {
@@ -81,15 +102,23 @@ export async function stockQueries(channel, script, plan) {
   const local = plan.scenes.map((item) => {
     const scene = script.scenes[item.index];
     const queries = fallbackQueries(scene, kids);
-    return { index: item.index, entity: entityFromScene(scene) || queries[0], queries };
+    const text = `${scene.visual || ''} ${scene.narration || ''} ${scene.caption || ''}`;
+    const entity = kids ? kidsEntityFromText(text) : (entityFromScene(scene) || queries[0]);
+    return { index: item.index, entity, queries };
   });
   if (MOCK) return local;
   try {
     const out = await completeJSON(`
-For each scene name the subject the picture must show, then write search queries.
+${kids ? `For each scene name the one object a toddler would point at, in one or two ordinary words.
+Use the rhyme's own word. Do not swap it for a rare synonym, and do not avoid a short everyday word.
+Do not add style words such as cartoon, pastel, shiny, cute, or friendly, and do not name the camera.
+queries[0] is that object, with a color only when the picture depends on the color.
+queries[1] is the object alone.
+queries[2] is the object plus the word clipart.
+No people, no scary subjects, no text in the picture.` : `For each scene name the subject the picture must show, then write search queries.
 The entity is a place, vehicle, machine, or part, such as "Baarle-Nassau", "Falkirk Wheel", "aircraft carrier", or "tailhook". Never a vague word like door, building, street, view, or scene.
 The first two queries must include that entity. The third is a shorter fallback that still names the entity.
-${kids ? 'Ages 1-4. Cartoon objects and animals only. No people, no scary subjects, no text in the picture.' : 'Documentary photograph or clip. No logos, no book pages, no diagrams unless the scene is about a map.'}
+Documentary photograph or clip. No logos, no book pages, no diagrams unless the scene is about a map.`}
 Scenes:
 ${local.map((row) => {
     const scene = script.scenes[row.index];
@@ -104,8 +133,11 @@ Return JSON: {"scenes": [{"index": 0, "entity": "...", "queries": ["...", "...",
     const byIndex = new Map((out.scenes || []).map((row) => [Number(row.index), row]));
     return local.map((row) => {
       const source = byIndex.get(row.index) || {};
-      const entity = cleanEntity(source.entity) || row.entity;
-      const queries = anchorQueries(entity, (source.queries || row.queries).map((query) => cleanQuery(query, { kids })), kids);
+      const rawEntity = cleanEntity(source.entity) || row.entity;
+      const queries = anchorQueries(rawEntity, (source.queries || row.queries).map((query) => cleanQuery(query, { kids })), kids);
+      const entity = kids
+        ? (queries.find((query) => !/\bclipart\b/i.test(query)) || rawEntity)
+        : rawEntity;
       return { index: row.index, entity, queries };
     });
   } catch (error) {
@@ -162,6 +194,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     return [row.index, { entity, queries: anchorQueries(entity, row.queries || [], kids) }];
   }));
   let clips = 0;
+  const accepted = [];
   const GENTLE_CAMERAS = ['push-in', 'pan-right', 'pan-left', 'pull-out', 'tilt-up'];
   const suffixes = ['close up', 'wide shot', 'detail'];
   const categoryCache = new Map();
@@ -257,7 +290,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
         });
       }
       const verdicts = await judgeRelevance(`${scene.narration || ''} ${scene.visual || ''}`, meta.entity, groups);
-      const picked = chooseRelevant(meta.entity, groups, verdicts, used);
+      const picked = chooseRelevant(meta.entity, groups, verdicts, used, { kids });
       for (const group of groups) group.hit = picked.get(group.shot) || null;
     }
     const shots = [];
@@ -268,8 +301,37 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       } else if (group.hit) {
         try {
           visual = await materialize(item, group.shot, group.hit);
+          accepted.push({
+            ...group.hit,
+            image: visual.image,
+            clip: visual.clip,
+            camera: visual.camera,
+            pace: visual.pace,
+            score: visual.score
+          });
         } catch (error) {
           console.warn(`[stock] scene ${item.index} shot ${group.shot} failed (${error.message}) - generated motion`);
+        }
+      }
+      if (!visual) {
+        const prior = reusableIllustration(meta.entity, accepted, kids);
+        if (prior) {
+          providers[prior.provider] = (providers[prior.provider] || 0) + 1;
+          sources.push({
+            provider: prior.provider, id: prior.id, kind: prior.kind || 'image', user: prior.user || '',
+            pageUrl: prior.pageUrl || '', query: prior.query || '', license: prior.license || ''
+          });
+          visual = {
+            image: prior.image,
+            clip: prior.clip,
+            camera: prior.camera || GENTLE_CAMERAS[(item.index + group.shot) % GENTLE_CAMERAS.length],
+            pace: prior.pace || 0.85,
+            real: true,
+            relevant: true,
+            score: prior.score || 1,
+            reason: 'reused on-topic illustration'
+          };
+          console.log(`[stock] scene ${item.index} shot ${group.shot}: reused ${prior.provider} ${prior.id} for "${meta.entity}"`);
         }
       }
       if (!visual) visual = await motionCard(item.index, group.shot);

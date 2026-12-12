@@ -21,7 +21,139 @@ export function cleanEntity(text) {
   return String(text || '').replace(/[^a-zA-Z0-9 \-]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 80);
 }
 
+// Style, camera, and mood words that made Storytime queries miss. "cartoon red
+// doorknocker round door pastel cartoon" returns nothing; "door knocker" and
+// "hen clipart" do not.
+const KIDS_DROP = new Set([
+  'cartoon', 'cartoons', 'illustration', 'illustrations', 'drawing', 'drawings', 'vector', 'clipart', 'clip', 'art',
+  'pastel', 'shiny', 'friendly', 'plump', 'cute', 'adorable', 'whimsical', 'colorful', 'colourful', 'bright', 'soft',
+  'gentle', 'sunny', 'happy', 'smiling', 'waving', 'simple', 'flat', 'digital', 'painted', 'watercolor', 'watercolour',
+  'sketch', 'animated', 'animation', 'style', 'styles',
+  'close', 'wide', 'shot', 'shots', 'detail', 'overhead', 'angle', 'lighting', 'cinematic', 'view', 'scene', 'frame',
+  'background', 'foreground', 'picture', 'image', 'video',
+  'lifted', 'lifting', 'standing', 'sitting', 'looking', 'showing', 'holding', 'picked', 'picking',
+  'straight', 'row', 'rows', 'along', 'each', 'step', 'steps', 'very', 'little', 'small', 'large', 'huge', 'tiny', 'round',
+  'scary', 'spooky', 'dark', 'toddler', 'baby', 'child', 'children', 'kids', 'nursery', 'playful', 'cheerful',
+  'big', 'fat', 'from', 'with', 'that', 'this', 'into', 'over', 'near', 'and', 'the', 'for'
+]);
+
+const KIDS_COLORS = new Set(['red', 'blue', 'green', 'yellow', 'pink', 'purple', 'orange', 'black', 'white', 'brown', 'gold', 'grey', 'gray']);
+
+// When a title starts with a sound ("Baa Baa Black Sheep"), the picture is the
+// animal, not the first word. Used only to pick among words already in the text.
+const KIDS_OBJECTS = new Set([
+  'sheep', 'lamb', 'hen', 'chicken', 'duck', 'cow', 'pig', 'dog', 'cat', 'horse', 'bird', 'mouse', 'frog', 'fish', 'bee',
+  'star', 'moon', 'sun', 'shoe', 'door', 'knocker', 'stick', 'sticks', 'grass', 'tree', 'flower', 'cake', 'ball',
+  'hat', 'bed', 'bus', 'car', 'train', 'boat', 'egg', 'wool', 'bear', 'fox', 'owl', 'spider', 'clock', 'bridge'
+]);
+
+const KIDS_ALIAS = {
+  hen: ['hen', 'chicken'],
+  chicken: ['chicken', 'hen'],
+  duck: ['duck', 'duckling'],
+  stick: ['stick'],
+  sticks: ['stick'],
+  shoe: ['shoe'],
+  buckle: ['buckle'],
+  knocker: ['knocker', 'doorknocker'],
+  door: ['door'],
+  sheep: ['sheep', 'lamb'],
+  lamb: ['lamb', 'sheep'],
+  star: ['star'],
+  cow: ['cow'],
+  pig: ['pig'],
+  dog: ['dog', 'puppy'],
+  cat: ['cat', 'kitten'],
+  bird: ['bird'],
+  mouse: ['mouse', 'mice'],
+  fish: ['fish'],
+  frog: ['frog'],
+  bus: ['bus'],
+  car: ['car'],
+  sun: ['sun'],
+  moon: ['moon'],
+  egg: ['egg'],
+  bee: ['bee'],
+  grass: ['grass'],
+  tree: ['tree'],
+  flower: ['flower'],
+  cake: ['cake'],
+  ball: ['ball'],
+  book: ['book'],
+  hat: ['hat'],
+  bed: ['bed']
+};
+
+export function normalizeKidsText(text) {
+  return String(text || '')
+    .replace(/door\s*-?\s*knockers?/gi, 'door knocker')
+    .replace(/\b(kindling|firewood)\b/gi, 'sticks')
+    .replace(/[^a-zA-Z0-9 ]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+export function kidsConcreteWords(text) {
+  const seen = [];
+  for (const word of normalizeKidsText(text).toLowerCase().split(/[^a-z0-9]+/)) {
+    if (word.length < 3 || KIDS_DROP.has(word) || seen.includes(word)) continue;
+    seen.push(word);
+  }
+  return seen;
+}
+
+function kidsCompound(nouns) {
+  const pairs = [['door', 'knocker'], ['shoe', 'buckle'], ['shoe', 'lace']];
+  for (const [left, right] of pairs) {
+    if (nouns.includes(left) && nouns.includes(right)) return `${left} ${right}`;
+  }
+  return '';
+}
+
+// "shoe buckle" clip art is flags and alphabets. "shoe clipart" is a shoe.
+// "door knocker" clip art is a knocker, so that compound stays whole.
+function kidsHead(nouns, compound) {
+  if (compound === 'shoe buckle' || compound === 'shoe lace') return 'shoe';
+  if (compound) return compound;
+  return nouns.find((word) => KIDS_OBJECTS.has(word)) || nouns[0] || 'animal';
+}
+
+// Specific phrase, the object alone, then a child-safe clip-art query.
+// Colors stay off the clip-art search: "yellow hen cartoon" matches nothing,
+// and "hen clipart" matches a hen drawing.
+export function kidsSearchQueries(entity, queries = []) {
+  const fromEntity = kidsConcreteWords(entity);
+  const fromQueries = kidsConcreteWords((queries || []).join(' '));
+  const source = fromEntity.length ? fromEntity : fromQueries;
+  const color = [...fromEntity, ...fromQueries].find((word) => KIDS_COLORS.has(word));
+  const nouns = source.filter((word) => !KIDS_COLORS.has(word));
+  const compound = kidsCompound(nouns);
+  const head = kidsHead(nouns, compound);
+  const alone = head;
+  const out = [];
+  const push = (value) => {
+    const text = String(value || '').replace(/\s+/g, ' ').trim();
+    if (text && !out.includes(text)) out.push(text);
+  };
+  const specific = color && !String(head).includes(' ') ? `${color} ${alone}` : alone;
+  push(specific);
+  push(alone);
+  push(`${head} clipart`);
+  return out.slice(0, 3);
+}
+
+export function kidsSubjectTokens(entity) {
+  const words = kidsConcreteWords(entity);
+  const nouns = words.filter((word) => !KIDS_COLORS.has(word));
+  const compound = kidsCompound(nouns);
+  const head = kidsHead(nouns, compound);
+  const parts = String(head).split(/\s+/).filter(Boolean);
+  const tokens = parts.flatMap((part) => KIDS_ALIAS[part] || [part]);
+  return [...new Set(tokens)];
+}
+
 export function anchorQueries(entity, queries, kids = false) {
+  if (kids) return kidsSearchQueries(entity, queries);
   const name = cleanEntity(entity);
   const lead = name.toLowerCase().split(/[^a-z0-9]+/).find((word) => word.length >= 4) || '';
   const cleaned = (queries || []).map((query) => String(query || '').replace(/\s+/g, ' ').trim()).filter(Boolean);
@@ -66,7 +198,8 @@ export function spacedCompounds(text) {
   return [...new Set(out)];
 }
 
-export function shotSearchQueries(queries, entity) {
+export function shotSearchQueries(queries, entity, { kids = false } = {}) {
+  if (kids) return kidsSearchQueries(entity, queries);
   const out = [];
   const push = (value) => {
     const text = String(value || '').replace(/\s+/g, ' ').trim();
@@ -129,12 +262,13 @@ export function usableWikidataHit(entity, hit) {
 function infographicTitle(title) {
   const name = String(title || '').replace(/^File:/i, '');
   if (/\b(list of|lista di|liste der|countries who|countries that|countries which|infographic|comparison|coat of arms|locator map)\b/i.test(name)) return true;
+  if (/\bincorporated and unincorporated\b/i.test(name)) return true;
   if (/\boperators\b|operators\.(png|jpe?g|gif|svg|webp)/i.test(name)) return true;
   if (/\bin servizio\b/i.test(name)) return true;
   return false;
 }
 
-export function rejectionReason(hit, { query = '', kids = false, mediaOnly = false } = {}) {
+export function rejectionReason(hit, { query = '', kids = false, mediaOnly = false, entity = '' } = {}) {
   if (!hit) return 'empty';
   const title = String(hit.title || '');
   const categories = String(hit.categories || '');
@@ -158,13 +292,46 @@ export function rejectionReason(hit, { query = '', kids = false, mediaOnly = fal
   }
   if (knownSize && !reasonableAspect(hit.width, hit.height)) return 'aspect';
   if (infographicTitle(title)) return 'map or diagram';
-  if (!mediaOnly && !kids && !/\b(map|diagram)\b/i.test(query) && /\b(map|diagram|schematic|chart|blueprint|floor plan)\b/i.test(blob)) {
+  if (!mediaOnly && !/\b(map|diagram)\b/i.test(query) && /\b(map|diagram|schematic|chart|blueprint|floor plan)\b/i.test(blob)) {
     return 'map or diagram';
   }
+  if (kids && !mediaOnly && kidsOffTopic(entity, hit)) return 'off topic';
   return '';
 }
 
-export function keywordOverlap(entity, hit) {
+const KIDS_OFF_TOPIC = /\b(usb|barbecue|bbq|hockey|lacrosse|ice-?cream|chocolate|selfie|gun|rifle|pistol|beer|wine|cigarette|nude|gore|horror|logo|wordmark|screenshot|lease|restaurant|county)\b/i;
+
+function kidsOffTopic(entity, hit) {
+  const blob = `${hit?.title || ''} ${hit?.categories || ''} ${hit?.description || ''}`.toLowerCase();
+  const subject = String(entity || '').toLowerCase();
+  if (/\b(portrait|selfie|businessman|businesswoman)\b/.test(blob)) return true;
+  if (/\bcartoon\s+(?:man|woman|guy)\b/.test(blob)) return true;
+  if (/\b(woman|women)\b/.test(blob)) return true;
+  const found = blob.match(KIDS_OFF_TOPIC) || [];
+  return found.some((word) => !subject.includes(word));
+}
+
+function kidsWordHit(token, hit) {
+  const hay = hayText(hit);
+  const escaped = String(token || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  if (!escaped) return false;
+  const re = new RegExp(`(?:^|[^a-z0-9])${escaped}(?:s|es)?(?:[^a-z0-9]|$)`);
+  if (re.test(hay)) return true;
+  // "door knocker" still matches the closed form. Short words stay on a
+  // boundary so "hen" does not match "Henning".
+  if (token.length >= 6 && hay.replace(/[^a-z0-9]+/g, '').includes(token)) return true;
+  return false;
+}
+
+export function keywordOverlap(entity, hit, { kids = false } = {}) {
+  if (kids) {
+    const tokens = kidsSubjectTokens(entity);
+    if (!tokens.length) return { score: 0, ok: false, reason: 'no entity' };
+    const matched = tokens.filter((token) => kidsWordHit(token, hit));
+    const ok = matched.length > 0;
+    const lead = tokens[0];
+    return { score: ok ? matched.length / tokens.length : 0, ok, reason: ok ? 'keyword overlap' : `missing ${lead}` };
+  }
   const tokens = distinctiveTokens(entity);
   const strong = tokens.filter((token) => token.length >= 6);
   if (!tokens.length) return { score: 0, ok: false, reason: 'no entity' };
@@ -233,13 +400,14 @@ function descriptiveText(hit) {
   return `${title} ${hit?.caption || ''} ${hit?.description || ''} ${hit?.categories || ''}`.replace(/\s+/g, ' ').trim();
 }
 
-export function chooseRelevant(entity, groups, verdicts = [], used = new Set()) {
+export function chooseRelevant(entity, groups, verdicts = [], used = new Set(), { kids = false } = {}) {
   const taken = new Set(used);
   const chosen = new Map();
   for (const group of groups) {
     const options = (group.candidates || []).map((candidate, index) => {
-      const check = keywordOverlap(entity, candidate);
-      const fallback = keywordFallbackOk(entity, candidate);
+      if (kids && kidsOffTopic(entity, candidate)) return null;
+      const check = keywordOverlap(entity, candidate, { kids });
+      const fallback = kids ? check : keywordFallbackOk(entity, candidate);
       const verdict = verdicts.find((item) => Number(item.shot) === group.shot && Number(item.index) === index);
       const stockWithoutText = (candidate.provider === 'pexels' || candidate.provider === 'pixabay') && !descriptiveText(candidate);
       const sceneStrong = fallback.ok && Number(candidate.sceneScore) >= 0.99;

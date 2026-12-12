@@ -113,8 +113,7 @@ Commons category. The entity alone is searched before a card. A landing or
 bolter query prefers an in-action photo over a museum close-up. Commons video
 search logs how many webm, ogv, and mp4 files came back. There is no vision
 call. A shot whose text already contains every scene word still counts when the
-model says no. Otherwise a miss becomes a card. Storytime stays on illustrations. NASA and stock video
-are skipped for ages 1–4. Downloaded clips are cut to at most 6 seconds and
+model says no. Otherwise a miss becomes a card. Storytime stays on illustrations and does not search NASA or stock video. With no Pixabay or Pexels key, each kids shot searches Openverse `category=illustration` and Wikimedia Commons clip art (`illustration filetype:bitmap`, plus `filetype:drawing` kept from the PNG thumb). The queries are the object in ordinary words, that object alone, then the object plus `clipart`. Style words and a second `cartoon` are removed, and a rare synonym such as kindling is searched as sticks. A later shot can reuse an illustration already accepted for the same object. An off-topic hit, a scan, or a locator map is still rejected, and the 80% gate is unchanged. Downloaded clips are cut to at most 6 seconds and
 the render keeps each shot between 3 and 6 seconds.
 
 Before upload the run measures the finished file. It aborts, and does not

@@ -8,10 +8,12 @@ import {
   normalizeCommons,
   normalizeNasa,
   normalizeOpenverse,
+  cleanQuery,
   searchForShot,
   searchFree
 } from '../src/lib/stock.js';
-import { anchorQueries, chooseRelevant, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { anchorQueries, chooseRelevant, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { reusableIllustration } from '../src/lib/freeVisuals.js';
 import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
 import { isTransientError } from '../src/lib/retry.js';
@@ -542,5 +544,187 @@ describe('imagery relevance', () => {
     assert.equal(compactAnswers.length, 1);
     assert.equal(compactAnswers[0].index, 2);
     assert.equal(compactAnswers[0].yes, true);
+  });
+});
+
+describe('kids illustrations', () => {
+  it('drops style words and does not search a repeated cartoon', () => {
+    assert.equal(cleanQuery('cartoon shiny red shoe buckle close cartoon', { kids: true }), 'red shoe buckle cartoon');
+    assert.equal(cleanQuery('cartoon red doorknocker round door pastel cartoon', { kids: true }), 'red door knocker cartoon');
+    assert.equal(cleanQuery('cartoon kindling sticks lifted from sunny cartoon', { kids: true }), 'sticks cartoon');
+    const shark = cleanQuery('scary shark!!!', { kids: true });
+    assert.match(shark, /cartoon/);
+    assert.equal((shark.match(/cartoon/g) || []).length, 1);
+    assert.deepEqual(
+      kidsSearchQueries('yellow hen', ['plump friendly cartoon yellow hen waving cartoon']),
+      ['yellow hen', 'hen', 'hen clipart']
+    );
+    const sticks = kidsSearchQueries('kindling', ['cartoon kindling row straight green grass cartoon']);
+    assert.equal(sticks.includes('kindling') || sticks.includes('grass'), false);
+    assert.ok(sticks.includes('sticks clipart'));
+    assert.equal(keywordOverlap('yellow hen', { title: 'Hen clipart vector', categories: 'cartoon|chicken' }, { kids: true }).ok, true);
+    assert.equal(keywordOverlap('hen', { title: 'Otter Tail County Henning Highlight' }, { kids: true }).ok, false);
+    assert.equal(keywordOverlap('hen', { title: 'Shoe buckle' }, { kids: true }).ok, false);
+    assert.equal(keywordOverlap('yellow hen', { title: 'Chicken clipart, farm animal' }, { kids: true }).ok, true);
+  });
+
+  it('keeps a later clip-art hit when the first kids query has no relevant illustration', async () => {
+    const urls = [];
+    const fetchImpl = async (url, options) => {
+      const target = decodeURIComponent(String(url));
+      urls.push(target);
+      assert.match(options.headers['User-Agent'], /YouTubeAutopilot/);
+      if (target.includes('api.openverse.org')) {
+        if (!target.includes('clipart')) {
+          return {
+            ok: true,
+            status: 200,
+            json: async () => ({
+              results: [
+                {
+                  id: 'map1',
+                  title: 'Otter Tail County Minnesota Incorporated and Unincorporated areas Henning Highlight',
+                  url: 'https://openverse.example/map.jpg',
+                  license: 'by-sa',
+                  license_version: '4.0',
+                  width: 1200,
+                  height: 900,
+                  category: 'illustration'
+                },
+                {
+                  id: 'shoe1',
+                  title: 'Shoe buckle',
+                  url: 'https://openverse.example/shoe.jpg',
+                  license: 'cc0',
+                  width: 1600,
+                  height: 1400,
+                  category: 'illustration',
+                  tags: [{ name: 'shoe' }]
+                }
+              ]
+            })
+          };
+        }
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            results: [
+              {
+                id: 'hen1',
+                title: 'Hen clipart vector',
+                url: 'https://openverse.example/hen.jpg',
+                license: 'cc0',
+                width: 4000,
+                height: 4000,
+                category: 'illustration',
+                tags: [{ name: 'cartoon' }, { name: 'chicken' }]
+              },
+              {
+                id: 'usb1',
+                title: 'USB stick clipart',
+                url: 'https://openverse.example/usb.jpg',
+                license: 'cc0',
+                width: 4000,
+                height: 4000,
+                category: 'illustration'
+              }
+            ]
+          })
+        };
+      }
+      if (target.includes('commons.wikimedia.org')) {
+        return {
+          ok: true,
+          status: 200,
+          json: async () => ({
+            query: {
+              pages: {
+                5: {
+                  pageid: 5,
+                  title: 'File:Hen book scan.pdf',
+                  imageinfo: [{
+                    url: 'https://upload.wikimedia.org/hen.pdf',
+                    mime: 'application/pdf',
+                    width: 1200,
+                    height: 1600,
+                    extmetadata: {
+                      LicenseShortName: { value: 'Public domain' },
+                      ImageDescription: { value: 'A yellow hen in a scanned book' }
+                    }
+                  }]
+                },
+                6: {
+                  pageid: 6,
+                  title: 'File:Rooster and hen silhouette.svg',
+                  imageinfo: [{
+                    url: 'https://upload.wikimedia.org/hen.svg',
+                    thumburl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Rooster_and_hen_silhouette.svg/1280px-Rooster_and_hen_silhouette.svg.png',
+                    mime: 'image/svg+xml',
+                    width: 564,
+                    height: 576,
+                    thumbwidth: 1280,
+                    thumbheight: 1307,
+                    descriptionurl: 'https://commons.wikimedia.org/wiki/File:Rooster_and_hen_silhouette.svg',
+                    extmetadata: {
+                      LicenseShortName: { value: 'CC0' },
+                      ImageDescription: { value: 'rooster with hen' }
+                    }
+                  }]
+                }
+              }
+            }
+          })
+        };
+      }
+      return { ok: true, status: 200, json: async () => ({ results: [], query: { pages: {} }, hits: [], videos: [] }) };
+    };
+    const hits = await searchForShot({
+      queries: ['plump friendly cartoon yellow hen waving cartoon'],
+      entity: 'yellow hen',
+      kids: true,
+      fetchImpl
+    });
+    assert.equal(hits[0].id, 'hen1');
+    assert.equal(hits.some((hit) => hit.id === 'map1' || hit.id === 'shoe1' || hit.id === 'usb1' || hit.id === 5), false);
+    assert.equal(hits.some((hit) => hit.id === 6), true);
+    assert.equal(hits.find((hit) => hit.id === 6).mime, 'image/png');
+    const openverse = urls.filter((url) => url.includes('api.openverse.org'));
+    assert.equal(openverse[0].includes('clipart'), false);
+    assert.ok(openverse.some((url) => url.includes('clipart') && url.includes('category=illustration')));
+    assert.equal(urls.some((url) => url.includes('nasa.gov') || url.includes('videos/search') || url.includes('pastel') || url.includes('plump') || url.includes('kindling')), false);
+    assert.equal(urls.some((url) => url.includes('(filetype:')), false);
+    assert.ok(urls.some((url) => url.includes('filetype:drawing')));
+    const chosen = chooseRelevant('yellow hen', [{
+      shot: 0,
+      candidates: [
+        { provider: 'openverse', id: 'shoe1', kind: 'image', title: 'Shoe buckle', query: 'yellow hen', sceneScore: 1 },
+        ...hits
+      ]
+    }], [], new Set(), { kids: true });
+    assert.equal(chosen.get(0).id, 'hen1');
+    const sticks = chooseRelevant('sticks', [{
+      shot: 0,
+      candidates: [{ provider: 'openverse', id: 'usb1', kind: 'image', title: 'USB stick clipart', query: 'sticks', sceneScore: 1, width: 4000, height: 4000, mime: 'image/jpeg' }]
+    }], [], new Set(), { kids: true });
+    assert.equal(sticks.size, 0);
+    const hen = { provider: 'openverse', id: 'hen1', title: 'Hen clipart vector', categories: 'chicken', image: '/tmp/hen.jpg', width: 4000, height: 4000, mime: 'image/jpeg' };
+    const shoe = { provider: 'openverse', id: 'shoe1', title: 'Shoe buckle', image: '/tmp/shoe.jpg', width: 1600, height: 1400, mime: 'image/jpeg' };
+    assert.equal(reusableIllustration('yellow hen', [shoe], true), null);
+    assert.equal(reusableIllustration('yellow hen', [shoe, hen], true).id, 'hen1');
+    const passed = assessGate({
+      scenes: [...Array.from({ length: 4 }, () => ({ imagery: 'real', relevant: true })), { imagery: 'card', relevant: false }],
+      audioSeconds: 25,
+      videoSeconds: 25,
+      maxVolumeDb: -12
+    });
+    assert.equal(passed.ok, true);
+    const missed = assessGate({
+      scenes: [{ imagery: 'real', relevant: true }, ...Array.from({ length: 4 }, () => ({ imagery: 'card', relevant: false }))],
+      audioSeconds: 25,
+      videoSeconds: 25,
+      maxVolumeDb: -12
+    });
+    assert.equal(missed.ok, false);
   });
 });
