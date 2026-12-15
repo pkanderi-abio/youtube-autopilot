@@ -3,7 +3,7 @@
 // The model check is text only: title, description, and categories.
 
 import { completeJSON, MOCK, parseJsonLoose } from './llm.js';
-import { groqModel, setUsageStage } from './groq.js';
+import { geminiModel, setUsageStage } from './gemini.js';
 
 export const RELEVANCE_THRESHOLD = 0.5;
 export const CANDIDATES_PER_SHOT = 4;
@@ -550,10 +550,7 @@ async function askRelevance(prompt) {
   try {
     const out = await completeJSON(prompt, {
       maxTokens: 800,
-      temperature: 0,
       schema: RELEVANCE_SCHEMA,
-      schemaName: 'relevance',
-      reasoning: 'low',
       mock: () => ({ answers: [] })
     });
     const answers = normalizeRelevanceAnswers(out?.answers);
@@ -574,7 +571,7 @@ export async function judgeRelevance(rows) {
   if (!rows?.length || MOCK) return [];
   setUsageStage('relevance');
   const prompt = relevancePrompt(rows);
-  console.log(`[stock] relevance checking ${rows.length} candidates in one call (${groqModel()})`);
+  console.log(`[stock] relevance checking ${rows.length} candidates in one call (${geminiModel()})`);
   let answers = [];
   try {
     answers = await askRelevance(prompt);

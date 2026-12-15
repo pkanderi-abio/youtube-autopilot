@@ -5,10 +5,10 @@ Guidance for Claude Code when working in this repository.
 ## Project overview
 
 - **`backend/`** — scheduled pipeline that makes **AI-generated videos**
- and publishes them with **no human review**, at **no cost**. Groq's free
- tier is the only model provider: topic → storyboard script → SEO → edit
+ and publishes them with **no human review**, at **no cost**. Gemini's
+ free tier is the only model provider: topic → storyboard script → SEO → edit
  plan → per-scene Edge voice → free stock/illustration visuals → ffmpeg
- render of that plan → thumbnail → YouTube upload. Requires `GROQ_API_KEY`.
+ render of that plan → thumbnail → YouTube upload. Requires `GEMINI_API_KEY`.
   Three channels (`channel1` TeslaTravel facts, `channel2` Storytime Fables
   toddler content, `channel3` History Unearthed long-form documentaries
   whose daily Shorts tease the newest long), each on its own cron.
@@ -32,25 +32,29 @@ node src/run-pipeline.js channel2 long --dry-run "--topic=Humpty Dumpty"
 npm run get-token | npm run fetch-analytics
 ```
 
-No test suite/linter. Validate a change with `npm run mock` for both
-channels and both formats (4 runs) and look at frames from `out/`.
+No linter. Run `npm test`, then validate a change with `npm run mock` for all
+three channels and look at frames from `out/`.
 
 ## Providers
 
 | | Provider |
 |---|---|
-| LLM (topic, script, SEO, fact-check, edit plan, relevance) | Groq chat completions (free tier), default `openai/gpt-oss-120b` (`GROQ_MODEL`) |
+| LLM (topic, script, SEO, fact-check, edit plan, relevance) | Gemini through its OpenAI-compatible endpoint (free tier), default `gemini-3.8-flash` (`GEMINI_MODEL`) |
 | Visuals | Free only: Pexels/Pixabay/Commons/Openverse/NASA stock, free illustrations, title cards (`freeVisuals.js`). No paid image or video model |
 | Voice | Edge TTS (msedge-tts) only — an Edge outage fails the run |
 | Edit execution | ffmpeg. Invalid model JSON falls back to the deterministic cut, not another model |
 
-`GROQ_API_KEY` is required unless `MOCK_AI=1`. The free tier is about 8k
-tokens/minute and 100 requests/day, shared by local dry runs and CI: per-minute 429s wait out Retry-After (up to 8 attempts);
-the per-day cap and billing blocks fail the run. A failed dry run keeps its
+`GEMINI_API_KEY` is required unless `MOCK_AI=1`. The free tier limits
+requests and tokens per minute, and requests per day (reset at midnight
+Pacific). Limits are per Google project, shared by local dry runs and CI, and
+shown at https://aistudio.google.com/rate-limit. Per-minute 429s wait as long
+as Google asks (up to 8 attempts); the daily limit fails the run. Gemini always
+thinks, and that counts against `max_tokens`, so the client adds headroom.
+Don't send `temperature`: Gemini 3.6 and later ignore it. A failed dry run keeps its
 answers in `out/<channel>/resume-<format>.json`, and the same command resumes
 from them (`--fresh` starts over); publishing runs never reuse answers. Don't raise scene counts
 or `maxTokens` without checking a long-form dry run still fits the daily
-token budget across all channels.
+request limit across all channels.
 
 ## Architecture
 
@@ -109,14 +113,14 @@ publishedAt,sourcePoolItem?}]`), shared by both formats of a channel.
 
 `.github/workflows/pipeline.yml`: one cron line per (channel, format) and a
 matching case in the `plan` job; `workflow_dispatch` takes `channel` /
-`format`. Model override via repo **variable** `GROQ_MODEL`.
+`format`. Model override via repo **variable** `GEMINI_MODEL`.
 
 ## Conventions
 
 - ES modules; paths resolved relative to `backend/` (`path.resolve('config/...')`).
-- `.env` is local only; CI uses repo secret `GROQ_API_KEY` plus `YT_CLIENT_ID`,
- `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN_CHANNEL1/2`.
+- `.env` is local only; CI uses repo secret `GEMINI_API_KEY` plus `YT_CLIENT_ID`,
+ `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN_CHANNEL1/2/3`.
 - Every LLM call passes a `mock` so `MOCK_AI=1` keeps the whole pipeline
  runnable offline — add one to any new call. Tests live in `backend/test` and
- must not call Groq; `npm test` from `backend/`.
+ must not call Gemini; `npm test` from `backend/`.
 - `channels.json` `name` doesn't rename the real YouTube channel.

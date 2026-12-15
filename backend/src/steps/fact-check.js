@@ -8,8 +8,7 @@
 // The run aborts when a cut can't fix it: the title, the description, the
 // opening scene, or too little script left.
 //
-// Batches stay under the free tier's tokens-per-minute cap, but large,
-// because it also caps requests per day.
+// Batches are large because the free tier caps requests per day.
 import { limitsFor } from './2-script.js';
 import { completeJSON } from '../lib/llm.js';
 
@@ -187,7 +186,6 @@ export async function factCheckPackage(channel, script, seo, { knownFact = '', c
       const part = { indices, meta: metaOpen && n === 0 };
       const verdict = readVerdict(await complete(prompt(channel, script, seo, part, knownFact), {
         maxTokens: 2200,
-        temperature: 0.2,
         mock: () => ({ ok: true })
       }), part, seo, check === MAX_CHECKS);
       verdict.scenes.forEach((i) => nextOpen.add(i));

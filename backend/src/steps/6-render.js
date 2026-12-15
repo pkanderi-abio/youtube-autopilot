@@ -1,6 +1,6 @@
 // Step 6 - render. The edit plan (the model, or the deterministic default) picks
-// scene order, which scenes survive, the camera move, the transition, the
-// caption chunk size, and the breath between lines. Each kept scene becomes
+// scene order, which scenes survive, the camera move, the transition,
+// and the breath between lines. Each kept scene becomes
 // a segment of exactly its narration plus that breath. Segments are hard-cut
 // or faded at their own edges (so the concat stays the same length as the
 // audio) and muxed with the voice track.

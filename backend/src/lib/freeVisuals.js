@@ -7,7 +7,7 @@ import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
 import { anchorQueries, autoAccept, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
-import { setUsageStage } from './groq.js';
+import { setUsageStage } from './gemini.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { withRetry } from './retry.js';
 
@@ -188,7 +188,6 @@ async function askKeywords(local, script, kids, complete) {
       try {
         const out = await complete(keywordPrompt(rows, script, kids), {
           maxTokens: 1600,
-          temperature: 0.2,
           mock: () => ({ scenes: rows })
         });
         answers = Array.isArray(out?.scenes) ? out.scenes : [];

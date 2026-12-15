@@ -28,7 +28,7 @@ describe('pipeline helpers', () => {
         id: 'demo',
         format: 'short',
         formats: {
-          long: { captions: false },
+          long: { voiceRate: '-8%' },
           short: { publish: false }
         }
       }
@@ -56,11 +56,11 @@ describe('pipeline helpers', () => {
       await withChannelsFile(channels, async () => {
         const long = await loadChannel('demo', 'long');
         assert.equal(long.format, 'long');
-        assert.equal(long.captions, false);
+        assert.equal(long.voiceRate, '-8%');
         const short = await loadChannel('demo');
         assert.equal(short.format, 'short');
         assert.equal(short.publish, false);
-        assert.equal(short.captions, undefined);
+        assert.equal(short.voiceRate, undefined);
       });
     });
   });

@@ -64,8 +64,9 @@ describe('retry helpers', () => {
       assert.equal(resolveRetryDelayMs(4), 16_000);
     });
 
-    it('parses the "try again in" body hint', () => {
-      assert.equal(bodyRetrySeconds('Please try again in 2m10.5s.'), '131');
+    it('parses the retry hints in a Gemini error body', () => {
+      assert.equal(bodyRetrySeconds('{"retryDelay": "34s"}'), '35');
+      assert.equal(bodyRetrySeconds('Please retry in 34.07s.'), '35');
     });
 
     it('honours an HTTP-date Retry-After header and clamps it', () => {
