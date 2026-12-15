@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-import { factBatches, factCheckPackage, readVerdict, MAX_CHECKS } from '../src/steps/fact-check.js';
+import { factBatches, factCheckPackage, readVerdict, scrubVisualNames, MAX_CHECKS } from '../src/steps/fact-check.js';
 import { expandNote } from '../src/steps/2-script.js';
 
 const channel = { name: 'History', niche: 'history', format: 'long', longLimits: { minWords: 100 } };
@@ -104,5 +104,31 @@ describe('short section retry', () => {
     const note = expandNote([{ narration: 'Romans mixed lime with ash.' }], 150);
     assert.match(note, /only 5 words, at least 145 too few/);
     assert.match(note, /Romans mixed lime with ash/);
+  });
+});
+
+describe('scrubVisualNames', () => {
+  const names = (narration, visuals, style) => {
+    const script = { visualBible: 'Dr. Elena Marquez in field gear', scenes: visuals.map((visual) => ({ narration, visual })) };
+    scrubVisualNames({ contentStyle: style }, script);
+    return [script.visualBible, ...script.scenes.map((s) => s.visual)].join(' | ');
+  };
+
+  it('removes an invented expert everywhere, with or without the title', () => {
+    const out = names('Researchers study the wall.', ['Shot of Dr. Elena Marquez kneeling', 'Wall examined by Elena Marquez in Ostia', 'Prof. Luca Bianchi at a bench']);
+    assert.equal(out, 'a researcher in field gear | Shot of a researcher kneeling | Wall examined by a researcher in Ostia | a researcher at a bench');
+  });
+
+  it('keeps a historical figure the narration names, places, and nursery characters', () => {
+    const kept = names('John Snow maps the outbreak.', ['Dr. John Snow on Broad Street', 'The Pantheon in Rome']);
+    assert.match(kept, /Dr\. John Snow on Broad Street \| The Pantheon in Rome/);
+    assert.match(names('', ['Doctor Foster in the rain'], 'babyLearning'), /Doctor Foster/);
+  });
+
+  it('runs on a script that passes the fact check', async () => {
+    const script = makeScript(3);
+    script.scenes[1].visual = 'Dr. Elena Marquez in a lab';
+    const out = await factCheckPackage(channel, script, makeSeo(), { complete: fakeModel([]).complete });
+    assert.equal(out.script.scenes[1].visual, 'a researcher in a lab');
   });
 });

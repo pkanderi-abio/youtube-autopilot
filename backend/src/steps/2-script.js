@@ -72,11 +72,18 @@ function voiceRules(channel) {
 - Write only spoken words: no stage directions, labels, emojis or parentheticals.${brief}`;
 }
 
+// Asking a facts channel for "recurring characters" made the model invent
+// named scientists, and the picture search then found real people.
+function bibleSubjects(channel) {
+  return channel.contentStyle === 'babyLearning' ? 'characters/places/objects' : 'places, objects, and light (no people)';
+}
+
 function visualRules(channel) {
   return `Each scene's "visual" is a standalone prompt for an AI image generator:
 - Describe ONE clear moment: main subject, what it's doing, setting, camera angle, lighting.
 - Must depict what THAT scene's narration is about - concrete and specific to this topic.
-- Repeat key character/place details from "visualBible" so images stay consistent.
+- Repeat key ${channel.contentStyle === 'babyLearning' ? 'character/place' : 'place/object'} details from "visualBible" so images stay consistent.${channel.contentStyle === 'babyLearning' ? '' : `
+- Name a person only if this scene's narration names that historical figure. Show anyone else by role ("an engineer", "a mason"), never by name: the name is used to search for photos and returns a real stranger.`}
 - No text, letters, numbers, captions, logos, watermarks or split panels in the image.
 - No real identifiable people's faces, no gore, nothing unsafe for ${channel.madeForKids ? 'young children' : 'a general audience'}.
 - The FIRST scene shows the payoff's subject large in the frame. No presenter and no title card.
@@ -128,7 +135,7 @@ ${visualRules(channel)}
 ${best ? `\nYour previous attempt was only ${totalWords(best.scenes)} words - write the full ${L.targetWords}.` : ''}
 
 Return JSON: {
-  "visualBible": "1-2 sentences fixing the look of recurring characters/places/objects",
+  "visualBible": "1-2 sentences fixing the look of recurring ${bibleSubjects(channel)}",
   "scenes": [{"narration": "...", "visual": "..."}]
 }`.trim(), {
       maxTokens: 1600,
@@ -179,7 +186,7 @@ Topic: ${topicInfo.topic}
 Angle: ${topicInfo.angle}
 
 Section 1 opens with the hook; the last section wraps up. Each section covers a DIFFERENT sub-point
-so nothing is repeated. Also write a "visualBible" fixing the look of recurring characters/places.
+so nothing is repeated. Also write a "visualBible" fixing the look of recurring ${bibleSubjects(channel)}.
 
 Return JSON: {"visualBible": "...", "sections": [{"heading": "...", "brief": "2 sentences on what this section covers"}]}`.trim(), {
     maxTokens: 900,
