@@ -1,3 +1,5 @@
+[![Autopilot pipeline (AI-generated videos)](https://github.com/pkanderi-abio/youtube-autopilot/actions/workflows/pipeline.yml/badge.svg)](https://github.com/pkanderi-abio/youtube-autopilot/actions/workflows/pipeline.yml)
+
 # YouTube Autopilot
 
 Two parts:
