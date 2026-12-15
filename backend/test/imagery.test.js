@@ -12,8 +12,9 @@ import {
   searchForShot,
   searchFree
 } from '../src/lib/stock.js';
-import { anchorQueries, chooseRelevant, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { anchorQueries, autoAccept, chooseRelevant, compactCandidateLine, relevancePrompt, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
 import { reusableIllustration } from '../src/lib/freeVisuals.js';
+import { relevanceModel, TEXT_RATES } from '../src/lib/xai.js';
 import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
 import { isTransientError } from '../src/lib/retry.js';
