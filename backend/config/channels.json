@@ -659,6 +659,309 @@
           "publish": false
         }
       }
+    },
+    {
+      "id": "channel3",
+      "name": "History Unearthed",
+      "niche": "long-form history documentaries about how great things were built, lost cities, famous expeditions and shipwrecks, and inventions that changed the world. Story-driven like a TV documentary: a mystery or question up front, real people with names and dates, a clear narrative arc, and what historians actually know versus what is still debated. Accurate and sourced from well-established history; never invent quotes, numbers or events, and say plainly when something is uncertain. Not news, not politics, not sensational.",
+      "format": "long",
+      "artStyle": "cinematic historical documentary still, period-accurate detail, natural light, muted color grading, subtle film grain, ultra detailed",
+      "captions": false,
+      "videoMode": "free",
+      "longLimits": {
+        "sections": 9,
+        "minutes": 11,
+        "minWords": 1350,
+        "sectionWords": "160-200",
+        "sectionMin": 120,
+        "sectionScenes": "5-7"
+      },
+      "shortsTrailLong": true,
+      "voice": "en-US-AndrewMultilingualNeural",
+      "voiceRate": "-6%",
+      "audioBed": "tech",
+      "madeForKids": false,
+      "brandColorA": "#3b2a1a",
+      "brandColorB": "#d9a441",
+      "refreshTokenEnv": "YT_REFRESH_TOKEN_CHANNEL3",
+      "categoryId": "27",
+      "tags": [
+        "history",
+        "documentary",
+        "history documentary",
+        "ancient history",
+        "engineering",
+        "archaeology",
+        "lost cities",
+        "shipwrecks",
+        "inventions"
+      ],
+      "useLiveTrends": false,
+      "topicPool": [
+        {
+          "topic": "How Roman Concrete Repairs Its Own Cracks",
+          "pillar": "ancientEngineering",
+          "hook": "A 2023 MIT study linked self-healing to lime clasts mixed in hot."
+        },
+        {
+          "topic": "How the Great Pyramid Was Built Without Wheels or Iron Tools",
+          "pillar": "ancientEngineering",
+          "hook": "It was the tallest human-made structure for about 3,800 years."
+        },
+        {
+          "topic": "The Antikythera Mechanism: A 2,000-Year-Old Computer",
+          "pillar": "ancientEngineering",
+          "hook": "Sponge divers found it in a shipwreck in 1901."
+        },
+        {
+          "topic": "How Inca Builders Fit Stones So Tightly No Mortar Was Needed",
+          "pillar": "ancientEngineering",
+          "hook": ""
+        },
+        {
+          "topic": "Why the Hagia Sophia Dome Fell and How It Was Rebuilt",
+          "pillar": "ancientEngineering",
+          "hook": "The first dome partly collapsed in 558 after earthquakes."
+        },
+        {
+          "topic": "How Petra's Water System Kept a Desert City Alive",
+          "pillar": "ancientEngineering",
+          "hook": ""
+        },
+        {
+          "topic": "How Roman Aqueducts Moved Water Using Only Gravity",
+          "pillar": "ancientEngineering",
+          "hook": ""
+        },
+        {
+          "topic": "Angkor: The Medieval City Built Around Water",
+          "pillar": "ancientEngineering",
+          "hook": ""
+        },
+        {
+          "topic": "Is the Great Wall of China Really Visible From Space?",
+          "pillar": "ancientEngineering",
+          "hook": "It is not visible to the naked eye from orbit; that is a myth."
+        },
+        {
+          "topic": "Pompeii: The City Frozen in a Single Day",
+          "pillar": "lostCities",
+          "hook": "Mount Vesuvius buried it in AD 79."
+        },
+        {
+          "topic": "The Burned Scrolls of Herculaneum Read by AI",
+          "pillar": "lostCities",
+          "hook": "Researchers began reading carbonized scrolls in 2023-2024 with machine learning."
+        },
+        {
+          "topic": "Göbekli Tepe: The Temple Older Than Stonehenge",
+          "pillar": "lostCities",
+          "hook": "It is about 11,600 years old."
+        },
+        {
+          "topic": "Mohenjo-daro: The Ancient City With Drains Under Every Street",
+          "pillar": "lostCities",
+          "hook": ""
+        },
+        {
+          "topic": "Derinkuyu: The Underground City Carved Many Floors Deep",
+          "pillar": "lostCities",
+          "hook": "It could shelter thousands of people and their animals."
+        },
+        {
+          "topic": "Skara Brae: The Stone Village a Storm Uncovered",
+          "pillar": "lostCities",
+          "hook": "A storm in 1850 exposed it on Orkney."
+        },
+        {
+          "topic": "Cahokia: The Forgotten City on the Mississippi",
+          "pillar": "lostCities",
+          "hook": "It was the largest pre-Columbian city north of Mexico."
+        },
+        {
+          "topic": "How Machu Picchu Became Known to the World",
+          "pillar": "lostCities",
+          "hook": "Local farmers knew it long before Hiram Bingham's 1911 visit."
+        },
+        {
+          "topic": "The Search for Troy: Legend or Real City?",
+          "pillar": "lostCities",
+          "hook": ""
+        },
+        {
+          "topic": "How the Panama Canal Was Finished After France Failed",
+          "pillar": "modernMarvels",
+          "hook": "The US completed it in 1914 after the French effort collapsed in the 1880s."
+        },
+        {
+          "topic": "The Woman Who Finished the Brooklyn Bridge",
+          "pillar": "modernMarvels",
+          "hook": "Emily Warren Roebling carried the work after her husband fell ill."
+        },
+        {
+          "topic": "How the Hoover Dam's Concrete Was Cooled",
+          "pillar": "modernMarvels",
+          "hook": "Pipes carrying cold water ran through the concrete blocks."
+        },
+        {
+          "topic": "The Race to Build the Transcontinental Railroad",
+          "pillar": "modernMarvels",
+          "hook": "The golden spike was driven at Promontory Summit in 1869."
+        },
+        {
+          "topic": "How the Channel Tunnel Was Dug Under the Sea",
+          "pillar": "modernMarvels",
+          "hook": "It opened in 1994."
+        },
+        {
+          "topic": "The Eiffel Tower Was Supposed to Be Temporary",
+          "pillar": "modernMarvels",
+          "hook": "It opened in 1889 on a 20-year permit."
+        },
+        {
+          "topic": "The Apollo 11 Computer Alarm That Almost Stopped the Moon Landing",
+          "pillar": "modernMarvels",
+          "hook": "The 1202 alarm went off during the descent."
+        },
+        {
+          "topic": "How the Golden Gate Bridge Was Built Across a Stormy Strait",
+          "pillar": "modernMarvels",
+          "hook": "It opened in 1937."
+        },
+        {
+          "topic": "How the Suez Canal Changed the World",
+          "pillar": "modernMarvels",
+          "hook": "It opened in 1869."
+        },
+        {
+          "topic": "The Wreck of the Endurance Found 107 Years Later",
+          "pillar": "expeditionsWrecks",
+          "hook": "It was found in the Weddell Sea in 2022, about 3,000 meters down."
+        },
+        {
+          "topic": "The Vasa: The Warship That Sank on Its First Voyage",
+          "pillar": "expeditionsWrecks",
+          "hook": "It sank in Stockholm harbor in 1628."
+        },
+        {
+          "topic": "How the Mary Rose Was Raised From the Seabed",
+          "pillar": "expeditionsWrecks",
+          "hook": "Sunk in 1545, raised in 1982."
+        },
+        {
+          "topic": "The Lost Franklin Expedition and the Ships Found 170 Years Later",
+          "pillar": "expeditionsWrecks",
+          "hook": "HMS Erebus was found in 2014 and HMS Terror in 2016."
+        },
+        {
+          "topic": "How the Titanic Wreck Was Finally Found",
+          "pillar": "expeditionsWrecks",
+          "hook": "Robert Ballard and Jean-Louis Michel found it in 1985."
+        },
+        {
+          "topic": "Kon-Tiki: Crossing the Pacific on a Balsa Raft",
+          "pillar": "expeditionsWrecks",
+          "hook": "The 1947 voyage took 101 days."
+        },
+        {
+          "topic": "Did Mallory and Irvine Reach the Top of Everest in 1924?",
+          "pillar": "expeditionsWrecks",
+          "hook": "Mallory's body was found in 1999."
+        },
+        {
+          "topic": "Magellan's Voyage: The First Trip Around the World",
+          "pillar": "expeditionsWrecks",
+          "hook": "Magellan died in 1521; Elcano brought the last ship home in 1522."
+        },
+        {
+          "topic": "What Lewis and Clark Actually Found",
+          "pillar": "expeditionsWrecks",
+          "hook": ""
+        },
+        {
+          "topic": "The Clock That Solved the Longitude Problem",
+          "pillar": "inventionsTurningPoints",
+          "hook": "John Harrison's H4 was tested on a voyage to Jamaica in 1761."
+        },
+        {
+          "topic": "How the Rosetta Stone Was Finally Decoded",
+          "pillar": "inventionsTurningPoints",
+          "hook": "Champollion announced his breakthrough in 1822."
+        },
+        {
+          "topic": "The Map That Stopped a Cholera Outbreak",
+          "pillar": "inventionsTurningPoints",
+          "hook": "John Snow traced the 1854 outbreak to the Broad Street pump."
+        },
+        {
+          "topic": "The Great Stink: How London Got Its Sewers",
+          "pillar": "inventionsTurningPoints",
+          "hook": "The summer of 1858 forced Parliament to act."
+        },
+        {
+          "topic": "How Codebreakers at Bletchley Park Cracked Enigma",
+          "pillar": "inventionsTurningPoints",
+          "hook": ""
+        },
+        {
+          "topic": "The Accident That Led to Penicillin",
+          "pillar": "inventionsTurningPoints",
+          "hook": "Alexander Fleming noticed the mold in 1928."
+        },
+        {
+          "topic": "How Gutenberg's Printing Press Changed Everything",
+          "pillar": "inventionsTurningPoints",
+          "hook": ""
+        },
+        {
+          "topic": "The First Transatlantic Cable Lasted Only Weeks",
+          "pillar": "inventionsTurningPoints",
+          "hook": "The 1858 cable failed; a lasting one worked from 1866."
+        },
+        {
+          "topic": "The 12 Seconds at Kitty Hawk That Started Aviation",
+          "pillar": "inventionsTurningPoints",
+          "hook": "The Wright brothers flew on December 17, 1903.",
+          "season": "december"
+        }
+      ],
+      "pillars": [
+        {
+          "id": "ancientEngineering",
+          "label": "Ancient engineering",
+          "share": 0.25,
+          "search": "ancient engineering how it was built",
+          "playlistId": ""
+        },
+        {
+          "id": "lostCities",
+          "label": "Lost cities",
+          "share": 0.2,
+          "search": "lost ancient city archaeology",
+          "playlistId": ""
+        },
+        {
+          "id": "modernMarvels",
+          "label": "How it was built",
+          "share": 0.2,
+          "search": "how it was built history engineering",
+          "playlistId": ""
+        },
+        {
+          "id": "expeditionsWrecks",
+          "label": "Expeditions and shipwrecks",
+          "share": 0.2,
+          "search": "shipwreck expedition history",
+          "playlistId": ""
+        },
+        {
+          "id": "inventionsTurningPoints",
+          "label": "Inventions that changed history",
+          "share": 0.15,
+          "search": "invention that changed history",
+          "playlistId": ""
+        }
+      ]
     }
   ]
 }

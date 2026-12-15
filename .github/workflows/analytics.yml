@@ -34,6 +34,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_CHANNEL1: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL1 }}
           YT_REFRESH_TOKEN_CHANNEL2: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL2 }}
+          YT_REFRESH_TOKEN_CHANNEL3: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL3 }}
         run: node scripts/fetch-analytics.js
       - name: Commit updated analytics snapshots
         working-directory: backend

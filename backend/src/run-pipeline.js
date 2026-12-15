@@ -29,6 +29,7 @@ import { chooseShortVariant, resolveVideoMode, normalizePool } from './lib/poolP
 import { attributionLine } from './lib/stock.js';
 import { assessGate, sceneRows } from './lib/quality.js';
 import { probeDuration, probeMaxVolumeDb } from './lib/ffmpeg.js';
+import { pickTrailerTarget, trailerTopic } from './lib/funnel.js';
 
 const SECONDS_PER_SUNG_SCENE = 6;
 
@@ -67,6 +68,11 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     return;
   }
   if (!MOCK) assertXaiConfigured();
+  // A new channel without its YouTube token would spend xAI credit on a
+  // video it can never upload. Stop first.
+  if (!dryRun && channel.refreshTokenEnv && !process.env[channel.refreshTokenEnv]) {
+    throw new Error(`Missing ${channel.refreshTokenEnv} for ${channel.id} - run \`npm run get-token\` for that YouTube channel and add it as a repo secret`);
+  }
   console.log(`[pipeline] ${channel.name} (${channel.id}, ${channel.format})${dryRun ? ' DRY RUN' : ''}${MOCK ? ' MOCK AI' : ''}`);
   const history = await loadHistory(channel.id);
   const workDir = await mkdtemp(path.join(tmpdir(), `autopilot-${channel.id}-`));
@@ -77,7 +83,9 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     console.log('[1/8] discovering topic...');
     // TOPIC="..." (or --topic=...) forces a specific topic, e.g. for a manual run.
     const forced = topicArg || process.env.TOPIC;
-    topicInfo = forced
+    const trailer = forced ? null : pickTrailerTarget(channel, history);
+    if (trailer) console.log(`[funnel] short teases the newest documentary: ${trailer.url}`);
+    topicInfo = trailer ? trailerTopic(trailer) : forced
       ? {
         topic: forced,
         angle: '',
@@ -205,6 +213,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
         ...(topicInfo.sourcePoolItem ? { sourcePoolItem: topicInfo.sourcePoolItem } : {}),
         ...(topicInfo.pillar ? { pillar: topicInfo.pillar } : {}),
         ...(topicInfo.part > 1 ? { part: topicInfo.part } : {}),
+        ...(topicInfo.trailerFor ? { trailerFor: topicInfo.trailerFor.url } : {}),
         shortVariant: shortVariant.id,
         videoMode: process.env.VIDEO_MODE || 'free',
         ...(script.sources ? { sources: script.sources } : {}),

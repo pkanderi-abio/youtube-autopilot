@@ -36,10 +36,15 @@ on:
     - cron: '0 17 * * 1,3,5' # channel1 (TeslaTravel) long: PAUSED
     - cron: '0 13 * * *'     # channel2 (Storytime Fables) short: 9am ET
     - cron: '0 14 * * 3,6,0' # channel2 (Storytime Fables) long: PAUSED
+    # channel3 (History Unearthed) is long-first: ~11-minute documentaries
+    # earn mid-roll ads and watch hours. The daily short is a teaser for the
+    # newest documentary. Both skip until YT_REFRESH_TOKEN_CHANNEL3 exists.
+    - cron: '0 16 * * 2,4,6' # channel3 (History Unearthed) long: noon ET
+    - cron: '0 19 * * *'     # channel3 (History Unearthed) short teaser: 3pm ET
   workflow_dispatch:
     inputs:
       channel:
-        description: 'Run only this channel (leave blank to run both)'
+        description: 'Run only this channel: channel1, channel2 or channel3 (blank runs channel1 and channel2)'
         required: false
       format:
         description: 'Run only this format: short or long (leave blank to run both)'
@@ -52,6 +57,8 @@ jobs:
       jobs: ${{ steps.set.outputs.jobs }}
     steps:
       - id: set
+        env:
+          HAS_CHANNEL3_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL3 != '' }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             channels='["channel1","channel2"]'
@@ -76,8 +83,14 @@ jobs:
               '0 17 * * 1,3,5') jobs='[{"channel":"channel1","format":"long"}]' ;;
               '0 13 * * *')     jobs='[{"channel":"channel2","format":"short"}]' ;;
               '0 14 * * 3,6,0') jobs='[{"channel":"channel2","format":"long"}]' ;;
+              '0 16 * * 2,4,6') jobs='[{"channel":"channel3","format":"long"}]' ;;
+              '0 19 * * *')     jobs='[{"channel":"channel3","format":"short"}]' ;;
               *) jobs='[]' ;;
             esac
+            if [ "$HAS_CHANNEL3_TOKEN" != "true" ] && echo "$jobs" | grep -q channel3; then
+              echo "::notice::channel3 skipped: add the YT_REFRESH_TOKEN_CHANNEL3 secret to start publishing it"
+              jobs='[]'
+            fi
           fi
           echo "jobs=$jobs" >> "$GITHUB_OUTPUT"
 
@@ -137,6 +150,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_CHANNEL1: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL1 }}
           YT_REFRESH_TOKEN_CHANNEL2: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL2 }}
+          YT_REFRESH_TOKEN_CHANNEL3: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL3 }}
         run: |
           # empty vars.* come through as "" - drop them so code defaults apply
           for v in GROK_MODEL GROK_IMAGE_MODEL GROK_VIDEO_MODEL GROK_VIDEO_RESOLUTION GROK_VIDEO_MAX_CLIPS VIDEO_MODE GROK_REASONING_EFFORT; do

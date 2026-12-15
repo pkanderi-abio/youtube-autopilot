@@ -21,8 +21,12 @@ const BABY_LIMITS = {
   short: { minWords: 50, targetWords: '80-110', scenes: '8-10', sceneSentences: '2-3 very short' },
   long: { minWords: 300, sectionWords: '90-130', sectionMin: 45, sectionScenes: '6-8', sections: 6 }
 };
-function limitsFor(channel, format) {
+// A channel can stretch its long format with "longLimits" in channels.json
+// (e.g. 9 sections for a ~10-minute documentary). Videos over 8 minutes can
+// carry mid-roll ads, which is where long-form revenue comes from.
+export function limitsFor(channel, format) {
   const base = (channel.contentStyle === 'babyLearning' ? BABY_LIMITS : LIMITS)[format];
+  if (format === 'long' && channel.longLimits) return { ...base, ...channel.longLimits };
   const variant = channel.shortVariant;
   if (format === 'short' && variant?.targetWords) {
     return { ...base, minWords: variant.minWords, targetWords: variant.targetWords, scenes: variant.scenes || base.scenes };
@@ -112,7 +116,7 @@ async function shortScript(channel, topicInfo) {
 Write a YouTube Short for "${channel.name}" (${channel.niche}).
 Topic: ${topicInfo.topic}
 Angle: ${topicInfo.angle}
-
+${topicInfo.trailerFor ? `This Short is a teaser for the channel's full documentary "${topicInfo.trailerFor.title}". Tell ONE gripping moment from that story, not a summary of all of it. The last scene says the full documentary is on this channel. Do not say "link" or "description".\n` : ''}
 Narration rules (total ${L.targetWords} words${channel.shortVariant?.seconds ? `, about ${channel.shortVariant.seconds} seconds spoken` : ', about 50 seconds spoken'}):
 ${voiceRules(channel)}
 
@@ -146,7 +150,7 @@ Return JSON: {
 async function longScript(channel, topicInfo) {
   const L = limitsFor(channel, 'long');
   const outline = await completeJSON(`
-Plan a ${L.sections}-section long-form YouTube video (about 7 minutes) for "${channel.name}" (${channel.niche}).
+Plan a ${L.sections}-section long-form YouTube video (about ${L.minutes || 7} minutes) for "${channel.name}" (${channel.niche}).
 Topic: ${topicInfo.topic}
 Angle: ${topicInfo.angle}
 
@@ -157,7 +161,7 @@ Return JSON: {"visualBible": "...", "sections": [{"heading": "...", "brief": "2 
     maxTokens: 900,
     mock: () => ({ visualBible: topicInfo.topic, sections: Array.from({ length: L.sections }, (_, i) => ({ heading: `Part ${i + 1}`, brief: `Point ${i + 1}` })) })
   });
-  const sections = (outline.sections || []).slice(0, 8);
+  const sections = (outline.sections || []).slice(0, Math.max(8, L.sections));
   if (sections.length < 3) throw new Error('[script] outline had fewer than 3 sections');
 
   const scenes = [];

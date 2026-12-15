@@ -9,8 +9,9 @@ Guidance for Claude Code when working in this repository.
  provider: topic → storyboard script → SEO → edit plan → per-scene Edge
  voice → per-scene xAI stills → ffmpeg render of that plan → thumbnail →
  YouTube upload. Requires `XAI_API_KEY`.
-  Two channels (`channel1` TeslaTravel facts, `channel2` Storytime Fables
-  toddler content), each publishing `short` and `long` on its own cron.
+  Three channels (`channel1` TeslaTravel facts, `channel2` Storytime Fables
+  toddler content, `channel3` History Unearthed long-form documentaries
+  whose daily Shorts tease the newest long), each on its own cron.
   `analytics.yml` pulls view counts daily into `data/analytics-<id>.json`,
   which topic selection reads.
 - **`frontend/`** — static dashboard; `build-data.js` reads channels.json,
