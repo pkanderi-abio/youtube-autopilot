@@ -45,8 +45,10 @@ channels and both formats (4 runs) and look at frames from `out/`.
 | Edit execution | ffmpeg. Invalid model JSON falls back to the deterministic cut, not another model |
 
 `GROQ_API_KEY` is required unless `MOCK_AI=1`. The free tier is about 8k
-tokens/minute: per-minute 429s wait out Retry-After (up to 8 attempts);
-the per-day cap and billing blocks fail the run. Don't raise scene counts
+tokens/minute and 100 requests/day, shared by local dry runs and CI: per-minute 429s wait out Retry-After (up to 8 attempts);
+the per-day cap and billing blocks fail the run. A failed dry run keeps its
+answers in `out/<channel>/resume-<format>.json`, and the same command resumes
+from them (`--fresh` starts over); publishing runs never reuse answers. Don't raise scene counts
 or `maxTokens` without checking a long-form dry run still fits the daily
 token budget across all channels.
 

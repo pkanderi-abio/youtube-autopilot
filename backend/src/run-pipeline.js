@@ -1,5 +1,6 @@
 // Orchestrator: one fully AI-generated video for one (channel, format).
 //   node src/run-pipeline.js <channelId> [short|long] [--dry-run] [--topic="..."]
+// A failed dry run resumes from its saved model answers; --fresh starts over.
 // --dry-run (or DRY_RUN=1) renders everything but skips the YouTube upload
 // and history update; output lands in backend/out/. Combine with MOCK_AI=1
 // to run fully offline with placeholder AI.
@@ -16,6 +17,7 @@ import { loadHistory, saveHistory } from './lib/state.js';
 import { resolveNurseryAudio, NURSERY_TARGET_DURATION } from './lib/nurseryAudio.js';
 import { MOCK } from './lib/llm.js';
 import { assertGroqConfigured, groqModel, setUsageStage, usage as llmUsage, usageLines } from './lib/groq.js';
+import { openCache, closeCache } from './lib/llmCache.js';
 import { planEdit } from './lib/editPlan.js';
 import { discoverTopic } from './steps/1-topic.js';
 import { generateScript } from './steps/2-script.js';
@@ -82,12 +84,14 @@ async function resolveTopic(channel, history, topicArg) {
   const forced = topicArg || process.env.TOPIC;
   const trailer = forced ? null : pickTrailerTarget(channel, history);
   if (trailer) console.log(`[funnel] short teases the newest documentary: ${trailer.url}`);
+  const forcedItem = forced ? normalizePool(channel).find((item) => item.topic === forced) : null;
   const topicInfo = trailer ? trailerTopic(trailer) : forced
     ? {
       topic: forced,
       angle: '',
-      sourcePoolItem: normalizePool(channel).some((item) => item.topic === forced) ? forced : null,
-      pillar: normalizePool(channel).find((item) => item.topic === forced)?.pillar || '',
+      hook: forcedItem?.hook || '',
+      sourcePoolItem: forcedItem ? forced : null,
+      pillar: forcedItem?.pillar || '',
       part: 1,
       trend: null
     }
@@ -154,7 +158,7 @@ async function publishToYoutube(channel, history, topicInfo, seo, script, shortV
   return upload.url;
 }
 
-async function run(channelId, formatOverride, dryRun, topicArg) {
+async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
   // A missing key used to fall through to other providers and fail deep in
   // the run. Stop before any generation so the Actions log says why.
   const channel = await loadChannel(channelId, formatOverride);
@@ -173,6 +177,10 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
   const workDir = await mkdtemp(path.join(tmpdir(), `autopilot-${channel.id}-`));
   const started = Date.now();
   let topicInfo;
+  if (dryRun && !MOCK) {
+    const saved = openCache(path.resolve('out', channel.id, `resume-${channel.format}.json`), { fresh });
+    if (saved) console.log(`[resume] reusing up to ${saved} saved answers from the last failed dry run (--fresh starts over)`);
+  }
 
   try {
     setUsageStage('topic');
@@ -198,7 +206,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     const seo = await optimizeSeo(channel, topicInfo, script, history);
     console.log('   ->', seo.title);
     setUsageStage('fact');
-    const checked = await factCheckPackage(channel, script, seo);
+    const checked = await factCheckPackage(channel, script, seo, { knownFact: topicInfo.hook });
     Object.assign(script, checked.script);
     Object.assign(seo, checked.seo);
 
@@ -255,6 +263,8 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       publishedUrl = await publishToYoutube(channel, history, topicInfo, seo, script, shortVariant, { videoPath, thumbnail, outDir });
     }
 
+    const { hits } = closeCache();
+    if (hits) console.log(`[resume] reused ${hits} saved answers`);
     const stages = usageLines();
     if (stages) console.log(`[usage] ${stages}`);
     console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, $0 (groq ${groqModel()}, ${llmUsage.requests} requests, ${llmUsage.inputTokens} in / ${llmUsage.outputTokens} out tokens, free visuals)`);
@@ -275,6 +285,8 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       sceneRows(visuals.sceneLog || [])
     ].join('\n'));
   } catch (error) {
+    const { kept } = closeCache({ error, stage: llmUsage.stage });
+    if (kept) console.log(`[resume] kept ${kept} answers - run the same command again to continue`);
     await writeSummary([
       `### ${channel.name} (${channel.format}) failed`,
       '',
@@ -300,10 +312,10 @@ if (isMain) {
   const [channelId, formatOverride] = args.filter((a) => !a.startsWith('--'));
   const topicArg = args.find((a) => a.startsWith('--topic='))?.slice('--topic='.length);
   if (!channelId) {
-    console.error('Usage: node src/run-pipeline.js <channelId> [short|long] [--dry-run]');
+    console.error('Usage: node src/run-pipeline.js <channelId> [short|long] [--dry-run] [--fresh]');
     process.exit(1);
   }
-  run(channelId, formatOverride, dryRun, topicArg).catch((err) => {
+  run(channelId, formatOverride, dryRun, topicArg, args.includes('--fresh')).catch((err) => {
     console.error('[pipeline] FAILED:', err.message || err);
     if (err.stack) console.error(err.stack);
     process.exit(1);

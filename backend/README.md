@@ -304,6 +304,7 @@ npm test                                        # mocked model, no network calls
 npm run mock -- channel1 short                  # fully offline: placeholder AI, no upload
 npm run dry-run -- channel1 short               # real Groq, writes out/channel1/*.mp4, no upload
 npm run dry-run -- channel2 long "--topic=Baa Baa Black Sheep"
+npm run dry-run -- channel3 long --fresh        # ignore answers saved by a failed dry run
 npm run run -- channel1 long                    # real Groq + publish
 ```
 

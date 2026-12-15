@@ -66,6 +66,7 @@ function voiceRules(channel) {
 - Objective documentary tone. Present tense, clear, no exclamation marks.
 - Only claims you are confident are true; no invented statistics or precise numbers you can't back.
 - Never invent people, quotes, studies, or institutions. Name a researcher, study, or year only when it is real and well documented; otherwise say "researchers" or "engineers".
+- Name only historical figures who are central to this topic. Never name or quote a modern expert: no "Dr." or "Professor" commentators.
 - Reach the length with real explanation, history, and context, never with made-up detail.
 - Do not attach a fact to a place or country it is not about.
 - Write only spoken words: no stage directions, labels, emojis or parentheticals.${brief}`;
@@ -157,6 +158,19 @@ export function sectionFloor(L, wordsSoFar, sectionsLeft) {
   return Math.max(L.sectionMin, share);
 }
 
+// Resending the same prompt after a short draft usually returns another short
+// draft, and each retry spends one of the free tier's daily requests. Hand the
+// draft back with its word count so the model extends it instead.
+export function expandNote(draft, floor) {
+  if (!draft.length) return '';
+  const count = totalWords(draft);
+  return `
+Your previous draft of this section is only ${count} words, at least ${Math.max(1, floor - count)} too few:
+${draft.map((s, i) => `${i + 1}. ${s.narration}`).join('\n')}
+Return the whole section again, longer: keep what works and add one or two sentences of explanation or context to most scenes. Add no new names, numbers, or studies.
+`;
+}
+
 async function longScript(channel, topicInfo) {
   const L = limitsFor(channel, 'long');
   const outline = await completeJSON(`
@@ -195,6 +209,7 @@ ${voiceRules(channel)}
 Split this section into ${L.sectionScenes} scenes of 1-3 sentences.
 ${visualRules(channel)}
 
+${expandNote(sectionScenes, floor)}
 Return JSON: {"scenes": [{"narration": "...", "visual": "..."}]}`.trim(), {
         maxTokens: 1400,
         mock: () => ({ scenes: mockScenes(topicInfo.topic, 6, `Part ${i + 1} `) })
