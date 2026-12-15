@@ -28,6 +28,7 @@ import { renderVideo } from './steps/6-render.js';
 import { generateThumbnail } from './steps/7-thumbnail.js';
 import { uploadToYoutube } from './steps/8-upload.js';
 import { factCheckPackage } from './steps/fact-check.js';
+import { fixAllCapsTitle, titleLooksVague, titleTooSimilar } from './lib/titles.js';
 import { chooseShortVariant, normalizePool } from './lib/poolPolicy.js';
 import { attributionLine } from './lib/stock.js';
 import { assessGate, sceneRows } from './lib/quality.js';
@@ -205,9 +206,17 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     const seo = await optimizeSeo(channel, topicInfo, script, history);
     console.log('   ->', seo.title);
     setUsageStage('fact');
+    const prevTitle = seo.title;
     const checked = await factCheckPackage(channel, script, seo, { knownFact: topicInfo.hook });
     Object.assign(script, checked.script);
     Object.assign(seo, checked.seo);
+    if (seo.title !== prevTitle) {
+      seo.title = fixAllCapsTitle(seo.title);
+      const recentTitles = (history.videos || []).slice(-15).map((v) => v.title);
+      if (titleTooSimilar(seo.title, recentTitles) || titleLooksVague(seo.title)) {
+        console.warn(`[fact] fact-checked title "${seo.title}" may be vague or similar to a recent upload`);
+      }
+    }
 
     console.log('[4/8] generating voiceover...');
     setUsageStage('edit');

@@ -5,8 +5,8 @@ Guidance for Claude Code when working in this repository.
 ## Project overview
 
 - **`backend/`** — scheduled pipeline that makes **AI-generated videos**
- and publishes them with **no human review**, at **no cost**. Gemini's
- free tier is the only model provider: topic → storyboard script → SEO → edit
+ and publishes them with **no human review**, at **no cost**. Gemini's free
+ tier is the only model provider: topic → storyboard script → SEO → edit
  plan → per-scene Edge voice → free stock/illustration visuals → ffmpeg
  render of that plan → thumbnail → YouTube upload. Requires `GEMINI_API_KEY`.
   Three channels (`channel1` TeslaTravel facts, `channel2` Storytime Fables
@@ -39,18 +39,14 @@ three channels and look at frames from `out/`.
 
 | | Provider |
 |---|---|
-| LLM (topic, script, SEO, fact-check, edit plan, relevance) | Gemini through its OpenAI-compatible endpoint (free tier), default `gemini-3.8-flash` (`GEMINI_MODEL`) |
+| LLM (topic, script, SEO, fact-check, edit plan, relevance) | Gemini chat completions (free tier), default `gemini-3.8-flash` (`GEMINI_MODEL`) |
 | Visuals | Free only: Pexels/Pixabay/Commons/Openverse/NASA stock, free illustrations, title cards (`freeVisuals.js`). No paid image or video model |
 | Voice | Edge TTS (msedge-tts) only — an Edge outage fails the run |
 | Edit execution | ffmpeg. Invalid model JSON falls back to the deterministic cut, not another model |
 
-`GEMINI_API_KEY` is required unless `MOCK_AI=1`. The free tier limits
-requests and tokens per minute, and requests per day (reset at midnight
-Pacific). Limits are per Google project, shared by local dry runs and CI, and
-shown at https://aistudio.google.com/rate-limit. Per-minute 429s wait as long
-as Google asks (up to 8 attempts); the daily limit fails the run. Gemini always
-thinks, and that counts against `max_tokens`, so the client adds headroom.
-Don't send `temperature`: Gemini 3.6 and later ignore it. A failed dry run keeps its
+`GEMINI_API_KEY` is required unless `MOCK_AI=1`. The free tier limits requests
+and tokens per minute and requests per day, shared by local dry runs and CI: per-minute 429s wait out Retry-After (up to 8 attempts);
+the per-day cap and billing blocks fail the run. A failed dry run keeps its
 answers in `out/<channel>/resume-<format>.json`, and the same command resumes
 from them (`--fresh` starts over); publishing runs never reuse answers. Don't raise scene counts
 or `maxTokens` without checking a long-form dry run still fits the daily

@@ -69,3 +69,20 @@ export async function withRetry(fn, { attempts = 4, label = 'request', sleepFn =
   }
   throw last;
 }
+
+/** Run `fn(item, index)` across `items` with at most `concurrency` in flight, preserving order. */
+export async function mapLimit(items, concurrency, fn) {
+  const list = Array.from(items);
+  if (!list.length) return [];
+  const limit = Math.max(1, Math.min(Number(concurrency) || 1, list.length));
+  const results = new Array(list.length);
+  let cursor = 0;
+  async function worker() {
+    while (cursor < list.length) {
+      const index = cursor++;
+      results[index] = await fn(list[index], index);
+    }
+  }
+  await Promise.all(Array.from({ length: limit }, worker));
+  return results;
+}

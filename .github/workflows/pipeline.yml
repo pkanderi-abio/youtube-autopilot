@@ -99,9 +99,9 @@ jobs:
     needs: plan
     if: needs.plan.outputs.jobs != '[]'
     runs-on: ubuntu-latest
-    # A Short takes about 20 minutes. A long renders dozens of shots, and may
-    # also wait out Gemini's per-minute limit.
-    timeout-minutes: 180
+    # Long-form documentaries render dozens of ffmpeg segments; keep enough
+    # headroom without stalling the concurrency group for hours if hung.
+    timeout-minutes: 60
     # fail-fast is off so a TeslaTravel failure does not cancel Storytime,
     # and the other way around. notify-on-failure still opens one issue.
     strategy:
@@ -134,10 +134,10 @@ jobs:
       - name: Generate and publish ${{ matrix.channel }} (${{ matrix.format }})
         working-directory: backend
         env:
-          # Gemini free tier: every text step.
+          # Gemini free tier: every text step. Visuals are free stock/illustrations.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          # Free stock pictures.
+          # Free stock. Empty until the owner adds the keys. Free mode then uses title cards.
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -146,8 +146,10 @@ jobs:
           YT_REFRESH_TOKEN_CHANNEL2: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL2 }}
           YT_REFRESH_TOKEN_CHANNEL3: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL3 }}
         run: |
-          # an unset variable comes through as "" - drop it so the code default applies
-          [ -z "${GEMINI_MODEL}" ] && unset GEMINI_MODEL
+          # empty vars.* come through as "" - drop them so code defaults apply
+          for v in GEMINI_MODEL; do
+            [ -z "${!v}" ] && unset $v
+          done
           node src/run-pipeline.js ${{ matrix.channel }} ${{ matrix.format }}
       - name: Upload thumbnail variants
         # The Data API can't run Studio's thumbnail A/B test, so both

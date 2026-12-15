@@ -79,7 +79,7 @@ function bibleSubjects(channel) {
 }
 
 function visualRules(channel) {
-  return `Each scene's "visual" is a standalone prompt for an AI image generator:
+  return `Each scene's "visual" describes what is on screen for stock/illustration search:
 - Describe ONE clear moment: main subject, what it's doing, setting, camera angle, lighting.
 - Must depict what THAT scene's narration is about - concrete and specific to this topic.
 - Repeat key ${channel.contentStyle === 'babyLearning' ? 'character/place' : 'place/object'} details from "visualBible" so images stay consistent.${channel.contentStyle === 'babyLearning' ? '' : `
@@ -251,12 +251,13 @@ For each, give "lyric" (the matching line of the rhyme or "" if none) and "visua
 ${visualRules(channel)}
 
 Return JSON: {"visualBible": "...", "scenes": [{"lyric": "...", "visual": "..."}]}`.trim(), {
-    maxTokens: 1800,
+    maxTokens: Math.min(3200, Math.max(1800, count * 90)),
     mock: () => ({ visualBible: topicInfo.topic, scenes: mockScenes(topicInfo.topic, count).map((s) => ({ lyric: '', visual: s.visual })) })
   });
   const scenes = (out.scenes || []).map((s) => ({ narration: '', caption: String(s.lyric || ''), visual: String(s.visual || '').trim() }))
     .filter((s) => s.visual);
-  if (scenes.length < Math.min(4, count)) throw new Error('[script] too few sing-along scenes');
+  const minScenes = Math.min(count, Math.max(4, Math.floor(count * 0.5)));
+  if (scenes.length < minScenes) throw new Error(`[script] too few sing-along scenes (${scenes.length}/${minScenes})`);
   return { visualBible: String(out.visualBible || ''), scenes, sung: true };
 }
 

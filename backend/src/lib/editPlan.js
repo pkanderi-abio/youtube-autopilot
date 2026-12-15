@@ -159,7 +159,7 @@ Choose, for each scene you keep, in playback order:
 - pace: camera energy from 0.85 to 1.15.
 - pauseSeconds: silence after the line, from 0.15 to 0.45. Shorter after the opening line, a little longer before the last line. Send 0.3 for a sung video.
 
-energy is the music cue for the whole video: calm, steady, or lift. There is no separate music bed to mix. The cue scales camera energy. A sung video already uses its recording; pick calm.
+energy is the pacing/music cue for the whole video: calm, steady, or lift. It scales camera energy and pairs with the channel's background audio bed. A sung video already uses its recording; pick calm.
 
 Return JSON with energy and scenes, in playback order.`;
 }

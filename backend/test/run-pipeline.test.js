@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdir, writeFile } from 'fs/promises';
 import path from 'path';
 import { loadChannel, plannedSeconds, buildGateInputs } from '../src/run-pipeline.js';
+import { findChannelJob, nextCronRuns } from '../../frontend/build-data.js';
 import { withTempCwd } from './helpers/temp-cwd.js';
 
 function script(scenes, extra = {}) {
@@ -126,6 +127,29 @@ describe('pipeline helpers', () => {
       assert.equal(inputs.videoSeconds, 41.0);
       assert.equal(inputs.maxVolumeDb, -3.2);
       assert.deepEqual(probed, [['duration', '/tmp/fake.mp4'], ['volume', '/tmp/fake.mp4']]);
+    });
+  });
+
+  describe('dashboard helpers', () => {
+    it('matches matrix job names with format suffixes and avoids prefix collisions', () => {
+      const jobs = [
+        { id: 1, name: 'publish (channel10, short)' },
+        { id: 2, name: 'publish (channel1, long)' },
+        { id: 3, name: 'publish (channel1, short)' }
+      ];
+      assert.equal(findChannelJob(jobs, 'channel1', 'short')?.id, 3);
+      assert.equal(findChannelJob(jobs, 'channel1', 'long')?.id, 2);
+      assert.equal(findChannelJob(jobs, 'channel2', 'short'), null);
+    });
+
+    it('computes sorted upcoming UTC runs across weekday and daily crons', () => {
+      const runs = nextCronRuns(['0 14,22 * * *', '0 16 * * 2,4,6'], 4, new Date('2026-12-15T13:00:00Z'));
+      assert.deepEqual(runs, [
+        '2026-12-15T14:00:00.000Z',
+        '2026-12-15T16:00:00.000Z',
+        '2026-12-15T22:00:00.000Z',
+        '2026-12-16T14:00:00.000Z'
+      ]);
     });
   });
 });

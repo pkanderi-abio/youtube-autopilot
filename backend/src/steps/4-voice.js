@@ -7,6 +7,9 @@ import path from 'path';
 import { synthesize } from '../lib/tts.js';
 import { ffmpeg, probeDuration } from '../lib/ffmpeg.js';
 import { prepareNurseryAudio, NURSERY_TARGET_DURATION } from '../lib/nurseryAudio.js';
+import { mapLimit } from '../lib/retry.js';
+
+const VOICE_CONCURRENCY = 3;
 
 export async function generateVoice(channel, script, workDir, { nursery, keep } = {}) {
   if (nursery) {
@@ -21,17 +24,19 @@ export async function generateVoice(channel, script, workDir, { nursery, keep } 
   }
 
   const keepSet = keep ? new Set(keep) : null;
-  const providers = new Set();
-  let speech = 0;
-  for (const [i, scene] of script.scenes.entries()) {
-    if (keepSet && !keepSet.has(i)) continue;
+  const targets = script.scenes
+    .map((scene, i) => ({ scene, i }))
+    .filter(({ i }) => !keepSet || keepSet.has(i));
+  const results = await mapLimit(targets, VOICE_CONCURRENCY, async ({ scene, i }) => {
     const file = path.join(workDir, `vo-${String(i).padStart(3, '0')}.mp3`);
-    providers.add(await synthesize(scene.narration, file, { voice: channel.voice, rate: channel.voiceRate }));
+    const provider = await synthesize(scene.narration, file, { voice: channel.voice, rate: channel.voiceRate });
     const wav = path.join(workDir, `vo-${String(i).padStart(3, '0')}.wav`);
     await ffmpeg(['-i', file, '-ar', '24000', '-ac', '1', wav]);
     scene.audioPath = wav;
     scene.speechDuration = await probeDuration(wav);
-    speech += scene.speechDuration;
-  }
+    return { provider, duration: scene.speechDuration };
+  });
+  const providers = new Set(results.map((r) => r.provider));
+  const speech = results.reduce((sum, r) => sum + r.duration, 0);
   return { duration: speech, provider: [...providers].join('+') || 'edge', sung: false };
 }

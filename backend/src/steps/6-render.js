@@ -5,11 +5,13 @@
 // or faded at their own edges (so the concat stays the same length as the
 // audio) and muxed with the voice track.
 import path from 'path';
+import { availableParallelism } from 'os';
 import { writeFile } from 'fs/promises';
 import { ffmpeg } from '../lib/ffmpeg.js';
 import { cameraExprs } from '../lib/editPlan.js';
 import { fitClip } from '../lib/videoClips.js';
 import { bedKind, cutTimes, mixVoiceWithBed, pickBed } from '../lib/audioBed.js';
+import { mapLimit } from '../lib/retry.js';
 import { frameSize } from './5-visuals.js';
 
 const FPS = 30;
@@ -83,40 +85,47 @@ async function assembleSpeech(scenes, workDir) {
 }
 
 // Render one segment per kept shot (or one per scene when the plan has no
-// shots) and concat them into a silent track.
+// shots) with bounded concurrency and concat them into a silent track.
 async function renderSegments(scenes, size, workDir) {
-  const segments = [];
-
-  let seg = 0;
+  const tasks = [];
   for (const scene of scenes) {
     const pieces = scene.shots?.length
       ? scene.shots
       : [{ ...scene, duration: scene.duration }];
     for (const piece of pieces) {
-      const seconds = piece.duration || scene.duration;
-      const base = path.join(workDir, `seg-${String(seg).padStart(3, '0')}.mp4`);
-      seg += 1;
-      const clip = piece.clip || (scene.shots?.length ? null : scene.clip);
-      if (clip?.path) {
-        try {
-          await clipSegment(clip, seconds, piece.transition || scene.transition, piece.transitionSeconds ?? scene.transitionSeconds, size, base);
-          segments.push(base);
-          continue;
-        } catch (error) {
-          console.warn(`[render] scene ${scene.index} clip unusable (${error.message}) - camera move on the still`);
-        }
-      }
-      const image = piece.image || scene.image;
-      await stillSegment(
-        image, seconds, piece.camera || scene.camera, piece.pace || scene.pace || 1,
-        piece.transition || scene.transition, piece.transitionSeconds ?? scene.transitionSeconds, size, base
-      );
-      segments.push(base);
+      const seg = tasks.length;
+      tasks.push({
+        sceneIndex: scene.index,
+        seconds: piece.duration || scene.duration,
+        clip: piece.clip || (scene.shots?.length ? null : scene.clip),
+        image: piece.image || scene.image,
+        camera: piece.camera || scene.camera,
+        pace: piece.pace || scene.pace || 1,
+        transition: piece.transition || scene.transition,
+        transitionSeconds: piece.transitionSeconds ?? scene.transitionSeconds,
+        out: path.join(workDir, `seg-${String(seg).padStart(3, '0')}.mp4`)
+      });
     }
   }
 
+  const concurrency = Math.min(4, Math.max(2, availableParallelism?.() || 2));
+  await mapLimit(tasks, concurrency, async (task) => {
+    if (task.clip?.path) {
+      try {
+        await clipSegment(task.clip, task.seconds, task.transition, task.transitionSeconds, size, task.out);
+        return;
+      } catch (error) {
+        console.warn(`[render] scene ${task.sceneIndex} clip unusable (${error.message}) - camera move on the still`);
+      }
+    }
+    await stillSegment(
+      task.image, task.seconds, task.camera, task.pace,
+      task.transition, task.transitionSeconds, size, task.out
+    );
+  });
+
   const list = path.join(workDir, 'segments.txt');
-  await writeFile(list, segments.map((s) => `file '${s}'`).join('\n'));
+  await writeFile(list, tasks.map((t) => `file '${t.out}'`).join('\n'));
   const silent = path.join(workDir, 'visuals.mp4');
   await ffmpeg(['-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', silent]);
   return silent;

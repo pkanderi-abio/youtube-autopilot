@@ -7,94 +7,8 @@
 // the single-call approach used to do) produces metadata that actually
 // matches what the video says.
 import { completeJSON } from '../lib/llm.js';
-import { pickTitle } from '../lib/titles.js';
+import { fixAllCapsTitle, pickTitle, titleLooksVague, titleTooSimilar } from '../lib/titles.js';
 import { countTitleShare } from '../lib/poolPolicy.js';
-
-// Mechanical safety net for the "no clickbait ALL CAPS" instruction,
-// which a small local model doesn't reliably follow (observed directly:
-// "GIANTS MAKE WILD COMEBACK WIN AT METLIFE STADIUM"). Cheaper and more
-// reliable than hoping the model self-corrects.
-function fixAllCapsTitle(title) {
-  const letters = title.replace(/[^a-zA-Z]/g, '');
-  const upperCount = (title.match(/[A-Z]/g) || []).length;
-  if (letters.length > 0 && upperCount / letters.length > 0.6) {
-    return title.toLowerCase().replace(/\b\w/g, (c) => c.toUpperCase());
-  }
-  return title;
-}
-
-// Detects vague-abstract titles that don't tell a viewer what the video
-// is actually about - the kind of thing that reads as filler and won't
-// earn a click. Observed directly in production output: "The Beauty of
-// Influence", "The Chemistry That Fizzled", "The Emotional Price of
-// Greatness", "Ball Pit Bliss". A good title names something specific:
-// a real person, place, event, or a concrete number/quantity.
-const TITLE_STOPWORDS = new Set([
-  'the','a','an','and','or','but','for','to','of','in','on','at','by',
-  'with','from','into','over','under','after','before','is','are','was',
-  'were','be','been','being','how','why','what','when','where','this',
-  'that','these','those','it','its','you','your','our','their'
-]);
-
-// Common abstract nouns we've seen the model reach for when it doesn't
-// have a specific hook - if the title is BUILT from these plus stopwords
-// it reads as pure filler.
-const ABSTRACT_TITLE_WORDS = new Set([
-  'beauty','chemistry','emotion','emotional','price','greatness','haunting',
-  'influence','bliss','revolution','effect','impact','power','magic',
-  'wonder','mystery','story','tale','journey','moment','world','life',
-  'love','heart','soul','truth','reality','experience','feeling','side',
-  'rise','fall','dark','hidden','secret','psychology','future','past',
-  'legacy','culture','phenomenon','thing','things','way','ways'
-]);
-
-function titleLooksVague(title) {
-  if (!title) return true;
-  const cleaned = title.replace(/[^a-zA-Z0-9\s'’]/g, ' ');
-  const words = cleaned.split(/\s+/).filter(Boolean);
-  if (words.length < 4) return true;
-  // A digit anywhere = concrete number/year/count. Passes.
-  if (/\d/.test(title)) return false;
-  // A possessive apostrophe (e.g. "Fiji's", "McGregor's") almost always
-  // names a specific person or place. Passes.
-  if (/['’]s\b/i.test(title)) return false;
-  // Otherwise: does it contain at least one substantive word that isn't
-  // in the stopword+abstract-noun blocklist? If every content word is
-  // either a stopword or a pure abstract noun ("The Beauty of Influence"),
-  // it's vague.
-  const contentWords = words.filter(w => !TITLE_STOPWORDS.has(w.toLowerCase()));
-  const concreteContent = contentWords.filter(w => !ABSTRACT_TITLE_WORDS.has(w.toLowerCase()));
-  return concreteContent.length < 2;
-}
-
-// Recent-title similarity guard - fixes a real production issue: three
-// separate "Fiji's Best Hidden Beaches" videos within a week on
-// channel1, and five differently-worded "Mary Had a Little Lamb" videos
-// within two weeks on channel2. Those titles were distinct STRINGS, so
-// nothing caught them - but they share almost all their substantive
-// words, which reads as the same video to both a viewer scrolling a
-// channel page and to YouTube's recommendation/dedup systems.
-function normalizeForComparison(title) {
-  return title
-    .toLowerCase()
-    .replace(/[^a-z0-9\s]/g, ' ')
-    .split(/\s+/)
-    .filter(Boolean)
-    .filter(w => !TITLE_STOPWORDS.has(w));
-}
-
-function titleTooSimilar(candidate, recentTitles) {
-  const candidateWords = new Set(normalizeForComparison(candidate));
-  if (candidateWords.size === 0) return false;
-  for (const recent of recentTitles) {
-    const recentWords = new Set(normalizeForComparison(recent));
-    if (recentWords.size === 0) continue;
-    const shared = [...candidateWords].filter(w => recentWords.has(w));
-    const overlap = shared.length / Math.min(candidateWords.size, recentWords.size);
-    if (shared.length >= 2 && overlap >= 0.6) return true;
-  }
-  return false;
-}
 
 const RECENT_TITLES_WINDOW = 15;
 const MAX_TITLE_FIX_ATTEMPTS = 2;
@@ -150,17 +64,20 @@ Return JSON: { "titles": ["...", "...", "..."], "description": "...", "tags": ["
     })
   });
   const recentForCount = (history.videos || []).slice(-20).map((v) => v.title);
-  const choice = pickTitle(result.titles?.length ? result.titles : [result.title], {
+  const titleOpts = {
     baby: channel.contentStyle === 'babyLearning',
-    countShare: countTitleShare(recentForCount)
-  });
+    countShare: countTitleShare(recentForCount),
+    recentTitles
+  };
+  const choice = pickTitle(result.titles?.length ? result.titles : [result.title], titleOpts);
   result.titleCandidates = choice.scored;
   result.title = fixAllCapsTitle((choice.winner?.title || topicInfo.topic || '').trim());
   console.log(`[seo] titles: ${choice.scored.map((row) => `"${row.title}" ${row.score}`).join(' | ')} -> "${result.title}"`);
 
   // Up to two corrective rewrite passes for a vague/abstract title or one
-  // that's too similar to something recently published. Cheaper than
-  // regenerating the whole metadata set, and doesn't touch narration.
+  // that's too similar to something recently published. Track all candidates
+  // so an inferior final rewrite never overrides a cleaner earlier one.
+  const rewritePool = [result.title];
   for (let attempt = 0; attempt < MAX_TITLE_FIX_ATTEMPTS; attempt++) {
     const dup = titleTooSimilar(result.title, recentTitles);
     const vague = !dup && titleLooksVague(result.title);
@@ -191,12 +108,17 @@ specific (a real person, place, event, number, year, or concrete thing).${channe
 Return JSON: { "title": "..." }
 `.trim(), { maxTokens: 200, mock: () => ({ title: `${topicInfo.topic} explained in ${channel.format === 'short' ? '50 seconds' : '7 minutes'}` }) });
       const candidate = fixAllCapsTitle((rewritten.title || '').trim());
-      if (candidate) result.title = candidate;
+      if (candidate) {
+        rewritePool.push(candidate);
+        result.title = candidate;
+      }
     } catch (err) {
       console.warn(`[seo] title rewrite attempt ${attempt + 1}/${MAX_TITLE_FIX_ATTEMPTS} failed:`, err.message);
       break;
     }
   }
+  const finalChoice = pickTitle(rewritePool, titleOpts);
+  if (finalChoice.winner?.title) result.title = finalChoice.winner.title;
 
   result.tags = result.tags || [];
   result.hashtags = result.hashtags || [];
