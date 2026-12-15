@@ -51,9 +51,27 @@ function sceneNumbers(text) {
     .flatMap((m) => m[1].match(/\d+/g).map(Number));
 }
 
+const flat = (text) => String(text ?? '').replace(/\s+/g, ' ').trim();
+const numbersIn = (text) => (flat(text).match(/\d[\d.,]*\d|\d/g) || []).sort().join(' ');
+
+// The model often returns a title or description without naming a problem in
+// it. The same text back is no change. New wording is used and re-checked,
+// except at the last check, where only a changed number still counts as a
+// dispute: that is a silent correction, not a rewording.
+function metaEdits(result, seo, last) {
+  const fix = {};
+  for (const key of ['title', 'description']) {
+    const next = flat(result?.[key]);
+    if (!next || next === flat(seo[key])) continue;
+    if (last && numbersIn(next) === numbersIn(seo[key])) continue;
+    fix[key] = result[key];
+  }
+  return fix;
+}
+
 // Which of the checked parts does this reply dispute? A complaint that can't
 // be placed keeps the whole batch open rather than being ignored.
-export function readVerdict(result, { indices, meta }) {
+export function readVerdict(result, { indices, meta }, seo = {}, last = false) {
   if (result?.ok === true) return { scenes: new Set(), meta: false, problems: [], fix: {} };
   const asked = new Set(indices);
   const disputed = new Set();
@@ -77,11 +95,11 @@ export function readVerdict(result, { indices, meta }) {
     problems.push(toIndex(where) != null ? `Scene ${where}: ${text}` : text);
   }
 
-  const fix = { scenes: fixes };
-  if (meta && result?.title) fix.title = result.title;
-  if (meta && result?.description) fix.description = result.description;
-  if (fix.title || fix.description) metaDisputed = true;
-  if (unplaced || (!disputed.size && !metaDisputed)) {
+  const edits = meta ? metaEdits(result, seo, last) : {};
+  const fix = { scenes: fixes, ...edits };
+  if (edits.title || edits.description) metaDisputed = true;
+  const onlyMeta = meta && !problems.length && (result?.title || result?.description);
+  if (unplaced || (!disputed.size && !metaDisputed && !onlyMeta)) {
     indices.forEach((i) => disputed.add(i));
     metaDisputed = meta;
   }
@@ -115,7 +133,7 @@ Rules:
 - Flag only statements that are false, invented, or too specific to support. Do not flag wording, style, missing citations, general statements, or a claim that is already hedged. If a statement is acceptable, do not list it.
 - Fix a doubtful claim by deleting the specific or stating it generally. Never swap in a new number, name, date, or study. Keep the rest of the scene and roughly its length.
 ${style ? `- ${style}\n` : ''}- If everything checks out, return {"ok": true}.
-- If something is wrong, return {"ok": false, "problems": [{"scene": <scene number${meta ? ', or "title" or "description"' : ''}>, "problem": "..."}], ${meta ? '"title": "...", "description": "...", ' : ''}"scenes": [{"index": <scene number>, "narration": "...", "visual": "..."}]}. One problem entry per scene. Fix EVERY problem you list. List ONLY the scenes you changed.${meta ? ' Omit title or description if they are fine.' : ''}
+- If something is wrong, return {"ok": false, "problems": [{"scene": <scene number${meta ? ', or "title" or "description"' : ''}>, "problem": "..."}], ${meta ? '"title": "...", "description": "...", ' : ''}"scenes": [{"index": <scene number>, "narration": "...", "visual": "..."}]}. One problem entry per scene. Fix EVERY problem you list. List ONLY the scenes you changed.${meta ? ' Return title or description only if you listed a problem with it.' : ''}
 
 Return JSON only.`;
 }
@@ -148,7 +166,7 @@ export async function factCheckPackage(channel, script, seo, { knownFact = '', c
         maxTokens: 2200,
         temperature: 0.2,
         mock: () => ({ ok: true })
-      }), part);
+      }), part, seo, check === MAX_CHECKS);
       verdict.scenes.forEach((i) => nextOpen.add(i));
       nextMeta = nextMeta || verdict.meta;
       problems.push(...verdict.problems);

@@ -14,13 +14,15 @@ const EMPTY_HISTORY = () => ({ usedTopics: [], videos: [] });
 export async function loadHistory(channelId) {
   const file = path.join(dataDir(), `history-${channelId}.json`);
   if (!existsSync(file)) return EMPTY_HISTORY();
+  // Never fall back to empty here: the next publish would save over the file
+  // and lose the channel's video list and topic cooldowns.
+  let parsed;
   try {
-    const parsed = JSON.parse(await readFile(file, 'utf8'));
-    return { usedTopics: parsed.usedTopics || [], videos: parsed.videos || [] };
+    parsed = JSON.parse(await readFile(file, 'utf8'));
   } catch (error) {
-    console.warn(`[state] could not read ${path.basename(file)} (${error.message}) - resetting to empty history`);
-    return EMPTY_HISTORY();
+    throw new Error(`[state] could not read ${path.basename(file)} (${error.message}) - restore it from git before running again`);
   }
+  return { usedTopics: parsed.usedTopics || [], videos: parsed.videos || [] };
 }
 
 export async function saveHistory(channelId, history) {

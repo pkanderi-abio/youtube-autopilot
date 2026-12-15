@@ -13,20 +13,13 @@ describe('channel history', () => {
     });
   });
 
-  it('resets to empty history and warns when the file is corrupt', async () => {
+  it('stops on a corrupt file and leaves it untouched', async () => {
     await withTempCwd('state-test-', async (dir) => {
-      const originalWarn = console.warn;
-      const warnings = [];
-      console.warn = (...args) => warnings.push(args.join(' '));
-      try {
-        await mkdir(path.join(dir, 'data'), { recursive: true });
-        await writeFile(path.join(dir, 'data', 'history-demo.json'), '{"usedTopics": [');
-        assert.deepEqual(await loadHistory('demo'), { usedTopics: [], videos: [] });
-        assert.equal(warnings.length, 1);
-        assert.match(warnings[0], /resetting to empty history/);
-      } finally {
-        console.warn = originalWarn;
-      }
+      const file = path.join(dir, 'data', 'history-demo.json');
+      await mkdir(path.dirname(file), { recursive: true });
+      await writeFile(file, '{"usedTopics": [');
+      await assert.rejects(loadHistory('demo'), /could not read history-demo\.json/);
+      assert.equal(await readFile(file, 'utf8'), '{"usedTopics": [');
     });
   });
 
