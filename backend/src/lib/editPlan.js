@@ -3,7 +3,7 @@
 // is thrown away and the historical deterministic cut is used instead.
 // There is no second model to ask.
 import { completeJSON, MOCK } from './llm.js';
-import { LlmError } from './groq.js';
+import { LlmError } from './gemini.js';
 
 export const CAMERA_NAMES = ['push-in', 'pull-out', 'pan-right', 'pan-left', 'tilt-up', 'push-off-centre'];
 export const TRANSITIONS = ['cut', 'fade', 'dip'];
@@ -34,13 +34,12 @@ const EDIT_SCHEMA = {
       items: {
         type: 'object',
         additionalProperties: false,
-        required: ['index', 'camera', 'transition', 'transitionSeconds', 'captionWords', 'pace', 'pauseSeconds'],
+        required: ['index', 'camera', 'transition', 'transitionSeconds', 'pace', 'pauseSeconds'],
         properties: {
           index: { type: 'integer' },
           camera: { type: 'string', enum: CAMERA_NAMES },
           transition: { type: 'string', enum: TRANSITIONS },
           transitionSeconds: { type: 'number' },
-          captionWords: { type: 'integer' },
           pace: { type: 'number' },
           pauseSeconds: { type: 'number' }
         }
@@ -54,20 +53,14 @@ function clamp(n, lo, hi) {
 }
 
 export function contextFor(channel, script) {
-  const sung = Boolean(script.sung);
   return {
     sceneCount: script.scenes.length,
-    vertical: channel.format === 'short',
-    captions: false,
-    sung,
-    baby: channel.contentStyle === 'babyLearning',
-    // A sung track is one continuous recording, so nothing can be dropped.
-    maxDrop: sung ? 0 : (channel.format === 'short' ? 1 : 2)
+    sung: Boolean(script.sung),
+    baby: channel.contentStyle === 'babyLearning'
   };
 }
 
 export function fallbackEditPlan(ctx) {
-  const captionWords = ctx.vertical ? 3 : 6;
   return {
     source: 'defaults',
     energy: 'steady',
@@ -76,7 +69,6 @@ export function fallbackEditPlan(ctx) {
       camera: CAMERA_NAMES[index % CAMERA_NAMES.length],
       transition: 'cut',
       transitionSeconds: 0,
-      captionWords,
       pace: 1,
       pauseSeconds: 0.3
     }))
@@ -112,10 +104,9 @@ export function resolveEditPlan(raw, ctx) {
       return { source: 'defaults', plan: defaults, reason: `unknown transition "${scene.transition}"` };
     }
     const transitionSeconds = Number(scene.transitionSeconds);
-    const captionWords = Number(scene.captionWords);
     const pace = Number(scene.pace);
     const pauseSeconds = Number(scene.pauseSeconds);
-    if (![transitionSeconds, captionWords, pace, pauseSeconds].every(Number.isFinite)) {
+    if (![transitionSeconds, pace, pauseSeconds].every(Number.isFinite)) {
       return { source: 'defaults', plan: defaults, reason: `scene ${index} has a non-numeric timing field` };
     }
     const transition = scene.transition;
@@ -124,7 +115,6 @@ export function resolveEditPlan(raw, ctx) {
       camera: scene.camera,
       transition,
       transitionSeconds: transition === 'cut' ? 0 : clamp(transitionSeconds, 0.12, 0.4),
-      captionWords: Math.round(clamp(captionWords, 2, 8)),
       pace: clamp(pace * energyScale, 0.7, 1.35),
       pauseSeconds: clamp(pauseSeconds, 0.12, 0.5)
     });
@@ -166,11 +156,10 @@ ${lines}
 Choose, for each scene you keep, in playback order:
 - camera: one of ${CAMERA_NAMES.join(', ')}. Vary the move. Do not use the same camera more than twice in a row.
 - transition: cut, fade, or dip. cut is the default. fade or dip only where the topic shifts. transitionSeconds is 0 for a cut, otherwise between 0.15 and 0.35.
-- captionWords: an integer from 2 to 6. Shorter chunks on a vertical frame. Send a number even when captions are off.
 - pace: camera energy from 0.85 to 1.15.
 - pauseSeconds: silence after the line, from 0.15 to 0.45. Shorter after the opening line, a little longer before the last line. Send 0.3 for a sung video.
 
-energy is the music cue for the whole video: calm, steady, or lift. There is no separate music bed to mix. The cue scales camera energy. A sung video already uses its recording; pick calm.
+energy is the pacing/music cue for the whole video: calm, steady, or lift. It scales camera energy and pairs with the channel's background audio bed. A sung video already uses its recording; pick calm.
 
 Return JSON with energy and scenes, in playback order.`;
 }
@@ -182,10 +171,8 @@ export async function planEdit(channel, script) {
   try {
     const raw = await completeJSON(editPrompt(channel, script, ctx), {
       system: 'You are the picture editor for this video. Reply with a single JSON object and nothing else.',
-      temperature: 0.4,
       maxTokens: 2500,
-      schema: EDIT_SCHEMA,
-      schemaName: 'edit_plan'
+      schema: EDIT_SCHEMA
     });
     const resolved = resolveEditPlan(raw, ctx);
     if (resolved.source !== 'model') {
@@ -197,7 +184,7 @@ export async function planEdit(channel, script) {
     }
     return resolved.plan;
   } catch (error) {
-    // Out of credit should still fail the run. Anything else (schema rejected,
+    // The daily limit should still fail the run. Anything else (schema rejected,
     // unreadable JSON, rate limit exhausted) keeps the deterministic cut.
     if (error instanceof LlmError && error.credit) throw error;
     console.warn(`[edit] model plan unusable (${error.message}) - using deterministic defaults`);

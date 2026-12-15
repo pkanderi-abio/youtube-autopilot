@@ -7,9 +7,9 @@ import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
 import { anchorQueries, autoAccept, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
-import { setUsageStage } from './groq.js';
+import { setUsageStage } from './gemini.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
-import { withRetry } from './retry.js';
+import { mapLimit, withRetry } from './retry.js';
 
 export const SHOT_MIN = 3;
 export const SHOT_MAX = 6;
@@ -188,7 +188,6 @@ async function askKeywords(local, script, kids, complete) {
       try {
         const out = await complete(keywordPrompt(rows, script, kids), {
           maxTokens: 1600,
-          temperature: 0.2,
           mock: () => ({ scenes: rows })
         });
         answers = Array.isArray(out?.scenes) ? out.scenes : [];
@@ -315,10 +314,9 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     };
   }
 
-  async function materialize(item, shotIndex, hit) {
+  async function downloadHit(item, shotIndex, hit) {
     const buffer = await download(hit.url, fetchImpl);
     const base = path.join(workDir, `scene-${String(item.index).padStart(3, '0')}-${shotIndex}`);
-    let visual;
     if (hit.kind === 'video') {
       const raw = `${base}-src.mp4`;
       const file = `${base}.mp4`;
@@ -326,13 +324,15 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       await ffmpeg(['-i', raw, '-t', '6', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', file]);
       const duration = await probeDuration(file);
       if (duration < 0.4) throw new Error('clip too short');
-      visual = { clip: { path: file, duration: Math.min(duration, SHOT_MAX) }, camera: 'push-in', pace: 0.85 };
-      clips += 1;
-    } else {
-      const file = `${base}.jpg`;
-      await writeFile(file, buffer);
-      visual = { image: file, camera: GENTLE_CAMERAS[(item.index + shotIndex) % GENTLE_CAMERAS.length], pace: 0.85 };
+      return { visual: { clip: { path: file, duration: Math.min(duration, SHOT_MAX) }, camera: 'push-in', pace: 0.85 }, isClip: true };
     }
+    const file = `${base}.jpg`;
+    await writeFile(file, buffer);
+    return { visual: { image: file, camera: GENTLE_CAMERAS[(item.index + shotIndex) % GENTLE_CAMERAS.length], pace: 0.85 }, isClip: false };
+  }
+
+  function recordHit(item, shotIndex, hit, { visual, isClip }) {
+    if (isClip) clips += 1;
     used.add(`${hit.provider}:${hit.id}`);
     providers[hit.provider] = (providers[hit.provider] || 0) + 1;
     sources.push({
@@ -381,6 +381,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     blocks.push({ item, scene, meta, groups });
   }
   const pending = [];
+  const pendingByKey = new Map();
   let auto = 0;
   for (const block of blocks) {
     for (const group of block.groups) {
@@ -389,8 +390,10 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           auto += 1;
           return;
         }
+        const id = pending.length;
+        pendingByKey.set(`${block.item.index}:${group.shot}:${index}`, id);
         pending.push({
-          id: pending.length,
+          id,
           entity: block.meta.entity,
           candidate,
           scene: block.item.index,
@@ -413,9 +416,9 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       const verdicts = [];
       for (const group of block.groups) {
         group.candidates.forEach((candidate, index) => {
-          const row = pending.find((item) => item.scene === block.item.index && item.shot === group.shot && item.index === index);
-          if (!row || !yesById.has(row.id)) return;
-          verdicts.push({ shot: group.shot, index, yes: yesById.get(row.id), reason: '' });
+          const rowId = pendingByKey.get(`${block.item.index}:${group.shot}:${index}`);
+          if (rowId == null || !yesById.has(rowId)) return;
+          verdicts.push({ shot: group.shot, index, yes: yesById.get(rowId), reason: '' });
         });
       }
       const picked = chooseRelevant(block.meta.entity, block.groups, verdicts, taken, { kids });
@@ -425,6 +428,18 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       }
     }
   }
+  if (process.env.STOCK_FIXTURE !== '1') {
+    const toDownload = blocks.flatMap((block) =>
+      block.groups.filter((group) => group.hit).map((group) => ({ item: block.item, group }))
+    );
+    await mapLimit(toDownload, 3, async ({ item, group }) => {
+      try {
+        group.downloaded = await downloadHit(item, group.shot, group.hit);
+      } catch (error) {
+        group.downloadError = error;
+      }
+    });
+  }
   for (const block of blocks) {
     const { item, scene, meta, groups } = block;
     const shots = [];
@@ -433,8 +448,8 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       if (process.env.STOCK_FIXTURE === '1') {
         visual = await fixtureStill(item.index, group.shot, group.queries[0]);
       } else if (group.hit) {
-        try {
-          visual = await materialize(item, group.shot, group.hit);
+        if (group.downloaded) {
+          visual = recordHit(item, group.shot, group.hit, group.downloaded);
           accepted.push({
             ...group.hit,
             image: visual.image,
@@ -443,8 +458,8 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
             pace: visual.pace,
             score: visual.score
           });
-        } catch (error) {
-          console.warn(`[stock] scene ${item.index} shot ${group.shot} failed (${error.message}) - generated motion`);
+        } else if (group.downloadError) {
+          console.warn(`[stock] scene ${item.index} shot ${group.shot} failed (${group.downloadError.message}) - generated motion`);
         }
       }
       if (!visual) {

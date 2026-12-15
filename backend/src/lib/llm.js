@@ -1,4 +1,4 @@
-// JSON-in, JSON-out text generation. The only provider is Groq (groq.js).
+// JSON-in, JSON-out text generation. The only provider is Gemini (gemini.js).
 //
 // Load-bearing decision kept from the old pipeline: NO template fallback.
 // A templated "{topic} in {niche}" video once got published when the LLM
@@ -8,7 +8,7 @@
 //
 // MOCK_AI=1 short-circuits to the caller-supplied `mock()` so the whole
 // pipeline can be exercised offline (see `npm run mock`).
-import { groqChat, groqModel, usage } from './groq.js';
+import { geminiChat, geminiModel, usage } from './gemini.js';
 import { cached } from './llmCache.js';
 
 export const MOCK = process.env.MOCK_AI === '1';
@@ -111,11 +111,7 @@ export function parseJsonLoose(text) {
 export async function completeJSON(prompt, {
   system = DEFAULT_SYSTEM,
   maxTokens = 1500,
-  temperature = 0.8,
   schema,
-  schemaName,
-  model,
-  reasoning,
   mock
 } = {}) {
   if (MOCK) {
@@ -123,6 +119,6 @@ export async function completeJSON(prompt, {
     return mock();
   }
   const messages = [{ role: 'system', content: system }, { role: 'user', content: prompt }];
-  const options = { maxTokens, temperature, schema, model: model || groqModel(), reasoning };
-  return cached({ messages, options }, usage.stage, async () => parseJsonLoose(await groqChat(messages, options)));
+  const options = { maxTokens, schema, model: geminiModel() };
+  return cached({ messages, options }, usage.stage, async () => parseJsonLoose(await geminiChat(messages, options)));
 }

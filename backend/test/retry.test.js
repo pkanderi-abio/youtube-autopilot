@@ -4,6 +4,7 @@ import {
   bodyRetrySeconds,
   isTransientError,
   isTransientFetchError,
+  mapLimit,
   resolveRetryDelayMs,
   withRetry
 } from '../src/lib/retry.js';
@@ -64,8 +65,9 @@ describe('retry helpers', () => {
       assert.equal(resolveRetryDelayMs(4), 16_000);
     });
 
-    it('parses the "try again in" body hint', () => {
-      assert.equal(bodyRetrySeconds('Please try again in 2m10.5s.'), '131');
+    it("parses Google's retry hints in the body", () => {
+      assert.equal(bodyRetrySeconds('{"retryDelay": "34s"}'), '35');
+      assert.equal(bodyRetrySeconds('Please retry in 34.07s.'), '35');
     });
 
     it('honours an HTTP-date Retry-After header and clamps it', () => {
@@ -135,6 +137,22 @@ describe('retry helpers', () => {
         throw new Error('403 forbidden');
       }, { attempts: 4, sleepFn: async () => { } }), /403 forbidden/);
       assert.equal(calls, 1);
+    });
+  });
+
+  describe('mapLimit', () => {
+    it('caps in-flight concurrency and preserves input order', async () => {
+      let active = 0;
+      let peak = 0;
+      const out = await mapLimit([5, 1, 4, 2, 3], 2, async (n, idx) => {
+        active += 1;
+        peak = Math.max(peak, active);
+        await new Promise((r) => setTimeout(r, n * 5));
+        active -= 1;
+        return `${idx}:${n * 10}`;
+      });
+      assert.equal(peak, 2);
+      assert.deepEqual(out, ['0:50', '1:10', '2:40', '3:20', '4:30']);
     });
   });
 });

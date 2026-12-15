@@ -12,7 +12,7 @@ import {
   viewsAt7Days
 } from '../src/lib/poolPolicy.js';
 import { buildPerformanceHint } from '../src/lib/analytics.js';
-import { pickTitle, scoreTitle } from '../src/lib/titles.js';
+import { fixAllCapsTitle, pickTitle, scoreTitle, titleLooksVague, titleTooSimilar } from '../src/lib/titles.js';
 import { applyFactFix } from '../src/steps/fact-check.js';
 
 const now = new Date('2026-12-11T00:00:00Z');
@@ -121,6 +121,20 @@ describe('titles and fact fixes', () => {
     assert.ok(strong.score > weak.score);
     const choice = pickTitle(['Count the Ducks', 'Five Little Ducks Swimming Away!'], { baby: true, countShare: 0.5 });
     assert.match(choice.winner.title, /Five Little Ducks/);
+  });
+
+  it('skips vague or recent-duplicate candidates when picking a title', () => {
+    const choice = pickTitle([
+      'The Secret Power of Destiny',
+      'Why Roman Concrete Repairs Cracks After 2,000 Years',
+      'How Roman Concrete Lasts 2,000 Years Under Water'
+    ], {
+      recentTitles: ['How Roman Concrete Lasts 2,000 Years in Sea Water']
+    });
+    assert.equal(choice.winner.title, 'Why Roman Concrete Repairs Cracks After 2,000 Years');
+    assert.equal(titleLooksVague('The Beauty of Influence'), true);
+    assert.equal(titleTooSimilar('Roman Concrete Lasts 2000 Years', ['Roman Concrete Lasts 2000 Years Underwater']), true);
+    assert.equal(fixAllCapsTitle('ROMAN CONCRETE LASTS 2000 YEARS'), 'Roman Concrete Lasts 2000 Years');
   });
 
   it('applies a fact-check correction without calling a model', () => {

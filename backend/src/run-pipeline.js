@@ -16,7 +16,7 @@ import { fileURLToPath } from 'url';
 import { loadHistory, saveHistory } from './lib/state.js';
 import { resolveNurseryAudio, NURSERY_TARGET_DURATION } from './lib/nurseryAudio.js';
 import { MOCK } from './lib/llm.js';
-import { assertGroqConfigured, groqModel, setUsageStage, usage as llmUsage, usageLines } from './lib/groq.js';
+import { assertGeminiConfigured, geminiModel, setUsageStage, usage as llmUsage, usageLines } from './lib/gemini.js';
 import { openCache, closeCache } from './lib/llmCache.js';
 import { planEdit } from './lib/editPlan.js';
 import { discoverTopic } from './steps/1-topic.js';
@@ -28,6 +28,7 @@ import { renderVideo } from './steps/6-render.js';
 import { generateThumbnail } from './steps/7-thumbnail.js';
 import { uploadToYoutube } from './steps/8-upload.js';
 import { factCheckPackage } from './steps/fact-check.js';
+import { fixAllCapsTitle, titleLooksVague, titleTooSimilar } from './lib/titles.js';
 import { chooseShortVariant, normalizePool } from './lib/poolPolicy.js';
 import { attributionLine } from './lib/stock.js';
 import { assessGate, sceneRows } from './lib/quality.js';
@@ -44,7 +45,7 @@ export async function loadChannel(channelId, formatOverride) {
   if (!['short', 'long'].includes(format)) {
     throw new Error(`Invalid format "${format}" (expected short | long)`);
   }
-  // per-format overrides: "formats": { "long": { "captions": false } }
+  // per-format overrides: "formats": { "long": { "publish": false } }
   return { ...base, ...(base.formats?.[format] || {}), format };
 }
 
@@ -150,7 +151,6 @@ async function publishToYoutube(channel, history, topicInfo, seo, script, shortV
     ...(topicInfo.part > 1 ? { part: topicInfo.part } : {}),
     ...(topicInfo.trailerFor ? { trailerFor: topicInfo.trailerFor.url } : {}),
     shortVariant: shortVariant.id,
-    videoMode: 'free',
     ...(script.sources ? { sources: script.sources } : {}),
     titleCandidates: seo.titleCandidates || []
   });
@@ -166,7 +166,7 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     console.log(`[pipeline] ${channel.id} ${channel.format} is paused (formats.${channel.format}.publish is false). Set publish to true, or FORCE_FORMAT=1 for a one-off run.`);
     return;
   }
-  if (!MOCK) assertGroqConfigured();
+  if (!MOCK) assertGeminiConfigured();
   // A new channel without its YouTube token would burn free-tier quota on a
   // video it can never upload. Stop first.
   if (!dryRun && channel.refreshTokenEnv && !process.env[channel.refreshTokenEnv]) {
@@ -206,9 +206,17 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     const seo = await optimizeSeo(channel, topicInfo, script, history);
     console.log('   ->', seo.title);
     setUsageStage('fact');
+    const prevTitle = seo.title;
     const checked = await factCheckPackage(channel, script, seo, { knownFact: topicInfo.hook });
     Object.assign(script, checked.script);
     Object.assign(seo, checked.seo);
+    if (seo.title !== prevTitle) {
+      seo.title = fixAllCapsTitle(seo.title);
+      const recentTitles = (history.videos || []).slice(-15).map((v) => v.title);
+      if (titleTooSimilar(seo.title, recentTitles) || titleLooksVague(seo.title)) {
+        console.warn(`[fact] fact-checked title "${seo.title}" may be vague or similar to a recent upload`);
+      }
+    }
 
     console.log('[4/8] generating voiceover...');
     setUsageStage('edit');
@@ -267,7 +275,7 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     if (hits) console.log(`[resume] reused ${hits} saved answers`);
     const stages = usageLines();
     if (stages) console.log(`[usage] ${stages}`);
-    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, $0 (groq ${groqModel()}, ${llmUsage.requests} requests, ${llmUsage.inputTokens} in / ${llmUsage.outputTokens} out tokens, free visuals)`);
+    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, $0 (gemini ${geminiModel()}, ${llmUsage.requests} requests, ${llmUsage.inputTokens} in / ${llmUsage.outputTokens} out tokens, free visuals)`);
     await writeSummary([
       `### ${channel.name} (${channel.format})`,
       '',
@@ -276,7 +284,7 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
       `- Edit: ${plan.source}, ${plan.scenes.length} shots, energy ${plan.energy}`,
       `- Motion clips: ${visuals.clips} of ${visuals.count}`,
       `- Quality gate: ${gate.ok ? 'passed' : 'failed'} (${gate.real}/${gate.total} real scenes, max ${gateInputs.maxVolumeDb.toFixed(1)} dB, ${gateInputs.videoSeconds.toFixed(1)}s)`,
-      `- Model: \`${groqModel()}\` (Groq free tier), ${llmUsage.requests} requests`,
+      `- Model: \`${geminiModel()}\` (Gemini free tier), ${llmUsage.requests} requests`,
       stages ? `- Tokens: ${stages}` : '',
       publishedUrl ? `- Published: ${publishedUrl}` : '- Upload skipped (dry run)',
       '',

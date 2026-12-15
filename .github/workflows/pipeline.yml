@@ -99,9 +99,9 @@ jobs:
     needs: plan
     if: needs.plan.outputs.jobs != '[]'
     runs-on: ubuntu-latest
-    # A long video is dozens of image-to-video clips. Each clip polls for up
-    # to 8 minutes; concurrency keeps a full long inside this budget.
-    timeout-minutes: 180
+    # Long-form documentaries render dozens of ffmpeg segments; keep enough
+    # headroom without stalling the concurrency group for hours if hung.
+    timeout-minutes: 60
     # fail-fast is off so a TeslaTravel failure does not cancel Storytime,
     # and the other way around. notify-on-failure still opens one issue.
     strategy:

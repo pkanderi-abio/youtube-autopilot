@@ -3,26 +3,26 @@
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-export const MAX_RETRY_DELAY_MS = 16_000;
+const MAX_RETRY_DELAY_MS = 16_000;
 const MAX_RETRY_AFTER_MS = 65_000;
 
 // Shared backoff: honour Retry-After (seconds or HTTP date) when present,
 // otherwise capped exponential backoff.
-export function resolveRetryDelayMs(attempt, retryAfterHeader, maxRetryAfterMs = MAX_RETRY_AFTER_MS) {
+export function resolveRetryDelayMs(attempt, retryAfterHeader) {
   if (retryAfterHeader) {
     const seconds = Number(retryAfterHeader);
-    if (Number.isFinite(seconds) && seconds >= 0) return Math.min(seconds * 1000, maxRetryAfterMs);
+    if (Number.isFinite(seconds) && seconds >= 0) return Math.min(seconds * 1000, MAX_RETRY_AFTER_MS);
     const when = Date.parse(retryAfterHeader);
-    if (Number.isFinite(when)) return Math.min(Math.max(0, when - Date.now()), maxRetryAfterMs);
+    if (Number.isFinite(when)) return Math.min(Math.max(0, when - Date.now()), MAX_RETRY_AFTER_MS);
   }
   return Math.min(MAX_RETRY_DELAY_MS, 1000 * 2 ** attempt);
 }
 
-// Parse Groq's "try again in 3.53s" / "in 2m10.5s" hints into whole seconds.
+// How long the body of a 429 asks us to wait, in whole seconds: Google sends
+// "retryDelay": "34s" and "Please retry in 34.07s".
 export function bodyRetrySeconds(text) {
-  const m = String(text || '').match(/try again in (?:(\d+)m)?([\d.]+)s/i);
-  if (!m) return null;
-  return String(Math.ceil(Number(m[1] || 0) * 60 + Number(m[2]) + 0.5));
+  const m = String(text || '').match(/(?:"retryDelay":\s*"|retry in )([\d.]+)s/i);
+  return m ? String(Math.ceil(Number(m[1]) + 0.5)) : null;
 }
 
 const TRANSIENT_NETWORK_CODES = new Set([
@@ -40,9 +40,6 @@ export function isTransientFetchError(error) {
   if (error.name === 'TypeError') return /fetch failed|network/i.test(String(error.message || ''));
   return false;
 }
-
-// Kept as a re-export so groq.js and callers share one classification table.
-export { TRANSIENT_NETWORK_CODES };
 
 export function isTransientError(error) {
   if (!error) return false;
@@ -71,4 +68,21 @@ export async function withRetry(fn, { attempts = 4, label = 'request', sleepFn =
     }
   }
   throw last;
+}
+
+/** Run `fn(item, index)` across `items` with at most `concurrency` in flight, preserving order. */
+export async function mapLimit(items, concurrency, fn) {
+  const list = Array.from(items);
+  if (!list.length) return [];
+  const limit = Math.max(1, Math.min(Number(concurrency) || 1, list.length));
+  const results = new Array(list.length);
+  let cursor = 0;
+  async function worker() {
+    while (cursor < list.length) {
+      const index = cursor++;
+      results[index] = await fn(list[index], index);
+    }
+  }
+  await Promise.all(Array.from({ length: limit }, worker));
+  return results;
 }

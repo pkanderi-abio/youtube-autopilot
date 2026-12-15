@@ -132,17 +132,6 @@ export function normalizePexelsPhotos(payload) {
   })).filter((hit) => hit.url);
 }
 
-export function takeUnused(hits, used) {
-  return (hits || []).find((hit) => hit?.url && !used.has(`${hit.provider}:${hit.id}`) && bigEnough(hit.width, hit.height)) || null;
-}
-
-export function bigEnough(width, height) {
-  const w = Number(width) || 0;
-  const h = Number(height) || 0;
-  if (!w || !h) return true;
-  return Math.max(w, h) >= 1080 || (w >= 800 && h >= 800);
-}
-
 export function stripTags(value) {
   return String(value || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 }
@@ -166,15 +155,6 @@ export function attributionLine(source) {
   const who = source.user || 'Unknown author';
   const where = source.pageUrl || source.url || '';
   return `${who}, ${source.license}${where ? `, ${where}` : ''}`;
-}
-
-export function broadenQuery(query) {
-  const words = String(query || '').split(/\s+/).filter(Boolean);
-  const out = [];
-  if (words.length) out.push(words.join(' '));
-  if (words.length > 2) out.push(words.slice(0, 2).join(' '));
-  if (words.length > 1) out.push(words[0]);
-  return [...new Set(out)];
 }
 
 export function normalizeCommons(payload) {
@@ -586,34 +566,6 @@ async function searchOpenverseVideos(query, fetchImpl) {
 async function searchNasa(query, fetchImpl) {
   const params = new URLSearchParams({ q: query, media_type: 'image' });
   return normalizeNasa(await getJson(`${NASA}?${params}`, {}, fetchImpl));
-}
-
-// Facts: keyed video, then keyless video, then stills. Kids stay on illustrations.
-export async function searchFree(query, { vertical = true, kids = false, fetchImpl = fetch } = {}) {
-  const steps = kids
-    ? [
-      () => searchIllustrations(query, { vertical, kids: true, fetchImpl }),
-      () => searchOpenverse(query, fetchImpl, { category: 'illustration' }),
-      ...(/\bclipart\b/i.test(query) ? [] : [() => searchOpenverse(`${query} clipart`, fetchImpl, { category: 'illustration' })]),
-      () => searchCommonsClipArt(query, fetchImpl)
-    ]
-    : [
-      () => searchVideos(query, { vertical, fetchImpl }),
-      () => searchCommons(query, { video: true, fetchImpl }),
-      () => searchIllustrations(query, { vertical, kids: false, fetchImpl }),
-      () => searchCommons(query, { video: false, fetchImpl }),
-      () => searchOpenverse(query, fetchImpl),
-      () => searchNasa(query, fetchImpl)
-    ];
-  const hits = [];
-  for (const step of steps) {
-    try {
-      hits.push(...await step());
-    } catch (error) {
-      warnSearch(`source`, error);
-    }
-  }
-  return hits;
 }
 
 function addHits(pool, hits, query, { entity, sceneQuery, seen, kids = false }) {
