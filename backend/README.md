@@ -163,6 +163,32 @@ paused. With the default free mode, a week of shorts is about **$1** in
 Grok text and **$0** in pictures and motion. Paid `clips` mode would still
 be about $47 for those same shorts.
 
+## History Unearthed (channel3): the monetization bet
+
+Shorts are paid from a shared pool and earn a small fraction of what a
+long-form view earns, and TeslaTravel's past longs got a median of about
+10 views. `channel3` is long-first instead: ~11-minute history documentaries
+(`longLimits`: 9 sections, 1,350-word floor), which run past the 8-minute
+mark where mid-roll ads are allowed and count toward the 4,000 watch hours
+the Partner Program needs.
+
+- Long: Tue/Thu/Sat 16:00 UTC. Short: daily 19:00 UTC.
+- `shortsTrailLong`: each Short teases the newest documentary (published in
+  the last 10 days that has no teaser yet) and ends by saying the full
+  documentary is on the channel. Links in Shorts descriptions are not
+  clickable, so for each teaser set **Related video** in YouTube Studio
+  by hand. History records it as `trailerFor`.
+- Visuals stay in free mode; Wikimedia Commons is strong on history. A long
+  costs roughly $0.20 in Grok text.
+- Both cron entries skip until the `YT_REFRESH_TOKEN_CHANNEL3` secret exists.
+  The pipeline also refuses to start a real run without the channel's token,
+  so no xAI credit is spent on a video that cannot be uploaded.
+
+Setup: create the YouTube channel (any name; `name` in channels.json is
+only a label), run `npm run get-token` signed in as that channel, save the
+token as `YT_REFRESH_TOKEN_CHANNEL3`, then run the workflow once by hand with
+channel `channel3`, format `long`.
+
 ## Topic strategy
 
 Each pool item has a `pillar`. Step 1 picks the pillar furthest under its
