@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "padres game",
     "giants game",
     "Exploring Kuwait's Hidden Beaches and Food Scene",
     "jac caglianone",
@@ -199,15 +198,10 @@
     "The Falkirk Wheel Lifts Boats 24 Metres by Balancing Them",
     "The Town Where the Border Cuts Straight Through Living Rooms",
     "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
-    "The 660-Ton Ball That Steadies Taipei 101 in the Wind"
+    "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
+    "The Town Where the Border Runs Through Living Rooms"
   ],
   "videos": [
-    {
-      "title": "If Tesla Had Invented Gasoline-Powered Cars First",
-      "url": "https://youtu.be/pyuRcmVR-zc",
-      "format": "short",
-      "publishedAt": "2026-08-13T22:44:03.351Z"
-    },
     {
       "title": "The World's Largest Tree by Volume is a Fungus",
       "url": "https://youtu.be/0JDTe2s2Usw",
@@ -2100,6 +2094,187 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 22 Enclaves Turn One Street into a Border Puzzle – Part 2",
+      "url": "https://youtu.be/emhTEc00wk0",
+      "format": "short",
+      "publishedAt": "2026-12-15T17:22:09.768Z",
+      "sourcePoolItem": "The Town Where the Border Runs Through Living Rooms",
+      "pillar": "tinyPlaces",
+      "part": 2,
+      "shortVariant": "standard",
+      "videoMode": "free",
+      "sources": [
+        {
+          "provider": "nasa",
+          "id": "iss036e036611",
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://images-assets.nasa.gov/image/iss036e036611/iss036e036611~medium.jpg",
+          "query": "Wide shot narrow",
+          "license": "Public domain"
+        },
+        {
+          "provider": "card",
+          "id": "0-1",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "nasa",
+          "id": "iss010e22495",
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://images-assets.nasa.gov/image/iss010e22495/iss010e22495~medium.jpg",
+          "query": "Close house wall where",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 142165335,
+          "kind": "image",
+          "user": "Paul la Vergne (\"P. La Vergne del:\"), drawing. Michael Van der Gucht (\"M. Vdr. Gucht scul:\"), engraver. John Morton, author.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Roman_Pavement_Discover%27d_Ann._1699_in_Horsestone_Medow.png",
+          "query": "Close house wall where thin painted",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 22447700,
+          "kind": "image",
+          "user": "James Gordon from Los Angeles, California, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Krak_des_Chevaliers,_NW_Syria_-_3.jpg",
+          "query": "Interior view split level home left",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 129505293,
+          "kind": "image",
+          "user": "w_lemay",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Buffalo_Savings_Bank_Building,_Main_Street_and_Huron_Street,_Buffalo,_NY_-_52685928194.jpg",
+          "query": "Interior view split level home left",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 41147,
+          "kind": "video",
+          "user": "MonitorFantasma",
+          "pageUrl": "https://pixabay.com/videos/id-41147/",
+          "query": "Overhead shot tiled floor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6387,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-6387/",
+          "query": "Overhead shot tiled floor the same",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 110946,
+          "kind": "video",
+          "user": "JosephSenior",
+          "pageUrl": "https://pixabay.com/videos/id-110946/",
+          "query": "Medium shot mailbox with two flags",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 25030,
+          "kind": "video",
+          "user": "StefWithAnF",
+          "pageUrl": "https://pixabay.com/videos/id-25030/",
+          "query": "Medium shot mailbox with two flags",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 184738,
+          "kind": "video",
+          "user": "santosjesus90",
+          "pageUrl": "https://pixabay.com/videos/id-184738/",
+          "query": "Low angle view police car with",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 266040,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-266040/",
+          "query": "Low angle view police car with",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 183085,
+          "kind": "video",
+          "user": "Nasirsuddal",
+          "pageUrl": "https://pixabay.com/videos/id-183085/",
+          "query": "Wide panoramic view",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 246116,
+          "kind": "video",
+          "user": "LaDoncella",
+          "pageUrl": "https://pixabay.com/videos/id-246116/",
+          "query": "Wide panoramic view",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 180,
+          "kind": "video",
+          "user": "Republica",
+          "pageUrl": "https://pixabay.com/videos/id-180/",
+          "query": "Close person shoes crossing the thin",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2302,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-2302/",
+          "query": "Close person shoes crossing",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 22 Enclaves Turn One Street into a Border Puzzle – Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Baarle’s Split Homes: Living Room in Belgium, Kitchen in the Netherlands",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside Baarle‑Hertog: Houses That Cross Two Countries Under One Roof",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
