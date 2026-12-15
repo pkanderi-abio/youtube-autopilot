@@ -39,14 +39,16 @@ three channels and look at frames from `out/`.
 
 | | Provider |
 |---|---|
-| LLM (topic, script, SEO, fact-check, edit plan, relevance) | Gemini chat completions (free tier), default `gemini-3.8-flash` (`GEMINI_MODEL`) |
+| LLM (topic, script, SEO, fact-check, edit plan, relevance) | Gemini chat completions (free tier), `FREE_MODELS` in order, `gemini-3.5-flash-lite` first (`GEMINI_MODEL` goes ahead of them) |
 | Visuals | Free only: Pexels/Pixabay/Commons/Openverse/NASA stock, free illustrations, title cards (`freeVisuals.js`). No paid image or video model |
 | Voice | Edge TTS (msedge-tts) only — an Edge outage fails the run |
 | Edit execution | ffmpeg. Invalid model JSON falls back to the deterministic cut, not another model |
 
 `GEMINI_API_KEY` is required unless `MOCK_AI=1`. The free tier limits requests
-and tokens per minute and requests per day, shared by local dry runs and CI: per-minute 429s wait out Retry-After (up to 8 attempts);
-the per-day cap and billing blocks fail the run. A failed dry run keeps its
+and tokens per minute and requests per day, shared by local dry runs and CI: per-minute 429s and
+overloads are retried (4 attempts), then the next model is asked. The daily
+limit is per model (20 for `gemini-3.8-flash`), so a spent model is skipped for
+the rest of the run. Billing blocks, or every model spent, fail the run. A failed dry run keeps its
 answers in `out/<channel>/resume-<format>.json`, and the same command resumes
 from them (`--fresh` starts over); publishing runs never reuse answers. Don't raise scene counts
 or `maxTokens` without checking a long-form dry run still fits the daily
@@ -77,6 +79,10 @@ publishedAt,sourcePoolItem?}]`), shared by both formats of a channel.
   no silent placeholder visuals (a missing Pexels key once produced weeks of
   2-colour gradient videos). Every provider chain ends in a thrown error.
   The quality gate fails a video that is mostly title cards.
+- **Shared words are not a picture match.** Keyword overlap only shortlists.
+  Auto-accepting it put a newspaper's rail disaster page in a Roman concrete
+  video. The model must approve every picture twice, by its
+  text and then by looking at the crop viewers see. Its "no" is final.
 - **Ask models for indices, not echoed text.** Topic selection returns
   `sourceIndex`; echoing the candidate string broke the cooldown whenever
   the model paraphrased.

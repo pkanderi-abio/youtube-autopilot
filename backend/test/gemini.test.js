@@ -1,17 +1,20 @@
 import { describe, it, beforeEach, afterEach } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  DEFAULT_GEMINI_MODEL,
+  FREE_MODELS,
   THINKING_HEADROOM,
   assertGeminiConfigured,
   callApi,
   classifyFailure,
   geminiChat,
   geminiMessages,
+  geminiModels,
+  spentModels,
   usage
 } from '../src/lib/gemini.js';
 
 const saved = process.env.GEMINI_API_KEY;
+delete process.env.GEMINI_MODEL;
 const MINUTE = { retryable: true, credit: false };
 const FINAL = { retryable: false, credit: true };
 
@@ -36,7 +39,8 @@ const refuse = (status, body, header = null) => ({
 describe('Gemini client', { concurrency: 1 }, () => {
   beforeEach(() => {
     process.env.GEMINI_API_KEY = 'k';
-    Object.assign(usage, { requests: 0, inputTokens: 0, outputTokens: 0, stages: {} });
+    Object.assign(usage, { requests: 0, inputTokens: 0, outputTokens: 0, stages: {}, models: new Set() });
+    spentModels.clear();
   });
   afterEach(() => {
     if (saved === undefined) delete process.env.GEMINI_API_KEY;
@@ -84,7 +88,7 @@ describe('Gemini client', { concurrency: 1 }, () => {
     assert.equal(text, '{"ok":true}');
     assert.equal(sent.path, '/chat/completions');
     assert.deepEqual(sent.body, {
-      model: process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL,
+      model: FREE_MODELS[0],
       messages: [{ role: 'user', content: 'x' }],
       max_tokens: 400 + THINKING_HEADROOM,
       reasoning_effort: 'low',
@@ -116,13 +120,64 @@ describe('Gemini client', { concurrency: 1 }, () => {
     assert.deepEqual(waits, [35_000, 40_000]);
   });
 
-  it('asks once on the daily limit, and gives up on an outage after 8 tries', async () => {
+  it('asks once on the daily limit, and gives up on an outage after 4 tries', async () => {
     let tries = 0;
     const answer = (res) => ({ body: {}, sleep: async () => {}, fetchImpl: async () => { tries += 1; return res; } });
     await assert.rejects(callApi('/x', answer(refuse(429, exhausted('Day', '34s')))), (error) => error.credit && /not retried/.test(error.message));
     assert.equal(tries, 1);
     tries = 0;
     await assert.rejects(callApi('/x', answer(refuse(503, 'down'))), (error) => !error.credit && error.status === 503);
-    assert.equal(tries, 8);
+    assert.equal(tries, 4);
+  });
+
+  describe('switching models', () => {
+    const fail = (status, flags) => Object.assign(new Error(String(status)), { name: 'LlmError', status, retryable: false, credit: false, ...flags });
+    const ask = (errors) => {
+      const tried = [];
+      const request = async (path, { model }) => {
+        tried.push(model);
+        if (errors[model]) throw errors[model];
+        return { choices: [{ message: { content: '{}' } }] };
+      };
+      return { tried, go: () => geminiChat([{ role: 'user', content: 'x' }], { request }) };
+    };
+    const [first, second, third] = FREE_MODELS;
+
+    it('moves on when a model is out of requests, and does not go back to it', async () => {
+      const { tried, go } = ask({ [first]: fail(429, { credit: true }), [second]: fail(404) });
+      await go();
+      await go();
+      assert.deepEqual(tried, [first, second, third, third]);
+      assert.deepEqual([...usage.models], [third]);
+    });
+
+    it('tries an overloaded model again on the next request', async () => {
+      const { tried, go } = ask({ [first]: fail(503, { retryable: true }) });
+      await go();
+      await go();
+      assert.deepEqual(tried, [first, second, first, second]);
+    });
+
+    it('stops at once on a bad key or a billing block', async () => {
+      for (const error of [fail(400), fail(402, { credit: true })]) {
+        const { tried, go } = ask({ [first]: error });
+        await assert.rejects(go(), (thrown) => thrown === error);
+        assert.deepEqual(tried, [first]);
+      }
+    });
+
+    it('fails with a daily-limit error when every model is used up', async () => {
+      const { tried, go } = ask(Object.fromEntries(FREE_MODELS.map((model) => [model, fail(429, { credit: true })])));
+      await assert.rejects(go(), (error) => error.credit);
+      await assert.rejects(go(), (error) => error.credit && /every free model/.test(error.message));
+      assert.equal(tried.length, FREE_MODELS.length);
+    });
+
+    it('puts GEMINI_MODEL first and keeps the others behind it', () => {
+      process.env.GEMINI_MODEL = third;
+      assert.deepEqual(geminiModels().slice(0, 2), [third, first]);
+      assert.equal(geminiModels().length, FREE_MODELS.length);
+      delete process.env.GEMINI_MODEL;
+    });
   });
 });

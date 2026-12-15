@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   bestSizedFile,
   cleanQuery,
+  creditName,
   normalizePexelsPhotos,
   normalizePexelsVideos,
   normalizePixabayImages,
@@ -11,6 +12,14 @@ import {
 } from '../src/lib/stock.js';
 import { planShots } from '../src/lib/freeVisuals.js';
 import { isTransientError, withRetry } from '../src/lib/retry.js';
+
+describe('creditName', () => {
+  it('keeps a name and cuts a license note down to one, without the email', () => {
+    assert.equal(creditName('<a href="/wiki/User:Ada">Ada Lovelace</a>'), 'Ada Lovelace');
+    assert.equal(creditName(`This illustration was made by ( User:Example ) and released under the license(s) above. ${'More words. '.repeat(9)}write to me (me example@example.com)`), 'Example');
+    assert.equal(creditName('Ada ada@example.com'), 'Ada');
+  });
+});
 
 describe('free stock', () => {
   const saved = {

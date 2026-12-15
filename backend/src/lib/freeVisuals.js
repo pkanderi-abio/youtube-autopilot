@@ -2,11 +2,11 @@
 // Pexels/Pixabay stock clips. Storytime gets free illustrations, then
 // ffmpeg camera moves. A miss reuses another free hit or a local title card.
 import path from 'path';
-import { writeFile } from 'fs/promises';
+import { readFile, rm, writeFile } from 'fs/promises';
 import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
-import { anchorQueries, autoAccept, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
+import { anchorQueries, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeLooks, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
 import { setUsageStage } from './gemini.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { mapLimit, withRetry } from './retry.js';
@@ -129,6 +129,15 @@ export function reusableIllustration(entity, accepted, kids = false) {
   return null;
 }
 
+// Only a picture approved for this scene, or for the same subject, may stand
+// in. Sharing words is enough for kids, whose subjects are single objects.
+export function reusablePicture(sceneIndex, entity, accepted, kids = false) {
+  const same = (a, b) => String(a || '').toLowerCase() === String(b || '').toLowerCase();
+  return accepted.find((item) => item.scene === sceneIndex)
+    || accepted.find((item) => entity && same(item.entity, entity))
+    || (kids ? reusableIllustration(entity, accepted, true) : null);
+}
+
 // Search terms built from the scene's own words, used when the model gives none.
 function sceneTerms(scene, kids, subject) {
   const text = `${scene.visual || ''} ${scene.narration || ''} ${scene.caption || ''}`;
@@ -173,11 +182,25 @@ Return ONE JSON object with every scene in the same array: {"scenes": [{"index":
 `.trim();
 }
 
+// For scenes where nothing found was good enough. The first subject was often
+// too specific for a free photo site.
+function retryPrompt(rows, script, kids) {
+  return `
+No usable picture was found for these scenes. Choose a different subject for each: ${kids
+    ? 'one common object a toddler knows that belongs with the line, in one or two ordinary words.'
+    : 'a well-known, physical thing that free photo sites are sure to have and that belongs on screen while the line is spoken. Prefer the place, building, material, or tool the line is really about over a technical detail.'}
+Write three short search queries for it. Each one must include the subject. No camera words.
+Scenes:
+${rows.map((row) => `${row.index}. ${script.scenes[row.index].narration || script.scenes[row.index].visual || ''} | already tried: ${row.entity}`).join('\n')}
+Return ONE JSON object: {"scenes": [{"index": 0, "entity": "...", "queries": ["...", "...", "..."]}]}
+`.trim();
+}
+
 export const KEYWORD_BATCH = 18;
 
 // Ask in batches (a 54-scene reply does not fit one answer), then ask once
 // more for whatever is still missing.
-async function askKeywords(local, script, kids, complete) {
+async function askKeywords(local, script, kids, complete, prompt = keywordPrompt) {
   const found = new Map();
   for (let round = 0; round < 2; round++) {
     const missing = local.filter((row) => !found.has(row.index));
@@ -186,7 +209,7 @@ async function askKeywords(local, script, kids, complete) {
       const asked = new Set(rows.map((row) => row.index));
       let answers = [];
       try {
-        const out = await complete(keywordPrompt(rows, script, kids), {
+        const out = await complete(prompt(rows, script, kids), {
           maxTokens: 1600,
           mock: () => ({ scenes: rows })
         });
@@ -254,7 +277,7 @@ async function download(url, fetchImpl) {
   }, { attempts: 3, label: 'stock download' });
 }
 
-export async function generateFreeVisuals(channel, script, workDir, plan, { fetchImpl = fetch } = {}) {
+export async function generateFreeVisuals(channel, script, workDir, plan, { fetchImpl = fetch, complete = completeJSON, topic = '' } = {}) {
   const kids = Boolean(channel.madeForKids || channel.contentStyle === 'babyLearning');
   const vertical = channel.format === 'short';
   const size = vertical ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 };
@@ -268,7 +291,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       const list = fallbackQueries(scene, kids);
       return { index: item.index, entity: entityFromScene(scene) || list[0], queries: list };
     })
-    : await stockQueries(channel, script, plan);
+    : await stockQueries(channel, script, plan, { complete });
   const queryFor = new Map(queries.map((row) => {
     const entity = row.entity || row.queries?.[0] || '';
     return [row.index, { entity, queries: anchorQueries(entity, row.queries || [], kids) }];
@@ -314,21 +337,37 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     };
   }
 
-  async function downloadHit(item, shotIndex, hit) {
+  // Downloads a candidate once. Clips are cut to the length a shot can use.
+  const files = new Map();
+  function fetchHit(hit) {
+    const key = `${hit.provider}:${hit.id}`;
+    if (!files.has(key)) files.set(key, loadHit(hit, path.join(workDir, `pick-${files.size}`)));
+    return files.get(key);
+  }
+
+  async function loadHit(hit, base) {
     const buffer = await download(hit.url, fetchImpl);
-    const base = path.join(workDir, `scene-${String(item.index).padStart(3, '0')}-${shotIndex}`);
-    if (hit.kind === 'video') {
-      const raw = `${base}-src.mp4`;
-      const file = `${base}.mp4`;
-      await writeFile(raw, buffer);
-      await ffmpeg(['-i', raw, '-t', '6', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', file]);
-      const duration = await probeDuration(file);
-      if (duration < 0.4) throw new Error('clip too short');
-      return { visual: { clip: { path: file, duration: Math.min(duration, SHOT_MAX) }, camera: 'push-in', pace: 0.85 }, isClip: true };
+    if (hit.kind !== 'video') {
+      await writeFile(`${base}.jpg`, buffer);
+      return { image: `${base}.jpg` };
     }
-    const file = `${base}.jpg`;
-    await writeFile(file, buffer);
-    return { visual: { image: file, camera: GENTLE_CAMERAS[(item.index + shotIndex) % GENTLE_CAMERAS.length], pace: 0.85 }, isClip: false };
+    await writeFile(`${base}-src.mp4`, buffer);
+    await ffmpeg(['-i', `${base}-src.mp4`, '-t', '6', '-an', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', `${base}.mp4`]);
+    await rm(`${base}-src.mp4`, { force: true });
+    const duration = await probeDuration(`${base}.mp4`);
+    if (duration < 0.4) throw new Error('clip too short');
+    return { clip: { path: `${base}.mp4`, duration: Math.min(duration, SHOT_MAX) } };
+  }
+
+  // What the viewer would see: the same centre crop as the render, small. A
+  // clip becomes three moments side by side.
+  async function preview(hit) {
+    const { image, clip } = await fetchHit(hit);
+    const [w, h] = vertical ? [288, 512] : [512, 288];
+    if (image) return sharp(image).resize(w, h, { fit: 'cover' }).jpeg({ quality: 70 }).toBuffer();
+    const out = `${clip.path}.jpg`;
+    await ffmpeg(['-i', clip.path, '-vf', `fps=${(3 / clip.duration).toFixed(3)},scale=${w}:${h}:force_original_aspect_ratio=increase,crop=${w}:${h},tile=3x1`, '-frames:v', '1', out]);
+    return readFile(out);
   }
 
   function recordHit(item, shotIndex, hit, { visual, isClip }) {
@@ -343,29 +382,33 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     return { ...visual, real: true, relevant: true, score: hit.score, reason: hit.reason };
   }
 
-  // Scenes about one place ask the same searches. Each shot sets its best hit
-  // aside so the next one looks further down the results, not at the same clip.
-  const reserved = new Set(used);
-  const blocks = [];
-  for (const item of plan.scenes) {
+  const searching = process.env.STOCK_FIXTURE !== '1' && !MOCK;
+  const blocks = plan.scenes.map((item) => {
     const scene = script.scenes[item.index];
     const seconds = scene.speechDuration
       ? scene.speechDuration + (item.pauseSeconds ?? 0.3)
       : (scene.duration || 4);
-    const meta = queryFor.get(item.index) || { entity: entityFromScene(scene), queries: fallbackQueries(scene, kids) };
-    const planned = planShots(scene.narration || scene.caption || '', seconds);
-    const category = process.env.STOCK_FIXTURE === '1' ? '' : await categoryFor(meta.entity);
-    const groups = [];
-    for (const [shotIndex, plannedShot] of planned.entries()) {
-      const shotQueries = shotIndex === 0
-        ? meta.queries
-        : [...meta.queries, `${meta.entity} ${suffixes[shotIndex % suffixes.length]}`.trim()];
-      groups.push({ shot: shotIndex, duration: plannedShot.duration, queries: shotQueries, candidates: [] });
-    }
-    if (process.env.STOCK_FIXTURE !== '1' && !MOCK) {
+    const groups = planShots(scene.narration || scene.caption || '', seconds)
+      .map(({ duration }, shot) => ({ shot, duration, candidates: [], hit: null }));
+    return { item, scene, meta: queryFor.get(item.index), groups };
+  });
+
+  // Scenes about one place ask the same searches. Each shot sets its best hit
+  // aside so the next one looks further down the results, not at the same clip.
+  const reserved = new Set();
+  const taken = new Set();
+
+  async function findPictures(list) {
+    const rows = [];
+    for (const block of list) {
+      const { item, scene, meta, groups } = block;
+      const category = await categoryFor(meta.entity);
+      // Two shots of a scene often find the same file. It is checked once.
+      const rowFor = new Map();
       for (const group of groups) {
-        group.candidates = (await searchForShot({
-          queries: group.queries,
+        const extra = group.shot ? [`${meta.entity} ${suffixes[group.shot % suffixes.length]}`.trim()] : [];
+        group.candidates = await searchForShot({
+          queries: [...meta.queries, ...extra],
           entity: meta.entity,
           category,
           kids,
@@ -373,72 +416,59 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           fetchImpl,
           used: reserved,
           limit: CANDIDATES_PER_SHOT
-        })).slice(0, CANDIDATES_PER_SHOT);
+        });
         const [best] = group.candidates;
         if (best) reserved.add(`${best.provider}:${best.id}`);
-      }
-    }
-    blocks.push({ item, scene, meta, groups });
-  }
-  const pending = [];
-  const pendingByKey = new Map();
-  let auto = 0;
-  for (const block of blocks) {
-    for (const group of block.groups) {
-      group.candidates.forEach((candidate, index) => {
-        if (autoAccept(block.meta.entity, candidate)) {
-          auto += 1;
-          return;
+        for (const candidate of group.candidates) {
+          const key = `${candidate.provider}:${candidate.id}`;
+          if (!rowFor.has(key)) {
+            rowFor.set(key, rows.length);
+            rows.push({ id: rows.length, scene: item.index, line: scene.narration || scene.caption || scene.visual || '', entity: meta.entity, candidate });
+          }
+          candidate.row = rowFor.get(key);
         }
-        const id = pending.length;
-        pendingByKey.set(`${block.item.index}:${group.shot}:${index}`, id);
-        pending.push({
-          id,
-          entity: block.meta.entity,
-          candidate,
-          scene: block.item.index,
-          shot: group.shot,
-          index
-        });
-      });
-    }
-  }
-  if (pending.length) {
-    console.log(`[stock] relevance auto-accepted ${auto}, checking ${pending.length}`);
-  } else if (auto) {
-    console.log(`[stock] relevance auto-accepted ${auto}, no model call`);
-  }
-  const answers = await judgeRelevance(pending);
-  const taken = new Set(used);
-  const yesById = new Map(answers.map((answer) => [Number(answer.id), answer.yes === true]));
-  for (const block of blocks) {
-    if (process.env.STOCK_FIXTURE !== '1' && !MOCK) {
-      const verdicts = [];
-      for (const group of block.groups) {
-        group.candidates.forEach((candidate, index) => {
-          const rowId = pendingByKey.get(`${block.item.index}:${group.shot}:${index}`);
-          if (rowId == null || !yesById.has(rowId)) return;
-          verdicts.push({ shot: group.shot, index, yes: yesById.get(rowId), reason: '' });
-        });
-      }
-      const picked = chooseRelevant(block.meta.entity, block.groups, verdicts, taken, { kids });
-      for (const group of block.groups) {
-        group.hit = picked.get(group.shot) || null;
-        if (group.hit) taken.add(`${group.hit.provider}:${group.hit.id}`);
       }
     }
-  }
-  if (process.env.STOCK_FIXTURE !== '1') {
-    const toDownload = blocks.flatMap((block) =>
-      block.groups.filter((group) => group.hit).map((group) => ({ item: block.item, group }))
-    );
-    await mapLimit(toDownload, 3, async ({ item, group }) => {
+    const worded = await judgeRelevance(rows, { topic, complete });
+    const looks = rows.filter((row) => worded.has(row.id));
+    await mapLimit(looks, 4, async (row) => {
       try {
-        group.downloaded = await downloadHit(item, group.shot, group.hit);
+        row.jpeg = await preview(row.candidate);
       } catch (error) {
-        group.downloadError = error;
+        console.warn(`[stock] ${row.candidate.provider} ${row.candidate.id} could not be opened (${error.message.slice(0, 120)})`);
       }
     });
+    const approved = await judgeLooks(looks.filter((row) => row.jpeg), { topic, complete });
+    console.log(`[stock] ${rows.length} pictures found, ${worded.size} kept by description, ${approved.size} kept after looking at them`);
+    for (const { groups } of list) {
+      for (const group of groups) {
+        for (const candidate of group.candidates) {
+          candidate.approved = approved.has(candidate.row);
+          candidate.reason = 'approved by the model';
+        }
+      }
+      for (const [shot, hit] of chooseRelevant(groups, taken)) {
+        groups.find((group) => group.shot === shot).hit = hit;
+        taken.add(`${hit.provider}:${hit.id}`);
+      }
+    }
+  }
+
+  if (searching) {
+    await findPictures(blocks);
+    const empty = blocks.filter((block) => block.groups.every((group) => !group.hit));
+    if (empty.length) {
+      console.log(`[stock] no approved picture for ${empty.length} scenes - trying a simpler subject`);
+      setUsageStage('keywords');
+      const found = await askKeywords(empty.map(({ item, meta }) => ({ index: item.index, ...meta })), script, kids, complete, retryPrompt);
+      const retry = empty.filter(({ item }) => found.has(item.index));
+      for (const block of retry) {
+        const row = found.get(block.item.index);
+        const entity = cleanEntity(row.entity);
+        block.meta = { entity, queries: anchorQueries(entity, row.queries.map((query) => cleanQuery(query, { kids })), kids) };
+      }
+      await findPictures(retry);
+    }
   }
   for (const block of blocks) {
     const { item, scene, meta, groups } = block;
@@ -446,24 +476,25 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     for (const group of groups) {
       let visual = null;
       if (process.env.STOCK_FIXTURE === '1') {
-        visual = await fixtureStill(item.index, group.shot, group.queries[0]);
+        visual = await fixtureStill(item.index, group.shot, meta.queries[0]);
       } else if (group.hit) {
-        if (group.downloaded) {
-          visual = recordHit(item, group.shot, group.hit, group.downloaded);
-          accepted.push({
-            ...group.hit,
-            image: visual.image,
-            clip: visual.clip,
-            camera: visual.camera,
-            pace: visual.pace,
-            score: visual.score
-          });
-        } else if (group.downloadError) {
-          console.warn(`[stock] scene ${item.index} shot ${group.shot} failed (${group.downloadError.message}) - generated motion`);
-        }
+        // Already downloaded: the model looked at it.
+        const file = await fetchHit(group.hit);
+        const camera = file.clip ? 'push-in' : GENTLE_CAMERAS[(item.index + group.shot) % GENTLE_CAMERAS.length];
+        visual = recordHit(item, group.shot, group.hit, { visual: { ...file, camera, pace: 0.85 }, isClip: Boolean(file.clip) });
+        accepted.push({
+          ...group.hit,
+          scene: item.index,
+          entity: meta.entity,
+          image: visual.image,
+          clip: visual.clip,
+          camera: visual.camera,
+          pace: visual.pace,
+          score: visual.score
+        });
       }
       if (!visual) {
-        const prior = reusableIllustration(meta.entity, accepted, kids);
+        const prior = reusablePicture(item.index, meta.entity, accepted, kids);
         if (prior) {
           providers[prior.provider] = (providers[prior.provider] || 0) + 1;
           sources.push({
@@ -473,22 +504,27 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           visual = {
             image: prior.image,
             clip: prior.clip,
-            camera: prior.camera || GENTLE_CAMERAS[(item.index + group.shot) % GENTLE_CAMERAS.length],
+            camera: GENTLE_CAMERAS[(item.index + group.shot) % GENTLE_CAMERAS.length],
             pace: prior.pace || 0.85,
             real: true,
             relevant: true,
             score: prior.score || 1,
-            reason: 'reused on-topic illustration'
+            reason: 'reused approved picture'
           };
           console.log(`[stock] scene ${item.index} shot ${group.shot}: reused ${prior.provider} ${prior.id} for "${meta.entity}"`);
         }
+      }
+      // Better to look at than a blank card, but the gate still counts it as a miss.
+      if (!visual && accepted.length) {
+        const prior = accepted[(item.index + group.shot) % accepted.length];
+        visual = { image: prior.image, clip: prior.clip, camera: 'pull-out', pace: 0.85, real: false, relevant: false, score: 0, reason: 'nothing fit, repeated another scene' };
       }
       if (!visual) visual = await motionCard(item.index, group.shot);
       sceneLog.push({
         scene: item.index,
         shot: group.shot,
         provider: visual.relevant ? (sources.at(-1)?.provider || 'real') : 'card',
-        query: group.queries[0] || '',
+        query: meta.queries[0] || '',
         score: visual.score,
         reason: visual.reason,
         real: Boolean(visual.relevant)
@@ -516,7 +552,8 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     scene.image = shots.find((shot) => shot.image)?.image || shots[0].image;
     if (!scene.image && shots[0].clip) {
       scene.image = path.join(workDir, `scene-${String(item.index).padStart(3, '0')}-poster.jpg`);
-      await writeFile(scene.image, await titleCard('', { ...size, seed: item.index + 5 }));
+      // The thumbnail is drawn on this, so it has to be the clip, not a card.
+      await ffmpeg(['-ss', (shots[0].clip.duration / 2).toFixed(2), '-i', shots[0].clip.path, '-frames:v', '1', '-q:v', '2', scene.image]);
     }
   }
   const cardScenes = plan.scenes.filter((item) => script.scenes[item.index].imagery !== 'real').length;
