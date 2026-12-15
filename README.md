@@ -5,11 +5,11 @@
 Two parts:
 
 - **`backend/`** — the automation pipeline. Every video is generated and
-  edited by a model on **Groq's free tier**: topic pick → storyboard
+  edited by a model on **Gemini's free tier**: topic pick → storyboard
   script → SEO → edit plan (order, cameras, fades, pacing) → Edge TTS per
   kept scene → free stock footage, photos, or illustrations → ffmpeg
   render of that plan → thumbnail →
-  YouTube upload with AI disclosure. Requires the `GROQ_API_KEY` repo
+  YouTube upload with AI disclosure. Requires the `GEMINI_API_KEY` repo
   secret. Costs $0. Each channel publishes short-form and long-form videos on its
   own cadence. Start here: `backend/README.md`.
 - **`frontend/`** — a control-panel dashboard UI (`frontend/index.html`)
@@ -36,7 +36,7 @@ subgraph group_pipeline["Production Pipeline"]
   node_script["Generate script<br/>Pipeline stage"]
   node_seo["Optimize SEO<br/>Pipeline stage<br/>[3-seo.js]"]
   node_trends_api(("Trend sources<br/>External trends<br/>[trends.js]"))
-  node_ollama(("Groq free tier<br/>LLM + edit plan<br/>[groq.js]"))
+  node_ollama(("Gemini free tier<br/>LLM + edit plan<br/>[gemini.js]"))
 end
 
 subgraph group_media["Media Runtime"]
@@ -100,7 +100,7 @@ click node_assembly "https://github.com/pkanderi-abio/youtube-autopilot/blob/mai
 click node_thumbnail "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/steps/7-thumbnail.js"
 click node_upload "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/steps/8-upload.js"
 click node_trends_api "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/trends.js"
-click node_ollama "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/groq.js"
+click node_ollama "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/gemini.js"
 click node_stock_api "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/freeVisuals.js"
 click node_youtube_api "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/src/lib/youtube.js"
 click node_analytics_fetch "https://github.com/pkanderi-abio/youtube-autopilot/blob/main/backend/scripts/fetch-analytics.js"
@@ -127,7 +127,7 @@ class node_dashboard_build,node_dashboard toneIndigo
 This repo is live: connected to GitHub, public, and running on its
 cron schedule (`.github/workflows/pipeline.yml`) with no human
 checkpoint. Being public means GitHub Actions minutes are unlimited.
-Model calls use Groq's free tier (`GROQ_API_KEY`) and visuals are free
+Model calls use Gemini's free tier (`GEMINI_API_KEY`) and visuals are free
 stock, so runs cost $0; see `backend/README.md` for the rate limits and
 the full setup. To add a new channel or
 change cadence, edit `backend/config/channels.json` and the cron

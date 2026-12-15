@@ -1,7 +1,7 @@
 name: Autopilot pipeline (AI-generated videos)
 
 # One publish at a time. Overlapping scheduled runs used to open a second
-# pipeline-failure issue and burn two videos' worth of Groq free-tier quota at once.
+# pipeline-failure issue and burn two videos' worth of Gemini free-tier quota at once.
 concurrency:
   group: autopilot-pipeline
   cancel-in-progress: false
@@ -134,9 +134,9 @@ jobs:
       - name: Generate and publish ${{ matrix.channel }} (${{ matrix.format }})
         working-directory: backend
         env:
-          # Groq free tier: every text step. Visuals are free stock/illustrations.
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          # Gemini free tier: every text step. Visuals are free stock/illustrations.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           # Free stock. Empty until the owner adds the keys. Free mode then uses title cards.
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -147,7 +147,7 @@ jobs:
           YT_REFRESH_TOKEN_CHANNEL3: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL3 }}
         run: |
           # empty vars.* come through as "" - drop them so code defaults apply
-          for v in GROQ_MODEL; do
+          for v in GEMINI_MODEL; do
             [ -z "${!v}" ] && unset $v
           done
           node src/run-pipeline.js ${{ matrix.channel }} ${{ matrix.format }}

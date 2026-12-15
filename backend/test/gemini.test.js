@@ -98,6 +98,19 @@ describe('Gemini client', { concurrency: 1 }, () => {
     await assert.rejects(geminiChat([{ role: 'user', content: 'x' }], { request }), /no content \(finish reason: content_filter\)/);
   });
 
+  it('retries once on a transient empty reply before failing', async () => {
+    let calls = 0;
+    const request = async () => {
+      calls += 1;
+      return calls === 1
+        ? { choices: [{ finish_reason: 'stop', message: {} }] }
+        : { choices: [{ message: { content: '{"ok":true}' } }], usage: { prompt_tokens: 10, completion_tokens: 5 } };
+    };
+    const out = await geminiChat([{ role: 'user', content: 'x' }], { request });
+    assert.equal(out, '{"ok":true}');
+    assert.equal(calls, 2);
+  });
+
   it('waits the time Google asks for, from the header or the body', async () => {
     const calls = [];
     const waits = [];

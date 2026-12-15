@@ -64,18 +64,20 @@ Return JSON: { "titles": ["...", "...", "..."], "description": "...", "tags": ["
     })
   });
   const recentForCount = (history.videos || []).slice(-20).map((v) => v.title);
-  const choice = pickTitle(result.titles?.length ? result.titles : [result.title], {
+  const titleOpts = {
     baby: channel.contentStyle === 'babyLearning',
     countShare: countTitleShare(recentForCount),
     recentTitles
-  });
+  };
+  const choice = pickTitle(result.titles?.length ? result.titles : [result.title], titleOpts);
   result.titleCandidates = choice.scored;
   result.title = fixAllCapsTitle((choice.winner?.title || topicInfo.topic || '').trim());
   console.log(`[seo] titles: ${choice.scored.map((row) => `"${row.title}" ${row.score}`).join(' | ')} -> "${result.title}"`);
 
   // Up to two corrective rewrite passes for a vague/abstract title or one
-  // that's too similar to something recently published. Cheaper than
-  // regenerating the whole metadata set, and doesn't touch narration.
+  // that's too similar to something recently published. Track all candidates
+  // so an inferior final rewrite never overrides a cleaner earlier one.
+  const rewritePool = [result.title];
   for (let attempt = 0; attempt < MAX_TITLE_FIX_ATTEMPTS; attempt++) {
     const dup = titleTooSimilar(result.title, recentTitles);
     const vague = !dup && titleLooksVague(result.title);
@@ -106,12 +108,17 @@ specific (a real person, place, event, number, year, or concrete thing).${channe
 Return JSON: { "title": "..." }
 `.trim(), { maxTokens: 200, mock: () => ({ title: `${topicInfo.topic} explained in ${channel.format === 'short' ? '50 seconds' : '7 minutes'}` }) });
       const candidate = fixAllCapsTitle((rewritten.title || '').trim());
-      if (candidate) result.title = candidate;
+      if (candidate) {
+        rewritePool.push(candidate);
+        result.title = candidate;
+      }
     } catch (err) {
       console.warn(`[seo] title rewrite attempt ${attempt + 1}/${MAX_TITLE_FIX_ATTEMPTS} failed:`, err.message);
       break;
     }
   }
+  const finalChoice = pickTitle(rewritePool, titleOpts);
+  if (finalChoice.winner?.title) result.title = finalChoice.winner.title;
 
   result.tags = result.tags || [];
   result.hashtags = result.hashtags || [];

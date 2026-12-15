@@ -1,7 +1,7 @@
 # YouTube Autopilot — backend
 
 A scheduled pipeline that writes, edits, and publishes a video with no human
-review, at no cost. **Groq's free tier is the only model provider**: topic,
+review, at no cost. **Gemini's free tier is the only model provider**: topic,
 script, SEO, fact-check, the edit decision, and the stock-relevance check.
 Pictures are free stock footage, photos, and illustrations. Narration is Edge
 TTS. ffmpeg renders the cut the model asked for. YouTube upload sets the
@@ -45,19 +45,19 @@ nursery video still cannot be reordered.
 
 | Piece | Provider | Cost |
 |---|---|---|
-| All text | Groq free tier, `openai/gpt-oss-120b` (`GROQ_MODEL`) | $0 |
+| All text | Gemini free tier, `gemini-3.8-flash` (`GEMINI_MODEL`) | $0 |
 | Pictures | Pexels, Pixabay, Wikimedia Commons, Openverse, NASA; Storytime uses free illustrations | $0 |
 | Voice | Edge TTS | $0 |
 | Render, schedule | ffmpeg on GitHub Actions (public repo) | $0 |
 
 The free tier has limits instead of prices (check
-https://console.groq.com/settings/limits for your account): roughly
-**8,000 tokens per minute** and a daily token and request cap per model. A
+https://aistudio.google.com/rate-limit for your account): per-minute token
+and request caps plus a daily request cap per model. A
 long-form script is about 8 large calls in a row, so per-minute 429s are
-normal: the client waits out Groq's `Retry-After` (or the "try again in Ns"
+normal: the client waits out Google's `Retry-After` (or the retry delay
 in the body) for up to 8 attempts. Hitting the **daily** cap fails the run
 loudly rather than waiting hours; the next scheduled run starts fresh.
-gpt-oss reasoning stays `low`, with 1,000 tokens of headroom added to each
+`reasoning_effort` stays `low`, with 8,000 tokens of thinking headroom added to each
 call's `max_tokens` so the JSON is not cut off.
 
 Raising scene counts or `maxTokens` spends more of the daily budget shared by
@@ -114,7 +114,7 @@ Every network call retries transient failures, including HTTP 429 from Edge
 TTS, with backoff. A first comment that fails because the refresh token
 lacks `youtube.force-ssl` is logged and the upload still counts. The publish
 matrix does not cancel the other channel when one fails. These still stop a
-run, because retrying cannot fix them: a missing `GROQ_API_KEY`, Groq's daily cap,
+run, because retrying cannot fix them: a missing `GEMINI_API_KEY`, Gemini's daily cap,
 Edge TTS down after four attempts, a YouTube upload that is unauthorized or
 out of quota, and a video that fails the quality gate.
 
@@ -122,7 +122,7 @@ Create free keys at [pexels.com/api](https://www.pexels.com/api/) and
 [pixabay.com/api/docs](https://pixabay.com/api/docs/), then add repo secrets
 `PEXELS_API_KEY` and `PIXABAY_API_KEY`.
 
-Each run logs `$0 (groq <model>, N requests, … tokens, free visuals)` and a
+Each run logs `$0 (gemini <model>, N requests, … tokens, free visuals)` and a
 per-stage token line.
 
 Long videos are paused on TeslaTravel and Storytime (`formats.long.publish`
@@ -146,7 +146,7 @@ the Partner Program needs.
   clickable, so for each teaser set **Related video** in YouTube Studio
   by hand. History records it as `trailerFor`.
 - Visuals stay in free mode; Wikimedia Commons is strong on history. A long
-  is the heaviest user of the Groq daily token budget.
+  is the heaviest user of the Gemini daily request budget.
 - Both cron entries skip until the `YT_REFRESH_TOKEN_CHANNEL3` secret exists.
   The pipeline also refuses to start a real run without the channel's token,
   so no free-tier quota is spent on a video that cannot be uploaded.
@@ -215,19 +215,18 @@ subscribers gained, average view percentage, and traffic source. The
 force-ssl scope is what the first comment needs. A token minted without
 it still uploads.
 
-Per-minute HTTP 429 and 5xx are retried up to 8 times, waiting out Groq's
+Per-minute HTTP 429 and 5xx are retried up to 8 times, waiting out Google's
 Retry-After. The daily cap and billing blocks are not retried. A missing
-`GROQ_API_KEY` stops the run before topic selection.
+`GEMINI_API_KEY` stops the run before topic selection.
 
 ## One-time setup
 
-### 1. Groq API key (required, free)
+### 1. Gemini API key (required, free)
 
-1. Create a key at [console.groq.com/keys](https://console.groq.com/keys).
-2. Add the repo secret `GROQ_API_KEY`.
-3. Optional repository **variable** `GROQ_MODEL` (default
-   `openai/gpt-oss-120b`). Any Groq chat model works; non-gpt-oss models get
-   no reasoning headroom. Check its free-tier limits first.
+1. Create a key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
+2. Add the repo secret `GEMINI_API_KEY`.
+3. Optional repository **variable** `GEMINI_MODEL` (default
+   `gemini-3.8-flash`). Check its free-tier limits first.
 
 ### 2. Google Cloud + YouTube API (per channel)
 
@@ -302,14 +301,14 @@ cd backend
 npm install
 npm test                                        # mocked model, no network calls
 npm run mock -- channel1 short                  # fully offline: placeholder AI, no upload
-npm run dry-run -- channel1 short               # real Groq, writes out/channel1/*.mp4, no upload
+npm run dry-run -- channel1 short               # real Gemini, writes out/channel1/*.mp4, no upload
 npm run dry-run -- channel2 long "--topic=Baa Baa Black Sheep"
 npm run dry-run -- channel3 long --fresh        # ignore answers saved by a failed dry run
-npm run run -- channel1 long                    # real Groq + publish
+npm run run -- channel1 long                    # real Gemini + publish
 ```
 
 `KEEP_WORKDIR=1` keeps the temp folder with every scene image and voice clip.
-`MOCK_AI=1` does not need `GROQ_API_KEY`. A normal run does, and exits before
+`MOCK_AI=1` does not need `GEMINI_API_KEY`. A normal run does, and exits before
 step 1 if the key is absent.
 
 ## Files
@@ -324,7 +323,7 @@ src/steps/5-visuals.js   free stock / illustration visuals (freeVisuals.js)
 src/steps/6-render.js    ffmpeg: clips fit to the voice, stills get the camera move
 src/steps/7-thumbnail.js sharp/SVG thumbnail, A/B variants
 src/steps/8-upload.js    YouTube upload + growth actions
-src/lib/groq.js          Groq chat client, rate-limit retries, token usage
+src/lib/gemini.js        Gemini chat client, rate-limit retries, token usage
 src/lib/videoClips.js    fit/loop a stock clip to the voice
 src/lib/editPlan.js      model edit plan, validation, deterministic fallback
 src/lib/llm.js           JSON completion + repair, mock mode
