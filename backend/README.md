@@ -177,7 +177,7 @@ the Partner Program needs.
   clickable, so for each teaser set **Related video** in YouTube Studio
   by hand. History records it as `trailerFor`.
 - Visuals stay in free mode; Wikimedia Commons is strong on history. A long
-  costs about $0.15 in Grok text.
+  costs roughly $0.20 in Grok text.
 - Both cron entries skip until the `YT_REFRESH_TOKEN_CHANNEL3` secret exists.
   The pipeline also refuses to start a real run without the channel's token,
   so no xAI credit is spent on a video that cannot be uploaded.
