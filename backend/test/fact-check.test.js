@@ -57,6 +57,25 @@ describe('factCheckPackage', () => {
     await assert.rejects(run({}), /title or description/);
   });
 
+  it('does not treat an echoed or reworded title as a dispute at the last check', async () => {
+    const run = (extra, seo = makeSeo()) => factCheckPackage(channel, makeScript(20), seo, {
+      complete: fakeModel(Array(MAX_CHECKS).fill({ ...dispute(5), ...extra })).complete
+    });
+    const echoed = await run({ title: 'Title', description: 'Description' });
+    assert.equal(echoed.script.scenes.length, 19);
+
+    let n = 0;
+    const reword = await factCheckPackage(channel, makeScript(20), makeSeo(), {
+      complete: async () => ({ ...dispute(5), title: `Title ${'reworded '.repeat(++n)}` })
+    });
+    assert.equal(reword.seo.title, 'Title reworded reworded');
+
+    n = 0;
+    await assert.rejects(factCheckPackage(channel, makeScript(20), makeSeo(), {
+      complete: async () => ({ ...dispute(5), title: `Built in ${++n}00 AD` })
+    }), /title or description/);
+  });
+
   it('places text complaints on their scenes and keeps the batch open for one it can not place', () => {
     const part = { indices: [6, 27, 29, 41, 42, 46], meta: false };
     const read = (...problems) => [...readVerdict({ ok: false, problems }, part).scenes];
