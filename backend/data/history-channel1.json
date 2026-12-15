@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "giants game",
     "Exploring Kuwait's Hidden Beaches and Food Scene",
     "jac caglianone",
     "Discovering Fiji's Secret Beaches: A Diving Adventure with Lauren Sanchez and Her Family",
@@ -199,15 +198,10 @@
     "The Town Where the Border Cuts Straight Through Living Rooms",
     "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
     "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
-    "The Town Where the Border Runs Through Living Rooms"
+    "The Town Where the Border Runs Through Living Rooms",
+    "How Tesla Cast a Car's Rear Body in One Piece"
   ],
   "videos": [
-    {
-      "title": "The World's Largest Tree by Volume is a Fungus",
-      "url": "https://youtu.be/0JDTe2s2Usw",
-      "format": "short",
-      "publishedAt": "2026-08-14T14:55:11.965Z"
-    },
     {
       "title": "Uelene to Inupiat: The World's Narrowest International Border",
       "url": "https://youtu.be/u6MaGUDTv00",
@@ -2272,6 +2266,165 @@
         },
         {
           "title": "Inside Baarle‑Hertog: Houses That Cross Two Countries Under One Roof",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Tesla Replaced 71 Metal Pieces with One Cast",
+      "url": "https://youtu.be/yCIPHCdjtE8",
+      "format": "short",
+      "publishedAt": "2026-12-15T22:35:59.073Z",
+      "sourcePoolItem": "How Tesla Cast a Car's Rear Body in One Piece",
+      "pillar": "howItWorks",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "card",
+          "id": "0-0",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "card",
+          "id": "0-1",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 141581,
+          "kind": "video",
+          "user": "we-o_rd35pxa9_zqvu1rca",
+          "pageUrl": "https://pixabay.com/videos/id-141581/",
+          "query": "industrial assembly line robotic",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154902,
+          "kind": "video",
+          "user": "harishs",
+          "pageUrl": "https://pixabay.com/videos/id-154902/",
+          "query": "industrial assembly line robotic welding arms",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 179452691,
+          "kind": "image",
+          "user": "Donvikro",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Metallurgical_Furnace_in_Guwahati,_Assam.jpg",
+          "query": "glowing molten metal",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 114174,
+          "kind": "video",
+          "user": "Matias_Luge",
+          "pageUrl": "https://pixabay.com/videos/id-114174/",
+          "query": "plastic model kit parts",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 114174,
+          "kind": "video",
+          "user": "Matias_Luge",
+          "pageUrl": "https://pixabay.com/videos/id-114174/",
+          "query": "plastic model kit parts",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 72544,
+          "kind": "video",
+          "user": "Emrevonal",
+          "pageUrl": "https://pixabay.com/videos/id-72544/",
+          "query": "welding torch sparks",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 349805,
+          "kind": "video",
+          "user": "u_4095689pze",
+          "pageUrl": "https://pixabay.com/videos/id-349805/",
+          "query": "welding torch sparks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8469668,
+          "kind": "video",
+          "user": "Anastasia  Shuraeva",
+          "pageUrl": "https://www.pexels.com/video/a-mechanic-inspecting-the-under-chassis-of-a-car-8469668/",
+          "query": "car chassis skeleton studio lights",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8469668,
+          "kind": "video",
+          "user": "Anastasia  Shuraeva",
+          "pageUrl": "https://www.pexels.com/video/a-mechanic-inspecting-the-under-chassis-of-a-car-8469668/",
+          "query": "car chassis skeleton studio lights",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 186908574,
+          "kind": "image",
+          "user": "Shixart1985",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Car_with_damage_parked_near_a_roadside_in_a_city_setting.jpg",
+          "query": "severely damaged car rear",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 190044845,
+          "kind": "image",
+          "user": "WeatheredAviation",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Severely_damaged_car_from_tornado.jpg",
+          "query": "severely damaged car",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 75159763,
+          "kind": "video",
+          "user": "Technical Museum of Slovenia; Sound recordist: Dušan Oblak, Photographer: Veroni",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Ingot_cutting_saw.webm",
+          "query": "metal cutting saw",
+          "license": "CC BY 3.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Tesla Replaced 71 Metal Pieces with One Cast",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How One Huge Machine Casts 71 Car Parts at Once",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Pouring a Whole Car Rear in One Giant Aluminum Mold",
           "score": 4,
           "notes": [
             "over-30",
