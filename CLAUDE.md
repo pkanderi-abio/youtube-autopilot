@@ -32,8 +32,8 @@ node src/run-pipeline.js channel2 long --dry-run "--topic=Humpty Dumpty"
 npm run get-token | npm run fetch-analytics
 ```
 
-No test suite/linter. Validate a change with `npm run mock` for both
-channels and both formats (4 runs) and look at frames from `out/`.
+No linter. Run `npm test`, then validate a change with `npm run mock` for all
+three channels and look at frames from `out/`.
 
 ## Providers
 
@@ -50,7 +50,7 @@ the per-day cap and billing blocks fail the run. A failed dry run keeps its
 answers in `out/<channel>/resume-<format>.json`, and the same command resumes
 from them (`--fresh` starts over); publishing runs never reuse answers. Don't raise scene counts
 or `maxTokens` without checking a long-form dry run still fits the daily
-token budget across all channels.
+request limit across all channels.
 
 ## Architecture
 
@@ -115,7 +115,7 @@ matching case in the `plan` job; `workflow_dispatch` takes `channel` /
 
 - ES modules; paths resolved relative to `backend/` (`path.resolve('config/...')`).
 - `.env` is local only; CI uses repo secret `GEMINI_API_KEY` plus `YT_CLIENT_ID`,
- `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN_CHANNEL1/2`.
+ `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN_CHANNEL1/2/3`.
 - Every LLM call passes a `mock` so `MOCK_AI=1` keeps the whole pipeline
  runnable offline — add one to any new call. Tests live in `backend/test` and
  must not call Gemini; `npm test` from `backend/`.

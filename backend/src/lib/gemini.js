@@ -137,29 +137,21 @@ export async function geminiChat(messages, {
   model = geminiModel(),
   request = (path, body) => callApi(path, { body })
 } = {}) {
-  const payload = {
+  const data = await request('/chat/completions', {
     model,
     messages: geminiMessages(messages, schema),
     max_tokens: maxTokens + THINKING_HEADROOM,
     reasoning_effort: 'low',
     response_format: { type: 'json_object' }
-  };
-  for (let attempt = 0; attempt < 2; attempt++) {
-    const data = await request('/chat/completions', payload);
-    recordTokens(data);
-    const choice = data.choices?.[0];
-    const content = choice?.message?.content;
-    if (content) {
-      if (choice.finish_reason === 'length') {
-        console.warn('[gemini] the answer hit the token limit and may be cut off');
-      }
-      return content;
-    }
-    const reason = choice?.finish_reason || 'none';
-    const retryable = !/content_filter|safety|recitation/i.test(reason);
-    if (!retryable || attempt === 1) {
-      throw new LlmError(`[gemini] chat returned no content (finish reason: ${reason})`, { retryable });
-    }
-    console.warn(`[gemini] chat returned no content (finish reason: ${reason}) - retrying once`);
+  });
+  recordTokens(data);
+  const choice = data.choices?.[0];
+  const content = choice?.message?.content;
+  if (!content) {
+    throw new LlmError(`[gemini] chat returned no content (finish reason: ${choice?.finish_reason || 'none'})`);
   }
+  if (choice.finish_reason === 'length') {
+    console.warn('[gemini] the answer hit the token limit and may be cut off');
+  }
+  return content;
 }

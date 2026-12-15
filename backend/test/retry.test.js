@@ -65,7 +65,7 @@ describe('retry helpers', () => {
       assert.equal(resolveRetryDelayMs(4), 16_000);
     });
 
-    it("parses Google's retry hints in the body", () => {
+    it('parses the retry hints in a Gemini error body', () => {
       assert.equal(bodyRetrySeconds('{"retryDelay": "34s"}'), '35');
       assert.equal(bodyRetrySeconds('Please retry in 34.07s.'), '35');
     });
