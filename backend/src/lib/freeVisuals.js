@@ -6,7 +6,8 @@ import { writeFile } from 'fs/promises';
 import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
-import { anchorQueries, chooseRelevant, cleanEntity, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
+import { anchorQueries, autoAccept, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
+import { setUsageStage } from './xai.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { withRetry } from './retry.js';
 
@@ -332,13 +333,12 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           verdicts.push({ shot: group.shot, index, yes: yesById.get(row.id), reason: '' });
         });
       }
-      const verdicts = await judgeRelevance(`${scene.narration || ''} ${scene.visual || ''}`, meta.entity, groups);
-      const picked = chooseRelevant(meta.entity, groups, verdicts, used, { kids });
-      for (const group of groups) group.hit = picked.get(group.shot) || null;
+      const picked = chooseRelevant(block.meta.entity, block.groups, verdicts, used, { kids });
+      for (const group of block.groups) group.hit = picked.get(group.shot) || null;
     }
   }
   for (const block of blocks) {
-    const { item, scene, groups } = block;
+    const { item, scene, meta, groups } = block;
     const shots = [];
     for (const group of groups) {
       let visual = null;
