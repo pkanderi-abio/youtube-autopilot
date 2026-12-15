@@ -3,8 +3,10 @@
 // The model check is text only: title, description, and categories.
 
 import { completeJSON, MOCK, parseJsonLoose } from './llm.js';
+import { relevanceModel, setUsageStage } from './xai.js';
 
 export const RELEVANCE_THRESHOLD = 0.5;
+export const CANDIDATES_PER_SHOT = 4;
 
 const STOP = new Set(['a', 'an', 'the', 'of', 'and', 'in', 'on', 'for', 'with', 'near', 'from', 'into', 'over', 'that', 'this']);
 
@@ -211,6 +213,27 @@ const ACTION = /\b(land(?:ing|ings)?|launch(?:es|ed)?|take-?off|bolter|snag(?:gi
 const STATIC_SHOT = /\b(museum|exhibit|on display|static display|preserved|air\s?expo|airshow)\b/i;
 
 // A query about a landing or bolter should outrank a museum close-up of the part.
+export function autoAccept(entity, candidate) {
+  if (!candidate) return false;
+  if (candidate.origin === 'category') return true;
+  return keywordOverlap(entity, candidate).ok;
+}
+
+export function compactCandidateLine(id, entity, candidate) {
+  const title = String(candidate?.title || candidate?.query || '')
+    .replace(/^File:/i, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 80);
+  const categories = String(candidate?.categories || '')
+    .split(/[|,]/)
+    .map((part) => part.replace(/^Category:/i, '').trim())
+    .filter(Boolean)
+    .slice(0, 3)
+    .join(', ');
+  return `${id} ${entity} | ${title}${categories ? ` | ${categories}` : ''}`;
+}
+
 export function actionBias(query, hit) {
   if (!ACTION.test(String(query || ''))) return 0;
   const hay = hayText(hit);
@@ -245,15 +268,19 @@ export function chooseRelevant(entity, groups, verdicts = [], used = new Set()) 
       const sceneStrong = fallback.ok && Number(candidate.sceneScore) >= 0.99;
       const grokNo = verdict?.yes === false && !stockWithoutText;
       const grokYes = verdict?.yes === true;
+      const trusted = autoAccept(entity, candidate);
       if (grokNo && !sceneStrong) {
         return { ...candidate, score: check.score, relevant: false, reason: verdict.reason || 'grok rejected' };
       }
-      if (!grokYes && !fallback.ok) return null;
+      if (!trusted && !grokYes && !fallback.ok) return null;
+      const reason = trusted
+        ? (candidate.origin === 'category' ? (check.ok ? check.reason : 'commons category member') : (check.reason || 'keyword overlap'))
+        : ((grokYes && verdict.reason) || fallback.reason || check.reason);
       return {
         ...candidate,
         score: Math.max(fallback.score, check.score, RELEVANCE_THRESHOLD),
         relevant: true,
-        reason: (grokYes && verdict.reason) || fallback.reason || check.reason
+        reason
       };
     }).filter((hit) => hit?.relevant && !taken.has(`${hit.provider}:${hit.id}`));
     const rank = (hit) => (Number(hit.sceneScore) || 0) + actionBias(hit.query, hit);
@@ -267,8 +294,6 @@ export function chooseRelevant(entity, groups, verdicts = [], used = new Set()) 
   }
   return chosen;
 }
-
-const RELEVANCE_BATCH = 4;
 
 const RELEVANCE_SCHEMA = {
   type: 'object',
@@ -342,15 +367,13 @@ export function extractRelevanceAnswers(text) {
   return salvageRelevanceAnswers(raw);
 }
 
-function relevancePrompt(sceneText, entity, batch) {
+export function relevancePrompt(rows) {
   return `
-You check whether a stock photo or clip matches one scene. You only see text. No vision.
-Subject: ${entity}
-Scene: ${sceneText}
-Say ok when the title, description, or categories show this subject, including a named ship for an aircraft carrier or a jet catching a wire for an arrested landing.
+You check stock photos and clips for one video. You only see a short title and up to three categories. No vision.
+Each line is "id subject | title | categories". Say ok when the file is about that subject. A named ship counts for an aircraft carrier. A jet on a flight deck counts for an arrested landing.
 Say not ok for a scanned page, a map, a list, a diagram, a portrait, or a different subject.
-Candidates:
-${batch.map((row, id) => `${id} ${[row.candidate.title, row.candidate.categories, row.candidate.description].filter(Boolean).join(' | ').slice(0, 140)}`).join('\n')}
+Lines:
+${rows.map((row) => compactCandidateLine(row.id, row.entity, row.candidate)).join('\n')}
 Return JSON only: {"answers":[{"id":0,"ok":true}]}
 `.trim();
 }
@@ -358,10 +381,12 @@ Return JSON only: {"answers":[{"id":0,"ok":true}]}
 async function askRelevance(prompt) {
   try {
     const out = await completeJSON(prompt, {
-      maxTokens: 1000,
+      maxTokens: 800,
       temperature: 0,
       schema: RELEVANCE_SCHEMA,
       schemaName: 'relevance',
+      model: relevanceModel(),
+      reasoning: 'low',
       mock: () => ({ answers: [] })
     });
     const answers = normalizeRelevanceAnswers(out?.answers);
@@ -377,32 +402,23 @@ async function askRelevance(prompt) {
   }
 }
 
-export async function judgeRelevance(sceneText, entity, groups) {
-  const verdicts = [];
-  if (MOCK) return verdicts;
-  for (const group of groups) {
-    const rows = (group.candidates || []).map((candidate, index) => ({ shot: group.shot, index, candidate }));
-    for (let start = 0; start < rows.length; start += RELEVANCE_BATCH) {
-      const batch = rows.slice(start, start + RELEVANCE_BATCH);
-      const prompt = relevancePrompt(sceneText, entity, batch);
-      let answers = [];
-      try {
-        answers = await askRelevance(prompt);
-      } catch (error) {
-        console.warn(`[stock] relevance check failed (${error.message}) - retrying`);
-        try {
-          answers = await askRelevance(prompt);
-        } catch (retryError) {
-          console.warn(`[stock] relevance check failed (${retryError.message}) - using keyword overlap`);
-          answers = [];
-        }
-      }
-      for (const answer of answers) {
-        const row = batch[answer.index];
-        if (!row) continue;
-        verdicts.push({ shot: row.shot, index: row.index, yes: answer.yes, reason: answer.reason || '' });
-      }
+// One call for the whole video. Rows are the candidates that were not auto-accepted.
+export async function judgeRelevance(rows) {
+  if (!rows?.length || MOCK) return [];
+  setUsageStage('relevance');
+  const prompt = relevancePrompt(rows);
+  console.log(`[stock] relevance checking ${rows.length} candidates in one call (${relevanceModel()})`);
+  let answers = [];
+  try {
+    answers = await askRelevance(prompt);
+  } catch (error) {
+    console.warn(`[stock] relevance check failed (${error.message}) - retrying`);
+    try {
+      answers = await askRelevance(prompt);
+    } catch (retryError) {
+      console.warn(`[stock] relevance check failed (${retryError.message}) - using keyword overlap`);
+      return [];
     }
   }
-  return verdicts;
+  return answers.map((answer) => ({ id: answer.index, yes: answer.yes, reason: answer.reason || '' }));
 }

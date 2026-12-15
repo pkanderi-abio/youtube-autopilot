@@ -11,7 +11,8 @@ import {
   searchForShot,
   searchFree
 } from '../src/lib/stock.js';
-import { anchorQueries, chooseRelevant, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { anchorQueries, autoAccept, chooseRelevant, compactCandidateLine, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, rejectionReason, relevancePrompt, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { relevanceModel, TEXT_RATES } from '../src/lib/xai.js';
 import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
 import { isTransientError } from '../src/lib/retry.js';
@@ -530,6 +531,39 @@ describe('imagery relevance', () => {
     assert.equal(answers[0].shot, 0);
     assert.equal(answers[0].index, 1);
     assert.equal(answers[0].yes, true);
+    assert.equal(autoAccept('tailhook', { origin: 'category', title: 'File:Museum piece.jpg' }), true);
+    assert.equal(autoAccept('aircraft carrier', {
+      title: 'File:USS Nimitz aircraft carrier.jpg',
+      description: 'A carrier at sea'
+    }), true);
+    assert.equal(autoAccept('aircraft carrier', { title: 'File:Door in Essex.jpg', description: 'a door' }), false);
+    const line = compactCandidateLine(3, 'aircraft carrier', {
+      title: `File:${'A'.repeat(200)}.jpg`,
+      description: 'THIS DESCRIPTION MUST NOT APPEAR',
+      categories: 'Aircraft carriers|Naval ships|Flight decks|Extra category'
+    });
+    assert.equal(line.includes('THIS DESCRIPTION'), false);
+    assert.equal(line.includes('Extra category'), false);
+    assert.equal(line.includes('A'.repeat(81)), false);
+    const prompt = relevancePrompt([{
+      id: 3,
+      entity: 'aircraft carrier',
+      candidate: { title: 'File:Landing.jpg', categories: 'Aircraft carriers', description: 'long description should stay out' }
+    }]);
+    assert.equal(prompt.includes('long description'), false);
+    assert.match(prompt, /\{"answers":\[\{"id":0,"ok":true\}\]\}/);
+    const big = relevancePrompt(Array.from({ length: 16 }, (_, id) => ({
+      id,
+      entity: 'aircraft carrier',
+      candidate: { title: 'x'.repeat(200), categories: 'Alpha|Beta|Gamma|Delta' }
+    })));
+    const inputTokens = Math.ceil(big.length / 4);
+    const outputTokens = 20 + 16 * 8;
+    const rate = TEXT_RATES[relevanceModel()];
+    const relevanceUsd = inputTokens / 1e6 * rate.input + outputTokens / 1e6 * rate.output;
+    const baseUsd = 12000 / 1e6 * 2 + 1800 / 1e6 * 6;
+    assert.ok(relevanceUsd < 0.01);
+    assert.ok(baseUsd + relevanceUsd > 0.03 && baseUsd + relevanceUsd < 0.05);
     const salvaged = extractRelevanceAnswers('not json {"shot":3,"index":0,"yes":false,"reason":"different ship"} trailing');
     assert.equal(salvaged[0].yes, false);
     assert.equal(salvaged[0].shot, 3);

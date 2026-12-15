@@ -113,6 +113,8 @@ export async function completeJSON(prompt, {
   temperature = 0.8,
   schema,
   schemaName,
+  model,
+  reasoning,
   mock
 } = {}) {
   if (MOCK) {
@@ -120,5 +122,5 @@ export async function completeJSON(prompt, {
     return mock();
   }
   const messages = [{ role: 'system', content: system }, { role: 'user', content: prompt }];
-  return parseJsonLoose(await xaiChat(messages, { maxTokens, temperature, schema, schemaName }));
+  return parseJsonLoose(await xaiChat(messages, { maxTokens, temperature, schema, schemaName, model, reasoning }));
 }
