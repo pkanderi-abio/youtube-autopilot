@@ -1,5 +1,6 @@
 // Pulls real view/like/comment counts for every published video via the
-// YouTube Data API (videos.list, part=statistics) and writes
+// YouTube Data API (videos.list, part=statistics), plus the latest comment
+// text (commentThreads.list) on videos that have any, and writes
 // data/analytics-<channelId>.json. This is the analytics-feedback-loop
 // piece the pipeline otherwise lacked entirely (see frontend's old
 // revenueNote: "this pipeline has no YouTube Analytics integration").
@@ -17,6 +18,7 @@ import { existsSync } from 'fs';
 import path from 'path';
 import { getYoutubeClient, getYoutubeAnalytics } from '../src/lib/youtube.js';
 import { normalizeStatCount, isUnknownZeroWindow } from '../src/lib/poolPolicy.js';
+import { toCommentRows, MAX_COMMENTS_PER_VIDEO } from '../src/lib/comments.js';
 
 let analyticsScopeWarned = false;
 
@@ -46,6 +48,22 @@ async function fetchAudienceReport(channel) {
     console.warn(`[analytics] audience report failed for ${channel.id}: ${message}`);
     return null;
   }
+}
+
+// Comment text for review-reputation style reads. Only fetched for videos
+// whose statistics report comments (made-for-kids videos have them
+// disabled and commentThreads.list 403s). 1 quota unit per video. A failed
+// fetch keeps the previous snapshot's comments rather than blanking them.
+async function fetchComments(youtube, videoId) {
+  const res = await youtube.commentThreads.list({
+    part: ['snippet', 'replies'],
+    videoId,
+    order: 'time',
+    textFormat: 'plainText',
+    maxResults: MAX_COMMENTS_PER_VIDEO
+  });
+  const items = res.data.items || [];
+  return toCommentRows(items, items[0]?.snippet?.channelId);
 }
 
 const DATA_DIR = path.resolve('data');
@@ -90,6 +108,16 @@ async function fetchStatsForChannel(channel) {
   const previousByUrl = new Map(previous.map((row) => [row.url, row]));
   const fetchedAt = new Date().toISOString();
 
+  const commentsById = new Map();
+  for (const [id, stats] of statsById) {
+    if (!(Number(stats.commentCount) > 0)) continue;
+    try {
+      commentsById.set(id, await fetchComments(youtube, id));
+    } catch (error) {
+      console.warn(`[analytics] comments failed for ${channel.id} ${id}: ${error.message}`);
+    }
+  }
+
   const videos = [...idToVideo.entries()].map(([id, v]) => {
     const stats = statsById.get(id);
     const present = Boolean(stats);
@@ -105,6 +133,7 @@ async function fetchStatsForChannel(channel) {
       viewsAt7d = viewCount;
       viewsAt7dFetchedAt = fetchedAt;
     }
+    const comments = commentsById.get(id) ?? prev?.comments ?? null;
     return {
       url: v.url,
       title: v.title,
@@ -113,7 +142,8 @@ async function fetchStatsForChannel(channel) {
       sourcePoolItem: v.sourcePoolItem || null,
       pillar: v.pillar || null,
       viewCount, likeCount, commentCount,
-      viewsAt7d, viewsAt7dFetchedAt
+      viewsAt7d, viewsAt7dFetchedAt,
+      ...(comments?.length ? { comments } : {})
     };
   });
 
@@ -132,7 +162,8 @@ async function main() {
       await writeFile(path.join(DATA_DIR, `analytics-${channel.id}.json`), JSON.stringify(result, null, 2));
       const totalViews = result.videos.reduce((sum, v) => sum + (v.viewCount || 0), 0);
       const totalLikes = result.videos.reduce((sum, v) => sum + (v.likeCount || 0), 0);
-      console.log(`[analytics] ${channel.id}: ${result.videos.length} videos, ${totalViews} views, ${totalLikes} likes`);
+      const totalComments = result.videos.reduce((sum, v) => sum + (v.comments?.length || 0), 0);
+      console.log(`[analytics] ${channel.id}: ${result.videos.length} videos, ${totalViews} views, ${totalLikes} likes, ${totalComments} comments stored`);
     } catch (err) {
       // Best-effort per channel - one channel's auth/quota problem
       // shouldn't block the other channel's stats from refreshing.
