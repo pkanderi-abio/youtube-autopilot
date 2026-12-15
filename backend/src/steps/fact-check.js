@@ -18,6 +18,29 @@ export const MAX_CHECKS = 3;
 // A long script may lose this share of its word floor to cut scenes.
 const LONG_CUT_FLOOR = 0.85;
 
+const TITLED_NAME = /\b(?:Dr|Prof|Professor|Doctor)\.?\s+((?:\p{Lu}[\p{L}'’-]+)(?:\s+\p{Lu}[\p{L}'’-]+){0,2})/gu;
+
+// Visuals drive the photo search, so an invented expert left in one puts a
+// real stranger with that name on screen. Any "Dr."/"Prof." the narration does
+// not mention becomes "a researcher" in every visual, with or without the title.
+export function scrubVisualNames(channel, script) {
+  if (channel.contentStyle === 'babyLearning') return [];
+  const spoken = script.scenes.map((s) => s.narration || '').join(' ');
+  const text = [script.visualBible || '', ...script.scenes.map((s) => s.visual || '')].join('\n');
+  const names = [...new Set([...text.matchAll(TITLED_NAME)].map((m) => m[1]))]
+    .filter((name) => !spoken.includes(name.split(/\s+/).at(-1)))
+    .sort((a, b) => b.length - a.length);
+  const clean = (value) => names.reduce((out, name) => (
+    out.replace(new RegExp(`(?:\\b(?:Dr|Prof|Professor|Doctor)\\.?\\s+)?${name.replace(/\s+/g, '\\s+')}(?![\\p{L}])`, 'gu'), 'a researcher')
+  ), value);
+  if (names.length) {
+    if (script.visualBible) script.visualBible = clean(script.visualBible);
+    script.scenes.forEach((scene) => { if (scene.visual) scene.visual = clean(scene.visual); });
+    console.warn(`[fact] removed people the narration never names from the visuals: ${names.join(', ')}`);
+  }
+  return names;
+}
+
 export function applyFactFix(script, seo, fix) {
   if (!fix || typeof fix !== 'object') return { script, seo };
   if (fix.title) seo.title = String(fix.title).trim();
@@ -176,6 +199,7 @@ export async function factCheckPackage(channel, script, seo, { knownFact = '', c
     open = [...nextOpen].sort((a, b) => a - b);
     metaOpen = nextMeta;
     if (!open.length && !metaOpen) {
+      scrubVisualNames(channel, script);
       console.log('[fact] passed');
       return { script, seo, ok: true };
     }
@@ -186,6 +210,7 @@ export async function factCheckPackage(channel, script, seo, { knownFact = '', c
     throw new Error(`[fact] still failed the fact check after ${MAX_CHECKS} checks (${blocked}): ${problems.join('; ')}`);
   }
   console.warn(`[fact] cut ${open.length} disputed scenes (${open.join(', ')}); ${script.scenes.length} scenes, ${wordCount(script.scenes)} words left`);
+  scrubVisualNames(channel, script);
   console.log('[fact] passed');
   return { script, seo, ok: true };
 }
