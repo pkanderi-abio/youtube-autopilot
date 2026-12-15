@@ -9,6 +9,8 @@ import {
   commonsCategoryFromEntity,
   keywordFallbackOk,
   keywordOverlap,
+  kidsConcreteWords,
+  normalizeKidsText,
   rejectionReason,
   shotSearchQueries,
   tokenHitRate,
@@ -37,8 +39,10 @@ export function cleanQuery(text, { kids = false } = {}) {
     .split(/\s+/)
     .filter((word) => word.length > 2)
     .slice(0, 6);
-  const base = words.join(' ') || (kids ? 'cartoon animal' : 'nature');
-  return (kids ? `${base} cartoon` : base).slice(0, 80);
+  if (!kids) return (words.join(' ') || 'nature').slice(0, 80);
+  const concrete = kidsConcreteWords(normalizeKidsText(words.join(' ') || text)).slice(0, 4);
+  const base = concrete.join(' ') || 'animal';
+  return `${base} cartoon`.slice(0, 80);
 }
 
 export function bestSizedFile(files, vertical) {
@@ -181,27 +185,32 @@ export function normalizeCommons(payload) {
     const meta = info.extmetadata || {};
     const license = stripTags(meta.LicenseShortName?.value || meta.License?.value || '');
     if (!licenseAllowed(license)) return null;
-    const mime = info.mime || '';
-    const kind = mime.startsWith('video/') ? 'video' : 'image';
+    const mimeRaw = info.mime || '';
+    const kind = mimeRaw.startsWith('video/') ? 'video' : 'image';
     const categories = [
       ...(page.categories || []).map((cat) => String(cat.title || '').replace(/^Category:/, '')),
       stripTags(meta.Categories?.value || '')
     ].filter(Boolean).join('|');
+    const thumb = info.thumburl || '';
+    // SVG clip art is served as a rendered PNG thumb. The original mime and
+    // pixel size would otherwise be rejected before the picture is usable.
+    const renderedThumb = /\/thumb\//.test(thumb) && Number(info.thumbwidth) >= 800 && Number(info.thumbheight) >= 800 && /\.png(\?|$)/i.test(thumb);
+    const svgThumb = /svg/.test(mimeRaw) && renderedThumb;
     const hit = {
       provider: 'commons',
       kind,
       id: page.pageid || page.title,
       title: page.title || '',
-      url: kind === 'video' ? (info.url || info.thumburl) : (info.thumburl || info.url),
+      url: kind === 'video' ? (info.url || thumb) : (svgThumb ? thumb : (thumb || info.url)),
       pageUrl: info.descriptionurl || '',
       user: stripTags(meta.Artist?.value || ''),
       description: stripTags(meta.ImageDescription?.value || ''),
       caption: stripTags(meta.ObjectName?.value || ''),
       categories,
       license,
-      mime,
-      width: info.width || info.thumbwidth,
-      height: info.height || info.thumbheight,
+      mime: svgThumb ? 'image/png' : mimeRaw,
+      width: svgThumb ? info.thumbwidth : (info.width || info.thumbwidth),
+      height: svgThumb ? info.thumbheight : (info.height || info.thumbheight),
       origin: page.origin || ''
     };
     if (rejectionReason(hit, { mediaOnly: true })) return null;
@@ -487,9 +496,33 @@ export async function commonsCategoryFor(entity, fetchImpl = fetch) {
   }
 }
 
-async function searchOpenverse(query, fetchImpl) {
+async function searchOpenverse(query, fetchImpl, { category = '' } = {}) {
   const params = new URLSearchParams({ q: query, license_type: 'commercial,modification', page_size: '10' });
+  if (category) params.set('category', category);
   return normalizeOpenverse(await getJson(`${OPENVERSE}?${params}`, {}, fetchImpl));
+}
+
+// Illustrations and clip art. filetype:drawing is SVG; the PNG thumb is what
+// we keep. A parenthesized filetype filter matches nothing, so these stay bare.
+async function searchCommonsClipArt(query, fetchImpl) {
+  const words = String(query || '').replace(/\bcliparts?\b/gi, ' ').replace(/\s+/g, ' ').trim() || 'animal';
+  const gather = async (gsrsearch) => {
+    try {
+      return await commonsFileSearch(gsrsearch, { video: false, fetchImpl });
+    } catch (error) {
+      console.warn(`[stock] commons clip art failed (${error.message})`);
+      return [];
+    }
+  };
+  const bitmap = await gather(`${words} illustration filetype:bitmap`);
+  const drawing = await gather(`${words} filetype:drawing`);
+  const seen = new Set();
+  return [...bitmap, ...drawing].filter((hit) => {
+    const key = `${hit.provider}:${hit.id}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
 }
 
 async function searchOpenverseVideos(query, fetchImpl) {
@@ -513,8 +546,9 @@ export async function searchFree(query, { vertical = true, kids = false, fetchIm
   const steps = kids
     ? [
       () => searchIllustrations(query, { vertical, kids: true, fetchImpl }),
-      () => searchOpenverse(`${query} illustration`, fetchImpl),
-      () => searchCommons(`${query} drawing`, { video: false, fetchImpl })
+      () => searchOpenverse(query, fetchImpl, { category: 'illustration' }),
+      ...(/\bclipart\b/i.test(query) ? [] : [() => searchOpenverse(`${query} clipart`, fetchImpl, { category: 'illustration' })]),
+      () => searchCommonsClipArt(query, fetchImpl)
     ]
     : [
       () => searchVideos(query, { vertical, fetchImpl }),
@@ -535,16 +569,17 @@ export async function searchFree(query, { vertical = true, kids = false, fetchIm
   return hits;
 }
 
-function addHits(pool, hits, query, { entity, sceneQuery, seen }) {
+function addHits(pool, hits, query, { entity, sceneQuery, seen, kids = false }) {
   for (const hit of hits || []) {
-    if (rejectionReason(hit, { query })) continue;
+    if (rejectionReason(hit, { query, kids, entity })) continue;
     const key = `${hit.provider}:${hit.id}`;
     if (seen.has(key)) continue;
     const tagged = { ...hit, query };
-    const check = keywordOverlap(entity, tagged);
-    const fallback = keywordFallbackOk(entity, tagged);
-    const sceneScore = tokenHitRate(sceneQuery || query, tagged);
-    if (!fallback.ok && hit.origin !== 'category' && sceneScore < 0.34) continue;
+    const check = keywordOverlap(entity, tagged, { kids });
+    const fallback = kids ? check : keywordFallbackOk(entity, tagged);
+    const sceneScore = kids ? (check.ok ? 1 : 0) : tokenHitRate(sceneQuery || query, tagged);
+    if (kids && !check.ok) continue;
+    if (!kids && !fallback.ok && hit.origin !== 'category' && sceneScore < 0.34) continue;
     if (!fallback.ok && pool.filter((item) => item.needsGrok).length >= 4) continue;
     seen.add(key);
     pool.push({
@@ -557,8 +592,15 @@ function addHits(pool, hits, query, { entity, sceneQuery, seen }) {
   }
 }
 
-function rankPool(pool, limit, sceneQuery) {
-  const rank = (hit) => (Number(hit.sceneScore) || 0) + actionBias(sceneQuery || hit.query, hit);
+function rankPool(pool, limit, sceneQuery, kids = false) {
+  const rank = (hit) => {
+    const base = (Number(hit.sceneScore) || 0) + actionBias(sceneQuery || hit.query, hit);
+    if (!kids) return base;
+    const title = `${hit.title || ''} ${hit.categories || ''}`.toLowerCase();
+    const clip = /clip\s?art|clipart/.test(title) ? 0.6 : 0;
+    const cartoon = /\bcartoon\b/.test(title) ? 0.2 : 0;
+    return base + clip + cartoon;
+  };
   return [...pool].sort((a, b) => rank(b) - rank(a)
     || Number(b.kind === 'video') - Number(a.kind === 'video')
     || b.score - a.score
@@ -579,10 +621,11 @@ export async function searchForShot({
 } = {}) {
   const pool = [];
   const seen = new Set(used);
-  const list = shotSearchQueries(queries, entity);
+  const list = shotSearchQueries(queries, entity, { kids });
   const sceneQuery = queries[0] || entity;
-  const context = { entity, sceneQuery, seen };
+  const context = { entity, sceneQuery, seen, kids };
   const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsGrok).length >= Math.min(3, limit);
+  let clipartTried = false;
   if (!kids && category) {
     try {
       addHits(pool, await searchCommonsCategory(category, { video: true, fetchImpl }), entity, context);
@@ -610,12 +653,22 @@ export async function searchForShot({
     }
   }
   for (const query of list) {
-    if (filled()) break;
+    if (filled() && (!kids || clipartTried)) break;
     try {
       if (kids) {
-        addHits(pool, await searchIllustrations(query, { vertical, kids: true, fetchImpl }), query, context);
-        addHits(pool, await searchOpenverse(`${query} illustration`, fetchImpl), query, context);
-        addHits(pool, await searchCommons(`${query} drawing`, { video: false, fetchImpl }), query, context);
+        if (/\bclipart\b/i.test(query)) clipartTried = true;
+        const steps = [
+          () => searchIllustrations(query, { vertical, kids: true, fetchImpl }),
+          () => searchOpenverse(query, fetchImpl, { category: 'illustration' }),
+          ...(/\bclipart\b/i.test(query) ? [() => searchCommonsClipArt(query, fetchImpl)] : [])
+        ];
+        for (const step of steps) {
+          try {
+            addHits(pool, await step(), query, context);
+          } catch (error) {
+            console.warn(`[stock] still search failed (${error.message})`);
+          }
+        }
       } else {
         addHits(pool, await searchIllustrations(query, { vertical, kids: false, fetchImpl }), query, context);
         addHits(pool, await searchCommons(query, { video: false, fetchImpl }), query, context);
@@ -626,7 +679,7 @@ export async function searchForShot({
       console.warn(`[stock] still search failed (${error.message})`);
     }
   }
-  const ranked = rankPool(pool, limit, sceneQuery);
+  const ranked = rankPool(pool, limit, sceneQuery, kids);
   const videos = ranked.filter((hit) => hit.kind === 'video').length;
   console.log(`[stock] kept ${ranked.length} candidates (${videos} video, ${ranked.length - videos} stills) for "${sceneQuery}"`);
   return ranked;
