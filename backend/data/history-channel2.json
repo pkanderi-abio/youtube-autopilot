@@ -140,7 +140,8 @@
     "Hot Cross Buns: Count & Color the Yummy Buns Song",
     "Five Little Monkeys",
     "Row Row Row Your Boat",
-    "London Bridge Is Falling Down"
+    "London Bridge Is Falling Down",
+    "Five Little Speckled Frogs: Jump and Count"
   ],
   "videos": [
     {
@@ -1243,6 +1244,118 @@
       "format": "short",
       "publishedAt": "2026-12-11T06:21:10.508Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends"
+    },
+    {
+      "title": "Five Little Speckled Frogs Sit on the Warm Green Log!",
+      "url": "https://youtu.be/M2kraslSgKg",
+      "format": "short",
+      "publishedAt": "2026-12-15T22:29:34.003Z",
+      "sourcePoolItem": "Five Little Speckled Frogs: Jump and Count",
+      "pillar": "countQuiz",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "openverse",
+          "id": "54386e94-fc96-4195-bb6c-74500af9ed62",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10062192/vector-cartoon-illustrations-animal",
+          "query": "bug clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "14c94608-afc1-4df2-9df5-d0478503f444",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10062234/vector-cartoon-illustrations-animal",
+          "query": "bug clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "4fe7669d-186f-4cef-a05d-bddc36d1f5ff",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6772610/png-sticker-public-domain",
+          "query": "pool clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "4fe7669d-186f-4cef-a05d-bddc36d1f5ff",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6772610/png-sticker-public-domain",
+          "query": "pool clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 146185921,
+          "kind": "image",
+          "user": "Frank",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Frog_-_coloured.svg",
+          "query": "frogs clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pexels",
+          "id": 40854381,
+          "kind": "image",
+          "user": "Neng Rina",
+          "pageUrl": "https://www.pexels.com/photo/tropical-tree-frogs-among-green-leaves-40854381/",
+          "query": "frogs",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "c5127fda-86c0-43c5-a1f7-07c22ccb9509",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6331666/vector-sticker-public-domain-nature",
+          "query": "rock clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pexels",
+          "id": 27691639,
+          "kind": "image",
+          "user": "dilan archive",
+          "pageUrl": "https://www.pexels.com/photo/two-frogs-are-swimming-in-a-pond-with-green-algae-27691639/",
+          "query": "frogs",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Five Little Speckled Frogs Sit on the Warm Green Log!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
+          ]
+        },
+        {
+          "title": "Five Little Speckled Frogs: Jump Into the Cool Pool!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
+          ]
+        },
+        {
+          "title": "Five Little Speckled Frogs Eat Delicious Bugs!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
+          ]
+        }
+      ]
     }
   ]
 }
