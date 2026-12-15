@@ -44,10 +44,10 @@ on:
   workflow_dispatch:
     inputs:
       channel:
-        description: 'Run only this channel: channel1, channel2 or channel3 (blank runs channel1 and channel2)'
+        description: 'Channels to run: channel1, channel2, channel3, comma-separated list, or all (blank runs channel1 and channel2)'
         required: false
       format:
-        description: 'Run only this format: short or long (leave blank to run both)'
+        description: 'Formats to run: short, long, comma-separated list, or all (leave blank to run both)'
         required: false
 
 jobs:
@@ -59,15 +59,27 @@ jobs:
       - id: set
         env:
           HAS_CHANNEL3_TOKEN: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL3 != '' }}
+          INPUT_CHANNEL: ${{ github.event.inputs.channel }}
+          INPUT_FORMAT: ${{ github.event.inputs.format }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             channels='["channel1","channel2"]'
             formats='["short","long"]'
-            if [ -n "${{ github.event.inputs.channel }}" ]; then
-              channels='["${{ github.event.inputs.channel }}"]'
+            trimmed_channel=$(printf '%s' "$INPUT_CHANNEL" | xargs)
+            trimmed_format=$(printf '%s' "$INPUT_FORMAT" | xargs)
+            if [ -n "$trimmed_channel" ]; then
+              if [ "$trimmed_channel" = "all" ]; then
+                channels='["channel1","channel2","channel3"]'
+              else
+                channels=$(jq -cn --arg raw "$trimmed_channel" '$raw | split(",") | map(gsub("^\\s+|\\s+$"; "")) | map(select(length > 0))')
+              fi
             fi
-            if [ -n "${{ github.event.inputs.format }}" ]; then
-              formats='["${{ github.event.inputs.format }}"]'
+            if [ -n "$trimmed_format" ]; then
+              if [ "$trimmed_format" = "all" ]; then
+                formats='["short","long"]'
+              else
+                formats=$(jq -cn --arg raw "$trimmed_format" '$raw | split(",") | map(gsub("^\\s+|\\s+$"; "")) | map(select(length > 0))')
+              fi
             fi
             jobs=$(jq -cn --argjson channels "$channels" --argjson formats "$formats" \
               '[range(0; $channels|length) as $i | range(0; $formats|length) as $j | {channel: $channels[$i], format: $formats[$j]}]')
