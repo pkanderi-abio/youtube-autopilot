@@ -16,7 +16,7 @@ import { parseJsonLoose } from '../src/lib/llm.js';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 function channel(overrides = {}) {
-  return { format: 'short', captions: true, name: 'TeslaTravel', niche: 'facts', ...overrides };
+  return { format: 'short', name: 'TeslaTravel', niche: 'facts', ...overrides };
 }
 
 function script(n, extras = {}) {
@@ -35,7 +35,6 @@ function validScene(index, overrides = {}) {
     camera: CAMERA_NAMES[index % CAMERA_NAMES.length],
     transition: 'cut',
     transitionSeconds: 0,
-    captionWords: 3,
     pace: 1,
     pauseSeconds: 0.3,
     ...overrides
@@ -49,7 +48,7 @@ describe('edit plan', () => {
     assert.equal(plan.source, 'defaults');
     assert.deepEqual(plan.scenes.map((s) => s.index), [0, 1, 2, 3, 4, 5, 6, 7]);
     assert.deepEqual(plan.scenes.map((s) => s.camera), CAMERA_NAMES.concat(CAMERA_NAMES.slice(0, 2)));
-    assert.ok(plan.scenes.every((s) => s.transition === 'cut' && s.pauseSeconds === 0.3 && s.pace === 1 && s.captionWords === 3));
+    assert.ok(plan.scenes.every((s) => s.transition === 'cut' && s.pauseSeconds === 0.3 && s.pace === 1));
 
     for (const bad of [null, [], { energy: 'lift' }, { scenes: [{ index: 0 }] }]) {
       const resolved = resolveEditPlan(bad, ctx);
@@ -64,7 +63,7 @@ describe('edit plan', () => {
     const raw = {
       energy: 'lift',
       scenes: [
-        validScene(0, { transition: 'fade', transitionSeconds: 0.9, pace: 1.4, pauseSeconds: 0.05, captionWords: 1 }),
+        validScene(0, { transition: 'fade', transitionSeconds: 0.9, pace: 1.4, pauseSeconds: 0.05 }),
         validScene(2, { camera: 'pan-left' }),
         validScene(1, { camera: 'tilt-up' }),
         validScene(3),
@@ -76,7 +75,6 @@ describe('edit plan', () => {
     assert.deepEqual(resolved.plan.scenes.map((s) => s.index), [0, 2, 1, 3, 4, 5]);
     assert.equal(resolved.plan.scenes.find((scene) => scene.index === 4).camera, CAMERA_NAMES[4]);
     assert.equal(resolved.plan.scenes[0].transitionSeconds, 0.4);
-    assert.equal(resolved.plan.scenes[0].captionWords, 2);
     assert.equal(resolved.plan.scenes[0].pauseSeconds, 0.12);
     assert.ok(resolved.plan.scenes[0].pace > 1);
     assert.equal(resolved.plan.scenes[1].camera, 'pan-left');
@@ -108,13 +106,12 @@ describe('edit plan', () => {
     }, short);
     assert.match(camera.reason, /unknown camera/);
 
-    const sung = contextFor(channel({ format: 'long', captions: false, contentStyle: 'babyLearning' }), script(4, { sung: true }));
+    const sung = contextFor(channel({ format: 'long', contentStyle: 'babyLearning' }), script(4, { sung: true }));
     const reordered = resolveEditPlan({
       energy: 'calm',
-      scenes: [0, 2, 1, 3].map((index) => validScene(index, { captionWords: 4 }))
+      scenes: [0, 2, 1, 3].map((index) => validScene(index))
     }, sung);
     assert.match(reordered.reason, /rhyme order/);
-    assert.equal(sung.maxDrop, 0);
   });
 
   it('pace 1 matches the old zoompan expression', () => {
@@ -145,7 +142,7 @@ describe('offline pipeline guards', () => {
     const result = spawnSync(process.execPath, ['--input-type=module', '-e', `
       const { planEdit } = await import('./src/lib/editPlan.js');
       const plan = await planEdit(
-        { format: 'short', captions: true, name: 'T', niche: 'facts' },
+        { format: 'short', name: 'T', niche: 'facts' },
         { scenes: Array.from({ length: 4 }, (_, i) => ({ narration: 'words '.repeat(8), visual: 'v' })) }
       );
       if (plan.source !== 'defaults' || plan.scenes.length !== 4) {
@@ -154,20 +151,20 @@ describe('offline pipeline guards', () => {
       }
     `], {
       cwd: root,
-      env: { ...process.env, MOCK_AI: '1', GROQ_API_KEY: '' },
+      env: { ...process.env, MOCK_AI: '1', GEMINI_API_KEY: '' },
       encoding: 'utf8'
     });
     assert.equal(result.status, 0, result.stderr || result.stdout);
   });
 
-  it('a real run fails immediately when GROQ_API_KEY is missing', () => {
+  it('a real run fails immediately when GEMINI_API_KEY is missing', () => {
     const result = spawnSync(process.execPath, ['src/run-pipeline.js', 'channel1', 'short'], {
       cwd: root,
-      env: { ...process.env, MOCK_AI: '', GROQ_API_KEY: '' },
+      env: { ...process.env, MOCK_AI: '', GEMINI_API_KEY: '' },
       encoding: 'utf8'
     });
     assert.notEqual(result.status, 0);
-    assert.match(`${result.stderr}\n${result.stdout}`, /GROQ_API_KEY is not set/);
+    assert.match(`${result.stderr}\n${result.stdout}`, /GEMINI_API_KEY is not set/);
     assert.doesNotMatch(`${result.stdout}\n${result.stderr}`, /\[1\/8]/);
   });
 });

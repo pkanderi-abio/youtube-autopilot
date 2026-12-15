@@ -8,7 +8,7 @@ import path from 'path';
 import { completeJSON } from '../src/lib/llm.js';
 import { loadAnalytics, buildPerformanceHint } from '../src/lib/analytics.js';
 import { normalizePool } from '../src/lib/poolPolicy.js';
-import { assertGroqConfigured } from '../src/lib/groq.js';
+import { assertGeminiConfigured } from '../src/lib/gemini.js';
 
 const PER_PILLAR = 20;
 
@@ -24,13 +24,13 @@ Each item needs a specific hook a viewer can see. ${channel.contentStyle === 'ba
     ? 'Public-domain rhymes and original toddler lessons only. No copyrighted songs.'
     : 'Only claims you are confident are true. Name the real place.'}
 Return JSON: {"items": [{"topic": "...", "hook": "..."}]}
-`.trim(), { maxTokens: 2500, temperature: 0.7, mock: () => ({ items: [] }) });
+`.trim(), { maxTokens: 2500, mock: () => ({ items: [] }) });
 
   const checked = await completeJSON(`
 Fact-check these proposed topics for "${channel.name}". Drop any claim you cannot defend, any wrong place, and any copyrighted song.
 ${JSON.stringify(drafted.items || []).slice(0, 8000)}
 Return JSON: {"items": [{"topic": "...", "hook": "..."}]}
-`.trim(), { maxTokens: 2500, temperature: 0.2, mock: () => ({ items: drafted.items || [] }) });
+`.trim(), { maxTokens: 2500, mock: () => ({ items: drafted.items || [] }) });
 
   return (checked.items || []).slice(0, PER_PILLAR).map((item) => ({
     topic: String(item.topic || '').trim(),
@@ -40,7 +40,7 @@ Return JSON: {"items": [{"topic": "...", "hook": "..."}]}
 }
 
 async function main() {
-  assertGroqConfigured();
+  assertGeminiConfigured();
   const channels = JSON.parse(await readFile(path.resolve('config/channels.json'), 'utf8')).channels;
   for (const channel of channels) {
     const pool = normalizePool(channel);

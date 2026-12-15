@@ -1,5 +1,5 @@
 // Resume for dry runs: every model answer is saved as it arrives, keyed by the
-// exact request. The free tier allows 100 requests a day, so a run that dies
+// exact request. The free tier caps requests per day, so a run that dies
 // late must not pay for its script again. A re-run asks the same questions in
 // the same order, gets the saved answers, and goes live at the first new one.
 // A changed prompt, model, or topic misses the cache.

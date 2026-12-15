@@ -7,8 +7,7 @@ import {
   normalizePexelsVideos,
   normalizePixabayImages,
   searchIllustrations,
-  searchVideos,
-  takeUnused
+  searchVideos
 } from '../src/lib/stock.js';
 import { planShots } from '../src/lib/freeVisuals.js';
 import { isTransientError, withRetry } from '../src/lib/retry.js';
@@ -16,19 +15,16 @@ import { isTransientError, withRetry } from '../src/lib/retry.js';
 describe('free stock', () => {
   const saved = {
     pexels: process.env.PEXELS_API_KEY,
-    pixabay: process.env.PIXABAY_API_KEY,
-    mode: process.env.VIDEO_MODE
+    pixabay: process.env.PIXABAY_API_KEY
   };
   beforeEach(() => {
     delete process.env.PEXELS_API_KEY;
     delete process.env.PIXABAY_API_KEY;
-    delete process.env.VIDEO_MODE;
   });
   afterEach(() => {
     for (const [key, value] of Object.entries({
       PEXELS_API_KEY: saved.pexels,
-      PIXABAY_API_KEY: saved.pixabay,
-      VIDEO_MODE: saved.mode
+      PIXABAY_API_KEY: saved.pixabay
     })) {
       if (value === undefined) delete process.env[key];
       else process.env[key] = value;
@@ -51,8 +47,7 @@ describe('free stock', () => {
       }]
     }, true);
     assert.equal(hits[0].user, 'Ada');
-    assert.equal(takeUnused(hits, new Set(['pexels:9'])), null);
-    assert.equal(takeUnused(hits, new Set()).id, 9);
+    assert.equal(hits[0].id, 9);
   });
 
   it('reads pixabay illustrations and pexels photos', () => {

@@ -2,15 +2,12 @@ import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   attributionLine,
-  bigEnough,
-  broadenQuery,
   licenseAllowed,
   normalizeCommons,
   normalizeNasa,
   normalizeOpenverse,
   cleanQuery,
-  searchForShot,
-  searchFree
+  searchForShot
 } from '../src/lib/stock.js';
 import { anchorQueries, autoAccept, chooseRelevant, compactCandidateLine, relevancePrompt, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
 import { reusableIllustration } from '../src/lib/freeVisuals.js';
@@ -91,13 +88,9 @@ describe('keyless imagery', () => {
     });
     assert.equal(nasa[0].provider, 'nasa');
     assert.equal(nasa[0].license, 'Public domain');
-    assert.equal(bigEnough(400, 400), false);
-    assert.equal(bigEnough(1080, 1920), true);
-    assert.equal(bigEnough(0, 0), true);
   });
 
-  it('walks Pexels, Pixabay, Commons, Openverse, then NASA, and shortens the query', async () => {
-    assert.deepEqual(broadenQuery('Falkirk Wheel canal'), ['Falkirk Wheel canal', 'Falkirk Wheel', 'Falkirk']);
+  it('searches Commons, Openverse, and NASA without a key, and never Pexels', async () => {
     const urls = [];
     const fetchImpl = async (url, options) => {
       urls.push(String(url));
@@ -111,6 +104,7 @@ describe('keyless imagery', () => {
               pages: {
                 9: {
                   pageid: 9,
+                  title: 'File:Canal lock.jpg',
                   imageinfo: [{
                     url: 'https://upload.wikimedia.org/lock.jpg',
                     mime: 'image/jpeg',
@@ -127,24 +121,12 @@ describe('keyless imagery', () => {
       }
       return { ok: true, status: 200, json: async () => ({ results: [], collection: { items: [] }, hits: [], videos: [], query: { pages: {} } }) };
     };
-    const hits = await searchFree('canal lock', { vertical: true, kids: false, fetchImpl });
+    const hits = await searchForShot({ queries: ['canal lock'], entity: 'canal lock', fetchImpl });
     assert.equal(hits[0].provider, 'commons');
     assert.equal(urls.some((url) => url.includes('api.pexels.com')), false);
     assert.ok(urls.some((url) => url.includes('commons.wikimedia.org')));
     assert.ok(urls.some((url) => url.includes('api.openverse.org')));
     assert.ok(urls.some((url) => url.includes('images-api.nasa.gov')));
-  });
-
-  it('does not ask NASA for a kids illustration search', async () => {
-    const urls = [];
-    const fetchImpl = async (url) => {
-      urls.push(String(url));
-      return { ok: true, status: 200, json: async () => ({ results: [], query: { pages: {} } }) };
-    };
-    await searchFree('duck', { kids: true, fetchImpl });
-    assert.equal(urls.some((url) => url.includes('nasa.gov')), false);
-    assert.equal(urls.some((url) => url.includes('videos/search')), false);
-    assert.ok(urls.some((url) => url.includes('openverse.org')));
   });
 
   it('treats an Edge TTS 429 as retryable', () => {
@@ -558,7 +540,7 @@ describe('imagery relevance', () => {
       entity: 'aircraft carrier',
       candidate: { title: 'x'.repeat(200), categories: 'Alpha|Beta|Gamma|Delta' }
     })));
-    // Fits well inside Groq's free-tier tokens-per-minute with room for the answer.
+    // One call has to stay small enough for the free tier.
     assert.ok(Math.ceil(big.length / 4) < 2000);
     const salvaged = extractRelevanceAnswers('not json {"shot":3,"index":0,"yes":false,"reason":"different ship"} trailing');
     assert.equal(salvaged[0].yes, false);

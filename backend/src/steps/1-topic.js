@@ -23,10 +23,6 @@ function overlap(a, b) {
   return n;
 }
 
-export function candidatePool(channel, history, options) {
-  return eligiblePool(channel, history, options).map((item) => item.topic);
-}
-
 function leastRecent(items, videos) {
   const lastUsed = new Map();
   (videos || []).forEach((v, i) => { if (v.sourcePoolItem) lastUsed.set(v.sourcePoolItem, i); });
@@ -84,7 +80,6 @@ Rules:
 Return JSON: {"sourceIndex": <integer from the list>, "topic": "...", "angle": "one sentence on the hook"}
 `.trim(), {
     maxTokens: 400,
-    temperature: 0.7,
     mock: () => ({ sourceIndex: 1, topic: candidates[0].text, angle: candidates[0].hook || `A quick visual look at ${candidates[0].text}` })
   });
 
