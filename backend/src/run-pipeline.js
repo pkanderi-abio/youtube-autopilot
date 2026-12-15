@@ -16,7 +16,7 @@ import { fileURLToPath } from 'url';
 import { loadHistory, saveHistory } from './lib/state.js';
 import { resolveNurseryAudio, NURSERY_TARGET_DURATION } from './lib/nurseryAudio.js';
 import { MOCK } from './lib/llm.js';
-import { assertGeminiConfigured, geminiModel, setUsageStage, usage as llmUsage, usageLines } from './lib/gemini.js';
+import { assertGeminiConfigured, setUsageStage, usage as llmUsage, usageLines } from './lib/gemini.js';
 import { openCache, closeCache } from './lib/llmCache.js';
 import { planEdit } from './lib/editPlan.js';
 import { discoverTopic } from './steps/1-topic.js';
@@ -233,7 +233,7 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     }
 
     console.log('[5/8] generating AI visuals...');
-    const visuals = await generateVisuals(channel, script, workDir, plan);
+    const visuals = await generateVisuals(channel, script, workDir, plan, { topic: topicInfo.topic });
     const stills = Math.max(0, visuals.count - visuals.clips);
     console.log(`   -> ${visuals.count} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')}), ${visuals.clips} video clips${stills ? `, ${stills} animated stills` : ''}`);
     appendVisualAttribution(visuals, seo, script);
@@ -275,7 +275,7 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     if (hits) console.log(`[resume] reused ${hits} saved answers`);
     const stages = usageLines();
     if (stages) console.log(`[usage] ${stages}`);
-    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, $0 (gemini ${geminiModel()}, ${llmUsage.requests} requests, ${llmUsage.inputTokens} in / ${llmUsage.outputTokens} out tokens, free visuals)`);
+    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, $0 (${[...llmUsage.models].join(' + ') || 'no model'}, ${llmUsage.requests} requests, ${llmUsage.inputTokens} in / ${llmUsage.outputTokens} out tokens, free visuals)`);
     await writeSummary([
       `### ${channel.name} (${channel.format})`,
       '',
@@ -284,7 +284,7 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
       `- Edit: ${plan.source}, ${plan.scenes.length} shots, energy ${plan.energy}`,
       `- Motion clips: ${visuals.clips} of ${visuals.count}`,
       `- Quality gate: ${gate.ok ? 'passed' : 'failed'} (${gate.real}/${gate.total} real scenes, max ${gateInputs.maxVolumeDb.toFixed(1)} dB, ${gateInputs.videoSeconds.toFixed(1)}s)`,
-      `- Model: \`${geminiModel()}\` (Gemini free tier), ${llmUsage.requests} requests`,
+      `- Model: ${[...llmUsage.models].join(', ') || 'none'} (Gemini free tier), ${llmUsage.requests} requests`,
       stages ? `- Tokens: ${stages}` : '',
       publishedUrl ? `- Published: ${publishedUrl}` : '- Upload skipped (dry run)',
       '',

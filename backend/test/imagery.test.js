@@ -9,7 +9,7 @@ import {
   cleanQuery,
   searchForShot
 } from '../src/lib/stock.js';
-import { anchorQueries, autoAccept, chooseRelevant, compactCandidateLine, relevancePrompt, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { anchorQueries, chooseRelevant, candidateLine, relevancePrompt, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
 import { reusableIllustration } from '../src/lib/freeVisuals.js';
 import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
@@ -225,12 +225,11 @@ describe('imagery relevance', () => {
     const stone = { provider: 'commons', id: 2, kind: 'image', title: 'Border stone in Baarle-Nassau', categories: 'Baarle-Nassau', query: 'Baarle-Nassau border marking' };
     assert.equal(keywordOverlap('Baarle-Nassau', door).ok, false);
     assert.equal(keywordOverlap('Baarle-Nassau', stone).ok, true);
-    const chosen = chooseRelevant('Baarle-Nassau', [{ shot: 0, candidates: [door, stone] }]);
+    const chosen = chooseRelevant([{ shot: 0, candidates: [door, { ...stone, approved: true }] }]);
     assert.equal(chosen.get(0).id, 2);
-    const rejected = chooseRelevant('Baarle-Nassau', [{ shot: 0, candidates: [stone] }], [
-      { shot: 0, index: 0, yes: false, reason: 'not the enclave' }
-    ]);
-    assert.equal(rejected.size, 0);
+    assert.equal(chooseRelevant([{ shot: 0, candidates: [door, stone] }]).size, 0);
+    const twice = [0, 1].map((shot) => ({ shot, candidates: [{ ...stone, approved: true }] }));
+    assert.deepEqual([...chooseRelevant(twice).keys()], [0]);
     assert.deepEqual(anchorQueries('Baarle-Nassau', ['border marking', 'Baarle-Hertog street', 'enclave houses']).slice(0, 2), [
       'Baarle-Nassau border marking',
       'Baarle-Hertog street'
@@ -408,38 +407,6 @@ describe('imagery relevance', () => {
     });
     assert.equal(tailhook.ok, true);
     assert.ok(tailhook.score >= 0.5);
-    const rescued = chooseRelevant('tailhook', [{
-      shot: 0,
-      candidates: [{ provider: 'commons', id: 20009693, kind: 'image', title: 'File:A-6E landing.JPEG', needsJudge: true }]
-    }], [{ shot: 0, index: 0, yes: true, reason: 'deck approach' }]);
-    assert.equal(rescued.get(0).relevant, true);
-    assert.ok(rescued.get(0).score >= 0.5);
-    const kept = chooseRelevant('aircraft carrier', [{
-      shot: 0,
-      candidates: [{
-        provider: 'commons',
-        id: 42,
-        kind: 'image',
-        title: landing.title,
-        description: 'An F/A-18 catches the arresting cable with its tail hook on the flight deck',
-        categories: 'Aircraft landings on aircraft carriers',
-        sceneScore: 1,
-        query: 'aircraft carrier jet landing tailhook'
-      }]
-    }], [{ shot: 0, index: 0, yes: false, reason: 'generic object' }]);
-    assert.equal(kept.get(0).id, 42);
-    const shuttle = chooseRelevant('aircraft carrier', [{
-      shot: 0,
-      candidates: [{
-        provider: 'commons',
-        id: 9,
-        kind: 'video',
-        title: 'File:Shuttle Carrier Aircraft.webm',
-        description: 'NASA 747 ferrying the space shuttle',
-        sceneScore: 0.5
-      }]
-    }], [{ shot: 0, index: 0, yes: false, reason: 'shuttle carrier' }]);
-    assert.equal(shuttle.size, 0);
     assert.equal(keywordOverlap('aircraft carrier', { title: 'File:Boeing 737 airliner.jpg', description: 'A commercial airplane' }).ok, false);
     assert.equal(keywordOverlap('hydraulic engines', { title: 'Arresting gear engine', description: 'Hydraulic arresting gear below the deck' }).ok, true);
     assert.match(rejectionReason({
@@ -479,23 +446,23 @@ describe('imagery relevance', () => {
     };
     assert.equal(keywordFallbackOk('aircraft carrier', overhead).ok, true);
     assert.notEqual(overhead.origin, 'category');
-    const actionPick = chooseRelevant('tailhook', [{
+    const actionPick = chooseRelevant([{
       shot: 0,
       candidates: [
         {
-          provider: 'commons', id: 60, kind: 'image', sceneScore: 0.5,
+          approved: true, provider: 'commons', id: 60, kind: 'image', sceneScore: 0.5,
           title: 'File:Air Expo T-28 Tailhook.jpg',
           description: 'Tailhook on display at the air expo',
           query: 'tailhook arrested landing'
         },
         {
-          provider: 'commons', id: 61, kind: 'image', sceneScore: 0.5,
+          approved: true, provider: 'commons', id: 61, kind: 'image', sceneScore: 0.5,
           title: 'File:Hornet landing.jpg',
           description: 'The tailhook catches the wire during an arrested landing',
           query: 'tailhook arrested landing'
         }
       ]
-    }], []);
+    }]);
     assert.equal(actionPick.get(0).id, 61);
     assert.equal(usableWikidataHit('bolter', { label: 'Bolter', description: 'family name' }), false);
     assert.equal(usableWikidataHit('aircraft carrier', { label: 'Aircraft Carrier Survival', description: '2022 video game' }), false);
@@ -514,34 +481,19 @@ describe('imagery relevance', () => {
     assert.equal(answers[0].shot, 0);
     assert.equal(answers[0].index, 1);
     assert.equal(answers[0].yes, true);
-    assert.equal(autoAccept('tailhook', { origin: 'category', title: 'File:Museum piece.jpg' }), true);
-    assert.equal(autoAccept('aircraft carrier', {
-      title: 'File:USS Nimitz aircraft carrier.jpg',
-      description: 'A carrier at sea'
-    }), true);
-    assert.equal(autoAccept('aircraft carrier', { title: 'File:Door in Essex.jpg', description: 'a door' }), false);
-    const line = compactCandidateLine(3, 'aircraft carrier', {
+    const line = candidateLine(3, {
       title: `File:${'A'.repeat(200)}.jpg`,
-      description: 'THIS DESCRIPTION MUST NOT APPEAR',
-      categories: 'Aircraft carriers|Naval ships|Flight decks|Extra category'
+      description: 'Jet on deck',
+      categories: 'Category:Aircraft carriers|Naval ships|Flight decks|Sea|Extra category'
     });
-    assert.equal(line.includes('THIS DESCRIPTION'), false);
-    assert.equal(line.includes('Extra category'), false);
-    assert.equal(line.includes('A'.repeat(81)), false);
-    const prompt = relevancePrompt([{
-      id: 3,
-      entity: 'aircraft carrier',
-      candidate: { title: 'File:Landing.jpg', categories: 'Aircraft carriers', description: 'long description should stay out' }
-    }]);
-    assert.equal(prompt.includes('long description'), false);
+    assert.equal(line, `3 | ${'A'.repeat(100)} | Jet on deck | Aircraft carriers, Naval ships, Flight decks, Sea`);
+    assert.equal(candidateLine(4, { query: 'what we searched for' }), '4 | (no text)');
+    const prompt = relevancePrompt([0, 1].map((id) => ({
+      id, scene: 0, line: 'A jet lands at sea.', entity: 'aircraft carrier', candidate: { title: 'File:Landing.jpg' }
+    })), 'Carrier landings');
+    assert.equal(prompt.match(/A jet lands at sea/g).length, 1);
+    assert.match(prompt, /about "Carrier landings"/);
     assert.match(prompt, /\{"answers":\[\{"id":0,"ok":true\}\]\}/);
-    const big = relevancePrompt(Array.from({ length: 16 }, (_, id) => ({
-      id,
-      entity: 'aircraft carrier',
-      candidate: { title: 'x'.repeat(200), categories: 'Alpha|Beta|Gamma|Delta' }
-    })));
-    // One call has to stay small enough for the free tier.
-    assert.ok(Math.ceil(big.length / 4) < 2000);
     const salvaged = extractRelevanceAnswers('not json {"shot":3,"index":0,"yes":false,"reason":"different ship"} trailing');
     assert.equal(salvaged[0].yes, false);
     assert.equal(salvaged[0].shot, 3);
@@ -705,19 +657,6 @@ describe('kids illustrations', () => {
     assert.equal(urls.some((url) => url.includes('nasa.gov') || url.includes('videos/search') || url.includes('pastel') || url.includes('plump') || url.includes('kindling')), false);
     assert.equal(urls.some((url) => url.includes('(filetype:')), false);
     assert.ok(urls.some((url) => url.includes('filetype:drawing')));
-    const chosen = chooseRelevant('yellow hen', [{
-      shot: 0,
-      candidates: [
-        { provider: 'openverse', id: 'shoe1', kind: 'image', title: 'Shoe buckle', query: 'yellow hen', sceneScore: 1 },
-        ...hits
-      ]
-    }], [], new Set(), { kids: true });
-    assert.equal(chosen.get(0).id, 'hen1');
-    const sticks = chooseRelevant('sticks', [{
-      shot: 0,
-      candidates: [{ provider: 'openverse', id: 'usb1', kind: 'image', title: 'USB stick clipart', query: 'sticks', sceneScore: 1, width: 4000, height: 4000, mime: 'image/jpeg' }]
-    }], [], new Set(), { kids: true });
-    assert.equal(sticks.size, 0);
     const hen = { provider: 'openverse', id: 'hen1', title: 'Hen clipart vector', categories: 'chicken', image: '/tmp/hen.jpg', width: 4000, height: 4000, mime: 'image/jpeg' };
     const shoe = { provider: 'openverse', id: 'shoe1', title: 'Shoe buckle', image: '/tmp/shoe.jpg', width: 1600, height: 1400, mime: 'image/jpeg' };
     assert.equal(reusableIllustration('yellow hen', [shoe], true), null);

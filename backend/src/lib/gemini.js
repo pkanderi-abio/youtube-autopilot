@@ -5,21 +5,30 @@
 // https://ai.google.dev/gemini-api/docs/openai
 //
 // GEMINI_API_KEY is required for a real run. The free tier limits requests
-// and tokens per minute, and requests per day (reset at midnight Pacific). A
-// per-minute 429 waits and tries again. The daily limit, a billing block, or
-// a missing key fails the run: there is no fallback provider.
+// and tokens per minute, and requests per day (reset at midnight Pacific).
+// Each model has its own daily limit, and gemini-3.8-flash allows only 20
+// requests, so when one runs out the next model in the list takes over. A
+// missing key, a billing block, or every model used up fails the run.
 
 import { bodyRetrySeconds, isTransientFetchError, resolveRetryDelayMs } from './retry.js';
 
 const BASE = 'https://generativelanguage.googleapis.com/v1beta/openai';
-const MAX_ATTEMPTS = 8;
+const MAX_ATTEMPTS = 4;
 
-export const DEFAULT_GEMINI_MODEL = 'gemini-3.8-flash';
+// Free models, in the order they are used. Flash-Lite leads because it answers
+// in seconds; the larger ones are often overloaded on the free tier.
+export const FREE_MODELS = [
+  'gemini-3.5-flash-lite',
+  'gemini-3.8-flash',
+  'gemini-3.6-flash',
+  'gemini-4-hydrogen',
+  'gemini-3.1-flash-lite'
+];
 // Gemini 3 and later always think, and thinking counts against max_tokens.
 // Without this room the JSON is cut off. Unused tokens cost nothing.
 export const THINKING_HEADROOM = 8000;
 
-export const usage = { inputTokens: 0, outputTokens: 0, requests: 0, stage: 'other', stages: {} };
+export const usage = { inputTokens: 0, outputTokens: 0, requests: 0, stage: 'other', stages: {}, models: new Set() };
 
 // `credit` means a limit that waiting a minute will not lift: the daily
 // quota or billing. Callers let it fail the run instead of working around it.
@@ -34,9 +43,13 @@ export class LlmError extends Error {
   }
 }
 
-export function geminiModel() {
-  return process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL;
+// GEMINI_MODEL goes first when it is set. The rest still back it up.
+export function geminiModels() {
+  return [...new Set([process.env.GEMINI_MODEL, ...FREE_MODELS].filter(Boolean))];
 }
+
+// Models that hit their daily limit, or no longer exist, during this run.
+export const spentModels = new Set();
 
 export function assertGeminiConfigured() {
   if (!process.env.GEMINI_API_KEY?.trim()) {
@@ -57,9 +70,9 @@ export function classifyFailure(status, body) {
   return { retryable: status === 429 || status === 408 || status >= 500, credit: false };
 }
 
-function failure(res, path, text) {
+function failure(res, path, model, text) {
   const kind = classifyFailure(res.status, text);
-  const error = new LlmError(`[gemini] ${path} ${res.status} ${text.slice(0, 600)}`, { status: res.status, ...kind });
+  const error = new LlmError(`[gemini] ${model || path} ${res.status} ${text.slice(0, 600)}`, { status: res.status, ...kind });
   if (kind.credit) {
     error.message += ' — Gemini daily quota or billing limit, see https://aistudio.google.com/rate-limit (this is not retried)';
   }
@@ -82,16 +95,16 @@ export async function callApi(path, { body, fetchImpl = fetch, sleep = defaultSl
       });
       if (res.ok) return await res.json();
       const text = await res.text().catch(() => '');
-      error = failure(res, path, text);
+      error = failure(res, path, body?.model, text);
       retryAfter = res.headers?.get?.('retry-after') || bodyRetrySeconds(text);
     } catch (cause) {
-      error = new LlmError(`[gemini] ${path} ${cause.message}`, {
+      error = new LlmError(`[gemini] ${body?.model || path} ${cause.message}`, {
         retryable: isTransientFetchError(cause),
         code: cause?.cause?.code
       });
     }
     if (!error.retryable || attempt === MAX_ATTEMPTS - 1) throw error;
-    console.warn(`[gemini] ${path} ${error.status || error.message} - retrying (${attempt + 1}/${MAX_ATTEMPTS})`);
+    console.warn(`${error.status ? `[gemini] ${body?.model || path} ${error.status}` : error.message} - retrying (${attempt + 1}/${MAX_ATTEMPTS})`);
     await sleep(resolveRetryDelayMs(attempt, retryAfter));
   }
 }
@@ -106,7 +119,8 @@ export function usageLines() {
   )).join('; ');
 }
 
-function recordTokens(data) {
+function recordTokens(data, model) {
+  usage.models.add(model);
   const input = data?.usage?.prompt_tokens || 0;
   const output = data?.usage?.completion_tokens || 0;
   usage.requests += 1;
@@ -130,21 +144,40 @@ export function geminiMessages(messages, schema) {
     : [{ role: 'system', content: note.trim() }, ...messages];
 }
 
+// Ask each model in turn. The next one is tried when a model is out of its
+// daily requests, gone, or still overloaded after its retries. A bad key or a
+// billing block would fail the same way on all of them, so those stop here.
+async function askModels(body, request) {
+  const models = geminiModels().filter((model) => !spentModels.has(model));
+  let last = new LlmError('[gemini] every free model is out of requests for today, see https://aistudio.google.com/rate-limit', { credit: true });
+  for (const model of models) {
+    try {
+      const data = await request('/chat/completions', { model, ...body });
+      recordTokens(data, model);
+      return data;
+    } catch (error) {
+      const spent = (error.status === 429 && error.credit) || error.status === 404;
+      if (!spent && !error.retryable) throw error;
+      if (spent) spentModels.add(model);
+      last = error;
+      console.warn(`[gemini] ${model} ${error.status === 404 ? 'is not available' : spent ? 'is out of requests for today' : 'is not answering'} - trying the next model`);
+    }
+  }
+  throw last;
+}
+
 // No temperature: Gemini 3.6 and later ignore it, and Google says to leave it out.
 export async function geminiChat(messages, {
   maxTokens = 1500,
   schema,
-  model = geminiModel(),
   request = (path, body) => callApi(path, { body })
 } = {}) {
-  const data = await request('/chat/completions', {
-    model,
+  const data = await askModels({
     messages: geminiMessages(messages, schema),
     max_tokens: maxTokens + THINKING_HEADROOM,
     reasoning_effort: 'low',
     response_format: { type: 'json_object' }
-  });
-  recordTokens(data);
+  }, request);
   const choice = data.choices?.[0];
   const content = choice?.message?.content;
   if (!content) {

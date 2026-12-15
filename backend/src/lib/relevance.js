@@ -2,8 +2,8 @@
 // off-topic photos are rejected before a scene can count as real imagery.
 // The model check is text only: title, description, and categories.
 
-import { completeJSON, MOCK, parseJsonLoose } from './llm.js';
-import { geminiModel, setUsageStage } from './gemini.js';
+import { completeJSON, parseJsonLoose } from './llm.js';
+import { setUsageStage } from './gemini.js';
 
 export const RELEVANCE_THRESHOLD = 0.5;
 export const CANDIDATES_PER_SHOT = 4;
@@ -379,28 +379,20 @@ export function keywordFallbackOk(entity, hit) {
 const ACTION = /\b(land(?:ing|ings)?|launch(?:es|ed)?|take-?off|bolter|snag(?:ging|s)?|arrest(?:ed|ing|s)?|catapult|trap(?:ped|ping)?|recover(?:y|ing|s)?|overhead|reeve[sd]?|snapping|catch(?:es|ing)?|caught)\b/i;
 const STATIC_SHOT = /\b(museum|exhibit|on display|static display|preserved|air\s?expo|airshow)\b/i;
 
-// A query about a landing or bolter should outrank a museum close-up of the part.
-export function autoAccept(entity, candidate) {
-  if (!candidate) return false;
-  if (candidate.origin === 'category') return true;
-  return keywordOverlap(entity, candidate).ok;
-}
-
-export function compactCandidateLine(id, entity, candidate) {
-  const title = String(candidate?.title || candidate?.query || '')
-    .replace(/^File:/i, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, 80);
+// One line per file: everything its page says about it, shortened.
+export function candidateLine(id, candidate) {
+  const clean = (value, max) => String(value || '').replace(/^File:/i, '').replace(/\s+/g, ' ').trim().slice(0, max);
   const categories = String(candidate?.categories || '')
     .split(/[|,]/)
     .map((part) => part.replace(/^Category:/i, '').trim())
     .filter(Boolean)
-    .slice(0, 3)
+    .slice(0, 4)
     .join(', ');
-  return `${id} ${entity} | ${title}${categories ? ` | ${categories}` : ''}`;
+  const parts = [clean(candidate?.title, 100), clean(candidate?.description, 160), clean(categories, 120)].filter(Boolean);
+  return `${id} | ${parts.join(' | ') || '(no text)'}`;
 }
 
+// A query about a landing or bolter should outrank a museum close-up of the part.
 export function actionBias(query, hit) {
   if (!ACTION.test(String(query || ''))) return 0;
   const hay = hayText(hit);
@@ -418,47 +410,23 @@ export function commonsCategoryFromEntity(entity) {
   return '';
 }
 
-function descriptiveText(hit) {
-  const title = /^https?:/i.test(hit?.title || '') ? '' : (hit?.title || '');
-  return `${title} ${hit?.caption || ''} ${hit?.description || ''} ${hit?.categories || ''}`.replace(/\s+/g, ' ').trim();
-}
-
-export function chooseRelevant(entity, groups, verdicts = [], used = new Set(), { kids = false } = {}) {
+// Best approved picture for each shot. A file the model did not approve is
+// never used, however well its title matches: a newspaper page and the wrong
+// building both once got into a video because they shared a word or two.
+export function chooseRelevant(groups, used = new Set()) {
   const taken = new Set(used);
   const chosen = new Map();
+  const rank = (hit) => (Number(hit.sceneScore) || 0) + actionBias(hit.query, hit);
   for (const group of groups) {
-    const options = (group.candidates || []).map((candidate, index) => {
-      if (kids && kidsOffTopic(entity, candidate)) return null;
-      const check = keywordOverlap(entity, candidate, { kids });
-      const fallback = kids ? check : keywordFallbackOk(entity, candidate);
-      const verdict = verdicts.find((item) => Number(item.shot) === group.shot && Number(item.index) === index);
-      const stockWithoutText = (candidate.provider === 'pexels' || candidate.provider === 'pixabay') && !descriptiveText(candidate);
-      const sceneStrong = fallback.ok && Number(candidate.sceneScore) >= 0.99;
-      const modelNo = verdict?.yes === false && !stockWithoutText;
-      const modelYes = verdict?.yes === true;
-      const trusted = autoAccept(entity, candidate);
-      if (modelNo && !sceneStrong) {
-        return { ...candidate, score: check.score, relevant: false, reason: verdict.reason || 'model rejected' };
-      }
-      if (!trusted && !modelYes && !fallback.ok) return null;
-      const reason = trusted
-        ? (candidate.origin === 'category' ? (check.ok ? check.reason : 'commons category member') : (check.reason || 'keyword overlap'))
-        : ((modelYes && verdict.reason) || fallback.reason || check.reason);
-      return {
-        ...candidate,
-        score: Math.max(fallback.score, check.score, RELEVANCE_THRESHOLD),
-        relevant: true,
-        reason
-      };
-    }).filter((hit) => hit?.relevant && !taken.has(`${hit.provider}:${hit.id}`));
-    const rank = (hit) => (Number(hit.sceneScore) || 0) + actionBias(hit.query, hit);
-    options.sort((a, b) => rank(b) - rank(a)
-      || Number(b.kind === 'video') - Number(a.kind === 'video')
-      || b.score - a.score
-      || Number(b.origin === 'category') - Number(a.origin === 'category'));
-    if (!options[0]) continue;
-    taken.add(`${options[0].provider}:${options[0].id}`);
-    chosen.set(group.shot, options[0]);
+    const [best] = (group.candidates || [])
+      .filter((hit) => hit.approved && !taken.has(`${hit.provider}:${hit.id}`))
+      .sort((a, b) => rank(b) - rank(a)
+        || Number(b.kind === 'video') - Number(a.kind === 'video')
+        || b.score - a.score
+        || Number(b.origin === 'category') - Number(a.origin === 'category'));
+    if (!best) continue;
+    taken.add(`${best.provider}:${best.id}`);
+    chosen.set(group.shot, best);
   }
   return chosen;
 }
@@ -535,54 +503,93 @@ export function extractRelevanceAnswers(text) {
   return salvageRelevanceAnswers(raw);
 }
 
-export function relevancePrompt(rows) {
+// Rows are { id, scene, line, entity, candidate }, in scene order.
+export function relevancePrompt(rows, topic = '') {
+  const lines = [];
+  let scene = null;
+  for (const row of rows) {
+    if (row.scene !== scene) lines.push(`\nSpoken: "${row.line}" Subject: ${row.entity}`);
+    scene = row.scene;
+    lines.push(candidateLine(row.id, row.candidate));
+  }
   return `
-You check stock photos and clips for one video. You only see a short title and up to three categories. No vision.
-Each line is "id subject | title | categories". Say ok when the file is about that subject. A named ship counts for an aircraft carrier. A jet on a flight deck counts for an arrested landing.
-Say not ok for a scanned page, a map, a list, a diagram, a portrait, or a different subject.
-Lines:
-${rows.map((row) => compactCandidateLine(row.id, row.entity, row.candidate)).join('\n')}
-Return JSON only: {"answers":[{"id":0,"ok":true}]}
+You approve pictures for a video${topic ? ` about "${topic}"` : ''}. Under each spoken line are the files found for it, as "id | what the file's page says". You cannot see the pictures.
+Say ok when the file clearly shows the subject, or something a viewer would expect to see while that line is spoken.
+Sharing a word with the line is not enough. Say not ok for:
+- a different place, building, object, or event than the line is about
+- a newspaper, document, book page, poster, logo, map, or diagram, unless the line is about one
+- a product or brand photo that would look like an advert
+- text that does not tell you what the picture shows
+${lines.join('\n')}
+
+Answer for every id. Return JSON only: {"answers":[{"id":0,"ok":true}]}
 `.trim();
 }
 
-async function askRelevance(prompt) {
+const ANSWERS = (rows) => ({
+  maxTokens: 400 + rows.length * 20,
+  schema: RELEVANCE_SCHEMA,
+  mock: () => ({ answers: rows.map((row) => ({ id: row.id, ok: true })) })
+});
+
+async function askBatch(rows, ask) {
   try {
-    const out = await completeJSON(prompt, {
-      maxTokens: 800,
-      schema: RELEVANCE_SCHEMA,
-      mock: () => ({ answers: [] })
-    });
-    const answers = normalizeRelevanceAnswers(out?.answers);
-    if (answers.length) return answers;
-    return extractRelevanceAnswers(JSON.stringify(out || ''));
+    return normalizeRelevanceAnswers((await ask(rows))?.answers);
   } catch (error) {
-    const salvaged = extractRelevanceAnswers(error.raw || '');
-    if (salvaged.length) {
-      console.warn(`[stock] relevance JSON repaired (${error.message}) - kept ${salvaged.length} answers`);
-      return salvaged;
-    }
-    throw error;
+    // A limit or an outage fails the run. Broken JSON may still hold answers.
+    if (error.name === 'LlmError') throw error;
+    const answers = extractRelevanceAnswers(error.raw || '');
+    console.warn(`[stock] picture check reply unusable (${error.message}) - kept ${answers.length} of ${rows.length} answers`);
+    return answers;
   }
 }
 
-// One call for the whole video. Rows are the candidates that were not auto-accepted.
-export async function judgeRelevance(rows) {
-  if (!rows?.length || MOCK) return [];
+// Returns the approved ids. Rows the model skips are asked about once more,
+// and one that never gets an answer is not approved.
+async function approve(rows, batchSize, ask) {
+  if (!rows.length) return new Set();
   setUsageStage('relevance');
-  const prompt = relevancePrompt(rows);
-  console.log(`[stock] relevance checking ${rows.length} candidates in one call (${geminiModel()})`);
-  let answers = [];
-  try {
-    answers = await askRelevance(prompt);
-  } catch (error) {
-    console.warn(`[stock] relevance check failed (${error.message}) - retrying`);
-    try {
-      answers = await askRelevance(prompt);
-    } catch (retryError) {
-      console.warn(`[stock] relevance check failed (${retryError.message}) - using keyword overlap`);
-      return [];
+  const verdicts = new Map();
+  for (let round = 0; round < 2; round++) {
+    const missing = rows.filter((row) => !verdicts.has(row.id));
+    for (let i = 0; i < missing.length; i += batchSize) {
+      const batch = missing.slice(i, i + batchSize);
+      const asked = new Set(batch.map((row) => row.id));
+      for (const answer of await askBatch(batch, ask)) {
+        if (asked.has(answer.index)) verdicts.set(answer.index, answer.yes);
+      }
     }
   }
-  return answers.map((answer) => ({ id: answer.index, yes: answer.yes, reason: answer.reason || '' }));
+  if (!verdicts.size) throw new Error('The model gave no usable answer about the pictures');
+  return new Set([...verdicts].filter(([, yes]) => yes).map(([id]) => id));
+}
+
+// First pass, on text: every candidate's title, description, and categories.
+export function judgeRelevance(rows, { topic = '', complete = completeJSON } = {}) {
+  return approve(rows, 80, (batch) => complete(relevancePrompt(batch, topic), ANSWERS(batch)));
+}
+
+function looksPrompt(topic) {
+  return `
+You approve pictures for a vertical or wide video${topic ? ` about "${topic}"` : ''}. Each picture is shown already cropped the way viewers will see it. A picture with three panels is a clip: the panels are moments from it.
+Before each picture is its id, the line spoken while it is on screen, and the subject it should show.
+Say ok when the subject, or something that clearly belongs with the line, is what a viewer would notice first.
+Say not ok when:
+- the subject is cropped out, tiny, or hidden behind people or traffic
+- it shows a different place, object, or time than the line is about, even if it looks similar
+- it is mostly text, a screenshot, a logo, or packaging
+- it is blank, very dark, or too blurred to recognise
+- it has a grey and white checkerboard behind it, or a watermark across it
+
+Answer for every id. Return JSON only: {"answers":[{"id":0,"ok":true}]}
+`.trim();
+}
+
+// Second pass, on the pictures themselves. Rows carry `jpeg`, the cropped
+// preview: titles lie, and a good photo can lose its subject in the crop.
+export function judgeLooks(rows, { topic = '', complete = completeJSON } = {}) {
+  return approve(rows, 16, (batch) => complete(looksPrompt(topic), {
+    ...ANSWERS(batch),
+    images: batch.map((row) => ({ label: `id ${row.id}. Spoken: "${row.line}" Subject: ${row.entity}`, jpeg: row.jpeg }))
+  }));
 }

@@ -8,7 +8,7 @@
 //
 // MOCK_AI=1 short-circuits to the caller-supplied `mock()` so the whole
 // pipeline can be exercised offline (see `npm run mock`).
-import { geminiChat, geminiModel, usage } from './gemini.js';
+import { geminiChat, geminiModels, usage } from './gemini.js';
 import { cached } from './llmCache.js';
 
 export const MOCK = process.env.MOCK_AI === '1';
@@ -112,13 +112,22 @@ export async function completeJSON(prompt, {
   system = DEFAULT_SYSTEM,
   maxTokens = 1500,
   schema,
+  images = [],
   mock
 } = {}) {
   if (MOCK) {
     if (!mock) throw new Error('MOCK_AI=1 but this call has no mock');
     return mock();
   }
-  const messages = [{ role: 'system', content: system }, { role: 'user', content: prompt }];
-  const options = { maxTokens, schema, model: geminiModel() };
-  return cached({ messages, options }, usage.stage, async () => parseJsonLoose(await geminiChat(messages, options)));
+  // images: [{ label, jpeg }]. Each label is sent just before its picture.
+  const content = images.length
+    ? [{ type: 'text', text: prompt }, ...images.flatMap(({ label, jpeg }) => [
+      { type: 'text', text: label },
+      { type: 'image_url', image_url: { url: `data:image/jpeg;base64,${jpeg.toString('base64')}` } }
+    ])]
+    : prompt;
+  const messages = [{ role: 'system', content: system }, { role: 'user', content }];
+  const options = { maxTokens, schema };
+  // Keyed on the first choice of model, so running out of it keeps the answers.
+  return cached({ messages, options, model: geminiModels()[0] }, usage.stage, async () => parseJsonLoose(await geminiChat(messages, options)));
 }

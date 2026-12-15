@@ -26,12 +26,13 @@ that scene's narration plus a short pause.
 
 1. Create a key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey).
 2. Add it as the repo secret `GEMINI_API_KEY`.
-3. Optional: set the repo **variable** `GEMINI_MODEL` to use another model.
-   The default is `gemini-3.8-flash`. Pick one with a free tier.
+3. Optional: set the repo **variable** `GEMINI_MODEL` to try another model
+   first. The default order is `FREE_MODELS` in `src/lib/gemini.js`, starting
+   with `gemini-3.5-flash-lite`. Pick one with a free tier.
 
 Google may use free-tier prompts and answers to improve its products, and
 people may review them. This pipeline only sends video topics, scripts, stock
-photo titles, and its own past titles.
+photos with their titles, and its own past titles.
 
 ### 2. Stock picture keys (free)
 
@@ -103,12 +104,13 @@ The free tier has limits instead of prices. They are set per Google project,
 not per key, and Google shows yours at
 [aistudio.google.com/rate-limit](https://aistudio.google.com/rate-limit).
 
-- **Per minute** (requests and tokens): the run waits as long as Google asks
-  and tries again, up to 8 times.
-- **Per day** (requests, reset at midnight Pacific): the run fails at once. The
-  next scheduled run starts fresh.
+- **Per minute** (requests and tokens), and when a model is overloaded: the run
+  waits and tries again, up to 4 times, then asks the next model.
+- **Per day** (requests, reset at midnight Pacific): each model has its own
+  limit, and the run moves to the next model in the list. `gemini-3.8-flash`
+  allows only 20 requests a day. The run fails when every model is used up.
 
-A Short takes about 7 requests. A long documentary takes far more, because it
+A Short takes about 11 requests. A long documentary takes far more, because it
 is written in sections and fact-checked in batches. All three channels and any
 local dry runs share one project's limits.
 
@@ -117,8 +119,7 @@ size limit, so the client adds 8,000 tokens of room to every request.
 
 ## Quality rules
 
-A run fails rather than publish something broken. There is no template script
-and no backup model.
+A run fails rather than publish something broken. There is no template script.
 
 **Fact check.** Before any voice or pictures, the model checks every scene, the
 title, and the description. Wrong claims are corrected and checked again, up to
@@ -135,7 +136,8 @@ pauses. Sung nursery videos are never reordered.
 fewer than 80% of scenes have a relevant picture, the audio peaks below
 -50 dB, or the video and voice lengths differ by more than 2.5 seconds or 12%.
 
-**What stops a run:** a missing `GEMINI_API_KEY`, Gemini's daily limit, Edge TTS
+**What stops a run:** a missing `GEMINI_API_KEY`, every Gemini model's
+daily limit used up, Edge TTS
 failing four times, a YouTube login or quota error, or a failed check above. A
 failed first comment, playlist, or thumbnail only logs a warning, because the
 video is already live.
@@ -150,10 +152,14 @@ video is already live.
 3. Storytime uses illustrations only, and never NASA or stock video.
 4. Scans, PDFs, locator maps, AI-generated files, and pictures that are too
    small or the wrong shape are dropped.
-5. Clear matches are accepted. The model judges the rest from title and
-   categories in one request. Nothing looks at the picture itself.
-6. Every shot gets a different picture. A scene with no match gets a title
-   card, which counts against the quality gate.
+5. The model checks every remaining picture against the line being spoken, and
+   only approved ones are used. It first reads the title, description, and
+   categories, then looks at the picture as viewers will see it, cropped.
+6. A scene with nothing approved gets one more search for a simpler subject.
+7. Every shot gets a different picture. If there are not enough, a shot repeats
+   one approved for the same scene or subject. A scene with nothing at all
+   repeats another scene's picture, or gets a blank card if it comes first. Both
+   count against the quality gate.
 
 A site that answers 429 is skipped for a while. Commons and Openverse results
 are limited to CC0, public domain, CC BY, and CC BY-SA, and the credits that

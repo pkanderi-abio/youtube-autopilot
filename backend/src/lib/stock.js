@@ -132,6 +132,16 @@ export function normalizePexelsPhotos(payload) {
   })).filter((hit) => hit.url);
 }
 
+// Some Commons pages put a whole license note, email included, where the
+// author's name goes. The credit only needs the name.
+export function creditName(value) {
+  const text = stripTags(value);
+  if (text.length <= 80 && !text.includes('@')) return text;
+  const account = text.match(/\bUser:\s*([\w.-]+)/i);
+  if (account) return account[1];
+  return text.replace(/\S*@\S*/g, '').replace(/\s+/g, ' ').trim().slice(0, 80).trim();
+}
+
 export function stripTags(value) {
   return String(value || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 }
@@ -185,7 +195,7 @@ export function normalizeCommons(payload) {
       title: page.title || '',
       url: kind === 'video' ? (info.url || thumb) : (svgThumb ? thumb : (thumb || info.url)),
       pageUrl: info.descriptionurl || '',
-      user: stripTags(meta.Artist?.value || ''),
+      user: creditName(meta.Artist?.value || ''),
       description: stripTags(meta.ImageDescription?.value || ''),
       caption: stripTags(meta.ObjectName?.value || ''),
       categories,

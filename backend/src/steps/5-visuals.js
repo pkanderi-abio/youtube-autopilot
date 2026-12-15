@@ -7,6 +7,6 @@ export function frameSize(format) {
   return format === 'short' ? { width: 1080, height: 1920 } : { width: 1920, height: 1080 };
 }
 
-export function generateVisuals(channel, script, workDir, plan) {
-  return generateFreeVisuals(channel, script, workDir, plan);
+export function generateVisuals(channel, script, workDir, plan, options) {
+  return generateFreeVisuals(channel, script, workDir, plan, options);
 }
