@@ -10,11 +10,12 @@ import 'dotenv/config';
 import { mkdtemp, rm, mkdir, copyFile, readFile, writeFile, appendFile } from 'fs/promises';
 import { tmpdir } from 'os';
 import path from 'path';
+import { fileURLToPath } from 'url';
 
 import { loadHistory, saveHistory } from './lib/state.js';
 import { resolveNurseryAudio, NURSERY_TARGET_DURATION } from './lib/nurseryAudio.js';
-import { assertXaiConfigured, estimatedCostUsd, setUsageStage, textModel, usage as xaiUsage, usageLines, videoModel, videoResolution } from './lib/xai.js';
 import { MOCK } from './lib/llm.js';
+import { assertGroqConfigured, groqModel, setUsageStage, usage as llmUsage, usageLines } from './lib/groq.js';
 import { planEdit } from './lib/editPlan.js';
 import { discoverTopic } from './steps/1-topic.js';
 import { generateScript } from './steps/2-script.js';
@@ -25,7 +26,7 @@ import { renderVideo } from './steps/6-render.js';
 import { generateThumbnail } from './steps/7-thumbnail.js';
 import { uploadToYoutube } from './steps/8-upload.js';
 import { factCheckPackage } from './steps/fact-check.js';
-import { chooseShortVariant, resolveVideoMode, normalizePool } from './lib/poolPolicy.js';
+import { chooseShortVariant, normalizePool } from './lib/poolPolicy.js';
 import { attributionLine } from './lib/stock.js';
 import { assessGate, sceneRows } from './lib/quality.js';
 import { probeDuration, probeMaxVolumeDb } from './lib/ffmpeg.js';
@@ -33,14 +34,14 @@ import { pickTrailerTarget, trailerTopic } from './lib/funnel.js';
 
 const SECONDS_PER_SUNG_SCENE = 6;
 
-async function loadChannel(channelId, formatOverride) {
+export async function loadChannel(channelId, formatOverride) {
   const { channels } = JSON.parse(await readFile(path.resolve('config/channels.json'), 'utf8'));
   const base = channels.find((c) => c.id === channelId);
   if (!base) throw new Error(`Unknown channel id: ${channelId}`);
-  if (formatOverride && !['short', 'long'].includes(formatOverride)) {
-    throw new Error(`Invalid format "${formatOverride}" (expected short | long)`);
-  }
   const format = formatOverride || base.format;
+  if (!['short', 'long'].includes(format)) {
+    throw new Error(`Invalid format "${format}" (expected short | long)`);
+  }
   // per-format overrides: "formats": { "long": { "captions": false } }
   return { ...base, ...(base.formats?.[format] || {}), format };
 }
@@ -51,12 +52,106 @@ async function writeSummary(markdown) {
   await appendFile(file, markdown.endsWith('\n') ? markdown : `${markdown}\n`);
 }
 
-function plannedSeconds(script, plan, voice) {
+export function plannedSeconds(script, plan, voice) {
   if (script.sung) return voice.duration;
   return plan.scenes.reduce((sum, item) => {
     const scene = script.scenes[item.index];
     return sum + scene.speechDuration + item.pauseSeconds;
   }, 0);
+}
+
+// Everything assessGate needs, probed from the rendered file. Returned once so
+// the console log, the gate call and the summary all read the same values.
+export async function buildGateInputs(script, plan, runtime, videoPath, {
+  probeDurationFn = probeDuration,
+  probeMaxVolumeDbFn = probeMaxVolumeDb
+} = {}) {
+  const videoSeconds = await probeDurationFn(videoPath);
+  const maxVolumeDb = await probeMaxVolumeDbFn(videoPath);
+  return {
+    scenes: plan.scenes.map((item) => script.scenes[item.index]),
+    audioSeconds: runtime,
+    videoSeconds,
+    maxVolumeDb
+  };
+}
+
+// Step 1: trailer tease (funnel) -> forced topic (--topic / TOPIC) -> pool pick.
+async function resolveTopic(channel, history, topicArg) {
+  // TOPIC="..." (or --topic=...) forces a specific topic, e.g. for a manual run.
+  const forced = topicArg || process.env.TOPIC;
+  const trailer = forced ? null : pickTrailerTarget(channel, history);
+  if (trailer) console.log(`[funnel] short teases the newest documentary: ${trailer.url}`);
+  const topicInfo = trailer ? trailerTopic(trailer) : forced
+    ? {
+      topic: forced,
+      angle: '',
+      sourcePoolItem: normalizePool(channel).some((item) => item.topic === forced) ? forced : null,
+      pillar: normalizePool(channel).find((item) => item.topic === forced)?.pillar || '',
+      part: 1,
+      trend: null
+    }
+    : await discoverTopic(channel, history);
+  console.log('   ->', topicInfo.topic);
+  return topicInfo;
+}
+
+// Step 5: fold CC BY credit and the source list into the description.
+function appendVisualAttribution(visuals, seo, script) {
+  if (!visuals.sources?.length) return;
+  const credited = [...new Set(visuals.sources.map(attributionLine).filter(Boolean))];
+  const listed = visuals.sources
+    .filter((source) => source.provider !== 'card')
+    .map((source) => `${source.provider} ${source.kind || 'image'} ${source.id}${source.user ? ` (${source.user})` : ''}`)
+    .join(', ');
+  const blocks = [];
+  if (credited.length) blocks.push(`Visual attribution (CC BY / CC BY-SA):\n${credited.join('\n')}`);
+  if (listed) blocks.push(`Visual sources: ${listed}`);
+  if (blocks.length) {
+    seo.description = `${seo.description || ''}\n\n${blocks.join('\n\n')}`.trim();
+    console.log(`[stock] ${listed || credited.join('; ')}`);
+  }
+  script.sources = visuals.sources;
+}
+
+// Step 8 (dry run): keep the render + both thumbnails + the plan JSON in out/.
+async function saveDryRunOutputs(outDir, stamp, channel, { videoPath, thumbnail, topicInfo, seo, plan, script }) {
+  await copyFile(videoPath, path.join(outDir, `${stamp}-${channel.format}.mp4`));
+  await copyFile(thumbnail.primary, path.join(outDir, `${stamp}-${channel.format}-thumb-A.jpg`));
+  await copyFile(thumbnail.variantB, path.join(outDir, `${stamp}-${channel.format}-thumb-B.jpg`));
+  await writeFile(path.join(outDir, `${stamp}-${channel.format}.json`), JSON.stringify({
+    topicInfo, seo, edit: plan, script
+  }, null, 2));
+  console.log(`   -> saved to out/${channel.id}/${stamp}-${channel.format}.mp4`);
+}
+
+// Step 8 (live): upload, then record the published video in history.
+async function publishToYoutube(channel, history, topicInfo, seo, script, shortVariant, { videoPath, thumbnail, outDir }) {
+  const pillarPlaylist = (channel.pillars || []).find((p) => p.id === topicInfo.pillar)?.playlistId;
+  const upload = await uploadToYoutube({ ...channel, playlistId: pillarPlaylist || channel.playlistId }, {
+    videoPath, thumbnailPath: thumbnail.primary,
+    title: seo.title, description: seo.description, tags: seo.tags,
+    hashtags: seo.hashtags || [], commentCta: seo.commentCta || ''
+  });
+  console.log('   -> published:', upload.url);
+  // thumbnail variants are uploaded as a CI artifact (never committed)
+  await copyFile(thumbnail.primary, path.join(outDir, `${upload.videoId}-A.jpg`));
+  await copyFile(thumbnail.variantB, path.join(outDir, `${upload.videoId}-B.jpg`));
+
+  history.usedTopics.push(topicInfo.trend || topicInfo.topic);
+  history.videos.push({
+    title: seo.title, url: upload.url, format: channel.format, publishedAt: new Date().toISOString(),
+    ...(topicInfo.sourcePoolItem ? { sourcePoolItem: topicInfo.sourcePoolItem } : {}),
+    ...(topicInfo.pillar ? { pillar: topicInfo.pillar } : {}),
+    ...(topicInfo.part > 1 ? { part: topicInfo.part } : {}),
+    ...(topicInfo.trailerFor ? { trailerFor: topicInfo.trailerFor.url } : {}),
+    shortVariant: shortVariant.id,
+    videoMode: 'free',
+    ...(script.sources ? { sources: script.sources } : {}),
+    titleCandidates: seo.titleCandidates || []
+  });
+  await saveHistory(channel.id, history);
+  return upload.url;
 }
 
 async function run(channelId, formatOverride, dryRun, topicArg) {
@@ -67,8 +162,8 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     console.log(`[pipeline] ${channel.id} ${channel.format} is paused (formats.${channel.format}.publish is false). Set publish to true, or FORCE_FORMAT=1 for a one-off run.`);
     return;
   }
-  if (!MOCK) assertXaiConfigured();
-  // A new channel without its YouTube token would spend xAI credit on a
+  if (!MOCK) assertGroqConfigured();
+  // A new channel without its YouTube token would burn free-tier quota on a
   // video it can never upload. Stop first.
   if (!dryRun && channel.refreshTokenEnv && !process.env[channel.refreshTokenEnv]) {
     throw new Error(`Missing ${channel.refreshTokenEnv} for ${channel.id} - run \`npm run get-token\` for that YouTube channel and add it as a repo secret`);
@@ -82,21 +177,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
   try {
     setUsageStage('topic');
     console.log('[1/8] discovering topic...');
-    // TOPIC="..." (or --topic=...) forces a specific topic, e.g. for a manual run.
-    const forced = topicArg || process.env.TOPIC;
-    const trailer = forced ? null : pickTrailerTarget(channel, history);
-    if (trailer) console.log(`[funnel] short teases the newest documentary: ${trailer.url}`);
-    topicInfo = trailer ? trailerTopic(trailer) : forced
-      ? {
-        topic: forced,
-        angle: '',
-        sourcePoolItem: normalizePool(channel).some((item) => item.topic === forced) ? forced : null,
-        pillar: normalizePool(channel).find((item) => item.topic === forced)?.pillar || '',
-        part: 1,
-        trend: null
-      }
-      : await discoverTopic(channel, history);
-    console.log('   ->', topicInfo.topic);
+    topicInfo = await resolveTopic(channel, history, topicArg);
 
     const nursery = channel.contentStyle === 'babyLearning' ? await resolveNurseryAudio(topicInfo.sourcePoolItem) : null;
 
@@ -135,44 +216,20 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       throw new Error(`short is ${runtime.toFixed(0)}s - over the 3-minute Shorts limit`);
     }
 
-    const modeChoice = resolveVideoMode(channel);
-    process.env.VIDEO_MODE = modeChoice;
-    console.log(`[pipeline] video mode ${process.env.VIDEO_MODE}`);
-
     console.log('[5/8] generating AI visuals...');
     const visuals = await generateVisuals(channel, script, workDir, plan);
     const stills = Math.max(0, visuals.count - visuals.clips);
     console.log(`   -> ${visuals.count} images (${Object.entries(visuals.providers).map(([k, v]) => `${k}:${v}`).join(', ')}), ${visuals.clips} video clips${stills ? `, ${stills} animated stills` : ''}`);
-    if (visuals.sources?.length) {
-      const credited = [...new Set(visuals.sources.map(attributionLine).filter(Boolean))];
-      const listed = visuals.sources
-        .filter((source) => source.provider !== 'card')
-        .map((source) => `${source.provider} ${source.kind || 'image'} ${source.id}${source.user ? ` (${source.user})` : ''}`)
-        .join(', ');
-      const blocks = [];
-      if (credited.length) blocks.push(`Visual attribution (CC BY / CC BY-SA):\n${credited.join('\n')}`);
-      if (listed) blocks.push(`Visual sources: ${listed}`);
-      if (blocks.length) {
-        seo.description = `${seo.description || ''}\n\n${blocks.join('\n\n')}`.trim();
-        console.log(`[stock] ${listed || credited.join('; ')}`);
-      }
-      script.sources = visuals.sources;
-    }
+    appendVisualAttribution(visuals, seo, script);
 
     console.log('[6/8] rendering video...');
     const videoPath = await renderVideo(channel, script, voice, workDir, plan);
     const dissolves = plan.scenes.filter((s) => s.transition !== 'cut').length;
     console.log(`   -> ${plan.source} edit, ${dissolves} dissolves, rendered ${path.basename(videoPath)}`);
 
-    const videoSeconds = await probeDuration(videoPath);
-    const maxVolumeDb = await probeMaxVolumeDb(videoPath);
-    const gate = assessGate({
-      scenes: plan.scenes.map((item) => script.scenes[item.index]),
-      audioSeconds: runtime,
-      videoSeconds,
-      maxVolumeDb
-    });
-    console.log(`[gate] imagery ${gate.real}/${gate.total}, max ${maxVolumeDb.toFixed(1)} dB, video ${videoSeconds.toFixed(1)}s vs audio ${runtime.toFixed(1)}s`);
+    const gateInputs = await buildGateInputs(script, plan, runtime, videoPath);
+    const gate = assessGate(gateInputs);
+    console.log(`[gate] imagery ${gate.real}/${gate.total}, max ${gateInputs.maxVolumeDb.toFixed(1)} dB, video ${gateInputs.videoSeconds.toFixed(1)}s vs audio ${gateInputs.audioSeconds.toFixed(1)}s`);
     if (!gate.ok) {
       const message = `[gate] refusing to publish: ${gate.reasons.join('; ')}`;
       const enforce = !MOCK || process.env.CI_GATE === '1';
@@ -192,49 +249,15 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
 
     if (dryRun) {
       console.log('[8/8] upload skipped (dry run)...');
-      await copyFile(videoPath, path.join(outDir, `${stamp}-${channel.format}.mp4`));
-      await copyFile(thumbnail.primary, path.join(outDir, `${stamp}-${channel.format}-thumb-A.jpg`));
-      await copyFile(thumbnail.variantB, path.join(outDir, `${stamp}-${channel.format}-thumb-B.jpg`));
-      await writeFile(path.join(outDir, `${stamp}-${channel.format}.json`), JSON.stringify({
-        topicInfo, seo, edit: plan, script
-      }, null, 2));
-      console.log(`   -> saved to out/${channel.id}/${stamp}-${channel.format}.mp4`);
+      await saveDryRunOutputs(outDir, stamp, channel, { videoPath, thumbnail, topicInfo, seo, plan, script });
     } else {
       console.log('[8/8] uploading to YouTube...');
-      const pillarPlaylist = (channel.pillars || []).find((p) => p.id === topicInfo.pillar)?.playlistId;
-      const upload = await uploadToYoutube({ ...channel, playlistId: pillarPlaylist || channel.playlistId }, {
-        videoPath, thumbnailPath: thumbnail.primary,
-        title: seo.title, description: seo.description, tags: seo.tags,
-        hashtags: seo.hashtags || [], commentCta: seo.commentCta || ''
-      });
-      publishedUrl = upload.url;
-      console.log('   -> published:', upload.url);
-      // thumbnail variants are uploaded as a CI artifact (never committed)
-      await copyFile(thumbnail.primary, path.join(outDir, `${upload.videoId}-A.jpg`));
-      await copyFile(thumbnail.variantB, path.join(outDir, `${upload.videoId}-B.jpg`));
-
-      history.usedTopics.push(topicInfo.trend || topicInfo.topic);
-      history.videos.push({
-        title: seo.title, url: upload.url, format: channel.format, publishedAt: new Date().toISOString(),
-        ...(topicInfo.sourcePoolItem ? { sourcePoolItem: topicInfo.sourcePoolItem } : {}),
-        ...(topicInfo.pillar ? { pillar: topicInfo.pillar } : {}),
-        ...(topicInfo.part > 1 ? { part: topicInfo.part } : {}),
-        ...(topicInfo.trailerFor ? { trailerFor: topicInfo.trailerFor.url } : {}),
-        shortVariant: shortVariant.id,
-        videoMode: process.env.VIDEO_MODE || 'free',
-        ...(script.sources ? { sources: script.sources } : {}),
-        titleCandidates: seo.titleCandidates || []
-      });
-      await saveHistory(channel.id, history);
+      publishedUrl = await publishToYoutube(channel, history, topicInfo, seo, script, shortVariant, { videoPath, thumbnail, outDir });
     }
 
-    const cost = estimatedCostUsd();
-    const videoNote = xaiUsage.videoSeconds
-      ? `, ${xaiUsage.videoSeconds.toFixed(0)}s video ($${xaiUsage.videoUsd.toFixed(2)}, ${videoModel()} ${videoResolution()})`
-      : (process.env.VIDEO_MODE === 'free' ? ', free visuals $0' : '');
     const stages = usageLines();
     if (stages) console.log(`[usage] ${stages}`);
-    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, xAI ~$${cost.toFixed(2)} (${xaiUsage.images} images${videoNote}, ${xaiUsage.inputTokens} in / ${xaiUsage.outputTokens} out tokens, ${textModel()})`);
+    console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, $0 (groq ${groqModel()}, ${llmUsage.requests} requests, ${llmUsage.inputTokens} in / ${llmUsage.outputTokens} out tokens, free visuals)`);
     await writeSummary([
       `### ${channel.name} (${channel.format})`,
       '',
@@ -242,8 +265,8 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       `- Title: ${seo.title}`,
       `- Edit: ${plan.source}, ${plan.scenes.length} shots, energy ${plan.energy}`,
       `- Motion clips: ${visuals.clips} of ${visuals.count}`,
-      `- Quality gate: ${gate.ok ? 'passed' : 'failed'} (${gate.real}/${gate.total} real scenes, max ${maxVolumeDb.toFixed(1)} dB, ${videoSeconds.toFixed(1)}s)`,
-      `- xAI estimate: $${cost.toFixed(2)} (${xaiUsage.images} images${videoNote}, model \`${textModel()}\`)`,
+      `- Quality gate: ${gate.ok ? 'passed' : 'failed'} (${gate.real}/${gate.total} real scenes, max ${gateInputs.maxVolumeDb.toFixed(1)} dB, ${gateInputs.videoSeconds.toFixed(1)}s)`,
+      `- Model: \`${groqModel()}\` (Groq free tier), ${llmUsage.requests} requests`,
       stages ? `- Tokens: ${stages}` : '',
       publishedUrl ? `- Published: ${publishedUrl}` : '- Upload skipped (dry run)',
       '',
@@ -268,16 +291,21 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
   }
 }
 
-const args = process.argv.slice(2);
-const dryRun = args.includes('--dry-run') || process.env.DRY_RUN === '1';
-const [channelId, formatOverride] = args.filter((a) => !a.startsWith('--'));
-const topicArg = args.find((a) => a.startsWith('--topic='))?.slice('--topic='.length);
-if (!channelId) {
-  console.error('Usage: node src/run-pipeline.js <channelId> [short|long] [--dry-run]');
-  process.exit(1);
+// Only run the CLI when this file is the entry point (tests import the helpers).
+const isMain = process.argv[1]
+  && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isMain) {
+  const args = process.argv.slice(2);
+  const dryRun = args.includes('--dry-run') || process.env.DRY_RUN === '1';
+  const [channelId, formatOverride] = args.filter((a) => !a.startsWith('--'));
+  const topicArg = args.find((a) => a.startsWith('--topic='))?.slice('--topic='.length);
+  if (!channelId) {
+    console.error('Usage: node src/run-pipeline.js <channelId> [short|long] [--dry-run]');
+    process.exit(1);
+  }
+  run(channelId, formatOverride, dryRun, topicArg).catch((err) => {
+    console.error('[pipeline] FAILED:', err.message || err);
+    if (err.stack) console.error(err.stack);
+    process.exit(1);
+  });
 }
-run(channelId, formatOverride, dryRun, topicArg).catch((err) => {
-  console.error('[pipeline] FAILED:', err.message || err);
-  if (err.stack) console.error(err.stack);
-  process.exit(1);
-});

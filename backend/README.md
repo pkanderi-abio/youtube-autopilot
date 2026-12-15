@@ -1,98 +1,75 @@
 # YouTube Autopilot — backend
 
 A scheduled pipeline that writes, edits, and publishes a video with no human
-review. **Grok (xAI) is the only model provider**: topic, script, SEO,
-the edit decision, scene stills, a motion clip from each still, and the long-form thumbnail still. Narration
-is Edge TTS. ffmpeg renders the cut Grok asked for. YouTube upload sets the
+review, at no cost. **Groq's free tier is the only model provider**: topic,
+script, SEO, fact-check, the edit decision, and the stock-relevance check.
+Pictures are free stock footage, photos, and illustrations. Narration is Edge
+TTS. ffmpeg renders the cut the model asked for. YouTube upload sets the
 AI-content disclosure flag.
 
 ```
-1 topic      curated topicPool (+ optional Google Trends) → Grok picks + sharpens
-2 script     Grok writes a STORYBOARD: [{ narration, visual prompt }] per scene
+1 topic      curated topicPool (+ optional Google Trends) → model picks + sharpens
+2 script     model writes a STORYBOARD: [{ narration, visual prompt }] per scene
 3 seo        title / description / tags / hashtags / thumbnail text / first comment
 4 voice      Edge neural TTS per scene the edit kept (exact durations)
-5 visuals    one xAI still per kept scene, then a Grok Imagine clip from that still
-6 render     ffmpeg plays each clip to the voice; camera moves only if the clip is missing
-7 thumbnail  hook still on shorts; one extra xAI still on long videos + sharp text
+5 visuals    free stock clips/photos (or illustrations) per kept scene
+6 render     ffmpeg fits each stock clip to the voice; camera moves on stills
+7 thumbnail  the opening scene's picture + sharp text
 8 upload     YouTube Data API, AI-content disclosure, playlist, first comment
 ```
 
-Because voice is synthesized **per scene**, each image stays on screen for
+Because voice is synthesized **per scene**, each picture stays on screen for
 that scene's narration plus the breath the edit plan chose.
 
-## What Grok controls
+## What the model controls
 
-Before any still is generated, Grok returns a structured edit plan. Every
-scene index has to be covered. If the plan omits one, that scene is filled
-with the default shot (rotating camera, hard cut, 0.3s breath) and the rest
-of the plan is kept. An invalid plan is discarded and the historical
+Before any picture is fetched, the model returns a structured edit plan.
+Every scene index has to be covered. If the plan omits one, that scene is
+filled with the default shot (rotating camera, hard cut, 0.3s breath) and the
+rest of the plan is kept. An invalid plan is discarded and the historical
 deterministic cut is used instead: scenes in script order, the six camera
-moves rotating, hard cuts, 0.3s breaths, caption chunks of 3 words (vertical)
-or 6 (horizontal). There is no second model. A sung nursery video still
-cannot be reordered.
+moves rotating, hard cuts, 0.3s breaths. There is no second model. A sung
+nursery video still cannot be reordered.
 
 | Decision | What the renderer does |
 |---|---|
-| Scene selection and order | Keeps and orders the stills and the matching voice lines. A sung nursery video cannot be reordered; the recording is one piece. |
-| Camera | One of push-in, pull-out, pan-right, pan-left, tilt-up, push-off-centre on that still. |
+| Scene selection and order | Keeps and orders the scenes and the matching voice lines. A sung nursery video cannot be reordered; the recording is one piece. |
+| Camera | One of push-in, pull-out, pan-right, pan-left, tilt-up, push-off-centre on a still. |
 | Transition | `cut`, or a fade / dip-to-black at the edges of the shot so the picture stays the same length as the voice. |
 | Pause | Silence after the line (about 0.15–0.45s). |
 | Picture | No burned-in captions. The voice is the only spoken track. |
 | Music cue | `calm`, `steady`, or `lift`. There is no separate score to mix. The cue scales camera energy. Nursery videos already play the sung recording. |
-| Motion | Each kept still is animated with Grok Imagine image-to-video. The edit plan still orders the shots and picks cuts and fades. The camera move runs only if that scene's clip fails. |
-| Title, description, tags, thumbnail text | The SEO call, same as before, now on Grok. |
+| Title, description, tags, thumbnail text | The SEO call. |
 
-## Cost
+## Cost: $0
 
-Prices below are the published xAI list rates: **grok-4.7** at $2.00 / 1M
-input tokens and $6.00 / 1M output tokens, **grok-imagine-image-2.0** at
-$0.04 / image ([models](https://docs.x.ai/docs/models), [image guide](https://docs.x.ai/docs/guides/image-generations)).
-The image models page also says generation starts at $0.02; requests ask for
-`resolution: 1k`, and the number logged at the end of a run uses $0.04 so it
-is an upper bound. `GROK_REASONING_EFFORT` defaults to `low` so reasoning
-tokens stay small. They are billed with output tokens when xAI reports them
-in `completion_tokens`.
+| Piece | Provider | Cost |
+|---|---|---|
+| All text | Groq free tier, `openai/gpt-oss-120b` (`GROQ_MODEL`) | $0 |
+| Pictures | Pexels, Pixabay, Wikimedia Commons, Openverse, NASA; Storytime uses free illustrations | $0 |
+| Voice | Edge TTS | $0 |
+| Render, schedule | ffmpeg on GitHub Actions (public repo) | $0 |
 
-Motion is **grok-imagine-video-1.5-lite** at **720p**
-([video generation](https://docs.x.ai/developers/model-capabilities/video/generation),
-[pricing](https://docs.x.ai/developers/pricing)): $0.03 per second plus $0.01
-for the source still. The API allows 1–15 seconds. Each clip is the scene's
-spoken length, rounded, and capped at 15s. A shorter clip is slowed up to
-1.6× and then looped so it lasts as long as the voice. Shorts are 9:16 and
-longs are 16:9 because the still is, and image-to-video keeps that frame.
-`generate_audio` is off; Edge TTS is the soundtrack.
+The free tier has limits instead of prices (check
+https://console.groq.com/settings/limits for your account): roughly
+**8,000 tokens per minute** and a daily token and request cap per model. A
+long-form script is about 8 large calls in a row, so per-minute 429s are
+normal: the client waits out Groq's `Retry-After` (or the "try again in Ns"
+in the body) for up to 8 attempts. Hitting the **daily** cap fails the run
+loudly rather than waiting hours; the next scheduled run starts fresh.
+gpt-oss reasoning stays `low`, with 1,000 tokens of headroom added to each
+call's `max_tokens` so the JSON is not cut off.
 
-The flagship `grok-imagine-video-1.5` is $0.14/sec at 720p and $0.25/sec at
-1080p. Lite is the default so a full video stays affordable. Set
-`GROK_VIDEO_MODEL` and `GROK_VIDEO_RESOLUTION` to move up.
+Raising scene counts or `maxTokens` spends more of the daily budget shared by
+all three channels. Check a long-form dry run first.
 
-| Video | Text | Stills | Motion (lite, 720p) | Upper-bound total |
-|---|---|---|---|---|
-| Short, ~8 scenes, ~70s of clips, thumbnail reuses the hook | ~$0.04 | 8 × $0.04 | 70s × $0.03 + 8 × $0.01 | **~$2.60** |
-| Long, ~36 scenes, ~7 minutes of clips, plus one thumbnail still | ~$0.12 | 37 × $0.04 | 420s × $0.03 + 36 × $0.01 | **~$14** |
+### Visuals
 
-A Wednesday of paid clips (3 shorts + 2 longs) is about **$36**. Tuesday and Thursday
-of paid clips (3 shorts) are about **$8**. `VIDEO_MODE=stills` is paid Grok
-images plus camera moves (~$0.40 / ~$1.60). `GROK_VIDEO_MAX_CLIPS` caps paid
-clips. Edge TTS is not an xAI charge.
+The only visuals path (`freeVisuals.js`). It never calls a paid image or
+video API. TeslaTravel and History search stock video before stills;
+Storytime stays on illustrations. ffmpeg animates stills.
 
-### Free motion (`VIDEO_MODE=free`)
-
-This is the default (`videoMode` on both channels). It does not call the
-image API or the video API.
-
-| Mode | Visuals | Text (Grok) | Short total |
-|---|---|---|---|
-| `free` | $0. Pexels, Pixabay, then Wikimedia Commons, Openverse, and NASA. Storytime stays on illustrations. ffmpeg animates stills | about **$0.05** | **about $0.05** |
-| `stills` | Grok stills, about $0.32 | about $0.05 | about $0.40 |
-| `clips` | Grok stills plus Grok video | about $0.05 | about $2.60 |
-
-One small keyword call covers every scene. Reasoning stays `low`. A week of
-free shorts (14 TeslaTravel + 7 Storytime) is about **$1**, plus $0 for
-pictures. The old half-and-half Storytime clips experiment is no longer the
-default. Set `VIDEO_MODE` to `clips` or `stills` to turn it back on.
-
-TeslaTravel searches video before stills. Grok names the scene's subject,
+TeslaTravel searches video before stills. The model names the scene's subject,
 which can be a place, a vehicle, a machine, or a part (`Baarle-Nassau`,
 `aircraft carrier`, `tailhook`), and writes queries that include it. A shorter
 fallback is searched before a shot becomes a card. Commons text search uses
@@ -107,8 +84,7 @@ A hit is dropped when it is a PDF, DjVu, or TIFF, a page scan, an Internet
 Archive book, a country list, an AI-generated file, the wrong shape, or too
 small. Maps and diagrams are dropped unless the query asks for one. A closed
 compound matches the spaced form (`tailhook` and `tail hook`). Category members and strong keyword matches are accepted without a model
-call. Anything still uncertain goes in one video-level call on
-`GROK_RELEVANCE_MODEL` (`grok-4.3` unless overridden). The call sends an id,
+call. Anything still uncertain goes in one video-level model call. The call sends an id,
 an 80-character title, and three categories, and the schema returns `{id, ok}`
 only. A broken answer is repaired and the call is retried once; keyword overlap then
 decides from the title, description, or categories, and does not require a
@@ -138,30 +114,21 @@ Every network call retries transient failures, including HTTP 429 from Edge
 TTS, with backoff. A first comment that fails because the refresh token
 lacks `youtube.force-ssl` is logged and the upload still counts. The publish
 matrix does not cancel the other channel when one fails. These still stop a
-run, because retrying cannot fix them: a missing `XAI_API_KEY`, an xAI 402,
+run, because retrying cannot fix them: a missing `GROQ_API_KEY`, Groq's daily cap,
 Edge TTS down after four attempts, a YouTube upload that is unauthorized or
 out of quota, and a video that fails the quality gate.
 
 Create free keys at [pexels.com/api](https://www.pexels.com/api/) and
 [pixabay.com/api/docs](https://pixabay.com/api/docs/), then add repo secrets
-`PEXELS_API_KEY` and `PIXABAY_API_KEY`. Leave `VIDEO_MODE` unset to keep
-`free`, or set the variable to `clips` or `stills`.
+`PEXELS_API_KEY` and `PIXABAY_API_KEY`.
 
-Clips are requested three at a time. A few seconds of 720p usually takes
-under a minute; the client gives up on one clip after 8 minutes and keeps
-that scene's still. A short therefore adds about **3–8 minutes**. A long
-adds about **15–30 minutes**, longer if the API is slow. The workflow job
-limit is 180 minutes.
+Each run logs `$0 (groq <model>, N requests, … tokens, free visuals)` and a
+per-stage token line.
 
-Each run logs `xAI ~$X.XX (N images, Ss video ($Y.YY, model resolution), … tokens)`.
-
-Long videos are paused on both channels (`formats.long.publish` is `false`).
-The cron still fires, then the job exits before any model call. Six longs a
-week at about $14 each is about **$84 a week** not spent. Set `publish` to
-`true` to turn them back on, or run once with `FORCE_FORMAT=1`. With longs
-paused. With the default free mode, a week of shorts is about **$1** in
-Grok text and **$0** in pictures and motion. Paid `clips` mode would still
-be about $47 for those same shorts.
+Long videos are paused on TeslaTravel and Storytime (`formats.long.publish`
+is `false`). The cron still fires, then the job exits before any model call.
+Set `publish` to `true` to turn them back on, or run once with
+`FORCE_FORMAT=1`.
 
 ## History Unearthed (channel3): the monetization bet
 
@@ -179,10 +146,10 @@ the Partner Program needs.
   clickable, so for each teaser set **Related video** in YouTube Studio
   by hand. History records it as `trailerFor`.
 - Visuals stay in free mode; Wikimedia Commons is strong on history. A long
-  costs roughly $0.20 in Grok text.
+  is the heaviest user of the Groq daily token budget.
 - Both cron entries skip until the `YT_REFRESH_TOKEN_CHANNEL3` secret exists.
   The pipeline also refuses to start a real run without the channel's token,
-  so no xAI credit is spent on a video that cannot be uploaded.
+  so no free-tier quota is spent on a video that cannot be uploaded.
 
 Setup: create the YouTube channel (any name; `name` in channels.json is
 only a label), run `npm run get-token` signed in as that channel, save the
@@ -203,7 +170,7 @@ A pool item can be used at most twice in 75 days. An item whose median
 views at 7 days stay under 25 after 3 or more uses is retired and the run
 logs that. `Jingle Bells` is December only.
 
-Titles: Grok writes 3 candidates. A rubric prefers one number, a concrete
+Titles: the model writes 3 candidates. A rubric prefers one number, a concrete
 noun, and more than 30 characters. Storytime also wants a digit or
 Which/Pick/Guess/Find, plus an exclamation mark, and "Count" is penalized
 once 40% of recent titles already say it. The candidates and the winner are
@@ -212,11 +179,9 @@ stored on the history entry. A second use of the same item is titled Part N.
 Shorts alternate 50/50 between the current length and a 25–35 second cut
 (`brief`: about 80–100 words on TeslaTravel, 40–60 on Storytime, because
 toddler speech is slower). `SHORT_TARGET_SECONDS` forces the brief length.
-The variant is stored on the history entry. Visual mode is `videoMode` on
-the channel, overridden by the `VIDEO_MODE` variable (`free`, `clips`, or
-`stills`).
+The variant is stored on the history entry. Visuals are always free.
 
-Before voice or stills, Grok fact-checks the script, title, and description.
+Before voice or visuals, the model fact-checks the script, title, and description.
 A wrong place is corrected. A second failure aborts the run. The old
 instruction that banned the word Fiji is gone. The rule is: do not attach a
 fact to a place it is not about.
@@ -233,7 +198,7 @@ the playlist in YouTube Studio, copy the ID from the URL
 
 ### Monthly pool refresh
 
-`.github/workflows/pool-refresh.yml` runs on the first of the month. Grok
+`.github/workflows/pool-refresh.yml` runs on the first of the month. The model
 proposes about 20 items per pillar, fact-checks them, and commits
 `data/pending-pool-<channel>.json`. Nothing in that file is live until
 someone copies the keepers into `topicPool`.
@@ -250,28 +215,19 @@ subscribers gained, average view percentage, and traffic source. The
 force-ssl scope is what the first comment needs. A token minted without
 it still uploads.
 
-HTTP 429 and 5xx are retried up to 4 times with backoff. HTTP 402 and any
-insufficient-credit response are not retried. A missing `XAI_API_KEY` stops
-the run before topic selection.
+Per-minute HTTP 429 and 5xx are retried up to 8 times, waiting out Groq's
+Retry-After. The daily cap and billing blocks are not retried. A missing
+`GROQ_API_KEY` stops the run before topic selection.
 
 ## One-time setup
 
-### 1. xAI API key (required)
+### 1. Groq API key (required, free)
 
-1. Create a key at [console.x.ai](https://console.x.ai).
-2. Add the repo secret `XAI_API_KEY`.
-3. Optional repository **variables** (empty means the default in code):
-
-| Variable | Default | Role |
-|---|---|---|
-| `GROK_MODEL` | `grok-4.7` | Script, SEO, topic, edit plan |
-| `GROK_RELEVANCE_MODEL` | `grok-4.3` | The one relevance check. Cheapest public text model ($1.25 / $2.50 per 1M). No mini model is on the price list |
-| `GROK_IMAGE_MODEL` | `grok-imagine-image-2.0` | Scene stills and the long-form thumbnail |
-| `GROK_VIDEO_MODEL` | `grok-imagine-video-1.5-lite` | Image-to-video clips. `grok-imagine-video-1.5` is the flagship |
-| `GROK_VIDEO_RESOLUTION` | `720p` | `480p`, `720p`, or `1080p` |
-| `GROK_VIDEO_MAX_CLIPS` | `40` | Cap on clips per video. Further scenes stay on the still |
-| `VIDEO_MODE` | `free` (also `channels.json` `videoMode`) | `free` uses Pexels, Pixabay, Commons, Openverse, and NASA. `clips` is paid Grok video. `stills` is paid Grok images plus camera moves |
-| `GROK_REASONING_EFFORT` | `low` | `low`, `medium`, or `high` |
+1. Create a key at [console.groq.com/keys](https://console.groq.com/keys).
+2. Add the repo secret `GROQ_API_KEY`.
+3. Optional repository **variable** `GROQ_MODEL` (default
+   `openai/gpt-oss-120b`). Any Groq chat model works; non-gpt-oss models get
+   no reasoning headroom. Check its free-tier limits first.
 
 ### 2. Google Cloud + YouTube API (per channel)
 
@@ -298,7 +254,7 @@ units plus thumbnail/comment/playlist calls).
 
 | Field | Meaning |
 |---|---|
-| `id`, `name`, `niche` | identity + what Grok writes about (`name` doesn't rename the real channel) |
+| `id`, `name`, `niche` | identity + what the model writes about (`name` doesn't rename the real channel) |
 | `format` | default `short` (vertical, ≤ 3 min) or `long` (16:9, ~7 min) |
 | `artStyle` | appended to every image prompt — the channel's visual identity |
 | `captions` | ignored. Spoken-word captions are not burned into the video |
@@ -315,7 +271,7 @@ units plus thumbnail/comment/playlist calls).
 
 Toddler channels play a **real sung public-domain recording** when the
 topic matches one in `audio/nursery-manifest.json`, with AI illustrations
-following the rhyme instead of narration. Grok cannot reorder those shots.
+following the rhyme instead of narration. The model cannot reorder those shots.
 
 Voice is Edge TTS only. An Edge outage fails the run (the old Cloudflare
 MeloTTS backup is gone). Sonia is the British female neural voice closest
@@ -335,7 +291,7 @@ Push to GitHub (public repo = free Actions minutes). Scheduling lives in
 `.github/workflows/pipeline.yml` — one cron line per (channel, format) plus
 its case in the `plan` job. Runs are serialized with a concurrency group so
 two publishes cannot overlap. npm dependencies are cached. Each run writes
-a step summary (topic, edit source, xAI estimate). A failing run opens one
+a step summary (topic, edit source, model and request count). A failing run opens one
 `pipeline-failure` issue and comments on it for later failures; extra open
 copies are closed. The issue closes itself after the next success.
 
@@ -344,15 +300,15 @@ copies are closed. The issue closes itself after the next success.
 ```bash
 cd backend
 npm install
-npm test                                        # mocked xAI, no network calls
+npm test                                        # mocked model, no network calls
 npm run mock -- channel1 short                  # fully offline: placeholder AI, no upload
-npm run dry-run -- channel1 short               # real Grok, writes out/channel1/*.mp4, no upload
+npm run dry-run -- channel1 short               # real Groq, writes out/channel1/*.mp4, no upload
 npm run dry-run -- channel2 long "--topic=Baa Baa Black Sheep"
-npm run run -- channel1 long                    # real Grok + publish
+npm run run -- channel1 long                    # real Groq + publish
 ```
 
 `KEEP_WORKDIR=1` keeps the temp folder with every scene image and voice clip.
-`MOCK_AI=1` does not need `XAI_API_KEY`. A normal run does, and exits before
+`MOCK_AI=1` does not need `GROQ_API_KEY`. A normal run does, and exits before
 step 1 if the key is absent.
 
 ## Files
@@ -363,16 +319,15 @@ src/steps/1-topic.js     topic selection + pool cooldown
 src/steps/2-script.js    storyboard script (short: 1 call, long: outline + sections)
 src/steps/3-seo.js       metadata + vague/duplicate title guards
 src/steps/4-voice.js     per-scene Edge TTS for the shots the edit kept
-src/steps/5-visuals.js   xAI stills, then image-to-video clips
+src/steps/5-visuals.js   free stock / illustration visuals (freeVisuals.js)
 src/steps/6-render.js    ffmpeg: clips fit to the voice, stills get the camera move
 src/steps/7-thumbnail.js sharp/SVG thumbnail, A/B variants
 src/steps/8-upload.js    YouTube upload + growth actions
-src/lib/xai.js           xAI chat, image, and video client, retries, cost estimate
-src/lib/videoClips.js    which scenes get a clip, fit/loop, per-scene fallback
-src/lib/editPlan.js      Grok edit plan, validation, deterministic fallback
+src/lib/groq.js          Groq chat client, rate-limit retries, token usage
+src/lib/videoClips.js    fit/loop a stock clip to the voice
+src/lib/editPlan.js      model edit plan, validation, deterministic fallback
 src/lib/llm.js           JSON completion + repair, mock mode
-src/lib/images.js        xAI stills + blank-frame check
 src/lib/tts.js           Edge TTS
 scripts/                 OAuth token helper, analytics pull, history merge/push
-test/                    mocked xAI and edit-plan tests
+test/                    mocked model and edit-plan tests
 ```

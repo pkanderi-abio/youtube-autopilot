@@ -1,4 +1,4 @@
-// Best-effort read of data/analytics-<channelId>.json. The hint Grok sees
+// Best-effort read of data/analytics-<channelId>.json. The hint the model sees
 // uses the last 60 days only, age-normalized to views at 7 days. Missing
 // stats stay null and are left out of the medians.
 import { readFile } from 'fs/promises';

@@ -12,8 +12,6 @@ import {
 } from '../src/lib/stock.js';
 import { planShots } from '../src/lib/freeVisuals.js';
 import { isTransientError, withRetry } from '../src/lib/retry.js';
-import { resolveVideoMode } from '../src/lib/poolPolicy.js';
-import { videoMode } from '../src/lib/videoClips.js';
 
 describe('free stock', () => {
   const saved = {
@@ -121,14 +119,5 @@ describe('free stock', () => {
     }, { attempts: 4, sleepFn: async () => {}, label: 'test' });
     assert.equal(value, 'ok');
     assert.equal(calls, 3);
-  });
-
-  it('defaults both channels to free unless a variable or config says otherwise', () => {
-    assert.equal(resolveVideoMode({ id: 'channel1' }, {}), 'free');
-    assert.equal(resolveVideoMode({ id: 'channel2', madeForKids: true }, {}), 'free');
-    assert.equal(resolveVideoMode({ videoMode: 'clips' }, {}), 'clips');
-    assert.equal(resolveVideoMode({ videoMode: 'free' }, { VIDEO_MODE: 'stills' }), 'stills');
-    process.env.VIDEO_MODE = 'free';
-    assert.equal(videoMode(), 'free');
   });
 });

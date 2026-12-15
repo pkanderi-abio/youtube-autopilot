@@ -1,9 +1,9 @@
-// Grok decides the cut. The renderer only executes a plan that passes
+// The model decides the cut. The renderer only executes a plan that passes
 // validation; anything else (missing fields, bad indexes, unknown camera)
 // is thrown away and the historical deterministic cut is used instead.
 // There is no second model to ask.
 import { completeJSON, MOCK } from './llm.js';
-import { XaiError } from './xai.js';
+import { LlmError } from './groq.js';
 
 export const CAMERA_NAMES = ['push-in', 'pull-out', 'pan-right', 'pan-left', 'tilt-up', 'push-off-centre'];
 export const TRANSITIONS = ['cut', 'fade', 'dip'];
@@ -141,7 +141,7 @@ export function resolveEditPlan(raw, ctx) {
     scenes.splice(at === -1 ? scenes.length : at, 0, fallback);
     filled.push(index);
   }
-  return { source: 'grok', plan: { source: 'grok', energy, scenes, filled }, filled };
+  return { source: 'model', plan: { source: 'model', energy, scenes, filled }, filled };
 }
 
 function sceneLine(scene, index) {
@@ -188,8 +188,8 @@ export async function planEdit(channel, script) {
       schemaName: 'edit_plan'
     });
     const resolved = resolveEditPlan(raw, ctx);
-    if (resolved.source !== 'grok') {
-      console.warn(`[edit] Grok plan rejected (${resolved.reason}) - using deterministic defaults`);
+    if (resolved.source !== 'model') {
+      console.warn(`[edit] model plan rejected (${resolved.reason}) - using deterministic defaults`);
       return resolved.plan;
     }
     if (resolved.filled?.length) {
@@ -199,8 +199,8 @@ export async function planEdit(channel, script) {
   } catch (error) {
     // Out of credit should still fail the run. Anything else (schema rejected,
     // unreadable JSON, rate limit exhausted) keeps the deterministic cut.
-    if (error instanceof XaiError && error.credit) throw error;
-    console.warn(`[edit] Grok plan unusable (${error.message}) - using deterministic defaults`);
+    if (error instanceof LlmError && error.credit) throw error;
+    console.warn(`[edit] model plan unusable (${error.message}) - using deterministic defaults`);
     return defaults;
   }
 }

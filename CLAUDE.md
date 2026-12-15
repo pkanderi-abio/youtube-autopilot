@@ -5,10 +5,10 @@ Guidance for Claude Code when working in this repository.
 ## Project overview
 
 - **`backend/`** — scheduled pipeline that makes **AI-generated videos**
- and publishes them with **no human review**. Grok (xAI) is the only model
- provider: topic → storyboard script → SEO → edit plan → per-scene Edge
- voice → per-scene xAI stills → ffmpeg render of that plan → thumbnail →
- YouTube upload. Requires `XAI_API_KEY`.
+ and publishes them with **no human review**, at **no cost**. Groq's free
+ tier is the only model provider: topic → storyboard script → SEO → edit
+ plan → per-scene Edge voice → free stock/illustration visuals → ffmpeg
+ render of that plan → thumbnail → YouTube upload. Requires `GROQ_API_KEY`.
   Three channels (`channel1` TeslaTravel facts, `channel2` Storytime Fables
   toddler content, `channel3` History Unearthed long-form documentaries
   whose daily Shorts tease the newest long), each on its own cron.
@@ -39,15 +39,16 @@ channels and both formats (4 runs) and look at frames from `out/`.
 
 | | Provider |
 |---|---|
-| LLM (topic, script, SEO, edit plan) | xAI chat completions, default `grok-4.7` (`GROK_MODEL`) |
-| Stills | xAI image generations, default `grok-imagine-image-2.0` (`GROK_IMAGE_MODEL`) |
+| LLM (topic, script, SEO, fact-check, edit plan, relevance) | Groq chat completions (free tier), default `openai/gpt-oss-120b` (`GROQ_MODEL`) |
+| Visuals | Free only: Pexels/Pixabay/Commons/Openverse/NASA stock, free illustrations, title cards (`freeVisuals.js`). No paid image or video model |
 | Voice | Edge TTS (msedge-tts) only — an Edge outage fails the run |
-| Edit execution | ffmpeg. Invalid Grok JSON falls back to the deterministic cut, not another model |
+| Edit execution | ffmpeg. Invalid model JSON falls back to the deterministic cut, not another model |
 
-`XAI_API_KEY` is required unless `MOCK_AI=1`. 429/5xx retry with backoff;
-HTTP 402 / insufficient credit does not. Don't raise scene counts without
-redoing the cost table in `backend/README.md` (images are $0.04 each at the
-upper bound used in the log).
+`GROQ_API_KEY` is required unless `MOCK_AI=1`. The free tier is about 8k
+tokens/minute: per-minute 429s wait out Retry-After (up to 8 attempts);
+the per-day cap and billing blocks fail the run. Don't raise scene counts
+or `maxTokens` without checking a long-form dry run still fits the daily
+token budget across all channels.
 
 ## Architecture
 
@@ -57,11 +58,11 @@ upper bound used in the log).
              long: outline + 6 section calls with previous tail
 3-seo        title/description/tags/hashtags/thumbnailText/commentCta + guards
 4-voice      Edge TTS for each scene the edit kept; pause comes from the plan
-5-visuals    xAI still per kept scene, then image-to-video (VIDEO_MODE=stills skips clips)
+5-visuals    free stock clips/photos or illustrations per kept scene
 6-render     edit plan order/cuts/fades. Real clips are fit or looped to the
              voice. Camera moves only if that scene has no clip.
              Invalid plan → rotating cameras, hard cuts, 0.3s pauses
-7-thumbnail  sharp + SVG text on AI hero image; A/B variants → CI artifact
+7-thumbnail  sharp + SVG text on the opening scene's picture; A/B variants → CI artifact
 8-upload     videos.insert (containsSyntheticMedia: true) + thumbnail/playlist/comment
 ```
 
@@ -73,7 +74,7 @@ publishedAt,sourcePoolItem?}]`), shared by both formats of a channel.
 - **Fail loud, never ship broken content.** No templated fallback script;
   no silent placeholder visuals (a missing Pexels key once produced weeks of
   2-colour gradient videos). Every provider chain ends in a thrown error.
-  `images.js` also rejects near-uniform (blank / safety-filtered) frames.
+  The quality gate fails a video that is mostly title cards.
 - **Ask models for indices, not echoed text.** Topic selection returns
   `sourceIndex`; echoing the candidate string broke the cooldown whenever
   the model paraphrased.
@@ -91,7 +92,7 @@ publishedAt,sourcePoolItem?}]`), shared by both formats of a channel.
 - **History merge** (`scripts/merge-and-push-history.js`) resets to remote
   and re-merges idempotently. Do not "fix" it back to `git pull --rebase`.
 - **Static visuals read as frozen video** — every shot moves. The edit plan
-  picks the camera move. There is no second video model.
+  picks the camera move. There is no paid image or video model.
 - **No apt-get in CI.** sharp and ffmpeg-static ship prebuilt binaries; text
   uses DejaVu Sans (preinstalled). A non-existent apt package
   (`fonts-noto-emoji`) once broke every run for 3 days. No emoji in rendered
@@ -106,15 +107,14 @@ publishedAt,sourcePoolItem?}]`), shared by both formats of a channel.
 
 `.github/workflows/pipeline.yml`: one cron line per (channel, format) and a
 matching case in the `plan` job; `workflow_dispatch` takes `channel` /
-`format`. Model overrides via repo **variables** `GROK_MODEL`,
-`GROK_IMAGE_MODEL`, `GROK_REASONING_EFFORT`.
+`format`. Model override via repo **variable** `GROQ_MODEL`.
 
 ## Conventions
 
 - ES modules; paths resolved relative to `backend/` (`path.resolve('config/...')`).
-- `.env` is local only; CI uses repo secret `XAI_API_KEY` plus `YT_CLIENT_ID`,
+- `.env` is local only; CI uses repo secret `GROQ_API_KEY` plus `YT_CLIENT_ID`,
  `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN_CHANNEL1/2`.
 - Every LLM call passes a `mock` so `MOCK_AI=1` keeps the whole pipeline
  runnable offline — add one to any new call. Tests live in `backend/test` and
- must not call xAI; `npm test` from `backend/`.
+ must not call Groq; `npm test` from `backend/`.
 - `channels.json` `name` doesn't rename the real YouTube channel.

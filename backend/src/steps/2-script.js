@@ -65,6 +65,8 @@ function voiceRules(channel) {
   4. End on a crisp factual conclusion. A short question is allowed only when it follows from the fact. Do not ask viewers to subscribe, like, or follow.
 - Objective documentary tone. Present tense, clear, no exclamation marks.
 - Only claims you are confident are true; no invented statistics or precise numbers you can't back.
+- Never invent people, quotes, studies, or institutions. Name a researcher, study, or year only when it is real and well documented; otherwise say "researchers" or "engineers".
+- Reach the length with real explanation, history, and context, never with made-up detail.
 - Do not attach a fact to a place or country it is not about.
 - Write only spoken words: no stage directions, labels, emojis or parentheticals.${brief}`;
 }
@@ -147,6 +149,14 @@ Return JSON: {
   return best;
 }
 
+// A section's floor is its share of the words the video still needs, never
+// below sectionMin. Models write near the bottom of a range, so 9 sections
+// that each clear sectionMin (120) can still miss a 1,350 total.
+export function sectionFloor(L, wordsSoFar, sectionsLeft) {
+  const share = Math.ceil(Math.max(0, L.minWords - wordsSoFar) / Math.max(1, sectionsLeft));
+  return Math.max(L.sectionMin, share);
+}
+
 async function longScript(channel, topicInfo) {
   const L = limitsFor(channel, 'long');
   const outline = await completeJSON(`
@@ -167,6 +177,7 @@ Return JSON: {"visualBible": "...", "sections": [{"heading": "...", "brief": "2 
   const scenes = [];
   for (const [i, section] of sections.entries()) {
     const tail = scenes.slice(-2).map((s) => s.narration).join(' ');
+    const floor = sectionFloor(L, totalWords(scenes), sections.length - i);
     let sectionScenes = [];
     for (let attempt = 0; attempt < 3; attempt++) {
       const out = await completeJSON(`
@@ -178,7 +189,7 @@ Visual bible: ${outline.visualBible}
 ${tail ? `The previous section ended with: "${tail}" - continue smoothly, do not repeat it.` : 'This is the opening - start with the hook.'}
 ${i < sections.length - 1 ? 'Do NOT wrap up the video yet.' : 'This is the final section - wrap up.'}
 
-Narration rules (${L.sectionWords} words for this section):
+Narration rules (${L.sectionWords} words for this section; write AT LEAST ${floor} words - count them):
 ${voiceRules(channel)}
 
 Split this section into ${L.sectionScenes} scenes of 1-3 sentences.
@@ -194,7 +205,7 @@ Return JSON: {"scenes": [{"narration": "...", "visual": "..."}]}`.trim(), {
         continue;
       }
       if (totalWords(candidate) > totalWords(sectionScenes)) sectionScenes = candidate;
-      if (totalWords(candidate) >= L.sectionMin) break;
+      if (totalWords(candidate) >= floor) break;
       console.warn(`[script] section ${i + 1} attempt ${attempt + 1} short (${totalWords(candidate)} words), retrying`);
     }
     scenes.push(...sectionScenes);

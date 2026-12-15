@@ -43,7 +43,7 @@ function validScene(index, overrides = {}) {
 }
 
 describe('edit plan', () => {
-  it('uses the historical cut when Grok returns nothing usable', () => {
+  it('uses the historical cut when the model returns nothing usable', () => {
     const ctx = contextFor(channel(), script(8));
     const plan = fallbackEditPlan(ctx);
     assert.equal(plan.source, 'defaults');
@@ -72,7 +72,7 @@ describe('edit plan', () => {
       ]
     };
     const resolved = resolveEditPlan(raw, ctx);
-    assert.equal(resolved.source, 'grok');
+    assert.equal(resolved.source, 'model');
     assert.deepEqual(resolved.plan.scenes.map((s) => s.index), [0, 2, 1, 3, 4, 5]);
     assert.equal(resolved.plan.scenes.find((scene) => scene.index === 4).camera, CAMERA_NAMES[4]);
     assert.equal(resolved.plan.scenes[0].transitionSeconds, 0.4);
@@ -89,7 +89,7 @@ describe('edit plan', () => {
       energy: 'steady',
       scenes: [0, 1, 2, 4, 5, 6, 7].map((index) => validScene(index, index === 0 ? { camera: 'pan-left' } : {}))
     }, short);
-    assert.equal(dropped.source, 'grok');
+    assert.equal(dropped.source, 'model');
     assert.deepEqual(dropped.plan.scenes.map((scene) => scene.index), [0, 1, 2, 3, 4, 5, 6, 7]);
     assert.deepEqual(dropped.filled, [3]);
     assert.equal(dropped.plan.scenes[0].camera, 'pan-left');
@@ -141,7 +141,7 @@ describe('edit plan', () => {
 });
 
 describe('offline pipeline guards', () => {
-  it('mock edit planning does not call xAI', () => {
+  it('mock edit planning does not call the model API', () => {
     const result = spawnSync(process.execPath, ['--input-type=module', '-e', `
       const { planEdit } = await import('./src/lib/editPlan.js');
       const plan = await planEdit(
@@ -154,20 +154,20 @@ describe('offline pipeline guards', () => {
       }
     `], {
       cwd: root,
-      env: { ...process.env, MOCK_AI: '1', XAI_API_KEY: '' },
+      env: { ...process.env, MOCK_AI: '1', GROQ_API_KEY: '' },
       encoding: 'utf8'
     });
     assert.equal(result.status, 0, result.stderr || result.stdout);
   });
 
-  it('a real run fails immediately when XAI_API_KEY is missing', () => {
+  it('a real run fails immediately when GROQ_API_KEY is missing', () => {
     const result = spawnSync(process.execPath, ['src/run-pipeline.js', 'channel1', 'short'], {
       cwd: root,
-      env: { ...process.env, MOCK_AI: '', XAI_API_KEY: '' },
+      env: { ...process.env, MOCK_AI: '', GROQ_API_KEY: '' },
       encoding: 'utf8'
     });
     assert.notEqual(result.status, 0);
-    assert.match(`${result.stderr}\n${result.stdout}`, /XAI_API_KEY is not set/);
+    assert.match(`${result.stderr}\n${result.stdout}`, /GROQ_API_KEY is not set/);
     assert.doesNotMatch(`${result.stdout}\n${result.stderr}`, /\[1\/8]/);
   });
 });

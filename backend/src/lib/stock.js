@@ -580,13 +580,13 @@ function addHits(pool, hits, query, { entity, sceneQuery, seen, kids = false }) 
     const sceneScore = kids ? (check.ok ? 1 : 0) : tokenHitRate(sceneQuery || query, tagged);
     if (kids && !check.ok) continue;
     if (!kids && !fallback.ok && hit.origin !== 'category' && sceneScore < 0.34) continue;
-    if (!fallback.ok && pool.filter((item) => item.needsGrok).length >= 4) continue;
+    if (!fallback.ok && pool.filter((item) => item.needsJudge).length >= 4) continue;
     seen.add(key);
     pool.push({
       ...tagged,
       score: Math.max(fallback.score, check.score),
       reason: fallback.ok ? fallback.reason : check.reason,
-      needsGrok: !fallback.ok,
+      needsJudge: !fallback.ok,
       sceneScore
     });
   }
@@ -624,7 +624,7 @@ export async function searchForShot({
   const list = shotSearchQueries(queries, entity, { kids });
   const sceneQuery = queries[0] || entity;
   const context = { entity, sceneQuery, seen, kids };
-  const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsGrok).length >= Math.min(3, limit);
+  const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsJudge).length >= Math.min(3, limit);
   let clipartTried = false;
   if (!kids && category) {
     try {
