@@ -13,7 +13,7 @@ import path from 'path';
 
 import { loadHistory, saveHistory } from './lib/state.js';
 import { resolveNurseryAudio, NURSERY_TARGET_DURATION } from './lib/nurseryAudio.js';
-import { assertXaiConfigured, estimatedCostUsd, textModel, usage as xaiUsage, videoModel, videoResolution } from './lib/xai.js';
+import { assertXaiConfigured, estimatedCostUsd, setUsageStage, textModel, usage as xaiUsage, usageLines, videoModel, videoResolution } from './lib/xai.js';
 import { MOCK } from './lib/llm.js';
 import { planEdit } from './lib/editPlan.js';
 import { discoverTopic } from './steps/1-topic.js';
@@ -74,6 +74,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
   let topicInfo;
 
   try {
+    setUsageStage('topic');
     console.log('[1/8] discovering topic...');
     // TOPIC="..." (or --topic=...) forces a specific topic, e.g. for a manual run.
     const forced = topicArg || process.env.TOPIC;
@@ -95,6 +96,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     channel.shortVariant = shortVariant;
     if (channel.format === 'short') console.log(`[pipeline] short variant ${shortVariant.id}`);
 
+    setUsageStage('script');
     console.log('[2/8] generating script...');
     const sungSceneCount = nursery
       ? Math.round((NURSERY_TARGET_DURATION[channel.format] || 50) / SECONDS_PER_SUNG_SCENE)
@@ -102,14 +104,17 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     const script = await generateScript(channel, topicInfo, { sungSceneCount });
     console.log(`   -> ${script.scenes.length} scenes${script.narration ? `, ${script.narration.split(/\s+/).length} words` : ' (sung track)'}`);
 
+    setUsageStage('seo');
     console.log('[3/8] optimizing SEO...');
     const seo = await optimizeSeo(channel, topicInfo, script, history);
     console.log('   ->', seo.title);
+    setUsageStage('fact');
     const checked = await factCheckPackage(channel, script, seo);
     Object.assign(script, checked.script);
     Object.assign(seo, checked.seo);
 
     console.log('[4/8] generating voiceover...');
+    setUsageStage('edit');
     const plan = await planEdit(channel, script);
     console.log(`[edit] ${plan.source}: ${plan.scenes.length}/${script.scenes.length} shots, energy ${plan.energy}`);
     const voice = await generateVoice(channel, script, workDir, {
@@ -167,6 +172,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       console.warn(`${message} (not enforced under MOCK_AI without CI_GATE=1)`);
     }
 
+    setUsageStage('thumbnail');
     console.log('[7/8] generating thumbnail...');
     const thumbnail = await generateThumbnail(channel, script, seo, workDir);
     console.log('   ->', seo.thumbnailText || '(title words)');
@@ -217,6 +223,8 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
     const videoNote = xaiUsage.videoSeconds
       ? `, ${xaiUsage.videoSeconds.toFixed(0)}s video ($${xaiUsage.videoUsd.toFixed(2)}, ${videoModel()} ${videoResolution()})`
       : (process.env.VIDEO_MODE === 'free' ? ', free visuals $0' : '');
+    const stages = usageLines();
+    if (stages) console.log(`[usage] ${stages}`);
     console.log(`[pipeline] done in ${((Date.now() - started) / 1000).toFixed(0)}s, xAI ~$${cost.toFixed(2)} (${xaiUsage.images} images${videoNote}, ${xaiUsage.inputTokens} in / ${xaiUsage.outputTokens} out tokens, ${textModel()})`);
     await writeSummary([
       `### ${channel.name} (${channel.format})`,
@@ -227,6 +235,7 @@ async function run(channelId, formatOverride, dryRun, topicArg) {
       `- Motion clips: ${visuals.clips} of ${visuals.count}`,
       `- Quality gate: ${gate.ok ? 'passed' : 'failed'} (${gate.real}/${gate.total} real scenes, max ${maxVolumeDb.toFixed(1)} dB, ${videoSeconds.toFixed(1)}s)`,
       `- xAI estimate: $${cost.toFixed(2)} (${xaiUsage.images} images${videoNote}, model \`${textModel()}\`)`,
+      stages ? `- Tokens: ${stages}` : '',
       publishedUrl ? `- Published: ${publishedUrl}` : '- Upload skipped (dry run)',
       '',
       '#### Imagery',

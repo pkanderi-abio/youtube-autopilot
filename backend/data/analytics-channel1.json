@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2026-12-11T22:42:13.688Z",
+  "fetchedAt": "2026-12-14T23:59:15.813Z",
   "videos": [
-    {
-      "url": "https://youtu.be/8FqqHIyxoqU",
-      "title": "The World's Most Expensive Volleyball Court",
-      "format": "short",
-      "publishedAt": "2026-08-13T15:02:08.339Z",
-      "sourcePoolItem": null,
-      "pillar": null,
-      "viewCount": 114,
-      "likeCount": 2,
-      "commentCount": 0,
-      "viewsAt7d": 114,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
-    },
     {
       "url": "https://youtu.be/pyuRcmVR-zc",
       "title": "If Tesla Had Invented Gasoline-Powered Cars First",
@@ -164,7 +151,7 @@
       "publishedAt": "2026-08-20T22:30:49.997Z",
       "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat",
       "pillar": null,
-      "viewCount": 754,
+      "viewCount": 756,
       "likeCount": 8,
       "commentCount": 0,
       "viewsAt7d": 754,
@@ -203,7 +190,7 @@
       "publishedAt": "2026-08-21T22:27:59.558Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
       "pillar": null,
-      "viewCount": 1145,
+      "viewCount": 1148,
       "likeCount": 23,
       "commentCount": 1,
       "viewsAt7d": 1145,
@@ -242,7 +229,7 @@
       "publishedAt": "2026-08-23T14:27:14.155Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
       "pillar": null,
-      "viewCount": 1482,
+      "viewCount": 1489,
       "likeCount": 29,
       "commentCount": 2,
       "viewsAt7d": 1482,
@@ -489,7 +476,7 @@
       "publishedAt": "2026-09-01T23:56:20.318Z",
       "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
       "pillar": null,
-      "viewCount": 1040,
+      "viewCount": 1045,
       "likeCount": 24,
       "commentCount": 2,
       "viewsAt7d": 1040,
@@ -554,7 +541,7 @@
       "publishedAt": "2026-09-03T23:54:50.142Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
       "pillar": null,
-      "viewCount": 1189,
+      "viewCount": 1191,
       "likeCount": 14,
       "commentCount": 1,
       "viewsAt7d": 1189,
@@ -671,7 +658,7 @@
       "publishedAt": "2026-09-07T18:40:27.690Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 168,
+      "viewCount": 169,
       "likeCount": 3,
       "commentCount": null,
       "viewsAt7d": 168,
@@ -697,7 +684,7 @@
       "publishedAt": "2026-09-10T17:33:19.334Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1157,
+      "viewCount": 1158,
       "likeCount": 27,
       "commentCount": 1,
       "viewsAt7d": 1157,
@@ -1282,7 +1269,7 @@
       "publishedAt": "2026-10-05T00:32:58.678Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 161,
+      "viewCount": 162,
       "likeCount": 2,
       "commentCount": 0,
       "viewsAt7d": 161,
@@ -1477,7 +1464,7 @@
       "publishedAt": "2026-10-19T12:39:15.078Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 132,
+      "viewCount": 133,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": 132,
@@ -1659,7 +1646,7 @@
       "publishedAt": "2026-10-26T21:24:52.834Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
       "pillar": null,
-      "viewCount": 29,
+      "viewCount": 31,
       "likeCount": 2,
       "commentCount": 0,
       "viewsAt7d": 29,
@@ -1932,7 +1919,7 @@
       "publishedAt": "2026-11-09T23:17:46.084Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
       "pillar": null,
-      "viewCount": 49,
+      "viewCount": 51,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": 49,
@@ -2192,7 +2179,7 @@
       "publishedAt": "2026-11-24T03:14:57.406Z",
       "sourcePoolItem": "Why Some Beaches Have Black or Pink Sand Instead of White",
       "pillar": null,
-      "viewCount": 5,
+      "viewCount": 6,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": 5,
@@ -2231,7 +2218,7 @@
       "publishedAt": "2026-11-27T22:30:56.353Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
       "pillar": null,
-      "viewCount": 1139,
+      "viewCount": 1146,
       "likeCount": 33,
       "commentCount": 2,
       "viewsAt7d": 1139,
@@ -2335,7 +2322,7 @@
       "publishedAt": "2026-12-01T07:34:38.664Z",
       "sourcePoolItem": "The World's Shortest Commercial Flight Lasts Under 2 Minutes",
       "pillar": null,
-      "viewCount": 36,
+      "viewCount": 38,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": 36,
@@ -2361,7 +2348,7 @@
       "publishedAt": "2026-12-03T16:20:14.848Z",
       "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
       "pillar": null,
-      "viewCount": 7,
+      "viewCount": 8,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": 7,
@@ -2374,7 +2361,7 @@
       "publishedAt": "2026-12-03T18:43:13.373Z",
       "sourcePoolItem": "Some Lakes Change Color With the Seasons",
       "pillar": null,
-      "viewCount": 0,
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": 0,
@@ -2416,7 +2403,7 @@
       "viewCount": 81,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2429,7 +2416,7 @@
       "viewCount": 37,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2442,7 +2429,7 @@
       "viewCount": 40,
       "likeCount": 5,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2455,7 +2442,7 @@
       "viewCount": 30,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2468,7 +2455,7 @@
       "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2481,7 +2468,7 @@
       "viewCount": 17,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2494,7 +2481,7 @@
       "viewCount": 12,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2504,10 +2491,10 @@
       "publishedAt": "2026-12-08T05:37:11.901Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
       "pillar": null,
-      "viewCount": 11,
+      "viewCount": 12,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2517,10 +2504,10 @@
       "publishedAt": "2026-12-10T04:55:08.066Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
       "pillar": null,
-      "viewCount": 25,
+      "viewCount": 26,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2533,7 +2520,7 @@
       "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2546,7 +2533,7 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2556,10 +2543,10 @@
       "publishedAt": "2026-12-11T14:43:35.287Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
       "pillar": null,
-      "viewCount": 8,
+      "viewCount": 11,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2569,10 +2556,10 @@
       "publishedAt": "2026-12-11T17:08:08.971Z",
       "sourcePoolItem": "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
       "pillar": "howItWorks",
-      "viewCount": 2,
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2582,10 +2569,10 @@
       "publishedAt": "2026-12-11T18:41:18.980Z",
       "sourcePoolItem": "The Town Where the Border Runs Through Living Rooms",
       "pillar": "tinyPlaces",
-      "viewCount": 2,
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2595,10 +2582,23 @@
       "publishedAt": "2026-12-11T20:53:30.364Z",
       "sourcePoolItem": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
       "pillar": "howItWorks",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/D0GL0gn88lM",
+      "title": "Taipei 101's 660-Metric-Ton Ball Swings Against the Tower",
+      "format": "short",
+      "publishedAt": "2026-12-12T07:00:48.579Z",
+      "sourcePoolItem": "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
+      "pillar": "howItWorks",
+      "viewCount": 4,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     }
   ]

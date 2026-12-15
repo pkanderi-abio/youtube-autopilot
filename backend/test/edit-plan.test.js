@@ -73,7 +73,8 @@ describe('edit plan', () => {
     };
     const resolved = resolveEditPlan(raw, ctx);
     assert.equal(resolved.source, 'grok');
-    assert.deepEqual(resolved.plan.scenes.map((s) => s.index), [0, 2, 1, 3, 5]);
+    assert.deepEqual(resolved.plan.scenes.map((s) => s.index), [0, 2, 1, 3, 4, 5]);
+    assert.equal(resolved.plan.scenes.find((scene) => scene.index === 4).camera, CAMERA_NAMES[4]);
     assert.equal(resolved.plan.scenes[0].transitionSeconds, 0.4);
     assert.equal(resolved.plan.scenes[0].captionWords, 2);
     assert.equal(resolved.plan.scenes[0].pauseSeconds, 0.12);
@@ -82,13 +83,18 @@ describe('edit plan', () => {
     assert.equal(resolved.plan.energy, 'lift');
   });
 
-  it('rejects drops, duplicates, unknown moves, and sung reordering', () => {
+  it('fills omitted scenes and still rejects duplicates, unknown moves, and sung reordering', () => {
     const short = contextFor(channel(), script(8));
     const dropped = resolveEditPlan({
       energy: 'steady',
-      scenes: [0, 2, 3, 4, 7].map((index) => validScene(index))
+      scenes: [0, 1, 2, 4, 5, 6, 7].map((index) => validScene(index, index === 0 ? { camera: 'pan-left' } : {}))
     }, short);
-    assert.match(dropped.reason, /drops 3/);
+    assert.equal(dropped.source, 'grok');
+    assert.deepEqual(dropped.plan.scenes.map((scene) => scene.index), [0, 1, 2, 3, 4, 5, 6, 7]);
+    assert.deepEqual(dropped.filled, [3]);
+    assert.equal(dropped.plan.scenes[0].camera, 'pan-left');
+    assert.equal(dropped.plan.scenes[3].camera, CAMERA_NAMES[3]);
+    assert.equal(dropped.plan.scenes[3].transition, 'cut');
 
     const dup = resolveEditPlan({
       energy: 'steady',

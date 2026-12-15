@@ -124,6 +124,7 @@ jobs:
           # xAI / Grok: script, SEO, edit decisions, stills, image-to-video clips
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
           GROK_MODEL: ${{ vars.GROK_MODEL }}
+          GROK_RELEVANCE_MODEL: ${{ vars.GROK_RELEVANCE_MODEL }}
           GROK_IMAGE_MODEL: ${{ vars.GROK_IMAGE_MODEL }}
           GROK_VIDEO_MODEL: ${{ vars.GROK_VIDEO_MODEL }}
           GROK_VIDEO_RESOLUTION: ${{ vars.GROK_VIDEO_RESOLUTION }}
@@ -139,7 +140,7 @@ jobs:
           YT_REFRESH_TOKEN_CHANNEL2: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL2 }}
         run: |
           # empty vars.* come through as "" - drop them so code defaults apply
-          for v in GROK_MODEL GROK_IMAGE_MODEL GROK_VIDEO_MODEL GROK_VIDEO_RESOLUTION GROK_VIDEO_MAX_CLIPS VIDEO_MODE GROK_REASONING_EFFORT; do
+          for v in GROK_MODEL GROK_RELEVANCE_MODEL GROK_IMAGE_MODEL GROK_VIDEO_MODEL GROK_VIDEO_RESOLUTION GROK_VIDEO_MAX_CLIPS VIDEO_MODE GROK_REASONING_EFFORT; do
             [ -z "${!v}" ] && unset $v
           done
           node src/run-pipeline.js ${{ matrix.channel }} ${{ matrix.format }}
