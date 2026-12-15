@@ -1,4 +1,4 @@
-// Monthly pool refresh. Grok proposes new items for each pillar from the
+// Monthly pool refresh. The model proposes new items for each pillar from the
 // recent winners, then a second call drops anything it cannot stand behind.
 // The result is data/pending-pool-<channel>.json for a human to review.
 // It is not copied into channels.json.
@@ -8,7 +8,7 @@ import path from 'path';
 import { completeJSON } from '../src/lib/llm.js';
 import { loadAnalytics, buildPerformanceHint } from '../src/lib/analytics.js';
 import { normalizePool } from '../src/lib/poolPolicy.js';
-import { assertXaiConfigured } from '../src/lib/xai.js';
+import { assertGroqConfigured } from '../src/lib/groq.js';
 
 const PER_PILLAR = 20;
 
@@ -40,7 +40,7 @@ Return JSON: {"items": [{"topic": "...", "hook": "..."}]}
 }
 
 async function main() {
-  assertXaiConfigured();
+  assertGroqConfigured();
   const channels = JSON.parse(await readFile(path.resolve('config/channels.json'), 'utf8')).channels;
   for (const channel of channels) {
     const pool = normalizePool(channel);

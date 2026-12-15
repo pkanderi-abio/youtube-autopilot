@@ -1,4 +1,4 @@
-// Step 6 - render. The edit plan (Grok, or the deterministic default) picks
+// Step 6 - render. The edit plan (the model, or the deterministic default) picks
 // scene order, which scenes survive, the camera move, the transition, the
 // caption chunk size, and the breath between lines. Each kept scene becomes
 // a segment of exactly its narration plus that breath. Segments are hard-cut
@@ -15,13 +15,16 @@ import { frameSize } from './5-visuals.js';
 const FPS = 30;
 const PRESCALE = 1.5; // render zoompan on a larger canvas to avoid sub-pixel jitter
 
-function coverScale(w, h) {
+export function coverScale(w, h) {
   return `scale=${w}:${h}:force_original_aspect_ratio=increase,crop=${w}:${h},setsar=1`;
 }
 
-function edgeFade(transition, seconds, duration) {
-  const d = Math.min(seconds, duration / 4);
-  if (!(transition === 'fade' || transition === 'dip') || d < 0.05) return '';
+export function edgeFade(transition, seconds, duration) {
+  if (transition !== 'fade' && transition !== 'dip') return '';
+  const fadeSeconds = Number(seconds);
+  if (!Number.isFinite(fadeSeconds)) return '';
+  const d = Math.min(fadeSeconds, duration / 4);
+  if (!(d >= 0.05)) return '';
   const outStart = Math.max(0, duration - d).toFixed(3);
   const colour = transition === 'dip' ? ':color=black' : '';
   return `,fade=t=in:st=0:d=${d.toFixed(3)}${colour},fade=t=out:st=${outStart}:d=${d.toFixed(3)}${colour}`;
@@ -79,9 +82,9 @@ async function assembleSpeech(scenes, workDir) {
   return out;
 }
 
-export async function renderVideo(channel, script, voice, workDir, plan) {
-  const size = frameSize(channel.format);
-  const scenes = orderedScenes(script, plan);
+// Render one segment per kept shot (or one per scene when the plan has no
+// shots) and concat them into a silent track.
+async function renderSegments(scenes, size, workDir) {
   const segments = [];
 
   let seg = 0;
@@ -116,7 +119,11 @@ export async function renderVideo(channel, script, voice, workDir, plan) {
   await writeFile(list, segments.map((s) => `file '${s}'`).join('\n'));
   const silent = path.join(workDir, 'visuals.mp4');
   await ffmpeg(['-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', silent]);
+  return silent;
+}
 
+// Voice track (padded speech or the sung track) plus the optional music bed.
+async function buildAudioTrack(channel, script, scenes, voice, workDir) {
   let audioPath = script.sung ? voice.audioPath : await assembleSpeech(scenes, workDir);
   const bed = script.sung ? null : pickBed(channel, script.narration || script.scenes?.[0]?.narration || channel.id);
   if (bed) {
@@ -132,9 +139,21 @@ export async function renderVideo(channel, script, voice, workDir, plan) {
     audioPath = mixed;
     console.log(`[audio] bed ${info.bedId} (${info.license})${info.sfx ? ' with whoosh and click' : ''}`);
   }
+  return audioPath;
+}
+
+async function muxVideoWithAudio(silent, audioPath, workDir) {
   const out = path.join(workDir, 'final.mp4');
   const args = ['-i', silent, '-i', audioPath, '-map', '0:v', '-map', '1:a', '-c:v', 'copy'];
   args.push('-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out);
   await ffmpeg(args);
   return out;
+}
+
+export async function renderVideo(channel, script, voice, workDir, plan) {
+  const size = frameSize(channel.format);
+  const scenes = orderedScenes(script, plan);
+  const silent = await renderSegments(scenes, size, workDir);
+  const audioPath = await buildAudioTrack(channel, script, scenes, voice, workDir);
+  return muxVideoWithAudio(silent, audioPath, workDir);
 }

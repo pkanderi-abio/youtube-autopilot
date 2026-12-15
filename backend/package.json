@@ -2,7 +2,7 @@
   "name": "youtube-autopilot",
   "version": "1.0.0",
   "private": true,
-  "description": "YouTube pipeline: Grok writes the script, SEO, and edit, xAI stills, Edge TTS, ffmpeg render, YouTube upload",
+  "description": "YouTube pipeline: Groq (free tier) writes the script, SEO, and edit, free stock visuals, Edge TTS, ffmpeg render, YouTube upload",
   "type": "module",
   "scripts": {
     "run": "node src/run-pipeline.js",

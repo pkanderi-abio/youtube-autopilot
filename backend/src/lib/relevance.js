@@ -3,7 +3,7 @@
 // The model check is text only: title, description, and categories.
 
 import { completeJSON, MOCK, parseJsonLoose } from './llm.js';
-import { relevanceModel, setUsageStage } from './xai.js';
+import { groqModel, setUsageStage } from './groq.js';
 
 export const RELEVANCE_THRESHOLD = 0.5;
 export const CANDIDATES_PER_SHOT = 4;
@@ -434,16 +434,16 @@ export function chooseRelevant(entity, groups, verdicts = [], used = new Set(), 
       const verdict = verdicts.find((item) => Number(item.shot) === group.shot && Number(item.index) === index);
       const stockWithoutText = (candidate.provider === 'pexels' || candidate.provider === 'pixabay') && !descriptiveText(candidate);
       const sceneStrong = fallback.ok && Number(candidate.sceneScore) >= 0.99;
-      const grokNo = verdict?.yes === false && !stockWithoutText;
-      const grokYes = verdict?.yes === true;
+      const modelNo = verdict?.yes === false && !stockWithoutText;
+      const modelYes = verdict?.yes === true;
       const trusted = autoAccept(entity, candidate);
-      if (grokNo && !sceneStrong) {
-        return { ...candidate, score: check.score, relevant: false, reason: verdict.reason || 'grok rejected' };
+      if (modelNo && !sceneStrong) {
+        return { ...candidate, score: check.score, relevant: false, reason: verdict.reason || 'model rejected' };
       }
-      if (!trusted && !grokYes && !fallback.ok) return null;
+      if (!trusted && !modelYes && !fallback.ok) return null;
       const reason = trusted
         ? (candidate.origin === 'category' ? (check.ok ? check.reason : 'commons category member') : (check.reason || 'keyword overlap'))
-        : ((grokYes && verdict.reason) || fallback.reason || check.reason);
+        : ((modelYes && verdict.reason) || fallback.reason || check.reason);
       return {
         ...candidate,
         score: Math.max(fallback.score, check.score, RELEVANCE_THRESHOLD),
@@ -553,7 +553,6 @@ async function askRelevance(prompt) {
       temperature: 0,
       schema: RELEVANCE_SCHEMA,
       schemaName: 'relevance',
-      model: relevanceModel(),
       reasoning: 'low',
       mock: () => ({ answers: [] })
     });
@@ -575,7 +574,7 @@ export async function judgeRelevance(rows) {
   if (!rows?.length || MOCK) return [];
   setUsageStage('relevance');
   const prompt = relevancePrompt(rows);
-  console.log(`[stock] relevance checking ${rows.length} candidates in one call (${relevanceModel()})`);
+  console.log(`[stock] relevance checking ${rows.length} candidates in one call (${groqModel()})`);
   let answers = [];
   try {
     answers = await askRelevance(prompt);

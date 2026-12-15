@@ -1,4 +1,4 @@
-// VIDEO_MODE=free. No Grok images and no Grok video. TeslaTravel gets
+// The only visuals path: no paid image or video model. TeslaTravel gets
 // Pexels/Pixabay stock clips. Storytime gets free illustrations, then
 // ffmpeg camera moves. A miss reuses another free hit or a local title card.
 import path from 'path';
@@ -7,7 +7,7 @@ import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
 import { anchorQueries, autoAccept, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
-import { setUsageStage } from './xai.js';
+import { setUsageStage } from './groq.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { withRetry } from './retry.js';
 

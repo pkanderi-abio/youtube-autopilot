@@ -1,4 +1,4 @@
-// Step 7 - thumbnail: an AI-generated hero image with bold overlay text,
+// Step 7 - thumbnail: the opening scene's picture with bold overlay text,
 // composited with sharp + SVG (prebuilt binaries - no node-canvas native
 // build, no apt-get step in CI). Two variants are rendered; A is uploaded
 // and both are kept as a CI artifact (the Data API can't run Studio's A/B test).
@@ -7,7 +7,6 @@
 import path from 'path';
 import { readFile } from 'fs/promises';
 import sharp from 'sharp';
-import { generateSceneImage } from '../lib/images.js';
 
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
@@ -56,14 +55,7 @@ async function compose(baseBuffer, size, text, accent, flip, out) {
 export async function generateThumbnail(channel, script, seo, workDir) {
   const vertical = channel.format === 'short';
   const size = vertical ? { width: 1080, height: 1920 } : { width: 1280, height: 720 };
-  let base;
-  if (vertical || process.env.VIDEO_MODE === 'free') {
-    base = await readFile(script.scenes[0].image);
-  } else {
-    const prompt = `${script.scenes[0].visual}. Eye-catching YouTube thumbnail composition, main subject large and on the right third, `
-      + `high contrast, vivid colors, clean empty area on the left. Style: ${channel.artStyle}. No text, no letters, no watermark.`;
-    base = (await generateSceneImage(prompt, { width: 1344, height: 768, aspectRatio: '16:9' })).buffer;
-  }
+  const base = await readFile(script.scenes[0].image);
   const text = seo.thumbnailText || seo.title.split(' ').slice(0, 4).join(' ');
   const primary = await compose(base, size, text, channel.brandColorB || '#ffd400', false, path.join(workDir, 'thumb-A.jpg'));
   // B always uses high-contrast yellow - brand colours can be too dark to read

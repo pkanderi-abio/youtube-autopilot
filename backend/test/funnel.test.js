@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { pickTrailerTarget, trailerTopic } from '../src/lib/funnel.js';
-import { limitsFor } from '../src/steps/2-script.js';
+import { limitsFor, sectionFloor } from '../src/steps/2-script.js';
 
 const now = new Date('2026-12-20T12:00:00Z');
 const channel = { format: 'short', shortsTrailLong: true };
@@ -34,5 +34,14 @@ describe('long limits', () => {
     assert.equal(L.sections, 9);
     assert.equal(L.minWords, 1350);
     assert.equal(L.sectionScenes, '5-7');
+  });
+});
+
+describe('long script section floor', () => {
+  const L = { minWords: 1350, sectionMin: 120 };
+  it('asks each section for its share of the words still needed', () => {
+    assert.equal(sectionFloor(L, 0, 9), 150);
+    assert.equal(sectionFloor(L, 1000, 2), 175);
+    assert.equal(sectionFloor(L, 1400, 1), 120);
   });
 });

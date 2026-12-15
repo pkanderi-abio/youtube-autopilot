@@ -147,19 +147,6 @@ export function chooseShortVariant(channel, history, env = process.env) {
     : { id: 'brief', seconds: '25-35', targetWords: '80-100', minWords: 70, scenes: '5-7' };
 }
 
-// VIDEO_MODE on the environment wins, then the channel's videoMode.
-// The default is free: stock footage or free illustrations, no paid pixels.
-export function resolveVideoMode(channel, env = process.env) {
-  const fromEnv = String(env.VIDEO_MODE || '').toLowerCase();
-  if (fromEnv === 'free' || fromEnv === 'clips' || fromEnv === 'stills') return fromEnv;
-  const fromChannel = String(channel?.videoMode || '').toLowerCase();
-  if (fromChannel === 'free' || fromChannel === 'clips' || fromChannel === 'stills') return fromChannel;
-  return 'free';
-}
-
-export function storytimeVideoMode(channel, history, env = process.env) {
-  return resolveVideoMode(channel, env);
-}
 
 export function countTitleShare(titles) {
   const list = titles.filter(Boolean);

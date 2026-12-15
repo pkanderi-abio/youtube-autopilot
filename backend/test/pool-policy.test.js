@@ -8,7 +8,6 @@ import {
   partNumber,
   pickPillar,
   retirementList,
-  storytimeVideoMode,
   usesInWindow,
   viewsAt7Days
 } from '../src/lib/poolPolicy.js';
@@ -85,15 +84,11 @@ describe('pool policy', () => {
     assert.equal(viewsAt7Days({ publishedAt: '2026-11-01T00:00:00Z', viewCount: 40, viewsAt7d: 18 }, now), 18);
   });
 
-  it('alternates the short length and Storytime stills', () => {
+  it('alternates the short length', () => {
     const facts = { format: 'short', contentStyle: '' };
     assert.equal(chooseShortVariant(facts, { videos: [] }).id, 'standard');
     assert.equal(chooseShortVariant(facts, { videos: [video({})] }).id, 'brief');
     assert.equal(chooseShortVariant(facts, { videos: [] }, { SHORT_TARGET_SECONDS: '30' }).id, 'override');
-    const story = { id: 'channel2', format: 'short', contentStyle: 'babyLearning', videoMode: 'free' };
-    assert.equal(storytimeVideoMode(story, { videos: [] }, {}), 'free');
-    assert.equal(storytimeVideoMode({ ...story, videoMode: 'stills' }, { videos: [video({})] }, {}), 'stills');
-    assert.equal(storytimeVideoMode(story, { videos: [] }, { VIDEO_MODE: 'clips' }), 'clips');
   });
 
   it('builds a 60-day hint with top and bottom items and a stop list', () => {
@@ -139,5 +134,13 @@ describe('titles and fact fixes', () => {
     assert.match(fixed.seo.title, /Krakatoa/);
     assert.match(fixed.script.narration, /Krakatoa/);
     assert.match(fixed.script.scenes[0].visual, /volcano/);
+  });
+
+  it('applies only the changed scenes by index on a long script', () => {
+    const script = { scenes: ['a', 'b', 'Dr. Elena Marquez proved it.', 'd'].map((narration) => ({ narration, visual: 'v' })) };
+    const seo = { title: 'Roman Concrete', description: 'd' };
+    const fixed = applyFactFix(script, seo, { scenes: [{ index: 2, narration: 'Researchers proposed it.' }] });
+    assert.deepEqual(fixed.script.scenes.map((s) => s.narration), ['a', 'b', 'Researchers proposed it.', 'd']);
+    assert.equal(fixed.seo.title, 'Roman Concrete');
   });
 });

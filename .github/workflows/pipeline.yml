@@ -1,7 +1,7 @@
 name: Autopilot pipeline (AI-generated videos)
 
 # One publish at a time. Overlapping scheduled runs used to open a second
-# pipeline-failure issue and spend two videos' worth of xAI credit at once.
+# pipeline-failure issue and burn two videos' worth of Groq free-tier quota at once.
 concurrency:
   group: autopilot-pipeline
   cancel-in-progress: false
@@ -134,19 +134,12 @@ jobs:
       - name: Generate and publish ${{ matrix.channel }} (${{ matrix.format }})
         working-directory: backend
         env:
-          # xAI / Grok: script, SEO, edit decisions, stills, image-to-video clips
-          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
-          GROK_MODEL: ${{ vars.GROK_MODEL }}
-          GROK_RELEVANCE_MODEL: ${{ vars.GROK_RELEVANCE_MODEL }}
-          GROK_IMAGE_MODEL: ${{ vars.GROK_IMAGE_MODEL }}
-          GROK_VIDEO_MODEL: ${{ vars.GROK_VIDEO_MODEL }}
-          GROK_VIDEO_RESOLUTION: ${{ vars.GROK_VIDEO_RESOLUTION }}
-          GROK_VIDEO_MAX_CLIPS: ${{ vars.GROK_VIDEO_MAX_CLIPS }}
-          VIDEO_MODE: ${{ vars.VIDEO_MODE }}
+          # Groq free tier: every text step. Visuals are free stock/illustrations.
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
           # Free stock. Empty until the owner adds the keys. Free mode then uses title cards.
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-          GROK_REASONING_EFFORT: ${{ vars.GROK_REASONING_EFFORT }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN_CHANNEL1: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL1 }}
@@ -154,7 +147,7 @@ jobs:
           YT_REFRESH_TOKEN_CHANNEL3: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL3 }}
         run: |
           # empty vars.* come through as "" - drop them so code defaults apply
-          for v in GROK_MODEL GROK_RELEVANCE_MODEL GROK_IMAGE_MODEL GROK_VIDEO_MODEL GROK_VIDEO_RESOLUTION GROK_VIDEO_MAX_CLIPS VIDEO_MODE GROK_REASONING_EFFORT; do
+          for v in GROQ_MODEL; do
             [ -z "${!v}" ] && unset $v
           done
           node src/run-pipeline.js ${{ matrix.channel }} ${{ matrix.format }}

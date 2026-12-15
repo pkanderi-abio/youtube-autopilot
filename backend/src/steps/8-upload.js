@@ -14,25 +14,11 @@ import { getYoutubeClient } from '../lib/youtube.js';
 import { createReadStream } from 'fs';
 import { withRetry } from '../lib/retry.js';
 
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-async function setThumbnailWithRetry(youtube, videoId, thumbnailPath) {
-  let lastError;
-  for (let attempt = 0; attempt < 3; attempt++) {
-    try {
-      await youtube.thumbnails.set({
-        videoId,
-        media: { body: createReadStream(thumbnailPath) }
-      });
-      return;
-    } catch (error) {
-      lastError = error;
-      if (attempt < 2) await sleep(5000 * (attempt + 1));
-    }
-  }
-  throw lastError;
+function setThumbnailWithRetry(youtube, videoId, thumbnailPath) {
+  return withRetry(() => youtube.thumbnails.set({
+    videoId,
+    media: { body: createReadStream(thumbnailPath) }
+  }), { attempts: 3, label: 'thumbnail' });
 }
 
 // Add the fresh video to the channel's configured playlist. Playlist
@@ -61,19 +47,34 @@ async function addToPlaylist(youtube, videoId, playlistId) {
 // falling back to a generic invite if the script didn't produce one.
 // Costs 50 quota units.
 async function postFirstComment(youtube, videoId, commentText) {
-  await youtube.commentThreads.insert({
-    part: ['snippet'],
-    requestBody: {
-      snippet: {
-        videoId,
-        topLevelComment: {
-          snippet: {
-            textOriginal: commentText
+  const text = typeof commentText === 'string' ? commentText.trim() : '';
+  if (!text) return 'skipped';
+  try {
+    await youtube.commentThreads.insert({
+      part: ['snippet'],
+      requestBody: {
+        snippet: {
+          videoId,
+          topLevelComment: {
+            snippet: {
+              textOriginal: text
+            }
           }
         }
       }
+    });
+    return 'posted';
+  } catch (error) {
+    // Comments are disabled on some channels (e.g. madeForKids / comment
+    // moderation) - a 403 / insufficient-permission response is an expected
+    // skip, not a failure worth warning about.
+    const status = error?.response?.status ?? error?.code;
+    const message = String(error?.message || error);
+    if (status === 403 || /insufficient permission|comments disabled|forbidden/i.test(message)) {
+      return 'skipped';
     }
-  });
+    throw error;
+  }
 }
 
 function defaultCta(channel) {
@@ -86,33 +87,36 @@ function defaultCta(channel) {
   return 'Which detail in the explanation was the surprising part?';
 }
 
-export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title, description, tags, hashtags = [], commentCta }) {
-  const youtube = getYoutubeClient(channel);
+export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title, description, tags, hashtags = [], commentCta }, { youtube = getYoutubeClient(channel) } = {}) {
   const finalDescription = hashtags.length
     ? `${description}\n\n${hashtags.join(' ')}`
     : description;
 
-  const res = await withRetry(() => youtube.videos.insert({
-    part: ['snippet', 'status'],
-    requestBody: {
-      snippet: {
-        title,
-        description: finalDescription,
-        tags,
-        categoryId: channel.categoryId
+  const res = await withRetry(() => {
+    // Each attempt needs its own stream: a retry after a partial send would
+    // otherwise reuse a consumed stream and upload a truncated file.
+    const body = createReadStream(videoPath);
+    body.on('error', () => {});
+    return youtube.videos.insert({
+      part: ['snippet', 'status'],
+      requestBody: {
+        snippet: {
+          title,
+          description: finalDescription,
+          tags,
+          categoryId: channel.categoryId
+        },
+        status: {
+          privacyStatus: 'public',
+          selfDeclaredMadeForKids: Boolean(channel.madeForKids),
+          // YouTube requires disclosing realistic AI-generated/altered media.
+          // Every frame and the voice here are AI-generated, so always declare it.
+          containsSyntheticMedia: true
+        }
       },
-      status: {
-        privacyStatus: 'public',
-        selfDeclaredMadeForKids: Boolean(channel.madeForKids),
-        // YouTube requires disclosing realistic AI-generated/altered media.
-        // Every frame and the voice here are AI-generated, so always declare it.
-        containsSyntheticMedia: true
-      }
-    },
-    media: {
-      body: createReadStream(videoPath)
-    }
-  }), { attempts: 4, label: 'youtube upload' });
+      media: { body }
+    });
+  }, { attempts: 4, label: 'youtube upload' });
 
   const videoId = res.data.id;
 
@@ -141,14 +145,12 @@ export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title
   // API-blocked anyway (would just throw 403).
   if (!channel.madeForKids) {
     try {
-      const text = commentCta || defaultCta(channel);
-      await postFirstComment(youtube, videoId, text);
-      console.log(`[upload] posted first comment on ${videoId}`);
+      const cta = typeof commentCta === 'string' && commentCta.trim() ? commentCta : defaultCta(channel);
+      const result = await postFirstComment(youtube, videoId, cta);
+      if (result === 'posted') console.log(`[upload] posted first comment on ${videoId}`);
+      else console.log(`[upload] first comment skipped on ${videoId} (empty text or comments disabled)`);
     } catch (error) {
-      const hint = /insufficient permission/i.test(error.message)
-        ? ' - the refresh token lacks the youtube.force-ssl scope; re-run `npm run get-token` and update the channel\'s YT_REFRESH_TOKEN secret'
-        : '';
-      console.warn(`[upload] first comment failed (non-fatal) on ${videoId}: ${error.message}${hint}`);
+      console.warn(`[upload] first comment failed (non-fatal) on ${videoId}: ${error.message}`);
     }
   }
 

@@ -1,4 +1,4 @@
-// JSON-in, JSON-out text generation. The only provider is xAI.
+// JSON-in, JSON-out text generation. The only provider is Groq (groq.js).
 //
 // Load-bearing decision kept from the old pipeline: NO template fallback.
 // A templated "{topic} in {niche}" video once got published when the LLM
@@ -8,7 +8,8 @@
 //
 // MOCK_AI=1 short-circuits to the caller-supplied `mock()` so the whole
 // pipeline can be exercised offline (see `npm run mock`).
-import { xaiChat } from './xai.js';
+import { groqChat, groqModel, usage } from './groq.js';
+import { cached } from './llmCache.js';
 
 export const MOCK = process.env.MOCK_AI === '1';
 
@@ -122,5 +123,6 @@ export async function completeJSON(prompt, {
     return mock();
   }
   const messages = [{ role: 'system', content: system }, { role: 'user', content: prompt }];
-  return parseJsonLoose(await xaiChat(messages, { maxTokens, temperature, schema, schemaName, model, reasoning }));
+  const options = { maxTokens, temperature, schema, model: model || groqModel(), reasoning };
+  return cached({ messages, options }, usage.stage, async () => parseJsonLoose(await groqChat(messages, options)));
 }

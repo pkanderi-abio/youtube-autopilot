@@ -14,7 +14,6 @@ import {
 } from '../src/lib/stock.js';
 import { anchorQueries, autoAccept, chooseRelevant, compactCandidateLine, relevancePrompt, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
 import { reusableIllustration } from '../src/lib/freeVisuals.js';
-import { relevanceModel, TEXT_RATES } from '../src/lib/xai.js';
 import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
 import { isTransientError } from '../src/lib/retry.js';
@@ -429,7 +428,7 @@ describe('imagery relevance', () => {
     assert.ok(tailhook.score >= 0.5);
     const rescued = chooseRelevant('tailhook', [{
       shot: 0,
-      candidates: [{ provider: 'commons', id: 20009693, kind: 'image', title: 'File:A-6E landing.JPEG', needsGrok: true }]
+      candidates: [{ provider: 'commons', id: 20009693, kind: 'image', title: 'File:A-6E landing.JPEG', needsJudge: true }]
     }], [{ shot: 0, index: 0, yes: true, reason: 'deck approach' }]);
     assert.equal(rescued.get(0).relevant, true);
     assert.ok(rescued.get(0).score >= 0.5);
@@ -559,13 +558,8 @@ describe('imagery relevance', () => {
       entity: 'aircraft carrier',
       candidate: { title: 'x'.repeat(200), categories: 'Alpha|Beta|Gamma|Delta' }
     })));
-    const inputTokens = Math.ceil(big.length / 4);
-    const outputTokens = 20 + 16 * 8;
-    const rate = TEXT_RATES[relevanceModel()];
-    const relevanceUsd = inputTokens / 1e6 * rate.input + outputTokens / 1e6 * rate.output;
-    const baseUsd = 12000 / 1e6 * 2 + 1800 / 1e6 * 6;
-    assert.ok(relevanceUsd < 0.01);
-    assert.ok(baseUsd + relevanceUsd > 0.03 && baseUsd + relevanceUsd < 0.05);
+    // Fits well inside Groq's free-tier tokens-per-minute with room for the answer.
+    assert.ok(Math.ceil(big.length / 4) < 2000);
     const salvaged = extractRelevanceAnswers('not json {"shot":3,"index":0,"yes":false,"reason":"different ship"} trailing');
     assert.equal(salvaged[0].yes, false);
     assert.equal(salvaged[0].shot, 3);
