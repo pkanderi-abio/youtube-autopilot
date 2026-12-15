@@ -186,6 +186,8 @@ export function normalizeCommons(payload) {
     const license = stripTags(meta.LicenseShortName?.value || meta.License?.value || '');
     if (!licenseAllowed(license)) return null;
     const mimeRaw = info.mime || '';
+    // An audio file's thumbnail is a generic file icon, not a picture.
+    if (mimeRaw.startsWith('audio/') || (mimeRaw === 'application/ogg' && !(info.width > 0))) return null;
     const kind = mimeRaw.startsWith('video/') ? 'video' : 'image';
     const categories = [
       ...(page.categories || []).map((cat) => String(cat.title || '').replace(/^Category:/, '')),
@@ -308,24 +310,69 @@ export function normalizeNasa(payload) {
   }).filter(Boolean);
 }
 
-async function getJson(url, headers, fetchImpl) {
-  return withRetry(async () => {
+// One state per fetch implementation, so one per run. Every shot of a scene
+// asks the same queries, so answers are kept. A site that says 429 is left
+// alone for a while: retrying each search against an hourly limit once spent
+// eight minutes of a Short on refusals.
+const SHORT_WAIT_S = 10;
+const MAX_PAUSE_S = 900;
+const clients = new WeakMap();
+
+function clientState(fetchImpl) {
+  if (!clients.has(fetchImpl)) clients.set(fetchImpl, { answers: new Map(), sites: new Map() });
+  return clients.get(fetchImpl);
+}
+
+function pauseSite(site, host, retryAfter) {
+  const seconds = Math.min(MAX_PAUSE_S, Math.max(retryAfter || 0, 60 * 2 ** site.strikes));
+  site.strikes += 1;
+  site.until = Date.now() + seconds * 1000;
+  console.warn(`[stock] ${host} is refusing searches (HTTP 429) - using the other sources for ${Math.round(seconds)}s`);
+}
+
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// A paused site was already reported once; don't repeat it for every search.
+function warnSearch(label, error) {
+  if (!error.paused) console.warn(`[stock] ${label} failed (${error.message})`);
+}
+
+export async function getJson(url, headers, fetchImpl, { sleepFn = wait } = {}) {
+  const { answers, sites } = clientState(fetchImpl);
+  if (answers.has(url)) return answers.get(url);
+  const { host } = new URL(url);
+  if (!sites.has(host)) sites.set(host, { until: 0, strikes: 0 });
+  const site = sites.get(host);
+  if (Date.now() < site.until) throw Object.assign(new Error(`${host} paused`), { paused: true, retryable: false });
+  const ask = () => withRetry(async () => {
     const res = await fetchImpl(url, {
       headers: { 'User-Agent': STOCK_USER_AGENT, Accept: 'application/json', ...headers },
       signal: AbortSignal.timeout(30_000)
     });
-    if (res.status === 429) {
-      const error = new Error('HTTP 429');
-      error.retryable = true;
-      throw error;
-    }
     if (!res.ok) {
       const error = new Error(`HTTP ${res.status}`);
       error.retryable = res.status >= 500;
+      error.limited = res.status === 429;
+      error.retryAfter = Number(res.headers?.get?.('retry-after')) || 0;
       throw error;
     }
     return res.json();
   }, { attempts: 4, label: 'stock search' });
+  let payload;
+  try {
+    payload = await ask().catch(async (error) => {
+      if (!error.limited || !(error.retryAfter > 0 && error.retryAfter <= SHORT_WAIT_S)) throw error;
+      await sleepFn(error.retryAfter * 1000);
+      return ask();
+    });
+  } catch (error) {
+    if (!error.limited) throw error;
+    pauseSite(site, host, error.retryAfter);
+    throw Object.assign(error, { paused: true });
+  }
+  site.strikes = 0;
+  answers.set(url, payload);
+  return payload;
 }
 
 export async function searchVideos(query, { vertical = true, fetchImpl = fetch } = {}) {
@@ -338,7 +385,7 @@ export async function searchVideos(query, { vertical = true, fetchImpl = fetch }
       const payload = await getJson(url, { Authorization: pexels }, fetchImpl);
       hits.push(...normalizePexelsVideos(payload, vertical));
     } catch (error) {
-      console.warn(`[stock] pexels video search failed (${error.message})`);
+      warnSearch(`pexels video search`, error);
     }
   }
   if (pixabay) {
@@ -347,7 +394,7 @@ export async function searchVideos(query, { vertical = true, fetchImpl = fetch }
       const payload = await getJson(url, {}, fetchImpl);
       hits.push(...normalizePixabayVideos(payload, vertical));
     } catch (error) {
-      console.warn(`[stock] pixabay video search failed (${error.message})`);
+      warnSearch(`pixabay video search`, error);
     }
   }
   return hits;
@@ -365,7 +412,7 @@ export async function searchIllustrations(query, { vertical = true, kids = false
         const payload = await getJson(url, {}, fetchImpl);
         hits.push(...normalizePixabayImages(payload));
       } catch (error) {
-        console.warn(`[stock] pixabay ${imageType} search failed (${error.message})`);
+        warnSearch(`pixabay ${imageType} search`, error);
       }
     }
   }
@@ -375,7 +422,7 @@ export async function searchIllustrations(query, { vertical = true, kids = false
       const payload = await getJson(url, { Authorization: pexels }, fetchImpl);
       hits.push(...normalizePexelsPhotos(payload));
     } catch (error) {
-      console.warn(`[stock] pexels photo search failed (${error.message})`);
+      warnSearch(`pexels photo search`, error);
     }
   }
   return hits;
@@ -491,7 +538,7 @@ export async function commonsCategoryFor(entity, fetchImpl = fetch) {
     const payload = await getJson(`${WIKIDATA}?${entityParams}`, {}, fetchImpl);
     return commonsCategoryFromEntity(payload?.entities?.[id]);
   } catch (error) {
-    console.warn(`[stock] wikidata category lookup failed (${error.message})`);
+    warnSearch(`wikidata category lookup`, error);
     return '';
   }
 }
@@ -510,7 +557,7 @@ async function searchCommonsClipArt(query, fetchImpl) {
     try {
       return await commonsFileSearch(gsrsearch, { video: false, fetchImpl });
     } catch (error) {
-      console.warn(`[stock] commons clip art failed (${error.message})`);
+      warnSearch(`commons clip art`, error);
       return [];
     }
   };
@@ -563,7 +610,7 @@ export async function searchFree(query, { vertical = true, kids = false, fetchIm
     try {
       hits.push(...await step());
     } catch (error) {
-      console.warn(`[stock] source failed (${error.message})`);
+      warnSearch(`source`, error);
     }
   }
   return hits;
@@ -625,31 +672,39 @@ export async function searchForShot({
   const sceneQuery = queries[0] || entity;
   const context = { entity, sceneQuery, seen, kids };
   const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsJudge).length >= Math.min(3, limit);
+  // Each source stands alone: one that refuses must not skip the next.
+  const addFrom = async (steps, query, label) => {
+    for (const step of steps) {
+      try {
+        addHits(pool, await step(), query, context);
+      } catch (error) {
+        warnSearch(label, error);
+      }
+    }
+  };
   let clipartTried = false;
   if (!kids && category) {
     try {
       addHits(pool, await searchCommonsCategory(category, { video: true, fetchImpl }), entity, context);
     } catch (error) {
-      console.warn(`[stock] category video search failed (${error.message})`);
+      warnSearch(`category video search`, error);
     }
   }
   if (!kids) {
     for (const query of list) {
       if (filled()) break;
-      try {
-        addHits(pool, await searchCommons(query, { video: true, fetchImpl }), query, context);
-        addHits(pool, await searchOpenverseVideos(query, fetchImpl), query, context);
-        addHits(pool, await searchVideos(query, { vertical, fetchImpl }), query, context);
-      } catch (error) {
-        console.warn(`[stock] video search failed (${error.message})`);
-      }
+      await addFrom([
+        () => searchCommons(query, { video: true, fetchImpl }),
+        () => searchOpenverseVideos(query, fetchImpl),
+        () => searchVideos(query, { vertical, fetchImpl })
+      ], query, 'video search');
     }
   }
   if (!kids && category && !filled()) {
     try {
       addHits(pool, await searchCommonsCategory(category, { video: false, fetchImpl }), entity, context);
     } catch (error) {
-      console.warn(`[stock] category image search failed (${error.message})`);
+      warnSearch(`category image search`, error);
     }
   }
   for (const query of list) {
@@ -662,21 +717,17 @@ export async function searchForShot({
           () => searchOpenverse(query, fetchImpl, { category: 'illustration' }),
           ...(/\bclipart\b/i.test(query) ? [() => searchCommonsClipArt(query, fetchImpl)] : [])
         ];
-        for (const step of steps) {
-          try {
-            addHits(pool, await step(), query, context);
-          } catch (error) {
-            console.warn(`[stock] still search failed (${error.message})`);
-          }
-        }
+        await addFrom(steps, query, 'still search');
       } else {
-        addHits(pool, await searchIllustrations(query, { vertical, kids: false, fetchImpl }), query, context);
-        addHits(pool, await searchCommons(query, { video: false, fetchImpl }), query, context);
-        addHits(pool, await searchOpenverse(query, fetchImpl), query, context);
-        addHits(pool, await searchNasa(query, fetchImpl), query, context);
+        await addFrom([
+          () => searchIllustrations(query, { vertical, kids: false, fetchImpl }),
+          () => searchCommons(query, { video: false, fetchImpl }),
+          () => searchOpenverse(query, fetchImpl),
+          () => searchNasa(query, fetchImpl)
+        ], query, 'still search');
       }
     } catch (error) {
-      console.warn(`[stock] still search failed (${error.message})`);
+      warnSearch(`still search`, error);
     }
   }
   const ranked = rankPool(pool, limit, sceneQuery, kids);

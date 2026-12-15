@@ -57,27 +57,58 @@ export function planShots(narration, duration) {
   });
 }
 
-function localQuery(scene, kids) {
-  return cleanQuery(scene.visual || scene.narration || scene.caption || '', { kids });
+// Visual prompts open with a camera direction ("Wide shot of a narrow street").
+// Searched as written, it finds anything wide. Drop that opening, and only when
+// it really is one, so "High bridge over a gorge" is left alone.
+const CAMERA_WORD = /^(?:a|an|the|of|extreme|ultra|very|wide|medium|mid|close|low|high|overhead|aerial|panoramic|tracking|establishing|bird's|birds|eye|top|down|level|interior|exterior|angle|up|shot|view|closeup|midshot)$/i;
+const CAMERA_NOUN = /^(?:angle|up|shot|view|closeup|midshot)$/i;
+export function stripCamera(text) {
+  const clean = String(text || '').trim();
+  const words = clean.replace(/[\u2010-\u2015]/g, '-').split(/\s+/);
+  let n = 0;
+  let noun = false;
+  for (; n < words.length; n++) {
+    const parts = words[n].replace(/[^a-zA-Z'-]/g, '').split('-');
+    if (!parts.every((part) => CAMERA_WORD.test(part))) break;
+    noun = noun || parts.some((part) => CAMERA_NOUN.test(part));
+  }
+  return noun && n < words.length ? words.slice(n).join(' ') : clean;
 }
 
+// The place or thing the narration keeps naming, e.g. "Baarle".
+export function mainSubject(script) {
+  const counts = new Map();
+  for (const scene of script?.scenes || []) {
+    for (const [word] of String(scene.narration || '').matchAll(/(?<=[a-z,] )[A-Z][a-z]{3,}/g)) {
+      counts.set(word, (counts.get(word) || 0) + 1);
+    }
+  }
+  const [top] = [...counts].sort((a, b) => b[1] - a[1]);
+  return top && top[1] >= 2 ? top[0] : '';
+}
+
+const FILLER = new Set(['the', 'and', 'with', 'where', 'from', 'into', 'that', 'this', 'its', 'for', 'same', 'while', 'near', 'two', 'left', 'right', 'through', 'across']);
+
 export function entityFromScene(scene) {
-  const raw = `${scene?.visual || ''} ${scene?.narration || ''}`;
+  const raw = `${stripCamera(scene?.visual)}. ${scene?.narration || ''}`;
   const hyphenated = raw.match(/\b[A-Z][a-z]+(?:-[A-Z][a-z]+)+\b/);
   const multi = raw.match(/\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,3}\b/);
   const found = [hyphenated?.[0], multi?.[0]].filter(Boolean).sort((a, b) => b.length - a.length);
   return cleanEntity(found[0] || '');
 }
 
-export function fallbackQueries(scene, kids) {
+export function fallbackQueries(scene, kids, entity = '') {
   if (kids) {
     const text = `${scene?.visual || ''} ${scene?.narration || ''} ${scene?.caption || ''}`;
     return kidsSearchQueries('', [text]);
   }
-  const primary = localQuery(scene, kids);
-  const words = primary.split(/\s+/).filter((word) => word !== 'cartoon');
-  const extra = words.slice(0, 2).join(' ');
-  const broad = words[0] || 'landscape';
+  const words = stripCamera(scene?.visual || scene?.narration || scene?.caption || '')
+    .replace(/[^a-zA-Z0-9 ]/g, ' ').split(/\s+/)
+    .filter((word) => word.length > 2 && !FILLER.has(word.toLowerCase()))
+    .slice(0, 5);
+  const primary = words.join(' ') || 'landscape';
+  const extra = [entity, ...words.slice(0, 2)].filter(Boolean).join(' ');
+  const broad = entity || words.slice(0, 2).join(' ');
   return [...new Set([primary, extra, broad].filter(Boolean))].slice(0, 3);
 }
 
@@ -98,19 +129,30 @@ export function reusableIllustration(entity, accepted, kids = false) {
   return null;
 }
 
-export async function stockQueries(channel, script, plan) {
-  const kids = Boolean(channel.madeForKids || channel.contentStyle === 'babyLearning');
-  const local = plan.scenes.map((item) => {
-    const scene = script.scenes[item.index];
-    const queries = fallbackQueries(scene, kids);
-    const text = `${scene.visual || ''} ${scene.narration || ''} ${scene.caption || ''}`;
-    const entity = kids ? kidsEntityFromText(text) : (entityFromScene(scene) || queries[0]);
-    return { index: item.index, entity, queries };
+// Search terms built from the scene's own words, used when the model gives none.
+function sceneTerms(scene, kids, subject) {
+  const text = `${scene.visual || ''} ${scene.narration || ''} ${scene.caption || ''}`;
+  if (kids) return { entity: kidsEntityFromText(text), queries: fallbackQueries(scene, kids) };
+  const named = entityFromScene(scene) || (subject && text.includes(subject) ? subject : '');
+  const queries = fallbackQueries(scene, kids, named);
+  return { entity: named || queries[0].split(' ').slice(0, 3).join(' '), queries };
+}
+
+// One broken bracket used to throw away every scene's terms. Each row is a
+// flat object, so the intact ones can be read out of a malformed reply.
+export function salvageKeywordRows(raw) {
+  return (String(raw || '').match(/\{[^{}]*\}/g) || []).flatMap((block) => {
+    try {
+      const row = JSON.parse(block);
+      return row.entity && Array.isArray(row.queries) ? [row] : [];
+    } catch {
+      return [];
+    }
   });
-  if (MOCK) return local;
-  setUsageStage('keywords');
-  try {
-    const out = await completeJSON(`
+}
+
+function keywordPrompt(rows, script, kids) {
+  return `
 ${kids ? `For each scene name the one object a toddler would point at, in one or two ordinary words.
 Use the rhyme's own word. Do not swap it for a rare synonym, and do not avoid a short everyday word.
 Do not add style words such as cartoon, pastel, shiny, cute, or friendly, and do not name the camera.
@@ -120,32 +162,69 @@ queries[2] is the object plus the word clipart.
 No people, no scary subjects, no text in the picture.` : `For each scene name the subject the picture must show, then write search queries.
 The entity is a place, vehicle, machine, or part, such as "Baarle-Nassau", "Falkirk Wheel", "aircraft carrier", or "tailhook". Never a vague word like door, building, street, view, or scene.
 The first two queries must include that entity. The third is a shorter fallback that still names the entity.
+Never use camera words such as wide shot, close-up, angle, or view.
 Documentary photograph or clip. No logos, no book pages, no diagrams unless the scene is about a map.`}
 Scenes:
-${local.map((row) => {
+${rows.map((row) => {
     const scene = script.scenes[row.index];
     return `${row.index}. ${scene.narration || ''} | ${scene.visual || row.queries[0]}`;
   }).join('\n')}
-Return JSON: {"scenes": [{"index": 0, "entity": "...", "queries": ["...", "...", "..."]}]}
-`.trim(), {
-      maxTokens: 900,
-      temperature: 0.2,
-      mock: () => ({ scenes: local })
-    });
-    const byIndex = new Map((out.scenes || []).map((row) => [Number(row.index), row]));
-    return local.map((row) => {
-      const source = byIndex.get(row.index) || {};
-      const rawEntity = cleanEntity(source.entity) || row.entity;
-      const queries = anchorQueries(rawEntity, (source.queries || row.queries).map((query) => cleanQuery(query, { kids })), kids);
-      const entity = kids
-        ? (queries.find((query) => !/\bclipart\b/i.test(query)) || rawEntity)
-        : rawEntity;
-      return { index: row.index, entity, queries };
-    });
-  } catch (error) {
-    console.warn(`[stock] keyword call failed (${error.message}) - using scene words`);
-    return local;
+Return ONE JSON object with every scene in the same array: {"scenes": [{"index": 0, "entity": "...", "queries": ["...", "...", "..."]}]}
+`.trim();
+}
+
+export const KEYWORD_BATCH = 18;
+
+// Ask in batches (a 54-scene reply does not fit one answer), then ask once
+// more for whatever is still missing.
+async function askKeywords(local, script, kids, complete) {
+  const found = new Map();
+  for (let round = 0; round < 2; round++) {
+    const missing = local.filter((row) => !found.has(row.index));
+    for (let i = 0; i < missing.length; i += KEYWORD_BATCH) {
+      const rows = missing.slice(i, i + KEYWORD_BATCH);
+      const asked = new Set(rows.map((row) => row.index));
+      let answers = [];
+      try {
+        const out = await complete(keywordPrompt(rows, script, kids), {
+          maxTokens: 1600,
+          temperature: 0.2,
+          mock: () => ({ scenes: rows })
+        });
+        answers = Array.isArray(out?.scenes) ? out.scenes : [];
+      } catch (error) {
+        answers = salvageKeywordRows(error.raw);
+        console.warn(`[stock] keyword reply unusable (${error.message}) - kept ${answers.length} of ${rows.length} scenes`);
+        if (error.credit) return found;
+      }
+      for (const row of answers) {
+        const index = Number(row?.index);
+        if (asked.has(index) && cleanEntity(row.entity) && Array.isArray(row.queries)) found.set(index, row);
+      }
+    }
+    if (found.size === local.length) break;
   }
+  return found;
+}
+
+export async function stockQueries(channel, script, plan, { complete = completeJSON, mock = MOCK } = {}) {
+  const kids = Boolean(channel.madeForKids || channel.contentStyle === 'babyLearning');
+  const subject = kids ? '' : mainSubject(script);
+  const local = plan.scenes.map((item) => ({ index: item.index, ...sceneTerms(script.scenes[item.index], kids, subject) }));
+  if (mock) return local;
+  setUsageStage('keywords');
+  const found = await askKeywords(local, script, kids, complete);
+  const missed = local.filter((row) => !found.has(row.index)).length;
+  if (missed) console.warn(`[stock] no search terms from the model for ${missed} of ${local.length} scenes - using scene words`);
+  return local.map((row) => {
+    const source = found.get(row.index) || {};
+    const rawEntity = cleanEntity(source.entity) || row.entity;
+    const queries = anchorQueries(rawEntity, (source.queries || row.queries).map((query) => cleanQuery(query, { kids })), kids);
+    const entity = kids
+      ? (queries.find((query) => !/\bclipart\b/i.test(query)) || rawEntity)
+      : rawEntity;
+    return { index: row.index, entity, queries };
+  });
 }
 
 async function titleCard(label, { width, height, seed = 1 }) {
@@ -264,6 +343,9 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     return { ...visual, real: true, relevant: true, score: hit.score, reason: hit.reason };
   }
 
+  // Scenes about one place ask the same searches. Each shot sets its best hit
+  // aside so the next one looks further down the results, not at the same clip.
+  const reserved = new Set(used);
   const blocks = [];
   for (const item of plan.scenes) {
     const scene = script.scenes[item.index];
@@ -289,9 +371,11 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           kids,
           vertical,
           fetchImpl,
-          used,
+          used: reserved,
           limit: CANDIDATES_PER_SHOT
         })).slice(0, CANDIDATES_PER_SHOT);
+        const [best] = group.candidates;
+        if (best) reserved.add(`${best.provider}:${best.id}`);
       }
     }
     blocks.push({ item, scene, meta, groups });
@@ -322,6 +406,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     console.log(`[stock] relevance auto-accepted ${auto}, no model call`);
   }
   const answers = await judgeRelevance(pending);
+  const taken = new Set(used);
   const yesById = new Map(answers.map((answer) => [Number(answer.id), answer.yes === true]));
   for (const block of blocks) {
     if (process.env.STOCK_FIXTURE !== '1' && !MOCK) {
@@ -333,8 +418,11 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           verdicts.push({ shot: group.shot, index, yes: yesById.get(row.id), reason: '' });
         });
       }
-      const picked = chooseRelevant(block.meta.entity, block.groups, verdicts, used, { kids });
-      for (const group of block.groups) group.hit = picked.get(group.shot) || null;
+      const picked = chooseRelevant(block.meta.entity, block.groups, verdicts, taken, { kids });
+      for (const group of block.groups) {
+        group.hit = picked.get(group.shot) || null;
+        if (group.hit) taken.add(`${group.hit.provider}:${group.hit.id}`);
+      }
     }
   }
   for (const block of blocks) {
