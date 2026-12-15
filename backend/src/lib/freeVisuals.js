@@ -343,6 +343,9 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     return { ...visual, real: true, relevant: true, score: hit.score, reason: hit.reason };
   }
 
+  // Scenes about one place ask the same searches. Each shot sets its best hit
+  // aside so the next one looks further down the results, not at the same clip.
+  const reserved = new Set(used);
   const blocks = [];
   for (const item of plan.scenes) {
     const scene = script.scenes[item.index];
@@ -368,9 +371,11 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           kids,
           vertical,
           fetchImpl,
-          used,
+          used: reserved,
           limit: CANDIDATES_PER_SHOT
         })).slice(0, CANDIDATES_PER_SHOT);
+        const [best] = group.candidates;
+        if (best) reserved.add(`${best.provider}:${best.id}`);
       }
     }
     blocks.push({ item, scene, meta, groups });
@@ -401,6 +406,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     console.log(`[stock] relevance auto-accepted ${auto}, no model call`);
   }
   const answers = await judgeRelevance(pending);
+  const taken = new Set(used);
   const yesById = new Map(answers.map((answer) => [Number(answer.id), answer.yes === true]));
   for (const block of blocks) {
     if (process.env.STOCK_FIXTURE !== '1' && !MOCK) {
@@ -412,8 +418,11 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           verdicts.push({ shot: group.shot, index, yes: yesById.get(row.id), reason: '' });
         });
       }
-      const picked = chooseRelevant(block.meta.entity, block.groups, verdicts, used, { kids });
-      for (const group of block.groups) group.hit = picked.get(group.shot) || null;
+      const picked = chooseRelevant(block.meta.entity, block.groups, verdicts, taken, { kids });
+      for (const group of block.groups) {
+        group.hit = picked.get(group.shot) || null;
+        if (group.hit) taken.add(`${group.hit.provider}:${group.hit.id}`);
+      }
     }
   }
   for (const block of blocks) {

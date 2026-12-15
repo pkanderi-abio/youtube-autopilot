@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
 import { entityFromScene, fallbackQueries, KEYWORD_BATCH, mainSubject, salvageKeywordRows, stockQueries, stripCamera } from '../src/lib/freeVisuals.js';
-import { getJson } from '../src/lib/stock.js';
+import { getJson, normalizeCommons } from '../src/lib/stock.js';
 
 const channel = { contentStyle: 'facts' };
 const script = {
@@ -94,5 +94,17 @@ describe('stock requests', () => {
     const waits = [];
     const out = await getJson('https://b.test/?q=1', {}, async () => replies.shift(), { sleepFn: async (ms) => waits.push(ms) });
     assert.deepEqual([out, waits], [{ fine: true }, [3000]]);
+  });
+});
+
+describe('commons files', () => {
+  it('drops audio recordings, whose thumbnail is only a file icon', () => {
+    const page = (pageid, info) => ({ pageid, title: `File:Baarle ${pageid}`, imageinfo: [{ thumburl: 'https://c.test/thumb.png', thumbwidth: 1200, thumbheight: 1200, extmetadata: { LicenseShortName: { value: 'CC BY-SA 4.0' } }, ...info }] });
+    const hits = normalizeCommons({ query: { pages: {
+      1: page(1, { mime: 'application/ogg', width: 0, height: 0, url: 'https://c.test/a.ogg' }),
+      2: page(2, { mime: 'audio/mpeg', width: 0, height: 0, url: 'https://c.test/a.mp3' }),
+      3: page(3, { mime: 'image/jpeg', width: 4000, height: 3000, url: 'https://c.test/a.jpg' })
+    } } });
+    assert.deepEqual(hits.map((hit) => hit.id), [3]);
   });
 });

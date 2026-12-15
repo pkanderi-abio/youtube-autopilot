@@ -186,6 +186,8 @@ export function normalizeCommons(payload) {
     const license = stripTags(meta.LicenseShortName?.value || meta.License?.value || '');
     if (!licenseAllowed(license)) return null;
     const mimeRaw = info.mime || '';
+    // An audio file's thumbnail is a generic file icon, not a picture.
+    if (mimeRaw.startsWith('audio/') || (mimeRaw === 'application/ogg' && !(info.width > 0))) return null;
     const kind = mimeRaw.startsWith('video/') ? 'video' : 'image';
     const categories = [
       ...(page.categories || []).map((cat) => String(cat.title || '').replace(/^Category:/, '')),
