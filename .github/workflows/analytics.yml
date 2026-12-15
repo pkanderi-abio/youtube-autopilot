@@ -1,6 +1,7 @@
 name: Analytics pull
 
-# Pulls real view/like/comment counts for every published video and
+# Pulls real view/like/comment counts (plus latest comment text, no
+# commenter names) for every published video and
 # commits data/analytics-<channelId>.json - separate from pipeline.yml
 # since this is read-only/auxiliary (no video generation, no upload) and runs on
 # its own cadence rather than per-publish. Scheduled well outside the
