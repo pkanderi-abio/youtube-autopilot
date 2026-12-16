@@ -141,7 +141,8 @@
     "Five Little Monkeys",
     "Row Row Row Your Boat",
     "London Bridge Is Falling Down",
-    "Five Little Speckled Frogs: Jump and Count"
+    "Five Little Speckled Frogs: Jump and Count",
+    "Jingle Bells: Count the Reindeer"
   ],
   "videos": [
     {
@@ -1352,6 +1353,169 @@
           "notes": [
             "over-30",
             "noun",
+            "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Jingle Bells Winter Wonderland: 3 Reindeer Jump!",
+      "url": "https://youtu.be/dLPeRcu6PCY",
+      "format": "short",
+      "publishedAt": "2026-12-16T21:31:42.525Z",
+      "sourcePoolItem": "Jingle Bells: Count the Reindeer",
+      "pillar": "seasonalRoutine",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 7420459,
+          "kind": "image",
+          "user": "Anna_Elise_Altenrath",
+          "pageUrl": "https://pixabay.com/vectors/reindeer-christmas-advent-7420459/",
+          "query": "reindeer",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "89b3fc44-64b5-441f-ab31-df34f24309b2",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6480255/image-public-domain-golden-ribbon",
+          "query": "bells clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "77628794-792d-488d-b14a-abd3141e01af",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6641625/vector-christmas-public-domain-illustrations",
+          "query": "bells clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "c0224965-430f-4962-aaf6-8f96a5c6e91a",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6763278/vector-christmas-sticker-public-domain",
+          "query": "sleigh",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 7551229,
+          "kind": "image",
+          "user": "Edurs34",
+          "pageUrl": "https://pixabay.com/illustrations/reindeer-rudolph-christmas-advent-7551229/",
+          "query": "reindeer clipart",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "985aa863-473e-40f1-9f79-678c4ce4276c",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6431276/image-public-domain-illustrations-cute",
+          "query": "reindeer clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "9c56f6b7-6525-4ee8-bc1f-99c69cfe2278",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10192455/image-christmas-cartoon-celebration",
+          "query": "reindeer clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "6276a647-156a-4a9f-9ef9-44044562cab2",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/7117319/image-xmas-public-domain-celebration",
+          "query": "reindeer clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "cb6a7f13-7319-4342-9567-8f671467cc7c",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10096235/image-christmas-person-cartoon",
+          "query": "reindeer clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "e43961b1-1449-45cf-beff-8ea8088cb1e7",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10192540/vector-christmas-cartoon-celebration",
+          "query": "sleigh",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "76b4e5d7-f01b-4418-946c-54ab956a86f9",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6770749/image-xmas-public-domain-illustration",
+          "query": "sleigh",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "d2180363-9ed4-4f20-8199-88f76e60b665",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10191997/image-christmas-cartoon-illustrations",
+          "query": "reindeer clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "77db7ade-7b8c-45c3-9441-fd97328556ac",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10192363/vector-christmas-cartoon-illustrations",
+          "query": "reindeer clipart",
+          "license": "CC0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Jingle Bells Winter Wonderland: 3 Reindeer Jump!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Jingle Bells: Find the 3 Reindeer in the Snow!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Jingle Bells Sleigh Ride: Wave to 3 Reindeer!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
             "bang"
           ]
         }
