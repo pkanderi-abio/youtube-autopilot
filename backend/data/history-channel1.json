@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "jac caglianone",
     "Discovering Fiji's Secret Beaches: A Diving Adventure with Lauren Sanchez and Her Family",
     "Designing a luxurious cabin for Conor McGregor's private jet",
     "Chase Burns' Favorite Hidden Gems in Los Angeles' Surprising Outdoor Spaces",
@@ -199,16 +198,10 @@
     "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
     "The Town Where the Border Runs Through Living Rooms",
     "How Tesla Cast a Car's Rear Body in One Piece",
-    "What if a tiny black hole flew straight through you?"
+    "What if a tiny black hole flew straight through you?",
+    "Monaco Is Smaller Than Central Park"
   ],
   "videos": [
-    {
-      "title": "Rabbits Overrun Scottish Isle 1 to 100",
-      "url": "https://youtu.be/Jg1VpfebD8k",
-      "format": "long",
-      "publishedAt": "2026-08-14T16:56:46.019Z",
-      "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1"
-    },
     {
       "title": "The Smallest Country You Could Walk Across in 20 Minutes",
       "url": "https://youtu.be/vFBUXXI4468",
@@ -2599,6 +2592,188 @@
         },
         {
           "title": "A tiny black hole packs the energy of a bullet",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 40,000 People Live in a Country Smaller Than Central Park",
+      "url": "https://youtu.be/K5xFQ_NC1O4",
+      "format": "short",
+      "publishedAt": "2026-12-16T22:06:51.273Z",
+      "sourcePoolItem": "Monaco Is Smaller Than Central Park",
+      "pillar": "tinyPlaces",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 323513,
+          "kind": "video",
+          "user": "D-GM",
+          "pageUrl": "https://pixabay.com/videos/id-323513/",
+          "query": "Monaco coastline aerial photography",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 323512,
+          "kind": "video",
+          "user": "D-GM",
+          "pageUrl": "https://pixabay.com/videos/id-323512/",
+          "query": "Monaco coastline aerial",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5827630,
+          "kind": "video",
+          "user": "Charles Parker",
+          "pageUrl": "https://www.pexels.com/video/top-view-of-the-central-park-in-new-york-city-5827630/",
+          "query": "Central Park New York satellite view",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5827637,
+          "kind": "video",
+          "user": "Charles Parker",
+          "pageUrl": "https://www.pexels.com/video/view-of-central-park-of-new-york-city-5827637/",
+          "query": "Central Park New York satellite view",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 272513,
+          "kind": "video",
+          "user": "TungArt7",
+          "pageUrl": "https://pixabay.com/videos/id-272513/",
+          "query": "Central Park landscape aerial photography",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 272513,
+          "kind": "video",
+          "user": "TungArt7",
+          "pageUrl": "https://pixabay.com/videos/id-272513/",
+          "query": "Central Park landscape aerial photography",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 335735,
+          "kind": "video",
+          "user": "monirulislam_bd",
+          "pageUrl": "https://pixabay.com/videos/id-335735/",
+          "query": "dense apartment building Monaco",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 86718,
+          "kind": "video",
+          "user": "Simplyart4794",
+          "pageUrl": "https://pixabay.com/videos/id-86718/",
+          "query": "dense apartment building",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 311724,
+          "kind": "video",
+          "user": "u_0c9mot4ov8",
+          "pageUrl": "https://pixabay.com/videos/id-311724/",
+          "query": "modern skyscraper construction site",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 20053,
+          "kind": "video",
+          "user": "shlomi8153",
+          "pageUrl": "https://pixabay.com/videos/id-20053/",
+          "query": "modern skyscraper construction site",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 200003614,
+          "kind": "image",
+          "user": "Copernicus Sentinel-2 imagery, EK - GD DEFIS, EC - DG DEFIS, SPACETEC PARTNERS,",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Monaco%E2%80%99s_urbanised_coast_between_the_Maritime_Alps_and_the_sea_(P-070208-00-16).jpg",
+          "query": "Monaco coastal expansion land",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 200003614,
+          "kind": "image",
+          "user": "Copernicus Sentinel-2 imagery, EK - GD DEFIS, EC - DG DEFIS, SPACETEC PARTNERS,",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Monaco%E2%80%99s_urbanised_coast_between_the_Maritime_Alps_and_the_sea_(P-070208-00-16).jpg",
+          "query": "Monaco coastal expansion land",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 31660,
+          "kind": "video",
+          "user": "caelan",
+          "pageUrl": "https://pixabay.com/videos/id-31660/",
+          "query": "Monaco luxury waterfront harbor boats",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 323514,
+          "kind": "video",
+          "user": "D-GM",
+          "pageUrl": "https://pixabay.com/videos/id-323514/",
+          "query": "Monaco luxury waterfront harbor boats",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 39885,
+          "kind": "video",
+          "user": "AlexKopeykin",
+          "pageUrl": "https://pixabay.com/videos/id-39885/",
+          "query": "crowded city street overhead",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 39885,
+          "kind": "video",
+          "user": "AlexKopeykin",
+          "pageUrl": "https://pixabay.com/videos/id-39885/",
+          "query": "crowded city street overhead",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 40,000 People Live in a Country Smaller Than Central Park",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Monaco Fits Inside Central Park with Room to Spare",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Monaco Is Smaller Than New York's Central Park",
           "score": 4,
           "notes": [
             "over-30",
