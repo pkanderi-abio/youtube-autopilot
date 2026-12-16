@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T18:56:54.445Z",
+  "fetchedAt": "2026-12-16T01:46:24.080Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -2183,6 +2183,19 @@
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": 0,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/M2kraslSgKg",
+      "title": "Five Little Speckled Frogs Sit on the Warm Green Log!",
+      "format": "short",
+      "publishedAt": "2026-12-15T22:29:34.003Z",
+      "sourcePoolItem": "Five Little Speckled Frogs: Jump and Count",
+      "pillar": "countQuiz",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     }
   ]
