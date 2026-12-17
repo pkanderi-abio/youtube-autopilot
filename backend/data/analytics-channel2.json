@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T16:30:35.730Z",
+  "fetchedAt": "2026-12-17T12:08:16.906Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -2196,6 +2196,19 @@
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": 0,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/dLPeRcu6PCY",
+      "title": "Jingle Bells Winter Wonderland: 3 Reindeer Jump!",
+      "format": "short",
+      "publishedAt": "2026-12-16T21:31:42.525Z",
+      "sourcePoolItem": "Jingle Bells: Count the Reindeer",
+      "pillar": "seasonalRoutine",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     }
   ]

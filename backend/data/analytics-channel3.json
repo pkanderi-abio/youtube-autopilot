@@ -1,0 +1,28 @@
+{
+  "fetchedAt": "2026-12-17T12:08:17.280Z",
+  "videos": [
+    {
+      "url": "https://youtu.be/rITJonqa3SE",
+      "title": "The 2023 MIT study that unlocked Roman concrete secrets",
+      "format": "short",
+      "publishedAt": "2026-12-17T00:50:13.361Z",
+      "sourcePoolItem": "How Roman Concrete Repairs Its Own Cracks",
+      "pillar": "ancientEngineering",
+      "viewCount": 213,
+      "likeCount": 10,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzCXQ8nCCemcPsV10F4AaABAg",
+          "text": "Would you trust ancient Roman concrete formulas to build modern skyscrapers today?",
+          "publishedAt": "2026-12-17T00:50:13Z",
+          "likeCount": 1,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    }
+  ]
+}
