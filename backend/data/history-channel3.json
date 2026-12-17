@@ -1,6 +1,7 @@
 {
   "usedTopics": [
-    "How Roman Concrete Repairs Its Own Cracks"
+    "How Roman Concrete Repairs Its Own Cracks",
+    "Derinkuyu: The Underground City Carved Many Floors Deep"
   ],
   "videos": [
     {
@@ -187,6 +188,144 @@
         },
         {
           "title": "Why the Pantheon survived centuries without crumbling",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 500kg Stone Doors Protected Derinkuyu's City",
+      "url": "https://youtu.be/DH2UQKGOiuk",
+      "format": "short",
+      "publishedAt": "2026-12-17T22:44:19.167Z",
+      "sourcePoolItem": "Derinkuyu: The Underground City Carved Many Floors Deep",
+      "pillar": "lostCities",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 151054020,
+          "kind": "image",
+          "user": "Shiv suhane",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Ancient_classroom.jpg",
+          "query": "Derinkuyu underground city volcanic",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8309279,
+          "kind": "image",
+          "user": "Bjørn Christian Tørrissen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City.JPG",
+          "query": "Derinkuyu underground city",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 37003841,
+          "kind": "video",
+          "user": "HÜSEYİN AVCI",
+          "pageUrl": "https://www.pexels.com/video/exploring-ancient-underground-tunnels-37003841/",
+          "query": "ancient underground city tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37003841,
+          "kind": "video",
+          "user": "HÜSEYİN AVCI",
+          "pageUrl": "https://www.pexels.com/video/exploring-ancient-underground-tunnels-37003841/",
+          "query": "ancient underground city tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37003841,
+          "kind": "video",
+          "user": "HÜSEYİN AVCI",
+          "pageUrl": "https://www.pexels.com/video/exploring-ancient-underground-tunnels-37003841/",
+          "query": "ancient underground city tunnel",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 52430174,
+          "kind": "image",
+          "user": "TobyJ",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Derinkuyu_door.jpg",
+          "query": "Derinkuyu",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 52430174,
+          "kind": "image",
+          "user": "TobyJ",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Derinkuyu_door.jpg",
+          "query": "Derinkuyu",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 127429872,
+          "kind": "image",
+          "user": "Joe Wallace",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_T%C3%BCrkiye.jpg",
+          "query": "Derinkuyu Byzantine underground",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 6599165,
+          "kind": "image",
+          "user": "Betül Balcı",
+          "pageUrl": "https://www.pexels.com/photo/stairs-in-stone-ancient-cave-6599165/",
+          "query": "Derinkuyu Byzantine underground chapel space",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 181583,
+          "kind": "video",
+          "user": "Monk_Vadim",
+          "pageUrl": "https://pixabay.com/videos/id-181583/",
+          "query": "dark underground cave",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 287816,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-287816/",
+          "query": "dark underground cave",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 500kg Stone Doors Protected Derinkuyu's City",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside Derinkuyu: The 18-Level Underground City",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The Subterranean Metropolis Hidden Under Cappadocia",
           "score": 4,
           "notes": [
             "over-30",
