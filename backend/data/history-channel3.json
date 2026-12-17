@@ -1,0 +1,199 @@
+{
+  "usedTopics": [
+    "How Roman Concrete Repairs Its Own Cracks"
+  ],
+  "videos": [
+    {
+      "title": "The 2023 MIT study that unlocked Roman concrete secrets",
+      "url": "https://youtu.be/rITJonqa3SE",
+      "format": "short",
+      "publishedAt": "2026-12-17T00:50:13.361Z",
+      "sourcePoolItem": "How Roman Concrete Repairs Its Own Cracks",
+      "pillar": "ancientEngineering",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 99896474,
+          "kind": "image",
+          "user": "Mike McBey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_Pantheon,_Rome_(46888203514).jpg",
+          "query": "Pantheon Roman concrete",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 112986437,
+          "kind": "image",
+          "user": "Deb Nystrom from Ann Arbor, Michigan, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pantheon_interior_(32547903128).jpg",
+          "query": "Pantheon Roman concrete",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 1136245,
+          "kind": "image",
+          "user": "Anthony M. from Rome, Italy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pantheon_05.jpg",
+          "query": "Pantheon interior dome oculus concrete",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 99893965,
+          "kind": "image",
+          "user": "Mike McBey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Pantheon,_Rome._Let_there_be_light._(39612989654).jpg",
+          "query": "Pantheon interior dome oculus concrete",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 172469,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-172469/",
+          "query": "Roman Forum ancient concrete foundation ruins",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 56459,
+          "kind": "video",
+          "user": "Secco60",
+          "pageUrl": "https://pixabay.com/videos/id-56459/",
+          "query": "Roman Forum",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 99057,
+          "kind": "video",
+          "user": "TRAPHITHO",
+          "pageUrl": "https://pixabay.com/videos/id-99057/",
+          "query": "weathered Roman concrete texture crack",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 99057,
+          "kind": "video",
+          "user": "TRAPHITHO",
+          "pageUrl": "https://pixabay.com/videos/id-99057/",
+          "query": "weathered Roman concrete texture crack",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 215484,
+          "kind": "video",
+          "user": "xBriantcx",
+          "pageUrl": "https://pixabay.com/videos/id-215484/",
+          "query": "concrete surface water droplets macro",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 27285,
+          "kind": "video",
+          "user": "RoyBuri",
+          "pageUrl": "https://pixabay.com/videos/id-27285/",
+          "query": "concrete surface water droplets macro",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 99896474,
+          "kind": "image",
+          "user": "Mike McBey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Inside_the_Pantheon,_Rome_(46888203514).jpg",
+          "query": "Pantheon Roman concrete",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 10273548,
+          "kind": "image",
+          "user": "CreativeCanvasDesign",
+          "pageUrl": "https://pixabay.com/vectors/pantheon-rome-sunset-10273548/",
+          "query": "Pantheon ancient concrete wall surface",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 90544,
+          "kind": "video",
+          "user": "thomasgiardina",
+          "pageUrl": "https://pixabay.com/videos/id-90544/",
+          "query": "Portus Roman concrete sea piers underwater",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 118274568,
+          "kind": "image",
+          "user": "MumblerJamie",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Granaries_Floor_01.jpg",
+          "query": "Portus",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 20051812,
+          "kind": "image",
+          "user": "27 1",
+          "pageUrl": "https://www.pexels.com/photo/stone-wall-on-sea-shore-20051812/",
+          "query": "Portus Roman concrete sea piers underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 215484,
+          "kind": "video",
+          "user": "xBriantcx",
+          "pageUrl": "https://pixabay.com/videos/id-215484/",
+          "query": "concrete surface water droplets macro",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 17394002,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Old_concrete_testing_laboratory_near_Las_Vegas,_Nevada.%22_-_NARA_-_293637.jpg",
+          "query": "concrete testing laboratory",
+          "license": "Public domain"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "The 2023 MIT study that unlocked Roman concrete secrets",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 2,000-year-old Roman concrete heals its own cracks",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why the Pantheon survived centuries without crumbling",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    }
+  ]
+}
