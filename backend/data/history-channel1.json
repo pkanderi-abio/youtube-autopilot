@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Designing a luxurious cabin for Conor McGregor's private jet",
     "Chase Burns' Favorite Hidden Gems in Los Angeles' Surprising Outdoor Spaces",
     "Exploring the Dark Side of Mexico's Ancient Ruins",
     "Exploring NYC's Best Weather-Resistant Cafes for a Perfect Winter Day Out",
@@ -199,16 +198,10 @@
     "How Tesla Cast a Car's Rear Body in One Piece",
     "What if a tiny black hole flew straight through you?",
     "Monaco Is Smaller Than Central Park",
-    "Why Airplane Windows Have a Tiny Hole in Them"
+    "Why Airplane Windows Have a Tiny Hole in Them",
+    "At Point Nemo the Nearest People Are Often Astronauts Overhead"
   ],
   "videos": [
-    {
-      "title": "Quinault Rainforest's Sideways Trees",
-      "url": "https://youtu.be/BrxjN-p36CA",
-      "format": "long",
-      "publishedAt": "2026-08-17T17:46:42.152Z",
-      "sourcePoolItem": "The Forest Where Every Tree Grows Sideways"
-    },
     {
       "title": "Tiny Nation You Can Walk Across in 20 Minutes",
       "url": "https://youtu.be/mDZozTLpyd8",
@@ -2895,6 +2888,151 @@
         },
         {
           "title": "Why Airplane Windows Have a Tiny Hole",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Astronauts Are Closer Than Land at Point Nemo",
+      "url": "https://youtu.be/wT2CF07WcoY",
+      "format": "short",
+      "publishedAt": "2026-12-17T18:51:23.596Z",
+      "sourcePoolItem": "At Point Nemo the Nearest People Are Often Astronauts Overhead",
+      "pillar": "extremeNature",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 92176098,
+          "kind": "video",
+          "user": "Video frames: NASA / Sound track: Scott Buckley",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NEOWISE_from_the_International_space_station.webm",
+          "query": "International Space Station orbit",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 143036171,
+          "kind": "video",
+          "user": "NASA Johnson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:International_Space_Station_Marks_100,000_Orbits_of_Earth.webm",
+          "query": "International Space Station orbit",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 207755,
+          "kind": "video",
+          "user": "SkyScapeDrone",
+          "pageUrl": "https://pixabay.com/videos/id-207755/",
+          "query": "vast open ocean horizon",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 50643,
+          "kind": "video",
+          "user": "daniloriba",
+          "pageUrl": "https://pixabay.com/videos/id-50643/",
+          "query": "vast open ocean horizon",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 129181,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-129181/",
+          "query": "cargo ship empty ocean water surface",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 209900,
+          "kind": "video",
+          "user": "Evgeniy__Mironov",
+          "pageUrl": "https://pixabay.com/videos/id-209900/",
+          "query": "cargo ship calm sea",
+          "license": ""
+        },
+        {
+          "provider": "nasa",
+          "id": "iss073e0767188",
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://images-assets.nasa.gov/image/iss073e0767188/iss073e0767188~medium.jpg",
+          "query": "International Space Station above",
+          "license": "Public domain"
+        },
+        {
+          "provider": "nasa",
+          "id": "iss073e0767188",
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://images-assets.nasa.gov/image/iss073e0767188/iss073e0767188~medium.jpg",
+          "query": "International Space Station above",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 92176098,
+          "kind": "video",
+          "user": "Video frames: NASA / Sound track: Scott Buckley",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NEOWISE_from_the_International_space_station.webm",
+          "query": "International Space Station orbit",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 83628,
+          "kind": "video",
+          "user": "11514282",
+          "pageUrl": "https://pixabay.com/videos/id-83628/",
+          "query": "International Space Station solar panel array",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 13864,
+          "kind": "video",
+          "user": "tmeier1964",
+          "pageUrl": "https://pixabay.com/videos/id-13864/",
+          "query": "Point Nemo deep ocean current",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 13864,
+          "kind": "video",
+          "user": "tmeier1964",
+          "pageUrl": "https://pixabay.com/videos/id-13864/",
+          "query": "Point Nemo deep ocean current",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Astronauts Are Closer Than Land at Point Nemo",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "At Point Nemo Your Closest Humans Are Astronauts",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Point Nemo Is Closer to Space Than Any Land",
           "score": 4,
           "notes": [
             "over-30",
