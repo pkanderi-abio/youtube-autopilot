@@ -92,6 +92,7 @@ async function resolveTopic(channel, history, topicArg) {
       angle: '',
       hook: forcedItem?.hook || '',
       sourcePoolItem: forcedItem ? forced : null,
+      audio: forcedItem?.audio || '',
       pillar: forcedItem?.pillar || '',
       part: 1,
       trend: null
@@ -187,7 +188,9 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     console.log('[1/8] discovering topic...');
     topicInfo = await resolveTopic(channel, history, topicArg);
 
-    const nursery = channel.contentStyle === 'babyLearning' ? await resolveNurseryAudio(topicInfo.sourcePoolItem) : null;
+    const nursery = channel.contentStyle === 'babyLearning'
+      ? await resolveNurseryAudio(topicInfo.audio || topicInfo.sourcePoolItem || topicInfo.topic)
+      : null;
 
     const shortVariant = chooseShortVariant(channel, history);
     channel.shortVariant = shortVariant;
@@ -210,6 +213,9 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     const checked = await factCheckPackage(channel, script, seo, { knownFact: topicInfo.hook });
     Object.assign(script, checked.script);
     Object.assign(seo, checked.seo);
+    if (nursery?.license && /by/i.test(nursery.license) && nursery.sourceUrl) {
+      seo.description = `${seo.description || ''}\n\nAudio attribution (${nursery.license}): ${nursery.sourceUrl}`.trim();
+    }
     if (seo.title !== prevTitle) {
       seo.title = fixAllCapsTitle(seo.title);
       const recentTitles = (history.videos || []).slice(-15).map((v) => v.title);

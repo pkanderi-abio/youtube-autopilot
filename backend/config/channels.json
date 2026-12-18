@@ -337,7 +337,7 @@
     {
       "id": "channel2",
       "name": "Storytime Fables",
-      "niche": "tiny cartoon stories for toddlers (ages 2-5) with one recurring cast (Pip the toddler, Dot the dinosaur, Toothy the tooth, Bella the bunny and silly Germy). Each Short is one problem-then-fix story about an everyday healthy habit (brushing teeth, washing hands, sharing, bedtime, eating vegetables, small boo-boos) with counting 1-10 or colors learned along the way. Warm, cheerful, highly repetitive, direct address to the child",
+      "niche": "sing-along nursery rhymes for babies and toddlers (ages 1-4) starring our cartoon cast (Pip the toddler, Dot the dinosaur, Toothy the tooth, Bella the bunny and silly Germy). Each video pairs a classic public-domain nursery rhyme song with cheerful cartoon scenes acting out the lyrics and teaching counting, colors, animals, and gentle habits.",
       "format": "long",
       "voice": "en-US-AvaMultilingualNeural",
       "voiceRate": "+3%",
@@ -351,261 +351,288 @@
       "categoryId": "1",
       "tags": [
         "kids songs",
-        "healthy habits for kids",
-        "brush your teeth",
+        "nursery rhymes",
+        "sing along",
+        "toddler songs",
         "learn to count 1-10",
         "colors for kids",
         "toddler learning",
-        "nursery rhymes",
         "cartoon for kids"
       ],
       "topicPool": [
         {
-          "topic": "Count to 10 While Brushing Teeth with Toothy",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Twinkle Twinkle Little Star Sing-Along with Pip and Dot",
+          "pillar": "bedtimeLullabies",
+          "audio": "twinkle-twinkle-little-star.ogg",
+          "hook": "Classic lullaby sung with full lyrics while Pip and Dot count bright stars before sleep."
         },
         {
-          "topic": "Count the Soap Bubbles While Washing Hands",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Twinkle Twinkle Little Star: Bedtime Colors in the Sky",
+          "pillar": "bedtimeLullabies",
+          "audio": "twinkle-twinkle-little-star.ogg",
+          "hook": "Classic bedtime rhyme with Bella and Pip spotting colorful stars at night."
         },
         {
-          "topic": "Dot the Dino Counts Apples for a Healthy Snack",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Old MacDonald Had a Farm Sing-Along with Bella",
+          "pillar": "animalCountingRhymes",
+          "audio": "old-macdonald-had-a-farm.ogg",
+          "hook": "Traditional farm animal song while Bella and Dot visit friendly farm animals."
         },
         {
-          "topic": "Count 5 Toothbrush Scrubs Before Bed",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Old MacDonald Had a Farm: Count the Animals with Pip",
+          "pillar": "animalCountingRhymes",
+          "audio": "old-macdonald-had-a-farm.ogg",
+          "hook": "Classic farm sing-along counting animals with Pip and Dot."
         },
         {
-          "topic": "Count Carrots with Bella the Bunny",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Mary Had a Little Lamb Sing-Along at the Park",
+          "pillar": "animalCountingRhymes",
+          "audio": "mary-had-a-little-lamb.ogg",
+          "hook": "Classic rhyme sung while Pip, Bella, and Dot play outside on a sunny day."
         },
         {
-          "topic": "Bedtime Countdown 5 4 3 2 1",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Mary Had a Little Lamb: White Fleece and Happy Friends",
+          "pillar": "animalCountingRhymes",
+          "audio": "mary-had-a-little-lamb.ogg",
+          "hook": "Playful sing-along celebrating kindness and sharing with friends."
         },
         {
-          "topic": "Count the Germs as They Wash Away",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "The Alphabet Song Sing-Along with Pip and Dot",
+          "pillar": "classicRhymes",
+          "audio": "the-alphabet-song.ogg",
+          "hook": "Classic ABC song with Pip, Dot, and Bella holding colorful books and blocks."
         },
         {
-          "topic": "Count Bananas at Snack Time",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "ABC Song: Learn Letters and Colors with Toothy",
+          "pillar": "classicRhymes",
+          "audio": "the-alphabet-song.ogg",
+          "hook": "Alphabet sing-along paired with bright blocks and snacks."
         },
         {
-          "topic": "Count Rubber Ducks in the Bath",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Hot Cross Buns Sing-Along at Snack Time",
+          "pillar": "classicRhymes",
+          "audio": "hot-cross-buns.ogg",
+          "hook": "Classic baking rhyme with Dot and Bella sharing warm treats in the kitchen."
         },
         {
-          "topic": "Count Shoes When Getting Dressed",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Hot Cross Buns: Count 1, 2, 3 Snacks with Pip",
+          "pillar": "classicRhymes",
+          "audio": "hot-cross-buns.ogg",
+          "hook": "Traditional rhyme counting snacks in the kitchen before brushing teeth with Toothy."
         },
         {
-          "topic": "Count Broccoli Trees on the Plate",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "London Bridge Is Falling Down: Block Tower Song",
+          "pillar": "classicRhymes",
+          "audio": "london-bridge-is-falling-down.ogg",
+          "hook": "Classic song while Pip and Dot build colorful toy bridges and clean up blocks."
         },
         {
-          "topic": "Count Cups of Water on a Sunny Day",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "London Bridge Is Falling Down: Colors of the Bridge",
+          "pillar": "classicRhymes",
+          "audio": "london-bridge-is-falling-down.ogg",
+          "hook": "Playful sing-along building red, blue, and yellow block bridges."
         },
         {
-          "topic": "Count the Stars Before Sleep",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Itsy Bitsy Spider Sing-Along on a Rainy Day",
+          "pillar": "animalCountingRhymes",
+          "audio": "itsy-bitsy-spider.ogg",
+          "hook": "Classic spider rhyme with Pip and Bella watching the rain and bright sunshine."
         },
         {
-          "topic": "Count Blocks While Cleaning Up Toys",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Itsy Bitsy Spider: Wash Hands After Outdoor Play",
+          "pillar": "animalCountingRhymes",
+          "audio": "itsy-bitsy-spider.ogg",
+          "hook": "Traditional spider song paired with sunny outdoor play and handwashing."
         },
         {
-          "topic": "Count Birthday Balloons Then Brush After Cake",
-          "pillar": "habitCount",
-          "hook": ""
+          "topic": "Pop Goes the Weasel Sing-Along with Balloon Pop",
+          "pillar": "classicRhymes",
+          "audio": "pop-goes-the-weasel.ogg",
+          "hook": "Bouncy nursery song with Pip, Bella, and colorful balloons at the park."
         },
         {
-          "topic": "Oh No! Dot the Dino Has a Wobbly Tooth",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Pop Goes the Weasel: Playroom Toy Surprise",
+          "pillar": "classicRhymes",
+          "audio": "pop-goes-the-weasel.ogg",
+          "hook": "Cheerful playroom sing-along with blocks, balls, and balloons."
         },
         {
-          "topic": "Too Much Candy! Toothy Needs a Brush",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Little Bo Peep Sing-Along: Find the Lost Sheep",
+          "pillar": "animalCountingRhymes",
+          "audio": "little-bo-peep.ogg",
+          "hook": "Classic rhyme sung while Bella and Pip look through the park for fluffy sheep."
         },
         {
-          "topic": "Ouch! Pip Falls Down and Gets a Bandage",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Little Bo Peep: Count Sheep Before Bedtime",
+          "pillar": "bedtimeLullabies",
+          "audio": "little-bo-peep.ogg",
+          "hook": "Gentle bedtime sing-along counting sheep with Pip and Dot."
         },
         {
-          "topic": "Sharing Is Caring: One Ice Cream for Two Friends",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Three Blind Mice: Count 1, 2, 3 Sing-Along",
+          "pillar": "animalCountingRhymes",
+          "audio": "three-blind-mice.ogg",
+          "hook": "Classic counting rhyme with Pip and Dot counting to 3 in the kitchen."
         },
         {
-          "topic": "Germy Hides on Dirty Hands",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Three Blind Mice: Playful Chase in the Kitchen",
+          "pillar": "animalCountingRhymes",
+          "audio": "three-blind-mice.ogg",
+          "hook": "Traditional rhyme turned into a cheerful kitchen sing-along."
         },
         {
-          "topic": "Pip Does Not Want to Go to Bed",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Row Row Row Your Boat Sing-Along at the Beach",
+          "pillar": "classicRhymes",
+          "audio": "row-row-row-your-boat.ogg",
+          "hook": "Classic rowing song with Pip, Dot, and Bella splashing by the sunny water."
         },
         {
-          "topic": "Bella Will Not Eat Her Vegetables",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Row Row Row Your Boat: Bath Time Rubber Ducks",
+          "pillar": "bedtimeLullabies",
+          "audio": "row-row-row-your-boat.ogg",
+          "hook": "Gentle bath-time sing-along with rubber ducks and soap bubbles."
         },
         {
-          "topic": "Dot Forgets to Wash Hands Before Lunch",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Baa Baa Black Sheep: Count 3 Bags of Wool",
+          "pillar": "animalCountingRhymes",
+          "audio": "baa-baa-black-sheep.ogg",
+          "hook": "Classic counting rhyme teaching 1, 2, 3 with Pip and Bella."
         },
         {
-          "topic": "Pip Learns to Say Please and Thank You",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Baa Baa Black Sheep: Warm Clothes for a Snowy Day",
+          "pillar": "animalCountingRhymes",
+          "audio": "baa-baa-black-sheep.ogg",
+          "hook": "Traditional wool rhyme paired with cozy winter fun in the snow."
         },
         {
-          "topic": "Clean Up the Toys with Pip and Dot",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Frere Jacques Morning Wake-Up Song",
+          "pillar": "bedtimeLullabies",
+          "audio": "frere-jacques.ogg",
+          "hook": "Classic wake-up bell song with Pip waking up and brushing teeth with Toothy."
         },
         {
-          "topic": "Rainy Day: Stay Dry with an Umbrella",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Frere Jacques: Gentle Bedtime Bells with Dot",
+          "pillar": "bedtimeLullabies",
+          "audio": "frere-jacques.ogg",
+          "hook": "Soft bedtime sing-along helping Dot the Dino get ready for sleep."
         },
         {
-          "topic": "Sneeze Into Your Elbow and Germy Goes Away",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Pease Porridge Hot: Kitchen Mealtime Song",
+          "pillar": "classicRhymes",
+          "audio": "pease-porridge-hot.ogg",
+          "hook": "Classic clapping rhyme with Pip and Dot enjoying healthy warm meals."
         },
         {
-          "topic": "Morning Routine: Wake Up, Brush and Get Dressed",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Pease Porridge Hot: Count 9 Days in the Pot",
+          "pillar": "classicRhymes",
+          "audio": "pease-porridge-hot.ogg",
+          "hook": "Traditional kitchen counting rhyme with healthy fruits and veggies."
         },
         {
-          "topic": "Snowy Day: Put On Warm Clothes",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Three Little Kittens Lost Their Mittens",
+          "pillar": "animalCountingRhymes",
+          "audio": "three-little-kittens.ogg",
+          "hook": "Classic rhyme about finding clothes, staying tidy, and washing up."
         },
         {
-          "topic": "Sunny Beach Day: Hat, Shade and Water",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Three Little Kittens: Snowy Day Warm Mittens",
+          "pillar": "animalCountingRhymes",
+          "audio": "three-little-kittens.ogg",
+          "hook": "Winter sing-along with Pip and Bella bundling up in the snow."
         },
         {
-          "topic": "Potty Time with Pip",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Tom Tom the Piper's Son Sing-Along",
+          "pillar": "classicRhymes",
+          "audio": "tom-tom-the-pipers-son.ogg",
+          "hook": "Traditional upbeat rhyme with Pip playing cheerfully in the playroom."
         },
         {
-          "topic": "Taking Turns on the Slide at the Park",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Tom Tom the Piper's Son: Sharing Snacks with Friends",
+          "pillar": "classicRhymes",
+          "audio": "tom-tom-the-pipers-son.ogg",
+          "hook": "Playful song reminding toddlers to share treats and brush after snacks."
         },
         {
-          "topic": "Saying Sorry When Bella Is Sad",
-          "pillar": "habitStory",
-          "hook": ""
+          "topic": "Doctor Foster Went to Gloucester in the Rain",
+          "pillar": "classicRhymes",
+          "audio": "doctor-foster.ogg",
+          "hook": "Classic rainy-day rhyme with Pip holding a bright umbrella over puddles."
         },
         {
-          "topic": "Learn Colors with Toothbrushes",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Doctor Foster: Splash in Puddles Then Dry Off",
+          "pillar": "classicRhymes",
+          "audio": "doctor-foster.ogg",
+          "hook": "Playful puddle song with shoes, umbrellas, and happy endings."
         },
         {
-          "topic": "Rainbow Fruit Snack: Learn Colors",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Ding Dong Bell Sing-Along: Rescue the Kitty",
+          "pillar": "classicRhymes",
+          "audio": "ding-dong-bell.ogg",
+          "hook": "Traditional rhyme about kindness and helping friends at the park."
         },
         {
-          "topic": "Learn Colors with Balloons at the Park",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Ding Dong Bell: Playroom Bell Song with Bella",
+          "pillar": "classicRhymes",
+          "audio": "ding-dong-bell.ogg",
+          "hook": "Cheerful bell sing-along with Bella and Pip."
         },
         {
-          "topic": "Color Blocks Clean-Up Time",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Wee Willie Winkie: Bedtime Pajamas Song",
+          "pillar": "bedtimeLullabies",
+          "audio": "wee-willie-winkie.ogg",
+          "hook": "Classic bedtime rhyme helping Pip and Dot wind down for sleep at night."
         },
         {
-          "topic": "Learn Colors with Ice Cream Scoops",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Wee Willie Winkie: Brush Teeth and Go to Sleep",
+          "pillar": "bedtimeLullabies",
+          "audio": "wee-willie-winkie.ogg",
+          "hook": "Nighttime sing-along with Toothy before bedtime under the stars."
         },
         {
-          "topic": "Healthy or Not? Apple or Candy",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Aiken Drum Sing-Along: Silly Moon Man",
+          "pillar": "bedtimeLullabies",
+          "audio": "aiken-drum.ogg",
+          "hook": "Traditional whimsical moon rhyme with Pip, Dot, and starry skies."
         },
         {
-          "topic": "Big and Small with Dot the Dino",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Aiken Drum: Fruit and Veggie Shapes Song",
+          "pillar": "classicRhymes",
+          "audio": "aiken-drum.ogg",
+          "hook": "Playful nursery song pairing food shapes and colors with cartoon friends."
         },
         {
-          "topic": "Learn Colors with Beach Balls",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Sur le pont d'Avignon Dance-Along Song",
+          "pillar": "classicRhymes",
+          "audio": "sur-le-pont-davignon.ogg",
+          "hook": "Classic round-dance nursery song with Pip, Dot, and Bella dancing at the park."
         },
         {
-          "topic": "Count and Color Holiday Presents",
-          "pillar": "colorsShapes",
-          "hook": ""
-        },
-        {
-          "topic": "Holiday Cookies, Then Brush Your Teeth",
-          "pillar": "colorsShapes",
-          "hook": ""
-        },
-        {
-          "topic": "New Year Countdown 10 to 1 with Friends",
-          "pillar": "colorsShapes",
-          "hook": ""
-        },
-        {
-          "topic": "Hello Song: Meet Pip, Dot, Toothy and Bella",
-          "pillar": "colorsShapes",
-          "hook": ""
+          "topic": "Sur le pont d'Avignon: Park Friends Parade",
+          "pillar": "classicRhymes",
+          "audio": "sur-le-pont-davignon.ogg",
+          "hook": "Cheerful musical parade with the cartoon cast taking turns and dancing."
         }
       ],
       "pillars": [
         {
-          "id": "habitCount",
-          "label": "Habit + counting stories",
+          "id": "classicRhymes",
+          "label": "Classic nursery rhymes",
           "share": 0.45,
-          "search": "learn to count 1-10 brush your teeth kids song",
+          "search": "nursery rhyme sing along for toddlers",
           "playlistId": ""
         },
         {
-          "id": "habitStory",
-          "label": "Healthy habit stories",
+          "id": "animalCountingRhymes",
+          "label": "Animal and counting rhymes",
           "share": 0.35,
-          "search": "healthy habits for kids song",
+          "search": "animal counting nursery rhyme song for kids",
           "playlistId": ""
         },
         {
-          "id": "colorsShapes",
-          "label": "Colors, shapes and snacks",
+          "id": "bedtimeLullabies",
+          "label": "Bedtime and playful rhymes",
           "share": 0.2,
-          "search": "learn colors for kids song",
+          "search": "bedtime lullaby kids song nursery rhyme",
           "playlistId": ""
         }
       ],

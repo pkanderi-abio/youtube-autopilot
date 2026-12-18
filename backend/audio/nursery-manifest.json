@@ -76,6 +76,76 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Row,_Row,_Row_Your_Boat.ogg",
       "license": "public-domain",
       "durationSeconds": 7
+    },
+    {
+      "topic": "Baa Baa Black Sheep",
+      "filename": "baa-baa-black-sheep.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baa,_Baa,_Blacksheep.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 24
+    },
+    {
+      "topic": "Frere Jacques",
+      "filename": "frere-jacques.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fr%C3%A8re_Jacques.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 16
+    },
+    {
+      "topic": "Pease Porridge Hot",
+      "filename": "pease-porridge-hot.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pease_Porridge_Hot.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 16
+    },
+    {
+      "topic": "Three Little Kittens",
+      "filename": "three-little-kittens.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Little_Kittens.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 30
+    },
+    {
+      "topic": "Tom Tom the Pipers Son",
+      "filename": "tom-tom-the-pipers-son.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tom,_Tom,_the_Piper%27s_Son.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 8
+    },
+    {
+      "topic": "Doctor Foster",
+      "filename": "doctor-foster.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Doctor_Foster.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 11
+    },
+    {
+      "topic": "Ding Dong Bell",
+      "filename": "ding-dong-bell.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ding_Dong_Bell.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 22
+    },
+    {
+      "topic": "Wee Willie Winkie",
+      "filename": "wee-willie-winkie.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wee_Willie_Winkie.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 68
+    },
+    {
+      "topic": "Aiken Drum",
+      "filename": "aiken-drum.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aiken_Drum.ogg",
+      "license": "CC-BY-SA-3.0",
+      "durationSeconds": 64
+    },
+    {
+      "topic": "Sur le pont d Avignon",
+      "filename": "sur-le-pont-davignon.ogg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sur_le_pont_d%27Avignon.ogg",
+      "license": "CC-BY-3.0",
+      "durationSeconds": 38
     }
   ]
 }
