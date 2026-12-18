@@ -5,13 +5,14 @@
       "filename": "twinkle-twinkle-little-star.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Twinkle_Twinkle_Little_Star_-_sung_with_full_lyrics.ogg",
       "license": "public-domain",
-      "durationSeconds": 125
+      "durationSeconds": 125,
+      "vocals": true
     },
     {
       "topic": "Old MacDonald Had a Farm",
       "filename": "old-macdonald-had-a-farm.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_McDonald_Had_a_Farm.ogg",
-      "license": "public-domain",
+      "license": "CC-BY-SA-3.0",
       "durationSeconds": 32
     },
     {
@@ -19,41 +20,42 @@
       "filename": "mary-had-a-little-lamb.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mary_Had_a_Little_Lamb.ogg",
       "license": "public-domain",
-      "durationSeconds": 23
+      "durationSeconds": 23,
+      "vocals": true
     },
     {
       "topic": "The Alphabet Song with Animal Friends",
       "filename": "the-alphabet-song.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alphabet_song.ogg",
-      "license": "public-domain",
+      "license": "CC-BY-SA-3.0",
       "durationSeconds": 24
     },
     {
       "topic": "Hot Cross Buns",
       "filename": "hot-cross-buns.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hot_Cross_Buns.ogg",
-      "license": "public-domain",
+      "license": "CC-BY-SA-3.0",
       "durationSeconds": 8
     },
     {
       "topic": "London Bridge Is Falling Down",
       "filename": "london-bridge-is-falling-down.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_Bridge_Is_Falling_Down.ogg",
-      "license": "public-domain",
+      "license": "CC-BY-SA-3.0",
       "durationSeconds": 15
     },
     {
       "topic": "Itsy Bitsy Spider",
       "filename": "itsy-bitsy-spider.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Itsy_Bitsy_Spider.ogg",
-      "license": "public-domain",
+      "license": "CC-BY-SA-3.0",
       "durationSeconds": 18
     },
     {
       "topic": "Pop Goes the Weasel",
       "filename": "pop-goes-the-weasel.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pop_Goes_the_Weasel.ogg",
-      "license": "public-domain",
+      "license": "CC-BY-SA-3.0",
       "durationSeconds": 11
     },
     {
@@ -67,14 +69,14 @@
       "topic": "Three Blind Mice",
       "filename": "three-blind-mice.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Blind_Mice.ogg",
-      "license": "public-domain",
+      "license": "CC-BY-SA-3.0",
       "durationSeconds": 23
     },
     {
       "topic": "Row Row Row Your Boat",
       "filename": "row-row-row-your-boat.ogg",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Row,_Row,_Row_Your_Boat.ogg",
-      "license": "public-domain",
+      "license": "CC-BY-SA-3.0",
       "durationSeconds": 7
     },
     {

@@ -198,11 +198,11 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
 
     setUsageStage('script');
     console.log('[2/8] generating script...');
-    const sungSceneCount = nursery
+    const sungSceneCount = channel.sungOnly && nursery
       ? Math.round((NURSERY_TARGET_DURATION[channel.format] || 50) / SECONDS_PER_SUNG_SCENE)
       : 0;
     const script = await generateScript(channel, topicInfo, { sungSceneCount });
-    console.log(`   -> ${script.scenes.length} scenes${script.narration ? `, ${script.narration.split(/\s+/).length} words` : ' (sung track)'}`);
+    console.log(`   -> ${script.scenes.length} scenes${script.narration ? `, ${script.narration.split(/\s+/).length} words` : ''}`);
 
     setUsageStage('seo');
     console.log('[3/8] optimizing SEO...');
@@ -213,7 +213,8 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     const checked = await factCheckPackage(channel, script, seo, { knownFact: topicInfo.hook });
     Object.assign(script, checked.script);
     Object.assign(seo, checked.seo);
-    if (nursery?.license && /by/i.test(nursery.license) && nursery.sourceUrl) {
+    const usedNursery = nursery && (sungSceneCount > 0 || !nursery.vocals);
+    if (usedNursery && nursery.license && /by/i.test(nursery.license) && nursery.sourceUrl) {
       seo.description = `${seo.description || ''}\n\nAudio attribution (${nursery.license}): ${nursery.sourceUrl}`.trim();
     }
     if (seo.title !== prevTitle) {

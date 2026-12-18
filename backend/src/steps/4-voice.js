@@ -12,7 +12,7 @@ import { mapLimit } from '../lib/retry.js';
 const VOICE_CONCURRENCY = 3;
 
 export async function generateVoice(channel, script, workDir, { nursery, keep } = {}) {
-  if (nursery) {
+  if (nursery && script.sung) {
     const total = NURSERY_TARGET_DURATION[channel.format] || NURSERY_TARGET_DURATION.short;
     const mp3 = path.join(workDir, 'voice.mp3');
     const out = path.join(workDir, 'voice.m4a');
@@ -38,5 +38,10 @@ export async function generateVoice(channel, script, workDir, { nursery, keep } 
   });
   const providers = new Set(results.map((r) => r.provider));
   const speech = results.reduce((sum, r) => sum + r.duration, 0);
-  return { duration: speech, provider: [...providers].join('+') || 'edge', sung: false };
+  return {
+    duration: speech,
+    provider: [...providers].join('+') || 'edge',
+    sung: false,
+    nursery: nursery && !nursery.vocals ? nursery : null
+  };
 }
