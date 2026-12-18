@@ -146,7 +146,8 @@
     "Count to 10 While Brushing Teeth with Toothy",
     "Ouch! Pip Falls Down and Gets a Bandage",
     "Count the Soap Bubbles While Washing Hands",
-    "London Bridge Is Falling Down: Block Tower Song"
+    "London Bridge Is Falling Down: Block Tower Song",
+    "Three Blind Mice: Count 1, 2, 3 Little Mice"
   ],
   "videos": [
     {
@@ -2599,6 +2600,374 @@
             "over-30",
             "noun",
             "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Three Blind Mice: Count 3 Tiny Mice Playing in the Kitchen!",
+      "url": "https://youtu.be/GJgSYiGCZ3s",
+      "format": "long",
+      "publishedAt": "2026-12-18T13:15:48.371Z",
+      "sourcePoolItem": "Three Blind Mice: Count 1, 2, 3 Little Mice",
+      "pillar": "animalCountingRhymes",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 1789585,
+          "kind": "image",
+          "user": "thejakesmith",
+          "pageUrl": "https://pixabay.com/vectors/animals-child-kids-fun-baby-1789585/",
+          "query": "mice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 575540,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/cheese-dairy-food-swiss-cheese-575540/",
+          "query": "cheese",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "021016ff-e52e-4998-9abf-40c7cd7e7f92",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10096117/vector-plant-leaf-cartoon",
+          "query": "clover clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 5856180,
+          "kind": "image",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/illustrations/cartoon-rhyme-nursery-children-5856180/",
+          "query": "mice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1296865,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/building-block-plastic-toy-red-1296865/",
+          "query": "block clipart",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37749138,
+          "kind": "image",
+          "user": "Nikolett Emmert",
+          "pageUrl": "https://www.pexels.com/photo/cute-multimammate-mice-in-glass-jar-37749138/",
+          "query": "mice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 576846,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/tree-log-fallen-cartoon-nature-576846/",
+          "query": "wooden clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2024457,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/firewood-forest-log-trapped-tree-2024457/",
+          "query": "wooden clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1299666,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/bowl-ceramic-china-spoon-1299666/",
+          "query": "spoon clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2113853,
+          "kind": "image",
+          "user": "mirandableijenberg",
+          "pageUrl": "https://pixabay.com/illustrations/beer-pong-red-solo-cup-plastic-2113853/",
+          "query": "cup clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 575367,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/cutting-board-knife-kitchen-tools-575367/",
+          "query": "wooden clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 297763,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/barn-farm-red-farm-house-297763/",
+          "query": "wooden clipart",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "a7af25cb-6a22-4efc-b082-8b48e5996ef6",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10096076/png-flower-plant",
+          "query": "clover clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 306914,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-bakery-bun-loaf-baguette-306914/",
+          "query": "bread",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 156608,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/flower-rose-plant-red-rose-156608/",
+          "query": "flower",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 153681,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/button-glossy-round-circle-grey-153681/",
+          "query": "button clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 25205,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-loaf-white-bread-25205/",
+          "query": "bread clipart",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38039339,
+          "kind": "image",
+          "user": "Julian Fernandez",
+          "pageUrl": "https://www.pexels.com/photo/white-mice-in-cage-with-a-feeding-dish-38039339/",
+          "query": "mice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 152162,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/rat-mouse-cheese-animal-mammal-152162/",
+          "query": "mouse",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1297090,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/cloth-construction-duster-rag-tool-1297090/",
+          "query": "cloth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 312012,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/mouse-white-mouse-field-animal-rat-312012/",
+          "query": "mouse",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34957067,
+          "kind": "image",
+          "user": "Susanne Jutzeler, suju-foto",
+          "pageUrl": "https://www.pexels.com/photo/festive-christmas-mice-in-snowy-scene-34957067/",
+          "query": "mice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 160450,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/cake-cartoon-food-pudding-happy-160450/",
+          "query": "spoon clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 158363,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/high-heel-shoe-red-heel-high-pump-158363/",
+          "query": "red shoe",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1294954,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/drum-instrument-music-musical-1294954/",
+          "query": "drum clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 151269,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/witch-wizard-hat-pointed-sorcerer-151269/",
+          "query": "hat clipart",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "021016ff-e52e-4998-9abf-40c7cd7e7f92",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10096117/vector-plant-leaf-cartoon",
+          "query": "clover clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 29556,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bowl-dish-pet-cat-plate-empty-29556/",
+          "query": "bowl",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 42939,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/feet-toes-pedicure-eyes-beauty-42939/",
+          "query": "toes",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 144988,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/teapot-kettle-boiler-water-heater-144988/",
+          "query": "teapot clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1539016,
+          "kind": "image",
+          "user": "Conmongt",
+          "pageUrl": "https://pixabay.com/illustrations/cradle-cot-infant-graphic-1539016/",
+          "query": "bed clipart",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "021016ff-e52e-4998-9abf-40c7cd7e7f92",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10096117/vector-plant-leaf-cartoon",
+          "query": "clover clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 312424,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bed-sheets-drawing-design-cot-312424/",
+          "query": "blanket clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7377436,
+          "kind": "image",
+          "user": "RosZie",
+          "pageUrl": "https://pixabay.com/illustrations/warm-welcome-mouse-welcome-7377436/",
+          "query": "mousehole",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34957069,
+          "kind": "image",
+          "user": "Susanne Jutzeler, suju-foto",
+          "pageUrl": "https://www.pexels.com/photo/whimsical-mice-dolls-on-snowy-branch-34957069/",
+          "query": "mice clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6747298,
+          "kind": "image",
+          "user": "Mollyroselee",
+          "pageUrl": "https://pixabay.com/illustrations/digital-graphicscat-clip-art-6747298/",
+          "query": "moon",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Three Blind Mice: Count 3 Tiny Mice Playing in the Kitchen!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Three Blind Mice: Find 3 Little Mice on the Wooden Bowl!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Three Blind Mice: Which Mouse is Hiding Near the Bread Rolls?",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "noun",
+            "quiz"
           ]
         }
       ]
