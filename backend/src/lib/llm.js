@@ -113,7 +113,8 @@ export async function completeJSON(prompt, {
   maxTokens = 1500,
   schema,
   images = [],
-  mock
+  mock,
+  chat = geminiChat
 } = {}) {
   if (MOCK) {
     if (!mock) throw new Error('MOCK_AI=1 but this call has no mock');
@@ -129,5 +130,13 @@ export async function completeJSON(prompt, {
   const messages = [{ role: 'system', content: system }, { role: 'user', content }];
   const options = { maxTokens, schema };
   // Keyed on the first choice of model, so running out of it keeps the answers.
-  return cached({ messages, options, model: geminiModels()[0] }, usage.stage, async () => parseJsonLoose(await geminiChat(messages, options)));
+  return cached({ messages, options, model: geminiModels()[0] }, usage.stage, async () => {
+    try {
+      return parseJsonLoose(await chat(messages, options));
+    } catch (error) {
+      if (!(error instanceof SyntaxError)) throw error;
+      console.warn(`[llm] invalid JSON (${error.message}) - retrying once`);
+      return parseJsonLoose(await chat(messages, options));
+    }
+  });
 }
