@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "The Red Card Heard Around the World: A Look at Quansah's Controversial Moment and Its Impact on Social Media",
     "Red Sox Nation's Best Kept Secret: How Pittsburgh's Weather Inspired a Baseball Legend's Comeback",
     "The Viral Fallout of GTA Online's Newest Heist: How It Reflects the Gaming Community's Love for High-Stakes Entertainment",
     "What the Recent NFL Top 100 List Says About the State of Quarterback Play in the League",
@@ -199,16 +198,10 @@
     "At Point Nemo the Nearest People Are Often Astronauts Overhead",
     "Why You Can't Open a Plane Door Mid-Flight",
     "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface",
-    "What Would Happen to a Person at the Bottom of the Mariana Trench"
+    "What Would Happen to a Person at the Bottom of the Mariana Trench",
+    "Saudi Arabia Is the Largest Country With No Permanent River"
   ],
   "videos": [
-    {
-      "title": "The Great Wall of China's Secret",
-      "url": "https://youtu.be/jct55f6dWkY",
-      "format": "short",
-      "publishedAt": "2026-08-21T14:40:29.361Z",
-      "sourcePoolItem": "The Great Wall of China Isn't Actually Visible From Space"
-    },
     {
       "title": "Indonesia's 7,000+ Islands",
       "url": "https://youtu.be/B7lPma7RHYE",
@@ -4454,6 +4447,169 @@
         },
         {
           "title": "What Happens to a Human Body at the Mariana Trench Floor",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Saudi Arabia Survives as the Largest Country With No Rivers",
+      "url": "https://youtu.be/CCuaO2dzdzw",
+      "format": "short",
+      "publishedAt": "2026-12-18T17:17:09.564Z",
+      "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
+      "pillar": "tinyPlaces",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 75457,
+          "kind": "video",
+          "user": "Abdullah-221",
+          "pageUrl": "https://pixabay.com/videos/id-75457/",
+          "query": "Saudi Arabia desert dunes aerial",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35593652,
+          "kind": "video",
+          "user": "Md Amir Umar",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-jeddah-cityscape-in-saudi-arabia-35593652/",
+          "query": "Saudi Arabia desert dunes aerial",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1542265,
+          "kind": "image",
+          "user": "Self made",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Concrete-waterline-tune.jpg",
+          "query": "water pipeline",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 1542265,
+          "kind": "image",
+          "user": "Self made",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Concrete-waterline-tune.jpg",
+          "query": "water pipeline",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 107628992,
+          "kind": "video",
+          "user": "Jo-Jo Eumerus",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Floodwater_pumping,_July_2021,_Bern.webm",
+          "query": "water pump",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 178079188,
+          "kind": "video",
+          "user": "Mrshaxas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Manual_piston_water_pump.webm",
+          "query": "water pump",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5845991,
+          "kind": "image",
+          "user": "Octal",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Desalination_plant_RAK.jpg",
+          "query": "desalination plant",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5845991,
+          "kind": "image",
+          "user": "Octal",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Desalination_plant_RAK.jpg",
+          "query": "desalination plant",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5845991,
+          "kind": "image",
+          "user": "Octal",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Desalination_plant_RAK.jpg",
+          "query": "desalination plant",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5845991,
+          "kind": "image",
+          "user": "Octal",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Desalination_plant_RAK.jpg",
+          "query": "desalination plant",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 91744,
+          "kind": "video",
+          "user": "KM007_",
+          "pageUrl": "https://pixabay.com/videos/id-91744/",
+          "query": "modern city skyline Saudi Arabia",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 296958,
+          "kind": "video",
+          "user": "engrahmad2653",
+          "pageUrl": "https://pixabay.com/videos/id-296958/",
+          "query": "modern city skyline Saudi Arabia",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 72837,
+          "kind": "video",
+          "user": "Stdudioray",
+          "pageUrl": "https://pixabay.com/videos/id-72837/",
+          "query": "solar farm Saudi Arabia desert",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 259949,
+          "kind": "video",
+          "user": "Blusunsolar22",
+          "pageUrl": "https://pixabay.com/videos/id-259949/",
+          "query": "solar farm Saudi Arabia desert",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Saudi Arabia Survives as the Largest Country With No Rivers",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Saudi Arabia Drains Ancient Underground Water to Survive",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Saudi Arabia Turns Seawater Into Drinking Water",
           "score": 4,
           "notes": [
             "over-30",
