@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Delft Sinks a Few Millimeters Every Year",
-      "url": "https://youtu.be/9L9byS8--A4",
-      "format": "short",
-      "publishedAt": "2026-08-20T22:30:49.997Z",
-      "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat"
-    },
-    {
       "title": "The Great Wall of China's Secret",
       "url": "https://youtu.be/jct55f6dWkY",
       "format": "short",
@@ -3765,6 +3758,702 @@
         },
         {
           "title": "How the Mariana Trench Squashes Air Spaces in Milliseconds",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why 1,000 Atmospheres Instantly Crushes You in Challenger Deep",
+      "url": "https://youtu.be/FzVMHUB6_Fk",
+      "format": "long",
+      "publishedAt": "2026-12-18T13:26:19.483Z",
+      "sourcePoolItem": "What Would Happen to a Person at the Bottom of the Mariana Trench",
+      "pillar": "whatIfBody",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 16133671,
+          "kind": "image",
+          "user": "Cross_section_of_mariana_trench.svg : Hussong, Fryer (1981), US government suppl",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cross_section_of_mariana_trench_He.jpg",
+          "query": "Mariana Trench",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 16133671,
+          "kind": "image",
+          "user": "Cross_section_of_mariana_trench.svg : Hussong, Fryer (1981), US government suppl",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cross_section_of_mariana_trench_He.jpg",
+          "query": "Mariana Trench",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 6840,
+          "kind": "video",
+          "user": "sbtlneet",
+          "pageUrl": "https://pixabay.com/videos/id-6840/",
+          "query": "human anatomy model underwater deep sea",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 37422,
+          "kind": "video",
+          "user": "Animateon",
+          "pageUrl": "https://pixabay.com/videos/id-37422/",
+          "query": "human anatomy model underwater deep sea",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 32267,
+          "kind": "video",
+          "user": "killy555",
+          "pageUrl": "https://pixabay.com/videos/id-32267/",
+          "query": "human anatomy model clinical overhead spot",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 84709,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-84709/",
+          "query": "human anatomy model clinical overhead spot",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 94791,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-94791/",
+          "query": "human anatomy model clinical overhead spot",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2712217,
+          "kind": "image",
+          "user": "kasiaczernik",
+          "pageUrl": "https://pixabay.com/photos/face-medical-model-profile-2712217/",
+          "query": "human anatomy model skeletal cross section",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 778069,
+          "kind": "image",
+          "user": "IAOM-US",
+          "pageUrl": "https://pixabay.com/photos/skeleton-hand-bones-anatomy-joint-778069/",
+          "query": "human anatomy model skeletal cross section",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 160835656,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shirah, NASA/GSFC/Horace",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Perpetual_Ocean_2-_Western_Boundary_Currents_(SVS5425_-_perpetual_ocean2_CLOSE_095_beauty_600m_and_below_2160p60).webm",
+          "query": "deep ocean",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 160835656,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - NASA/GSFC/Greg Shirah, NASA/GSFC/Horace",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Perpetual_Ocean_2-_Western_Boundary_Currents_(SVS5425_-_perpetual_ocean2_CLOSE_095_beauty_600m_and_below_2160p60).webm",
+          "query": "deep ocean",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 119969,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-119969/",
+          "query": "human anatomy model lungs glowing gas",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 85005,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-85005/",
+          "query": "human anatomy model lungs glowing gas",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6851,
+          "kind": "video",
+          "user": "sbtlneet",
+          "pageUrl": "https://pixabay.com/videos/id-6851/",
+          "query": "human anatomy model lung alveoli macro",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8115432,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/a-human-anatomy-mannequin-8115432/",
+          "query": "human anatomy model lung alveoli macro",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6851,
+          "kind": "video",
+          "user": "sbtlneet",
+          "pageUrl": "https://pixabay.com/videos/id-6851/",
+          "query": "human anatomy model lung alveoli macro",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5575580,
+          "kind": "video",
+          "user": "Nino Souza",
+          "pageUrl": "https://www.pexels.com/video/video-of-a-human-anatomy-model-5575580/",
+          "query": "human anatomy model abyssal trench suspension",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2607178,
+          "kind": "image",
+          "user": "StockSnap",
+          "pageUrl": "https://pixabay.com/photos/heart-human-anatomy-nerves-muscles-2607178/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8108914,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/a-woman-holding-an-anatomical-model-of-a-human-head-8108914/",
+          "query": "human anatomy model abyssal trench suspension",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 84708,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-84708/",
+          "query": "human anatomy model torso compression vectors",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 119967,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-119967/",
+          "query": "human anatomy model torso compression vectors",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9320105,
+          "kind": "image",
+          "user": "Mollyroselee",
+          "pageUrl": "https://pixabay.com/photos/skeleton-candles-undertaker-spooky-9320105/",
+          "query": "human anatomy model ivory ribs snapping",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 84707,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-84707/",
+          "query": "human anatomy model ivory ribs snapping",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 85007,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-85007/",
+          "query": "human anatomy model skull profile cross",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 71732,
+          "kind": "image",
+          "user": "PublicDomainPictures",
+          "pageUrl": "https://pixabay.com/photos/anatomy-background-body-bone-brain-71732/",
+          "query": "human anatomy model skull profile cross",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5427524,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/model-of-human-skeleton-5427524/",
+          "query": "human anatomy model silhouette deep sea",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5427524,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/model-of-human-skeleton-5427524/",
+          "query": "human anatomy model silhouette deep sea",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9772345,
+          "kind": "video",
+          "user": "SHVETS production",
+          "pageUrl": "https://www.pexels.com/video/a-woman-behind-the-glasses-of-water-9772345/",
+          "query": "glass water",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6402550,
+          "kind": "video",
+          "user": "Jill Burrow",
+          "pageUrl": "https://www.pexels.com/video/sunlight-reflecting-on-water-glasses-6402550/",
+          "query": "glass water",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8108840,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-an-anatomical-model-8108840/",
+          "query": "human anatomy model upright deep indigo",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8108840,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-an-anatomical-model-8108840/",
+          "query": "human anatomy model upright deep indigo",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 7131803,
+          "kind": "image",
+          "user": "Kim Hansen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sea_of_water_balloons_by_Slaunger_2009-06-26.JPG",
+          "query": "water balloon",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 7132913,
+          "kind": "image",
+          "user": "Kim Hansen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sea_of_water_balloons_by_Slaunger_2009-06-26_2.jpg",
+          "query": "water balloon",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 778099,
+          "kind": "image",
+          "user": "IAOM-US",
+          "pageUrl": "https://pixabay.com/photos/hip-anatomy-body-joint-anatomical-778099/",
+          "query": "human anatomy model torso skeletal cross",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 85064,
+          "kind": "video",
+          "user": "SquirrelMonkey",
+          "pageUrl": "https://pixabay.com/videos/id-85064/",
+          "query": "human anatomy model cellular structures deforming",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 31485,
+          "kind": "video",
+          "user": "ChristianBodhi",
+          "pageUrl": "https://pixabay.com/videos/id-31485/",
+          "query": "human anatomy model cellular structures deforming",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 94792,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-94792/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6258508,
+          "kind": "video",
+          "user": "ArtHouse Studio",
+          "pageUrl": "https://www.pexels.com/video/designing-a-human-body-6258508/",
+          "query": "human anatomy model drifting deep sea",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41512548,
+          "kind": "video",
+          "user": "Julien Tromeur",
+          "pageUrl": "https://www.pexels.com/video/3d-render-of-human-pancreas-and-digestive-system-41512548/",
+          "query": "human anatomy model drifting deep sea",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 778073,
+          "kind": "image",
+          "user": "IAOM-US",
+          "pageUrl": "https://pixabay.com/photos/skull-vertebrae-anatomy-bone-body-778073/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 778075,
+          "kind": "image",
+          "user": "IAOM-US",
+          "pageUrl": "https://pixabay.com/photos/skull-vertebrae-anatomy-bone-body-778075/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 778117,
+          "kind": "image",
+          "user": "IAOM-US",
+          "pageUrl": "https://pixabay.com/photos/skeleton-elbow-anatomy-human-body-778117/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8471396,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/a-plastic-human-skeleton-and-sticky-notes-on-a-whiteboard-8471396/",
+          "query": "human anatomy model skeletal cross section",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 143567,
+          "kind": "video",
+          "user": "Ahsan-Ashraf",
+          "pageUrl": "https://pixabay.com/videos/id-143567/",
+          "query": "human anatomy model neural pathways",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 143567,
+          "kind": "video",
+          "user": "Ahsan-Ashraf",
+          "pageUrl": "https://pixabay.com/videos/id-143567/",
+          "query": "human anatomy model neural pathways",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 118021,
+          "kind": "video",
+          "user": "Animateon",
+          "pageUrl": "https://pixabay.com/videos/id-118021/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 47490,
+          "kind": "video",
+          "user": "Hassas_Arts",
+          "pageUrl": "https://pixabay.com/videos/id-47490/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3220105,
+          "kind": "image",
+          "user": "kalhh",
+          "pageUrl": "https://pixabay.com/photos/spine-bone-back-pain-vertebrae-3220105/",
+          "query": "human anatomy model spinal column",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5762551,
+          "kind": "video",
+          "user": "Miguel Á. Padriñán",
+          "pageUrl": "https://www.pexels.com/video/a-human-hip-bone-5762551/",
+          "query": "human anatomy model spinal column",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40060076,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/colorful-abstract-neural-network-animation-40060076/",
+          "query": "human anatomy model neurological network",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8108912,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/head-of-a-human-figure-8108912/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 168788,
+          "kind": "video",
+          "user": "MasterTux",
+          "pageUrl": "https://pixabay.com/videos/id-168788/",
+          "query": "cold thermometer",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 168788,
+          "kind": "video",
+          "user": "MasterTux",
+          "pageUrl": "https://pixabay.com/videos/id-168788/",
+          "query": "cold thermometer",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8108918,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/women-studying-together-while-looking-an-anatomical-model-8108918/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8471487,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/girl-removing-brain-of-human-skeleton-while-looking-at-the-camera-8471487/",
+          "query": "human anatomy model",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5575610,
+          "kind": "video",
+          "user": "Nino Souza",
+          "pageUrl": "https://www.pexels.com/video/female-hands-holding-human-skull-5575610/",
+          "query": "human anatomy model internal heat transfer",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8471385,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/a-little-girl-holding-a-plastic-human-skeleton-8471385/",
+          "query": "human anatomy model internal heat transfer",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 90989153,
+          "kind": "video",
+          "user": "[1]",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Melting_Ice_time_lapse.webm",
+          "query": "melting ice",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 90989153,
+          "kind": "video",
+          "user": "[1]",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Melting_Ice_time_lapse.webm",
+          "query": "melting ice",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 8327414,
+          "kind": "video",
+          "user": "Kindel Media",
+          "pageUrl": "https://www.pexels.com/video/coloring-clear-liquid-8327414/",
+          "query": "clear liquid",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 98064,
+          "kind": "video",
+          "user": "bellergy",
+          "pageUrl": "https://pixabay.com/videos/id-98064/",
+          "query": "clear liquid",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34413539,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/scuba-divers-exploring-ocean-trench-34413539/",
+          "query": "abyssal trench ocean floor",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34413539,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/scuba-divers-exploring-ocean-trench-34413539/",
+          "query": "abyssal trench ocean floor",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33924272,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/serene-underwater-scene-with-ocean-floor-33924272/",
+          "query": "Challenger Deep ocean floor sediment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34435938,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/underwater-serenity-smooth-ocean-floor-view-34435938/",
+          "query": "Challenger Deep ocean floor sediment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6719647,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-sculptor-using-a-loop-tool-on-wet-clay-6719647/",
+          "query": "wet clay",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9736566,
+          "kind": "video",
+          "user": "KoolShooters",
+          "pageUrl": "https://www.pexels.com/video/getting-finish-product-of-clay-pot-9736566/",
+          "query": "wet clay",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9184,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-9184/",
+          "query": "abyssal trench bottom the earth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9184,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-9184/",
+          "query": "abyssal trench bottom the earth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154540,
+          "kind": "video",
+          "user": "JuliusH",
+          "pageUrl": "https://pixabay.com/videos/id-154540/",
+          "query": "titanium submersible hull engineering",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154540,
+          "kind": "video",
+          "user": "JuliusH",
+          "pageUrl": "https://pixabay.com/videos/id-154540/",
+          "query": "titanium submersible hull engineering",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 75157462,
+          "kind": "video",
+          "user": "Museum of Municipal Engineering; Sound recordist: Monika Widzicka, Photographer:",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Smithy-_steel_forging_(2).webm",
+          "query": "steel metal",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 75161871,
+          "kind": "video",
+          "user": "Sounds of Changes",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Torch_cutting_machine.webm",
+          "query": "steel metal",
+          "license": "CC BY 3.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why 1,000 Atmospheres Instantly Crushes You in Challenger Deep",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 36,000 Feet of Ocean Pressure Destroys the Human Body",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "What Happens to a Human Body at the Mariana Trench Floor",
           "score": 4,
           "notes": [
             "over-30",
