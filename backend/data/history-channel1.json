@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Exploring NYC's Best Weather-Resistant Cafes for a Perfect Winter Day Out",
     "The Red Card Heard Around the World: A Look at Quansah's Controversial Moment and Its Impact on Social Media",
     "Red Sox Nation's Best Kept Secret: How Pittsburgh's Weather Inspired a Baseball Legend's Comeback",
     "The Viral Fallout of GTA Online's Newest Heist: How It Reflects the Gaming Community's Love for High-Stakes Entertainment",
@@ -199,16 +198,10 @@
     "Why Airplane Windows Have a Tiny Hole in Them",
     "At Point Nemo the Nearest People Are Often Astronauts Overhead",
     "Why You Can't Open a Plane Door Mid-Flight",
-    "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface"
+    "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface",
+    "What Would Happen to a Person at the Bottom of the Mariana Trench"
   ],
   "videos": [
-    {
-      "title": "Fiji's 40-Kilometer Shore",
-      "url": "https://youtu.be/4CsdPLwJwRY",
-      "format": "short",
-      "publishedAt": "2026-08-20T14:42:44.293Z",
-      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away"
-    },
     {
       "title": "Delft Sinks a Few Millimeters Every Year",
       "url": "https://youtu.be/9L9byS8--A4",
@@ -3656,6 +3649,125 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why 1,000 Atmospheres Instantly Crushes You at Ocean Depths",
+      "url": "https://youtu.be/sqmMYSMnyrs",
+      "format": "short",
+      "publishedAt": "2026-12-18T13:03:50.973Z",
+      "sourcePoolItem": "What Would Happen to a Person at the Bottom of the Mariana Trench",
+      "pillar": "whatIfBody",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 154540,
+          "kind": "video",
+          "user": "JuliusH",
+          "pageUrl": "https://pixabay.com/videos/id-154540/",
+          "query": "deep sea submersible hull underwater pressure",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154540,
+          "kind": "video",
+          "user": "JuliusH",
+          "pageUrl": "https://pixabay.com/videos/id-154540/",
+          "query": "deep sea submersible hull underwater pressure",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 119969,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-119969/",
+          "query": "lungs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 216534,
+          "kind": "video",
+          "user": "u_yii32q31oh",
+          "pageUrl": "https://pixabay.com/videos/id-216534/",
+          "query": "human lungs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 57695,
+          "kind": "video",
+          "user": "Hassas_Arts",
+          "pageUrl": "https://pixabay.com/videos/id-57695/",
+          "query": "human lungs",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 161632953,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - ADNET Systems, Inc./Aaron E. Lepsch, NA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:An_Ocean_in_Motion-_NASA%27s_Mesmerizing_View_of_Earth%27s_Underwater_Highways_(SVS14745).webm",
+          "query": "ocean current",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 161632953,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - ADNET Systems, Inc./Aaron E. Lepsch, NA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:An_Ocean_in_Motion-_NASA%27s_Mesmerizing_View_of_Earth%27s_Underwater_Highways_(SVS14745).webm",
+          "query": "ocean current",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 216290,
+          "kind": "video",
+          "user": "Jackdrafahl",
+          "pageUrl": "https://pixabay.com/videos/id-216290/",
+          "query": "amphipod marine organism seafloor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 216290,
+          "kind": "video",
+          "user": "Jackdrafahl",
+          "pageUrl": "https://pixabay.com/videos/id-216290/",
+          "query": "amphipod marine organism seafloor",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why 1,000 Atmospheres Instantly Crushes You at Ocean Depths",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "What Happens to a Human at the Bottom of the Mariana Trench",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "How the Mariana Trench Squashes Air Spaces in Milliseconds",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
