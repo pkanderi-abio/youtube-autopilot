@@ -6,6 +6,7 @@ import path from 'node:path';
 import { readFileSync } from 'node:fs';
 import { ffmpeg, probeDuration } from '../src/lib/ffmpeg.js';
 import { bedKind, cutTimes, mixVoiceWithBed, pickBed } from '../src/lib/audioBed.js';
+import { resolveNurseryAudio } from '../src/lib/nurseryAudio.js';
 
 describe('explainer audio bed', () => {
   it('gives TeslaTravel a British voice and Storytime its existing voice', () => {
@@ -51,6 +52,39 @@ describe('explainer audio bed', () => {
     } finally {
       await rm(dir, { recursive: true, force: true });
     }
+  });
+
+  it('mixes a ducked instrumental nursery track under a short voice clip', async () => {
+    const nursery = await resolveNurseryAudio('london-bridge-is-falling-down.ogg');
+    assert.ok(nursery && !nursery.vocals);
+    const dir = await mkdtemp(path.join(tmpdir(), 'nursery-bed-'));
+    try {
+      const voice = path.join(dir, 'voice.m4a');
+      await ffmpeg(['-f', 'lavfi', '-i', 'sine=frequency=220:duration=1.2', '-c:a', 'aac', voice]);
+      const out = path.join(dir, 'mix.m4a');
+      const info = await mixVoiceWithBed({
+        voicePath: voice,
+        outPath: out,
+        duration: 1.2,
+        cuts: [0.6],
+        bed: pickBed({ audioBed: 'gentle' }, 'london'),
+        music: nursery,
+        sfx: false
+      });
+      assert.equal(info.bedId, 'london-bridge-is-falling-down.ogg');
+      assert.equal(info.sfx, false);
+      const duration = await probeDuration(out);
+      assert.ok(duration > 0.8 && duration < 2);
+    } finally {
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
+
+  it('marks vocal-containing nursery tracks so spoken TTS skips them as a bed', async () => {
+    const twinkle = await resolveNurseryAudio('twinkle-twinkle-little-star.ogg');
+    const lamb = await resolveNurseryAudio('mary-had-a-little-lamb.ogg');
+    assert.equal(twinkle.vocals, true);
+    assert.equal(lamb.vocals, true);
   });
 
   it('marks a whoosh point at every shot change after the start', () => {

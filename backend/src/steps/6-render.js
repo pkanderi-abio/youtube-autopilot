@@ -131,11 +131,13 @@ async function renderSegments(scenes, size, workDir) {
   return silent;
 }
 
-// Voice track (padded speech or the sung track) plus the optional music bed.
+// Voice track (padded speech or the sung track) plus the optional music bed
+// (a bundled instrumental nursery tune when present, otherwise a procedural pad).
 async function buildAudioTrack(channel, script, scenes, voice, workDir) {
   let audioPath = script.sung ? voice.audioPath : await assembleSpeech(scenes, workDir);
+  const music = script.sung ? null : (voice.nursery && !voice.nursery.vocals ? voice.nursery : null);
   const bed = script.sung ? null : pickBed(channel, script.narration || script.scenes?.[0]?.narration || channel.id);
-  if (bed) {
+  if (music || bed) {
     const mixed = path.join(workDir, 'bed-mix.m4a');
     const info = await mixVoiceWithBed({
       voicePath: audioPath,
@@ -143,6 +145,7 @@ async function buildAudioTrack(channel, script, scenes, voice, workDir) {
       duration: scenes.reduce((sum, scene) => sum + scene.duration, 0),
       cuts: cutTimes(scenes),
       bed,
+      music,
       sfx: bedKind(channel) === 'tech'
     });
     audioPath = mixed;

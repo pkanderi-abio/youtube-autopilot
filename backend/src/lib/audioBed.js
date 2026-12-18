@@ -66,6 +66,17 @@ async function renderPad(bed, seconds, out) {
   ]);
 }
 
+async function renderMusicBed(musicPath, seconds, out) {
+  const duration = Math.max(1, seconds + 0.5).toFixed(2);
+  await ffmpeg([
+    '-stream_loop', '-1', '-i', musicPath,
+    '-t', duration,
+    '-af', 'loudnorm=I=-24:TP=-3:LRA=11,lowpass=f=4500',
+    '-ar', '44100', '-ac', '1',
+    '-c:a', 'aac', '-b:a', '128k', out
+  ]);
+}
+
 async function renderSfx(out, { whoosh }) {
   const src = whoosh
     ? 'anoisesrc=color=white:amplitude=0.4:sample_rate=44100:duration=0.45'
@@ -76,15 +87,20 @@ async function renderSfx(out, { whoosh }) {
   await ffmpeg(['-f', 'lavfi', '-i', src, '-af', shape, '-c:a', 'aac', '-b:a', '96k', out]);
 }
 
-// Voice stays full level. The bed is sidechained so it dips while someone
+// Voice stays full level. The bed (either a procedural tone pad or an
+// instrumental nursery tune) is sidechained so it dips while someone
 // is speaking. Tech beds also get a soft whoosh on each cut and a click on
 // every other cut. Gentle beds (kids) have no sound effects.
-export async function mixVoiceWithBed({ voicePath, outPath, duration, cuts, bed, sfx }) {
+export async function mixVoiceWithBed({ voicePath, outPath, duration, cuts, bed, sfx, music }) {
   const work = path.dirname(outPath);
-  const pad = path.join(work, `bed-${bed.id}.m4a`);
-  await renderPad(bed, duration, pad);
+  const pad = music?.path
+    ? path.join(work, 'bed-music.m4a')
+    : path.join(work, `bed-${bed.id}.m4a`);
+  if (music?.path) await renderMusicBed(music.path, duration, pad);
+  else await renderPad(bed, duration, pad);
+  const bedGain = music?.path ? '0.35' : '0.16';
   const args = ['-i', voicePath, '-i', pad];
-  const filters = ['[1:a]volume=0.16[bed]', '[0:a]asplit=2[dry][sc]', '[bed][sc]sidechaincompress=threshold=0.02:ratio=12:attack=12:release=420[duck]'];
+  const filters = [`[1:a]volume=${bedGain}[bed]`, '[0:a]asplit=2[dry][sc]', '[bed][sc]sidechaincompress=threshold=0.02:ratio=12:attack=12:release=420[duck]'];
   const mixInputs = ['[dry]', '[duck]'];
   if (sfx && cuts.length) {
     const whoosh = path.join(work, 'sfx-whoosh.m4a');
@@ -120,5 +136,10 @@ export async function mixVoiceWithBed({ voicePath, outPath, duration, cuts, bed,
     '-filter_complex', filters.join(';'),
     '-map', '[a]', '-c:a', 'aac', '-b:a', '160k', outPath
   ]);
-  return { bedId: bed.id, license: BED_LICENSE, source: BED_SOURCE, sfx: Boolean(sfx && cuts.length) };
+  return {
+    bedId: music?.filename || bed.id,
+    license: music?.license || BED_LICENSE,
+    source: music?.sourceUrl || BED_SOURCE,
+    sfx: Boolean(sfx && cuts.length)
+  };
 }

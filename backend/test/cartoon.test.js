@@ -36,9 +36,10 @@ test('cartoon svg: every place, character, mood and prop draws', () => {
   }
 });
 
-test('channel2 topicPool items all resolve to bundled singing nursery tracks', async () => {
+test('channel2 uses freeVisuals illustrations and topicPool items resolve to nursery audio', async () => {
   const { channels } = JSON.parse(readFileSync(new URL('../config/channels.json', import.meta.url), 'utf8'));
   const kids = channels.find((c) => c.id === 'channel2');
+  assert.notEqual(kids.visualStyle, 'cartoon');
   assert.ok(kids.topicPool.length >= 20);
   for (const item of kids.topicPool) {
     const resolved = await resolveNurseryAudio(item.audio || item.topic);

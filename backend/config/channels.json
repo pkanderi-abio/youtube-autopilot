@@ -337,280 +337,279 @@
     {
       "id": "channel2",
       "name": "Storytime Fables",
-      "niche": "sing-along nursery rhymes for babies and toddlers (ages 1-4) starring our cartoon cast (Pip the toddler, Dot the dinosaur, Toothy the tooth, Bella the bunny and silly Germy). Each video pairs a classic public-domain nursery rhyme song with cheerful cartoon scenes acting out the lyrics and teaching counting, colors, animals, and gentle habits.",
+      "niche": "spoken nursery rhymes, bedtime stories, and playful toddler learning (ages 1-4) set over gentle classic nursery tunes. Each video pairs a warm spoken rhyme or mini-story with colorful picture-book illustrations and classic subjects like stars, farm animals, lambs, spiders, kittens, and boats.",
       "format": "long",
       "voice": "en-US-AvaMultilingualNeural",
       "voiceRate": "+3%",
       "audioBed": "gentle",
       "madeForKids": true,
       "contentStyle": "babyLearning",
-      "visualStyle": "cartoon",
-      "shortTitleSuffix": " | Kids Songs #shorts",
+      "shortTitleSuffix": " | Nursery Rhymes #shorts",
       "brandColorB": "#3ec6ff",
       "refreshTokenEnv": "YT_REFRESH_TOKEN_CHANNEL2",
       "categoryId": "1",
       "tags": [
-        "kids songs",
         "nursery rhymes",
-        "sing along",
-        "toddler songs",
+        "kids stories",
+        "bedtime stories for kids",
+        "toddler learning",
         "learn to count 1-10",
         "colors for kids",
-        "toddler learning",
-        "cartoon for kids"
+        "kids songs",
+        "stories for toddlers"
       ],
       "topicPool": [
         {
-          "topic": "Twinkle Twinkle Little Star Sing-Along with Pip and Dot",
+          "topic": "Twinkle Twinkle Little Star: Counting Bright Stars at Bedtime",
           "pillar": "bedtimeLullabies",
-          "audio": "twinkle-twinkle-little-star.ogg",
-          "hook": "Classic lullaby sung with full lyrics while Pip and Dot count bright stars before sleep."
+          "audio": "the-alphabet-song.ogg",
+          "hook": "Classic bedtime rhyme with glowing stars and a crescent moon over a quiet night sky."
         },
         {
-          "topic": "Twinkle Twinkle Little Star: Bedtime Colors in the Sky",
+          "topic": "Twinkle Twinkle Little Star: Night Sky Colors for Toddlers",
           "pillar": "bedtimeLullabies",
-          "audio": "twinkle-twinkle-little-star.ogg",
-          "hook": "Classic bedtime rhyme with Bella and Pip spotting colorful stars at night."
+          "audio": "the-alphabet-song.ogg",
+          "hook": "Gentle bedtime story spotting yellow stars, blue clouds, and silver moonlight."
         },
         {
-          "topic": "Old MacDonald Had a Farm Sing-Along with Bella",
+          "topic": "Old MacDonald Had a Farm: Meet the Friendly Animals",
           "pillar": "animalCountingRhymes",
           "audio": "old-macdonald-had-a-farm.ogg",
-          "hook": "Traditional farm animal song while Bella and Dot visit friendly farm animals."
+          "hook": "Traditional farm animal rhyme with a red barn, cow, pig, duck, and fluffy sheep."
         },
         {
-          "topic": "Old MacDonald Had a Farm: Count the Animals with Pip",
+          "topic": "Old MacDonald Had a Farm: Count the Farm Animals",
           "pillar": "animalCountingRhymes",
           "audio": "old-macdonald-had-a-farm.ogg",
-          "hook": "Classic farm sing-along counting animals with Pip and Dot."
+          "hook": "Classic farm story counting cows, ducks, horses, and chicks around the meadow."
         },
         {
-          "topic": "Mary Had a Little Lamb Sing-Along at the Park",
+          "topic": "Mary Had a Little Lamb: Sunny Walk to School",
           "pillar": "animalCountingRhymes",
           "audio": "mary-had-a-little-lamb.ogg",
-          "hook": "Classic rhyme sung while Pip, Bella, and Dot play outside on a sunny day."
+          "hook": "Classic nursery rhyme following a fluffy white lamb walking along a sunny garden path."
         },
         {
-          "topic": "Mary Had a Little Lamb: White Fleece and Happy Friends",
+          "topic": "Mary Had a Little Lamb: Soft White Wool and Kindness",
           "pillar": "animalCountingRhymes",
           "audio": "mary-had-a-little-lamb.ogg",
-          "hook": "Playful sing-along celebrating kindness and sharing with friends."
+          "hook": "Playful spoken story about kindness, sharing, and gentle farm lambs."
         },
         {
-          "topic": "The Alphabet Song Sing-Along with Pip and Dot",
+          "topic": "The Alphabet Song: Colorful Letters with Animal Friends",
           "pillar": "classicRhymes",
           "audio": "the-alphabet-song.ogg",
-          "hook": "Classic ABC song with Pip, Dot, and Bella holding colorful books and blocks."
+          "hook": "Classic ABC rhyme with wooden alphabet blocks, storybooks, and friendly animals."
         },
         {
-          "topic": "ABC Song: Learn Letters and Colors with Toothy",
+          "topic": "ABC Rhyme: Learn Letters and Bright Colors",
           "pillar": "classicRhymes",
           "audio": "the-alphabet-song.ogg",
-          "hook": "Alphabet sing-along paired with bright blocks and snacks."
+          "hook": "Alphabet rhyme paired with bright rainbow blocks, apples, and crayons."
         },
         {
-          "topic": "Hot Cross Buns Sing-Along at Snack Time",
+          "topic": "Hot Cross Buns: Fresh Warm Bakery Treats",
           "pillar": "classicRhymes",
           "audio": "hot-cross-buns.ogg",
-          "hook": "Classic baking rhyme with Dot and Bella sharing warm treats in the kitchen."
+          "hook": "Classic baking rhyme with warm golden buns cooling in a cozy kitchen."
         },
         {
-          "topic": "Hot Cross Buns: Count 1, 2, 3 Snacks with Pip",
+          "topic": "Hot Cross Buns: Count 1, 2, 3 Tasty Buns",
           "pillar": "classicRhymes",
           "audio": "hot-cross-buns.ogg",
-          "hook": "Traditional rhyme counting snacks in the kitchen before brushing teeth with Toothy."
+          "hook": "Traditional kitchen counting rhyme sharing warm buns in bowls."
         },
         {
-          "topic": "London Bridge Is Falling Down: Block Tower Song",
+          "topic": "London Bridge Is Falling Down: Building a Toy Bridge",
           "pillar": "classicRhymes",
           "audio": "london-bridge-is-falling-down.ogg",
-          "hook": "Classic song while Pip and Dot build colorful toy bridges and clean up blocks."
+          "hook": "Classic nursery rhyme showing a stone bridge over sparkling water and wooden block towers."
         },
         {
-          "topic": "London Bridge Is Falling Down: Colors of the Bridge",
+          "topic": "London Bridge Is Falling Down: Colors of the Rainbow Bridge",
           "pillar": "classicRhymes",
           "audio": "london-bridge-is-falling-down.ogg",
-          "hook": "Playful sing-along building red, blue, and yellow block bridges."
+          "hook": "Playful spoken rhyme building red, blue, and yellow wooden block bridges."
         },
         {
-          "topic": "Itsy Bitsy Spider Sing-Along on a Rainy Day",
+          "topic": "Itsy Bitsy Spider: Climbing Up on a Rainy Day",
           "pillar": "animalCountingRhymes",
           "audio": "itsy-bitsy-spider.ogg",
-          "hook": "Classic spider rhyme with Pip and Bella watching the rain and bright sunshine."
+          "hook": "Classic spider rhyme with raindrops falling, a garden spout, and warm sunshine."
         },
         {
-          "topic": "Itsy Bitsy Spider: Wash Hands After Outdoor Play",
+          "topic": "Itsy Bitsy Spider: Sunshine After the Rain",
           "pillar": "animalCountingRhymes",
           "audio": "itsy-bitsy-spider.ogg",
-          "hook": "Traditional spider song paired with sunny outdoor play and handwashing."
+          "hook": "Traditional spider rhyme celebrating clouds clearing into a bright sunny morning."
         },
         {
-          "topic": "Pop Goes the Weasel Sing-Along with Balloon Pop",
+          "topic": "Pop Goes the Weasel: Colorful Balloon Pop Story",
           "pillar": "classicRhymes",
           "audio": "pop-goes-the-weasel.ogg",
-          "hook": "Bouncy nursery song with Pip, Bella, and colorful balloons at the park."
+          "hook": "Bouncy nursery rhyme with floating party balloons and a playful garden picnic."
         },
         {
           "topic": "Pop Goes the Weasel: Playroom Toy Surprise",
           "pillar": "classicRhymes",
           "audio": "pop-goes-the-weasel.ogg",
-          "hook": "Cheerful playroom sing-along with blocks, balls, and balloons."
+          "hook": "Cheerful playroom rhyme with stacked wooden blocks, balls, and teddy bears."
         },
         {
-          "topic": "Little Bo Peep Sing-Along: Find the Lost Sheep",
+          "topic": "Little Bo Peep: Find the Fluffy Sheep on the Hill",
           "pillar": "animalCountingRhymes",
           "audio": "little-bo-peep.ogg",
-          "hook": "Classic rhyme sung while Bella and Pip look through the park for fluffy sheep."
+          "hook": "Classic rhyme looking across sunny green hills and meadows for fluffy sheep."
         },
         {
-          "topic": "Little Bo Peep: Count Sheep Before Bedtime",
+          "topic": "Little Bo Peep: Count Fluffy Sheep Before Bedtime",
           "pillar": "bedtimeLullabies",
           "audio": "little-bo-peep.ogg",
-          "hook": "Gentle bedtime sing-along counting sheep with Pip and Dot."
+          "hook": "Gentle bedtime rhyme counting sleepy white sheep under a starry sky."
         },
         {
-          "topic": "Three Blind Mice: Count 1, 2, 3 Sing-Along",
+          "topic": "Three Blind Mice: Count 1, 2, 3 Little Mice",
           "pillar": "animalCountingRhymes",
           "audio": "three-blind-mice.ogg",
-          "hook": "Classic counting rhyme with Pip and Dot counting to 3 in the kitchen."
+          "hook": "Classic counting rhyme following three tiny mice scurrying past kitchen bowls."
         },
         {
-          "topic": "Three Blind Mice: Playful Chase in the Kitchen",
+          "topic": "Three Blind Mice: Playful Kitchen Adventure",
           "pillar": "animalCountingRhymes",
           "audio": "three-blind-mice.ogg",
-          "hook": "Traditional rhyme turned into a cheerful kitchen sing-along."
+          "hook": "Traditional rhyme turned into a cheerful kitchen story with cheese and wooden spoons."
         },
         {
-          "topic": "Row Row Row Your Boat Sing-Along at the Beach",
+          "topic": "Row Row Row Your Boat: Sunny River Adventure",
           "pillar": "classicRhymes",
           "audio": "row-row-row-your-boat.ogg",
-          "hook": "Classic rowing song with Pip, Dot, and Bella splashing by the sunny water."
+          "hook": "Classic rowing rhyme gliding in a wooden boat along a calm river."
         },
         {
           "topic": "Row Row Row Your Boat: Bath Time Rubber Ducks",
           "pillar": "bedtimeLullabies",
           "audio": "row-row-row-your-boat.ogg",
-          "hook": "Gentle bath-time sing-along with rubber ducks and soap bubbles."
+          "hook": "Gentle bath-time rhyme with yellow rubber ducks and floating soap bubbles."
         },
         {
           "topic": "Baa Baa Black Sheep: Count 3 Bags of Wool",
           "pillar": "animalCountingRhymes",
           "audio": "baa-baa-black-sheep.ogg",
-          "hook": "Classic counting rhyme teaching 1, 2, 3 with Pip and Bella."
+          "hook": "Classic counting rhyme teaching 1, 2, 3 with a fluffy sheep and wool baskets."
         },
         {
-          "topic": "Baa Baa Black Sheep: Warm Clothes for a Snowy Day",
+          "topic": "Baa Baa Black Sheep: Cozy Sweaters for a Snowy Day",
           "pillar": "animalCountingRhymes",
           "audio": "baa-baa-black-sheep.ogg",
-          "hook": "Traditional wool rhyme paired with cozy winter fun in the snow."
+          "hook": "Traditional wool rhyme paired with knitted scarves and snowy hills."
         },
         {
-          "topic": "Frere Jacques Morning Wake-Up Song",
+          "topic": "Frere Jacques: Morning Bells Wake-Up Story",
           "pillar": "bedtimeLullabies",
           "audio": "frere-jacques.ogg",
-          "hook": "Classic wake-up bell song with Pip waking up and brushing teeth with Toothy."
+          "hook": "Classic bell rhyme with sunlight peeking through bedroom curtains and morning chimes."
         },
         {
-          "topic": "Frere Jacques: Gentle Bedtime Bells with Dot",
+          "topic": "Frere Jacques: Gentle Evening Bells at Bedtime",
           "pillar": "bedtimeLullabies",
           "audio": "frere-jacques.ogg",
-          "hook": "Soft bedtime sing-along helping Dot the Dino get ready for sleep."
+          "hook": "Soft bedtime rhyme with golden bells and cozy pillows for sleep."
         },
         {
-          "topic": "Pease Porridge Hot: Kitchen Mealtime Song",
+          "topic": "Pease Porridge Hot: Cozy Kitchen Mealtime Rhyme",
           "pillar": "classicRhymes",
           "audio": "pease-porridge-hot.ogg",
-          "hook": "Classic clapping rhyme with Pip and Dot enjoying healthy warm meals."
+          "hook": "Classic clapping rhyme with steaming porridge bowls and wooden spoons on the table."
         },
         {
           "topic": "Pease Porridge Hot: Count 9 Days in the Pot",
           "pillar": "classicRhymes",
           "audio": "pease-porridge-hot.ogg",
-          "hook": "Traditional kitchen counting rhyme with healthy fruits and veggies."
+          "hook": "Traditional kitchen counting rhyme with colorful pots, apples, and healthy veggies."
         },
         {
           "topic": "Three Little Kittens Lost Their Mittens",
           "pillar": "animalCountingRhymes",
           "audio": "three-little-kittens.ogg",
-          "hook": "Classic rhyme about finding clothes, staying tidy, and washing up."
+          "hook": "Classic rhyme about three playful kittens hunting for their colorful warm mittens."
         },
         {
-          "topic": "Three Little Kittens: Snowy Day Warm Mittens",
+          "topic": "Three Little Kittens: Warm Mittens on a Snowy Morning",
           "pillar": "animalCountingRhymes",
           "audio": "three-little-kittens.ogg",
-          "hook": "Winter sing-along with Pip and Bella bundling up in the snow."
+          "hook": "Winter nursery rhyme following fuzzy kittens playing in fresh white snow."
         },
         {
-          "topic": "Tom Tom the Piper's Son Sing-Along",
+          "topic": "Tom Tom the Piper's Son: Happy Music in the Meadow",
           "pillar": "classicRhymes",
           "audio": "tom-tom-the-pipers-son.ogg",
-          "hook": "Traditional upbeat rhyme with Pip playing cheerfully in the playroom."
+          "hook": "Traditional upbeat rhyme with musical flutes, green meadows, and dancing animals."
         },
         {
-          "topic": "Tom Tom the Piper's Son: Sharing Snacks with Friends",
+          "topic": "Tom Tom the Piper's Son: Sharing Fresh Treats Together",
           "pillar": "classicRhymes",
           "audio": "tom-tom-the-pipers-son.ogg",
-          "hook": "Playful song reminding toddlers to share treats and brush after snacks."
+          "hook": "Playful spoken rhyme about sharing bakery treats and happy picnics."
         },
         {
           "topic": "Doctor Foster Went to Gloucester in the Rain",
           "pillar": "classicRhymes",
           "audio": "doctor-foster.ogg",
-          "hook": "Classic rainy-day rhyme with Pip holding a bright umbrella over puddles."
+          "hook": "Classic rainy-day rhyme with a bright umbrella, raindrops, and garden puddles."
         },
         {
-          "topic": "Doctor Foster: Splash in Puddles Then Dry Off",
+          "topic": "Doctor Foster: Splashing in Rain Puddles",
           "pillar": "classicRhymes",
           "audio": "doctor-foster.ogg",
-          "hook": "Playful puddle song with shoes, umbrellas, and happy endings."
+          "hook": "Playful puddle rhyme with yellow rain boots, umbrellas, and sunny rainbows."
         },
         {
-          "topic": "Ding Dong Bell Sing-Along: Rescue the Kitty",
+          "topic": "Ding Dong Bell: Helping a Little Kitty",
           "pillar": "classicRhymes",
           "audio": "ding-dong-bell.ogg",
-          "hook": "Traditional rhyme about kindness and helping friends at the park."
+          "hook": "Traditional rhyme about kindness, a garden stone well, and a rescued fluffy kitten."
         },
         {
-          "topic": "Ding Dong Bell: Playroom Bell Song with Bella",
+          "topic": "Ding Dong Bell: Golden Bell Story in the Garden",
           "pillar": "classicRhymes",
           "audio": "ding-dong-bell.ogg",
-          "hook": "Cheerful bell sing-along with Bella and Pip."
+          "hook": "Cheerful bell rhyme with ringing garden chimes and blooming flowers."
         },
         {
-          "topic": "Wee Willie Winkie: Bedtime Pajamas Song",
+          "topic": "Wee Willie Winkie: Cozy Bedtime Lantern Walk",
           "pillar": "bedtimeLullabies",
           "audio": "wee-willie-winkie.ogg",
-          "hook": "Classic bedtime rhyme helping Pip and Dot wind down for sleep at night."
+          "hook": "Classic bedtime rhyme with glowing warm windows and sleepy moonlit rooftops."
         },
         {
-          "topic": "Wee Willie Winkie: Brush Teeth and Go to Sleep",
+          "topic": "Wee Willie Winkie: Time for Pajamas and Sleep",
           "pillar": "bedtimeLullabies",
           "audio": "wee-willie-winkie.ogg",
-          "hook": "Nighttime sing-along with Toothy before bedtime under the stars."
+          "hook": "Gentle nighttime rhyme under twinkling stars with a teddy bear and soft blanket."
         },
         {
-          "topic": "Aiken Drum Sing-Along: Silly Moon Man",
+          "topic": "Aiken Drum: The Whimsical Man in the Moon",
           "pillar": "bedtimeLullabies",
           "audio": "aiken-drum.ogg",
-          "hook": "Traditional whimsical moon rhyme with Pip, Dot, and starry skies."
+          "hook": "Traditional moon rhyme with glowing night skies, stars, and cheerful kitchen spoons."
         },
         {
-          "topic": "Aiken Drum: Fruit and Veggie Shapes Song",
+          "topic": "Aiken Drum: Fun Fruit and Veggie Shapes Rhyme",
           "pillar": "classicRhymes",
           "audio": "aiken-drum.ogg",
-          "hook": "Playful nursery song pairing food shapes and colors with cartoon friends."
+          "hook": "Playful nursery rhyme pairing apples, carrots, bread, and bright round moons."
         },
         {
-          "topic": "Sur le pont d'Avignon Dance-Along Song",
+          "topic": "Sur le pont d'Avignon: Dancing on the Stone Bridge",
           "pillar": "classicRhymes",
           "audio": "sur-le-pont-davignon.ogg",
-          "hook": "Classic round-dance nursery song with Pip, Dot, and Bella dancing at the park."
+          "hook": "Classic round-dance nursery rhyme over an old stone arch bridge above calm water."
         },
         {
-          "topic": "Sur le pont d'Avignon: Park Friends Parade",
+          "topic": "Sur le pont d'Avignon: Sunny Bridge Parade",
           "pillar": "classicRhymes",
           "audio": "sur-le-pont-davignon.ogg",
-          "hook": "Cheerful musical parade with the cartoon cast taking turns and dancing."
+          "hook": "Cheerful musical parade with butterflies, ribbons, and sunshine over a bridge."
         }
       ],
       "pillars": [

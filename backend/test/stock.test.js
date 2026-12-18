@@ -7,6 +7,7 @@ import {
   normalizePexelsPhotos,
   normalizePexelsVideos,
   normalizePixabayImages,
+  searchForShot,
   searchIllustrations,
   searchVideos
 } from '../src/lib/stock.js';
@@ -101,6 +102,46 @@ describe('free stock', () => {
     const pictures = await searchIllustrations('duck', { kids: true, fetchImpl });
     assert.ok(pictures.every((hit) => hit.kind === 'image'));
     assert.ok(urls.some((url) => url.includes('image_type=vector')));
+  });
+
+  it('uses pixabay photos (not vectors) for non-kids searches and avoids unnecessary pexels/openverse calls', async () => {
+    process.env.PEXELS_API_KEY = 'pex';
+    process.env.PIXABAY_API_KEY = 'pix';
+    const urls = [];
+    const fetchImpl = async (url) => {
+      const target = String(url);
+      urls.push(target);
+      if (target.includes('pixabay.com/api/videos')) {
+        return { ok: true, json: async () => ({ hits: [] }) };
+      }
+      if (target.includes('pixabay.com/api/')) {
+        return {
+          ok: true,
+          json: async () => ({
+            hits: Array.from({ length: 8 }, (_, i) => ({
+              id: 100 + i,
+              tags: 'brass compass navigation',
+              largeImageURL: `https://pixabay.example/compass-${i}.jpg`,
+              pageURL: `https://pixabay.com/compass-${i}`,
+              user: 'Photog',
+              imageWidth: 1920,
+              imageHeight: 1280
+            }))
+          })
+        };
+      }
+      return { ok: true, json: async () => ({ results: [], query: { pages: {} }, collection: { items: [] } }) };
+    };
+    const photos = await searchIllustrations('compass', { kids: false, vertical: false, fetchImpl });
+    assert.equal(photos.length, 8);
+    assert.ok(urls.some((u) => u.includes('image_type=photo')));
+    assert.equal(urls.some((u) => u.includes('image_type=vector') || u.includes('image_type=illustration')), false);
+
+    urls.length = 0;
+    const hits = await searchForShot({ queries: ['compass', 'navigation compass'], entity: 'compass', kids: false, vertical: false, limit: 4, fetchImpl });
+    assert.equal(hits.length, 4);
+    assert.equal(urls.some((u) => u.includes('api.openverse.org/v1/images')), false);
+    assert.equal(urls.some((u) => u.includes('api.pexels.com/v1/search')), false);
   });
 
   it('splits a long scene into moving shots that add up, on sentence boundaries', () => {
