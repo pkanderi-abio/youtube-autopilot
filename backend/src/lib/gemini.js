@@ -147,14 +147,16 @@ export function geminiMessages(messages, schema) {
 // Ask each model in turn. The next one is tried when a model is out of its
 // daily requests, gone, or still overloaded after its retries. A bad key or a
 // billing block would fail the same way on all of them, so those stop here.
-async function askModels(body, request) {
-  const models = geminiModels().filter((model) => !spentModels.has(model));
+async function askModels(body, request, skipModels = []) {
+  const available = geminiModels().filter((model) => !spentModels.has(model));
+  const preferred = skipModels.length ? available.filter((model) => !skipModels.includes(model)) : available;
+  const models = preferred.length ? preferred : available;
   let last = new LlmError('[gemini] every free model is out of requests for today, see https://aistudio.google.com/rate-limit', { credit: true });
   for (const model of models) {
     try {
       const data = await request('/chat/completions', { model, ...body });
       recordTokens(data, model);
-      return data;
+      return { data, model };
     } catch (error) {
       const spent = (error.status === 429 && error.credit) || error.status === 404;
       if (!spent && !error.retryable) throw error;
@@ -170,14 +172,17 @@ async function askModels(body, request) {
 export async function geminiChat(messages, {
   maxTokens = 1500,
   schema,
+  skipModels = [],
+  onModel,
   request = (path, body) => callApi(path, { body })
 } = {}) {
-  const data = await askModels({
+  const { data, model } = await askModels({
     messages: geminiMessages(messages, schema),
     max_tokens: maxTokens + THINKING_HEADROOM,
     reasoning_effort: 'low',
     response_format: { type: 'json_object' }
-  }, request);
+  }, request, skipModels);
+  onModel?.(model);
   const choice = data.choices?.[0];
   const content = choice?.message?.content;
   if (!content) {

@@ -183,15 +183,21 @@ describe('Gemini client', { concurrency: 1 }, () => {
   });
 
   describe('completeJSON', () => {
-    it('retries once on malformed JSON and preserves raw text if the retry also fails', async () => {
-      let calls = 0;
+    it('retries once on malformed JSON, escalating away from the failing model, and preserves raw text if retry fails', async () => {
+      const tried = [];
       const recovered = await completeJSON('hi', {
-        chat: async () => (++calls === 1 ? '{"scenes": [Invalid' : '{"scenes": []}')
+        chat: (messages, opts) => geminiChat(messages, {
+          ...opts,
+          request: async (path, { model }) => {
+            tried.push(model);
+            return { choices: [{ message: { content: tried.length === 1 ? '{"scenes": [Invalid' : '{"scenes": []}' } }] };
+          }
+        })
       });
       assert.deepEqual(recovered, { scenes: [] });
-      assert.equal(calls, 2);
+      assert.deepEqual(tried, [FREE_MODELS[0], FREE_MODELS[1]]);
 
-      calls = 0;
+      let calls = 0;
       await assert.rejects(
         completeJSON('hi', { chat: async () => (++calls === 1 ? '{bad1' : '{bad2') }),
         (err) => err instanceof SyntaxError && err.raw === '{bad2'
