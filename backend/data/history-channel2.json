@@ -147,7 +147,8 @@
     "Ouch! Pip Falls Down and Gets a Bandage",
     "Count the Soap Bubbles While Washing Hands",
     "London Bridge Is Falling Down: Block Tower Song",
-    "Three Blind Mice: Count 1, 2, 3 Little Mice"
+    "Three Blind Mice: Count 1, 2, 3 Little Mice",
+    "Old MacDonald Had a Farm: Count the Farm Animals"
   ],
   "videos": [
     {
@@ -2968,6 +2969,111 @@
             "over-30",
             "noun",
             "quiz"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Old MacDonald Had a Farm: 1 Cow and 2 Pigs! | Nursery Rhymes #shorts",
+      "url": "https://youtu.be/Xtek3A1dNIQ",
+      "format": "short",
+      "publishedAt": "2026-12-18T17:14:23.314Z",
+      "sourcePoolItem": "Old MacDonald Had a Farm: Count the Farm Animals",
+      "pillar": "animalCountingRhymes",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 157054,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/barn-building-farm-red-157054/",
+          "query": "red barn",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3316001,
+          "kind": "image",
+          "user": "2567670",
+          "pageUrl": "https://pixabay.com/vectors/cow-calf-animal-udder-horns-3316001/",
+          "query": "black cow",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 295267,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/cow-beef-cattle-milk-cow-animal-295267/",
+          "query": "cow clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 47920,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/pig-animal-piglet-pork-hog-piggy-47920/",
+          "query": "pig",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6991343,
+          "kind": "image",
+          "user": "ArtRose",
+          "pageUrl": "https://pixabay.com/vectors/pig-piglet-animal-baby-pig-6991343/",
+          "query": "pig",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "9f3eedb9-97a5-4b93-a2b9-627773926d60",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6483918/image-public-domain-illustrations-red",
+          "query": "red barn",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "b5f95b3d-58bd-4151-8afc-6fe429b6c7cc",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/7374476/vector-public-domain-illustrations-red",
+          "query": "red barn",
+          "license": "CC0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Old MacDonald Had a Farm: 1 Cow and 2 Pigs!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Old MacDonald Had a Farm: Meet the Friendly Meadow Animals!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
+          ]
+        },
+        {
+          "title": "Old MacDonald's Red Barn: Can You Count the Farm Animals?",
+          "score": 1,
+          "notes": [
+            "over-30",
+            "noun",
+            "count-cap"
           ]
         }
       ]
