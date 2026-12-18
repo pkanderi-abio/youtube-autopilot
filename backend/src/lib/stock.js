@@ -641,7 +641,8 @@ export async function searchForShot({
   const sceneQuery = queries[0] || entity;
   const context = { entity, sceneQuery, seen, kids };
   const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsJudge).length >= Math.min(3, limit);
-  const enoughForNow = () => pool.filter((hit) => !hit.needsJudge).length >= Math.max(limit * 2, 6);
+  const stillCount = () => pool.filter((hit) => hit.kind !== 'video').length;
+  const enoughStills = () => pool.filter((hit) => hit.kind !== 'video' && !hit.needsJudge).length >= limit;
   // Each source stands alone: one that refuses must not skip the next.
   const addFrom = async (steps, query, label) => {
     for (const step of steps) {
@@ -678,23 +679,24 @@ export async function searchForShot({
     }
   }
   for (const [qi, query] of list.entries()) {
-    if (kids ? (filled() && clipartTried) : (filled() || enoughForNow())) break;
+    if (kids ? (filled() && clipartTried) : (qi > 0 && (filled() || enoughStills()))) break;
     try {
       if (kids) {
         if (/\bclipart\b/i.test(query)) clipartTried = true;
         const steps = [
-          () => searchIllustrations(query, { vertical, kids: true, pexels: qi < 2 && pool.length < limit, fetchImpl }),
-          ...(qi < 2 || /\bclipart\b/i.test(query) ? [() => searchOpenverse(query, fetchImpl, { category: 'illustration' })] : []),
-          ...(/\bclipart\b/i.test(query) ? [() => searchCommonsClipArt(query, fetchImpl)] : [])
+          () => searchIllustrations(query, { vertical, kids: true, pexels: false, fetchImpl }),
+          ...(/\bclipart\b/i.test(query) ? [() => (stillCount() < limit ? searchCommonsClipArt(query, fetchImpl) : [])] : []),
+          ...(qi < 2 || /\bclipart\b/i.test(query) ? [() => (stillCount() < limit ? searchOpenverse(query, fetchImpl, { category: 'illustration' }) : [])] : []),
+          ...(qi < 2 ? [() => (stillCount() < limit ? searchIllustrations(query, { vertical, kids: true, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
         ];
         await addFrom(steps, query, 'still search');
       } else {
         await addFrom([
           () => searchIllustrations(query, { vertical, kids: false, pexels: false, fetchImpl }),
           () => searchCommons(query, { video: false, fetchImpl }),
-          ...(qi < 2 ? [() => (pool.length < limit ? searchNasa(query, fetchImpl) : [])] : []),
-          ...(qi === 0 ? [() => (pool.length < limit ? searchOpenverse(query, fetchImpl) : [])] : []),
-          ...(qi < 2 ? [() => (pool.length < limit ? searchIllustrations(query, { vertical, kids: false, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
+          ...(qi < 2 ? [() => (stillCount() < limit ? searchNasa(query, fetchImpl) : [])] : []),
+          ...(qi === 0 ? [() => (stillCount() < limit ? searchOpenverse(query, fetchImpl) : [])] : []),
+          ...(qi < 2 ? [() => (stillCount() < limit ? searchIllustrations(query, { vertical, kids: false, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
         ], query, 'still search');
       }
     } catch (error) {

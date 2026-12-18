@@ -13,10 +13,12 @@ const STOP = new Set(['a', 'an', 'the', 'of', 'and', 'in', 'on', 'for', 'with', 
 const ALLOWED_MIME = /^(image\/(jpeg|jpg|png|webp)|video\/(webm|ogg|mp4)|application\/ogg)$/i;
 
 export function distinctiveTokens(entity) {
-  return String(entity || '')
+  const words = String(entity || '')
     .toLowerCase()
     .split(/[^a-z0-9]+/)
-    .filter((word) => word.length >= 4 && !STOP.has(word));
+    .filter((word) => !STOP.has(word));
+  const long = words.filter((word) => word.length >= 4);
+  return long.length ? long : words.filter((word) => word.length >= 3);
 }
 
 export function cleanEntity(text) {
@@ -31,6 +33,7 @@ const KIDS_DROP = new Set([
   'pastel', 'shiny', 'friendly', 'plump', 'cute', 'adorable', 'whimsical', 'colorful', 'colourful', 'bright', 'soft',
   'gentle', 'sunny', 'happy', 'smiling', 'waving', 'simple', 'flat', 'digital', 'painted', 'watercolor', 'watercolour',
   'sketch', 'animated', 'animation', 'style', 'styles',
+  'wooden', 'ceramic', 'plastic', 'metal', 'fuzzy', 'fluffy', 'cozy', 'warm', 'fresh', 'tasty', 'steaming', 'glowing', 'sparkling', 'bright',
   'close', 'wide', 'shot', 'shots', 'detail', 'overhead', 'angle', 'lighting', 'cinematic', 'view', 'scene', 'frame',
   'background', 'foreground', 'picture', 'image', 'video',
   'lifted', 'lifting', 'standing', 'sitting', 'looking', 'showing', 'holding', 'picked', 'picking',
@@ -46,7 +49,9 @@ const KIDS_COLORS = new Set(['red', 'blue', 'green', 'yellow', 'pink', 'purple',
 const KIDS_OBJECTS = new Set([
   'sheep', 'lamb', 'hen', 'chicken', 'duck', 'cow', 'pig', 'dog', 'cat', 'horse', 'bird', 'mouse', 'frog', 'fish', 'bee',
   'star', 'moon', 'sun', 'shoe', 'door', 'knocker', 'stick', 'sticks', 'grass', 'tree', 'flower', 'cake', 'ball',
-  'hat', 'bed', 'bus', 'car', 'train', 'boat', 'egg', 'wool', 'bear', 'fox', 'owl', 'spider', 'clock', 'bridge'
+  'hat', 'bed', 'bus', 'car', 'train', 'boat', 'egg', 'wool', 'bear', 'fox', 'owl', 'spider', 'clock', 'bridge',
+  'kitchen', 'cheese', 'bowl', 'spoon', 'kitten', 'mittens', 'boot', 'rain', 'cloud', 'rainbow', 'bell', 'well',
+  'balloon', 'bucket', 'apple', 'bread', 'pie', 'pot', 'teddy', 'lantern', 'puddle', 'umbrella'
 ]);
 
 const KIDS_ALIAS = {
