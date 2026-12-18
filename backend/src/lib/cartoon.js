@@ -8,9 +8,11 @@
 // Everything here is original line art built from basic shapes. No emoji in
 // rendered text (DejaVu Sans is the only font CI has).
 import path from 'path';
+import { availableParallelism } from 'os';
 import sharp from 'sharp';
 import { ffmpeg } from './ffmpeg.js';
 import { planShots } from './freeVisuals.js';
+import { mapLimit } from './retry.js';
 
 export const CAST = {
   pip: 'Pip, a little toddler with a brown hair tuft, round face and yellow striped shirt',
@@ -491,6 +493,8 @@ export async function generateCartoonVisuals(channel, script, workDir, plan) {
   const sources = [];
   const sceneLog = [];
   let previous = null;
+  const sceneEntries = [];
+  const tasks = [];
   for (const item of plan.scenes) {
     const scene = script.scenes[item.index];
     const spec = normalizeCartoon(scene.cartoon, previous);
@@ -499,28 +503,39 @@ export async function generateCartoonVisuals(channel, script, workDir, plan) {
     const seconds = scene.speechDuration
       ? scene.speechDuration + (item.pauseSeconds ?? 0.3)
       : (scene.duration || 4);
-    const shots = [];
-    for (const [shot, { duration }] of planShots(scene.narration || '', seconds).entries()) {
+    const planned = planShots(scene.narration || '', seconds);
+    const entry = { item, scene, spec, shots: [] };
+    sceneEntries.push(entry);
+    for (const [shot, { duration }] of planned.entries()) {
       // A later shot of the same scene swaps who stands where, so a long
       // line does not hold one identical frame.
       const framed = shot % 2 ? { ...spec, cast: [...spec.cast].reverse() } : spec;
       const base = path.join(workDir, `cartoon-${String(item.index).padStart(3, '0')}-${shot}`);
-      const visual = await renderCartoonShot(framed, size, duration, base, item.index + shot);
-      sources.push({ provider: 'cartoon', id: `${item.index}-${shot}`, kind: 'video', license: 'original', query: spec.place });
-      sceneLog.push({ scene: item.index, shot, provider: 'cartoon', query: `${spec.place} ${spec.cast.map((m) => `${m.who}:${m.mood}`).join(' ')} ${spec.prop}${spec.count ? ` x${spec.count}` : ''}`, score: 1, reason: 'drawn from the scene spec', real: true });
-      shots.push({
-        ...visual,
-        camera: 'push-in',
-        pace: 0.85,
-        real: true,
-        relevant: true,
-        score: 1,
-        reason: 'drawn from the scene spec',
-        duration,
-        transition: shot === 0 ? (item.transition || 'cut') : 'fade',
-        transitionSeconds: shot === 0 ? (item.transitionSeconds || 0) : 0.2
-      });
+      tasks.push({ entry, item, spec, shot, framed, duration, base });
     }
+  }
+  const concurrency = Math.min(4, Math.max(2, availableParallelism?.() || 2));
+  await mapLimit(tasks, concurrency, async (task) => {
+    task.visual = await renderCartoonShot(task.framed, size, task.duration, task.base, task.item.index + task.shot);
+  });
+  for (const task of tasks) {
+    const { entry, item, spec, shot, duration, visual } = task;
+    sources.push({ provider: 'cartoon', id: `${item.index}-${shot}`, kind: 'video', license: 'original', query: spec.place });
+    sceneLog.push({ scene: item.index, shot, provider: 'cartoon', query: `${spec.place} ${spec.cast.map((m) => `${m.who}:${m.mood}`).join(' ')} ${spec.prop}${spec.count ? ` x${spec.count}` : ''}`, score: 1, reason: 'drawn from the scene spec', real: true });
+    entry.shots.push({
+      ...visual,
+      camera: 'push-in',
+      pace: 0.85,
+      real: true,
+      relevant: true,
+      score: 1,
+      reason: 'drawn from the scene spec',
+      duration,
+      transition: shot === 0 ? (item.transition || 'cut') : 'fade',
+      transitionSeconds: shot === 0 ? (item.transitionSeconds || 0) : 0.2
+    });
+  }
+  for (const { scene, shots } of sceneEntries) {
     scene.shots = shots;
     scene.relevant = true;
     scene.imagery = 'real';

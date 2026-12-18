@@ -13,7 +13,7 @@ describe('explainer audio bed', () => {
     const facts = channels.find((channel) => channel.id === 'channel1');
     const kids = channels.find((channel) => channel.id === 'channel2');
     assert.equal(facts.voice, 'en-GB-SoniaNeural');
-    assert.equal(facts.voiceRate, '-8%');
+    assert.equal(facts.voiceRate, '+4%');
     assert.equal(facts.audioBed, 'tech');
     assert.equal(kids.voice, 'en-US-AvaMultilingualNeural');
     assert.equal(kids.audioBed, 'gentle');

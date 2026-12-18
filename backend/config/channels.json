@@ -7,11 +7,11 @@
       "format": "short",
       "formats": {
         "long": {
-          "publish": false
+          "publish": true
         }
       },
       "voice": "en-GB-SoniaNeural",
-      "voiceRate": "-8%",
+      "voiceRate": "+4%",
       "audioBed": "tech",
       "madeForKids": false,
       "brandColorB": "#4f7dff",
@@ -340,7 +340,7 @@
       "niche": "tiny cartoon stories for toddlers (ages 2-5) with one recurring cast (Pip the toddler, Dot the dinosaur, Toothy the tooth, Bella the bunny and silly Germy). Each Short is one problem-then-fix story about an everyday healthy habit (brushing teeth, washing hands, sharing, bedtime, eating vegetables, small boo-boos) with counting 1-10 or colors learned along the way. Warm, cheerful, highly repetitive, direct address to the child",
       "format": "long",
       "voice": "en-US-AvaMultilingualNeural",
-      "voiceRate": "-5%",
+      "voiceRate": "+3%",
       "audioBed": "gentle",
       "madeForKids": true,
       "contentStyle": "babyLearning",
@@ -611,7 +611,7 @@
       ],
       "formats": {
         "long": {
-          "publish": false
+          "publish": true
         }
       }
     },
@@ -630,7 +630,7 @@
       },
       "shortsTrailLong": true,
       "voice": "en-US-AndrewMultilingualNeural",
-      "voiceRate": "-6%",
+      "voiceRate": "+2%",
       "audioBed": "tech",
       "madeForKids": false,
       "brandColorB": "#d9a441",

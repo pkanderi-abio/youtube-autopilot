@@ -131,12 +131,14 @@ export async function completeJSON(prompt, {
   const options = { maxTokens, schema };
   // Keyed on the first choice of model, so running out of it keeps the answers.
   return cached({ messages, options, model: geminiModels()[0] }, usage.stage, async () => {
+    let lastModel = '';
     try {
-      return parseJsonLoose(await chat(messages, options));
+      return parseJsonLoose(await chat(messages, { ...options, onModel: (m) => { lastModel = m; } }));
     } catch (error) {
       if (!(error instanceof SyntaxError)) throw error;
-      console.warn(`[llm] invalid JSON (${error.message}) - retrying once`);
-      return parseJsonLoose(await chat(messages, options));
+      console.warn(`[llm] invalid JSON (${error.message}) - retrying once${lastModel ? ` without ${lastModel}` : ''}`);
+      const retryOptions = lastModel ? { ...options, skipModels: [lastModel] } : options;
+      return parseJsonLoose(await chat(messages, retryOptions));
     }
   });
 }
