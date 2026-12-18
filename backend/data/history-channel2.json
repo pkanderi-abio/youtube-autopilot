@@ -148,7 +148,8 @@
     "Count the Soap Bubbles While Washing Hands",
     "London Bridge Is Falling Down: Block Tower Song",
     "Three Blind Mice: Count 1, 2, 3 Little Mice",
-    "Old MacDonald Had a Farm: Count the Farm Animals"
+    "Old MacDonald Had a Farm: Count the Farm Animals",
+    "Old MacDonald Had a Farm: Meet the Friendly Animals"
   ],
   "videos": [
     {
@@ -3074,6 +3075,444 @@
             "over-30",
             "noun",
             "count-cap"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Old MacDonald Had a Farm: Meet 3 Friendly Animals!",
+      "url": "https://youtu.be/H5HR5_0Na2w",
+      "format": "long",
+      "publishedAt": "2026-12-18T17:24:42.600Z",
+      "sourcePoolItem": "Old MacDonald Had a Farm: Meet the Friendly Animals",
+      "pillar": "animalCountingRhymes",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 160757,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/building-drive-garage-place-160757/",
+          "query": "barn clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 297763,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/barn-farm-red-farm-house-297763/",
+          "query": "red barn",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10091311,
+          "kind": "image",
+          "user": "gabrieleromanoy",
+          "pageUrl": "https://pixabay.com/vectors/hills-green-nature-greens-10091311/",
+          "query": "hills",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 48797,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/red-house-home-barn-farm-animal-48797/",
+          "query": "red barn",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 306741,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/barn-red-white-america-closed-big-306741/",
+          "query": "red barn",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "9f3eedb9-97a5-4b93-a2b9-627773926d60",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6483918/image-public-domain-illustrations-red",
+          "query": "red barn",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1501690,
+          "kind": "image",
+          "user": "DavidRockDesign",
+          "pageUrl": "https://pixabay.com/vectors/cow-animal-livestock-farm-1501690/",
+          "query": "cow clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 48494,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/cow-food-farm-animal-horns-beef-48494/",
+          "query": "cow clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1299116,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/animal-cartoon-cow-farm-1299116/",
+          "query": "cow clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 159893,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/cow-grass-eating-animal-159893/",
+          "query": "cow clipart",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "d2d73b21-a59d-4db9-9992-b9802d4c0039",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/7661677/vector-cow-people-grass",
+          "query": "cow clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "7b5a7a63-a482-4b15-a25e-31a06c06870f",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/7646989/vector-cow-art-vintage",
+          "query": "cow clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "4e6a4755-76b0-4edd-b0ff-d6e7b4be67f7",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10104256/vector-dog-cow-people",
+          "query": "cow clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "6da6baea-b46f-41c7-b20f-7d5dcf2195c2",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/10090269/vector-cow-cartoon-illustrations",
+          "query": "cow clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1292929,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/animal-nature-pig-pink-nature-1292929/",
+          "query": "pink pig",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 308516,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/pig-cute-tongue-smile-happy-farm-308516/",
+          "query": "pig clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2146010,
+          "kind": "image",
+          "user": "domben",
+          "pageUrl": "https://pixabay.com/vectors/pork-farm-animal-pig-2146010/",
+          "query": "pig",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4417320,
+          "kind": "image",
+          "user": "OnceInuenG_63632924",
+          "pageUrl": "https://pixabay.com/illustrations/pig-cartoon-pig-cartoon-animal-4417320/",
+          "query": "pig",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10259076,
+          "kind": "image",
+          "user": "MissyWhimsyArt",
+          "pageUrl": "https://pixabay.com/illustrations/mother-pig-piglet-10259076/",
+          "query": "pig",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7066344,
+          "kind": "image",
+          "user": "Królestwo_Nauki",
+          "pageUrl": "https://pixabay.com/vectors/pig-head-pig-animal-mammal-7066344/",
+          "query": "pig",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "46002f5a-e23c-491d-8d12-2465843d3098",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6430462/vector-sticker-public-domain-pink",
+          "query": "pink pig",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 161630,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/sheep-animal-farm-agriculture-cute-161630/",
+          "query": "white sheep",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 158247,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/sheep-animal-farm-funny-headphones-158247/",
+          "query": "sheep clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 35599,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/sheep-animals-livestock-group-35599/",
+          "query": "white wool",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 47810,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/face-sheep-cute-wool-47810/",
+          "query": "white fleece",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 160041,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/sheep-animal-lamb-happy-smile-160041/",
+          "query": "sheep clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2528121,
+          "kind": "image",
+          "user": "bcogwene",
+          "pageUrl": "https://pixabay.com/illustrations/lamb-wallpaper-orange-cute-funny-2528121/",
+          "query": "sheep clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 183057,
+          "kind": "image",
+          "user": "sandra_schoen",
+          "pageUrl": "https://pixabay.com/illustrations/sheep-cartoon-wool-animal-183057/",
+          "query": "sheep clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7178748,
+          "kind": "image",
+          "user": "SashaSan",
+          "pageUrl": "https://pixabay.com/illustrations/sheep-sleeping-fantasy-animal-7178748/",
+          "query": "sheep",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9925390,
+          "kind": "image",
+          "user": "DAVECTOR",
+          "pageUrl": "https://pixabay.com/vectors/sheep-farm-animal-cartoon-outline-9925390/",
+          "query": "white sheep",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "b5f95b3d-58bd-4151-8afc-6fe429b6c7cc",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/7374476/vector-public-domain-illustrations-red",
+          "query": "red barn",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "91dc9d38-88ca-48e7-b56e-92eace7ac601",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/9987549/vector-cow-people-cartoon",
+          "query": "cow clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "805b82aa-7463-4172-b0b4-cca4df2a93e6",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6286648/image-public-domain-pink-illustrations",
+          "query": "pink pig",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 3539678,
+          "kind": "image",
+          "user": "2567670",
+          "pageUrl": "https://pixabay.com/vectors/sheep-lamb-young-animal-sheeps-3539678/",
+          "query": "sheep",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1789577,
+          "kind": "image",
+          "user": "thejakesmith",
+          "pageUrl": "https://pixabay.com/vectors/cows-animals-drawing-farm-1789577/",
+          "query": "farm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3539619,
+          "kind": "image",
+          "user": "2567670",
+          "pageUrl": "https://pixabay.com/vectors/lamb-sheep-pretty-animal-funny-3539619/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 312249,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/pig-farm-animal-meat-pork-food-312249/",
+          "query": "farmyard clipart",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "ca42ced1-c519-471d-a604-aba14644e70d",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6480482/vector-sticker-public-domain-illustrations",
+          "query": "red barn",
+          "license": "CC0"
+        },
+        {
+          "provider": "openverse",
+          "id": "544c128b-9ab7-4902-a852-5e058aacc83d",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/9068812/vector-cow-plant-grass",
+          "query": "cow clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 3644032,
+          "kind": "image",
+          "user": "GwenNhyfar",
+          "pageUrl": "https://pixabay.com/vectors/animals-comic-cartoon-character-3644032/",
+          "query": "pig clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7365733,
+          "kind": "image",
+          "user": "GingerMarie12",
+          "pageUrl": "https://pixabay.com/illustrations/animal-lamb-sheep-cutout-line-art-7365733/",
+          "query": "sheep",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "3ffc45df-ff3b-485c-bb6f-ef2bd168160e",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6489729/vector-sticker-public-domain-black",
+          "query": "cow clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2024127,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/shooting-star-sky-night-dark-stars-2024127/",
+          "query": "stars",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "151fbb09-259f-4cfd-8575-4e94424e4cf2",
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://www.rawpixel.com/image/6480335/image-public-domain-illustrations-red",
+          "query": "red barn",
+          "license": "CC0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Old MacDonald Had a Farm: Meet 3 Friendly Animals!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Old MacDonald Had a Farm: Which Animal Says Moo?",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "noun",
+            "quiz"
+          ]
+        },
+        {
+          "title": "Old MacDonald Had a Farm: Wave Hello to Bessie the Cow!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
           ]
         }
       ]
