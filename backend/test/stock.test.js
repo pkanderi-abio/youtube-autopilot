@@ -144,6 +144,94 @@ describe('free stock', () => {
     assert.equal(urls.some((u) => u.includes('api.pexels.com/v1/search')), false);
   });
 
+  it('still searches photos after videos fill the pool, and keeps a still in the ranked list', async () => {
+    process.env.PIXABAY_API_KEY = 'pix';
+    process.env.PEXELS_API_KEY = 'pex';
+    const urls = [];
+    const fetchImpl = async (url) => {
+      const target = String(url);
+      urls.push(target);
+      if (target.includes('pixabay.com/api/videos') || target.includes('pexels.com/videos')) {
+        const videos = Array.from({ length: 8 }, (_, i) => ({
+          id: 100 + i,
+          tags: 'underwater shipwreck ocean',
+          pageURL: `https://pixabay.com/v/${i}`,
+          user: 'Vid',
+          videos: { medium: { url: `https://cdn.pixabay.com/v-${i}.mp4`, width: 1080, height: 1920 } }
+        }));
+        if (target.includes('pexels')) {
+          return {
+            ok: true,
+            json: async () => ({
+              videos: videos.map((hit) => ({
+                id: hit.id,
+                url: hit.pageURL,
+                user: { name: 'Vid' },
+                video_files: [{ link: hit.videos.medium.url, width: 1080, height: 1920, quality: 'hd' }]
+              }))
+            })
+          };
+        }
+        return { ok: true, json: async () => ({ hits: videos }) };
+      }
+      if (target.includes('pixabay.com/api/')) {
+        return {
+          ok: true,
+          json: async () => ({
+            hits: [{
+              id: 300,
+              tags: 'endurance wreck stern seabed shipwreck',
+              largeImageURL: 'https://pixabay.example/wreck.jpg',
+              pageURL: 'https://pixabay.com/wreck',
+              user: 'Cam',
+              imageWidth: 1920,
+              imageHeight: 1080
+            }]
+          })
+        };
+      }
+      if (decodeURIComponent(target).includes('filetype:bitmap')) {
+        return {
+          ok: true,
+          json: async () => ({
+            query: {
+              pages: {
+                9: {
+                  pageid: 9,
+                  title: 'File:The stern of the Endurance with the name and emblematic polestar.jpg',
+                  imageinfo: [{
+                    url: 'https://upload.wikimedia.org/endurance.jpg',
+                    mime: 'image/jpeg',
+                    width: 3840,
+                    height: 2160,
+                    extmetadata: {
+                      LicenseShortName: { value: 'CC BY-SA 4.0' },
+                      ImageDescription: { value: 'Photograph taken by Endurance22 expedition' },
+                      Categories: { value: 'Shipwrecks|History of Antarctica' }
+                    }
+                  }]
+                }
+              }
+            }
+          })
+        };
+      }
+      return { ok: true, json: async () => ({ results: [], query: { pages: {} }, collection: { items: [] }, videos: [], hits: [] }) };
+    };
+    const hits = await searchForShot({
+      queries: ['Endurance shipwreck Weddell Sea'],
+      entity: 'Endurance shipwreck',
+      kids: false,
+      vertical: true,
+      limit: 6,
+      fetchImpl
+    });
+    assert.ok(urls.some((url) => url.includes('pixabay.com/api/') && !url.includes('/videos')));
+    assert.ok(urls.some((url) => decodeURIComponent(url).includes('filetype:bitmap')));
+    assert.ok(hits.some((hit) => hit.kind === 'video'));
+    assert.ok(hits.some((hit) => hit.kind === 'image' && (hit.id === 9 || hit.id === 300)));
+  });
+
   it('splits a long scene into moving shots that add up, on sentence boundaries', () => {
     const shots = planShots('The window has a tiny hole. It keeps the cabin pressure even.', 9);
     assert.ok(shots.length >= 2);

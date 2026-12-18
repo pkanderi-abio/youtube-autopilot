@@ -4,7 +4,7 @@ import { mkdtempSync } from 'fs';
 import { tmpdir } from 'os';
 import path from 'path';
 import sharp from 'sharp';
-import { generateFreeVisuals, reusablePicture } from '../src/lib/freeVisuals.js';
+import { generateFreeVisuals, reusablePicture, simplerPictureSubject, pictureSubjectOk } from '../src/lib/freeVisuals.js';
 import { judgeRelevance } from '../src/lib/relevance.js';
 
 const rowsFor = (n) => Array.from({ length: n }, (_, id) => ({
@@ -45,6 +45,23 @@ describe('judgeRelevance', () => {
       complete: async () => { throw Object.assign(new SyntaxError('cut off'), { raw }); }
     });
     assert.deepEqual([...approved], [0]);
+  });
+});
+
+describe('simplerPictureSubject', () => {
+  it('rejects a mood retry such as dark abyss and keeps a concrete wreck subject', () => {
+    assert.equal(pictureSubjectOk('dark abyss'), false);
+    assert.equal(pictureSubjectOk('underwater shipwreck'), true);
+    const picked = simplerPictureSubject({
+      entity: 'dark abyss',
+      queries: ['dark abyss', 'abyss', 'dark'],
+      topic: 'The Wreck of the Endurance Found 107 Years Later',
+      scene: { narration: 'The wreck sits in the dark depths.', visual: 'dark abyss over the wreck' },
+      previous: 'Endurance shipwreck resting seabed'
+    });
+    assert.match(picked.entity, /endurance|shipwreck|wreck/);
+    assert.equal(picked.queries.some((query) => /abyss|dark/.test(query)), false);
+    assert.equal(simplerPictureSubject({ entity: 'Pantheon', queries: ['Pantheon', 'Pantheon Rome'] }).entity, 'Pantheon');
   });
 });
 
@@ -127,5 +144,69 @@ describe('generateFreeVisuals', () => {
     const { out, shown } = await run(true, false);
     assert.equal(shown.length, 1);
     assert.deepEqual(out.sources.map((source) => source.provider), ['card']);
+  });
+
+  it('replaces a vague retry subject and uses a real still of the topic', async () => {
+    const jpeg = sharp({ create: { width: 900, height: 700, channels: 3, background: '#246' } }).jpeg().toBuffer();
+    const fetchImpl = async (url) => {
+      const text = decodeURIComponent(String(url)).replace(/\+/g, ' ');
+      const pages = {};
+      if (text.includes('filetype:bitmap')) {
+        if (/hull|detail|abyss/.test(text)) {
+          pages[1] = {
+            pageid: 1,
+            title: 'File:Newspaper page about a distant wreck.jpg',
+            imageinfo: [{
+              url: 'https://upload.wikimedia.org/news.jpg', mime: 'image/jpeg', width: 1600, height: 1400,
+              extmetadata: { LicenseShortName: { value: 'CC0' }, Categories: { value: 'Newspapers' } }
+            }]
+          };
+        } else if (/endurance|shipwreck|wreck/i.test(text)) {
+          pages[4] = {
+            pageid: 4,
+            title: 'File:The stern of the Endurance.jpg',
+            imageinfo: [{
+              url: 'https://upload.wikimedia.org/endurance.jpg', mime: 'image/jpeg', width: 1600, height: 1400,
+              extmetadata: { LicenseShortName: { value: 'CC0' }, Categories: { value: 'Shipwrecks' }, ImageDescription: { value: 'The wreck of the Endurance' } }
+            }]
+          };
+        }
+      }
+      return {
+        ok: true, status: 200, headers: { get: () => null },
+        json: async () => ({ query: { pages }, results: [], collection: { items: [] }, search: [], entities: {} }),
+        arrayBuffer: async () => new Uint8Array(await jpeg).buffer
+      };
+    };
+    const script = {
+      scenes: [{
+        narration: 'The wreck sits in the dark depths of the Weddell Sea.',
+        visual: 'dark abyss over the wreck',
+        speechDuration: 3
+      }]
+    };
+    const complete = async (prompt, { images } = {}) => {
+      if (images) return { answers: images.map(({ label }) => ({ id: Number(label.match(/id (\d+)/)[1]), ok: true })) };
+      if (prompt.startsWith('You approve pictures')) {
+        return {
+          answers: prompt.split('\n').filter((line) => /^\d+ \|/.test(line))
+            .map((line) => ({ id: Number(line.split(' ')[0]), ok: /Endurance|Shipwrecks/.test(line) }))
+        };
+      }
+      if (prompt.startsWith('No usable picture')) {
+        return { scenes: [{ index: 0, entity: 'dark abyss', queries: ['dark abyss', 'abyss', 'dark water'] }] };
+      }
+      return { scenes: [{ index: 0, entity: 'Endurance shipwreck wooden hull detail', queries: ['Endurance shipwreck wooden hull detail', 'Endurance hull', 'Endurance'] }] };
+    };
+    const out = await generateFreeVisuals(
+      { format: 'short' },
+      script,
+      mkdtempSync(path.join(tmpdir(), 'pic-')),
+      { scenes: [{ index: 0 }] },
+      { fetchImpl, complete, topic: 'The Wreck of the Endurance Found 107 Years Later' }
+    );
+    assert.equal(out.sceneLog[0].real, true);
+    assert.equal(out.sources[0].id, 4);
+    assert.equal(out.sceneLog[0].query.includes('abyss'), false);
   });
 });
