@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Chase Burns' Favorite Hidden Gems in Los Angeles' Surprising Outdoor Spaces",
     "Exploring the Dark Side of Mexico's Ancient Ruins",
     "Exploring NYC's Best Weather-Resistant Cafes for a Perfect Winter Day Out",
     "The Red Card Heard Around the World: A Look at Quansah's Controversial Moment and Its Impact on Social Media",
@@ -199,16 +198,10 @@
     "What if a tiny black hole flew straight through you?",
     "Monaco Is Smaller Than Central Park",
     "Why Airplane Windows Have a Tiny Hole in Them",
-    "At Point Nemo the Nearest People Are Often Astronauts Overhead"
+    "At Point Nemo the Nearest People Are Often Astronauts Overhead",
+    "Why You Can't Open a Plane Door Mid-Flight"
   ],
   "videos": [
-    {
-      "title": "Tiny Nation You Can Walk Across in 20 Minutes",
-      "url": "https://youtu.be/mDZozTLpyd8",
-      "format": "short",
-      "publishedAt": "2026-08-17T22:29:05.958Z",
-      "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes"
-    },
     {
       "title": "What if shark brains had just 1 ventricle?",
       "url": "https://youtu.be/M-Pk7C4P2Kc",
@@ -3033,6 +3026,156 @@
         },
         {
           "title": "Point Nemo Is Closer to Space Than Any Land",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Real Reason You Cannot Open a Plane Door at 30,000 Feet",
+      "url": "https://youtu.be/it8jPQ3JC1Q",
+      "format": "short",
+      "publishedAt": "2026-12-18T01:10:28.740Z",
+      "sourcePoolItem": "Why You Can't Open a Plane Door Mid-Flight",
+      "pillar": "howItWorks",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "card",
+          "id": "0-0",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "card",
+          "id": "0-1",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 114244989,
+          "kind": "video",
+          "user": "Thomas Farley",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Takeoff_From_Oakland_International_Airport_(OAK).webm",
+          "query": "commercial airliner",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 228563,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-228563/",
+          "query": "commercial airliner",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 40253,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/manometer-measure-pressure-40253/",
+          "query": "industrial pressure gauge meter dial",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 38039736,
+          "kind": "image",
+          "user": "Qingshansealing",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Assortment_of_oil_seals_3.jpg",
+          "query": "industrial rubber seal gasket",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 38039770,
+          "kind": "image",
+          "user": "Qingshansealing",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Assortment_of_oil_seals.jpg",
+          "query": "industrial rubber seal gasket",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 29051,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/champagne-bottle-liquor-alcohol-29051/",
+          "query": "champagne bottle cork being popped",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37645082,
+          "kind": "image",
+          "user": "Mariya Eskina",
+          "pageUrl": "https://www.pexels.com/photo/airplane-emergency-exit-door-interior-view-37645082/",
+          "query": "airplane door handle locked firmly place",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37645082,
+          "kind": "image",
+          "user": "Mariya Eskina",
+          "pageUrl": "https://www.pexels.com/photo/airplane-emergency-exit-door-interior-view-37645082/",
+          "query": "airplane door handle locked firmly place",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 145176,
+          "kind": "video",
+          "user": "ShivaPhoto",
+          "pageUrl": "https://pixabay.com/videos/id-145176/",
+          "query": "commercial airport terminal tarmac",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1383,
+          "kind": "video",
+          "user": "Activedia",
+          "pageUrl": "https://pixabay.com/videos/id-1383/",
+          "query": "commercial airport terminal tarmac",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9737271,
+          "kind": "image",
+          "user": "Erik Mclean",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-an-instruction-in-an-airplane-9737271/",
+          "query": "airplane cabin door opening smoothly reveal",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "The Real Reason You Cannot Open a Plane Door at 30,000 Feet",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why 24,000 Pounds of Pressure Trap You Inside a Plane",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Airplane Plug Doors Defeat Human Strength Mid-Flight",
           "score": 4,
           "notes": [
             "over-30",
