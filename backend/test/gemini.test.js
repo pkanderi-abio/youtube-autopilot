@@ -12,6 +12,7 @@ import {
   spentModels,
   usage
 } from '../src/lib/gemini.js';
+import { completeJSON } from '../src/lib/llm.js';
 
 const saved = process.env.GEMINI_API_KEY;
 delete process.env.GEMINI_MODEL;
@@ -178,6 +179,24 @@ describe('Gemini client', { concurrency: 1 }, () => {
       assert.deepEqual(geminiModels().slice(0, 2), [third, first]);
       assert.equal(geminiModels().length, FREE_MODELS.length);
       delete process.env.GEMINI_MODEL;
+    });
+  });
+
+  describe('completeJSON', () => {
+    it('retries once on malformed JSON and preserves raw text if the retry also fails', async () => {
+      let calls = 0;
+      const recovered = await completeJSON('hi', {
+        chat: async () => (++calls === 1 ? '{"scenes": [Invalid' : '{"scenes": []}')
+      });
+      assert.deepEqual(recovered, { scenes: [] });
+      assert.equal(calls, 2);
+
+      calls = 0;
+      await assert.rejects(
+        completeJSON('hi', { chat: async () => (++calls === 1 ? '{bad1' : '{bad2') }),
+        (err) => err instanceof SyntaxError && err.raw === '{bad2'
+      );
+      assert.equal(calls, 2);
     });
   });
 });
