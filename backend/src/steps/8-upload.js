@@ -10,7 +10,7 @@
 //      appears at the top of the section)
 // Both are best-effort - if either fails, the video is already live so
 // we warn and move on rather than dying and losing history tracking.
-import { getYoutubeClient } from '../lib/youtube.js';
+import { getYoutubeClient, getYoutubeAuth, grantedScopes, COMMENT_SCOPE } from '../lib/youtube.js';
 import { createReadStream } from 'fs';
 import { withRetry } from '../lib/retry.js';
 
@@ -144,13 +144,21 @@ export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title
   // First-comment: skip for madeForKids channels where comments are
   // API-blocked anyway (would just throw 403).
   if (!channel.madeForKids) {
-    try {
-      const cta = typeof commentCta === 'string' && commentCta.trim() ? commentCta : defaultCta(channel);
-      const result = await postFirstComment(youtube, videoId, cta);
-      if (result === 'posted') console.log(`[upload] posted first comment on ${videoId}`);
-      else console.log(`[upload] first comment skipped on ${videoId} (empty text or comments disabled)`);
-    } catch (error) {
-      console.warn(`[upload] first comment failed (non-fatal) on ${videoId}: ${error.message}`);
+    // Check the token's scopes first so a token minted without the
+    // comment permission says so plainly instead of failing every run.
+    const scopes = await grantedScopes(getYoutubeAuth(channel));
+    if (scopes) console.log(`[upload] token scopes for ${channel.id}: ${scopes.map((s) => s.replace('https://www.googleapis.com/auth/', '')).join(', ') || '(none)'}`);
+    if (scopes && !scopes.includes(COMMENT_SCOPE)) {
+      console.warn(`[upload] first comment skipped (non-fatal) on ${videoId}: ${channel.refreshTokenEnv} lacks the youtube.force-ssl scope; re-run \`npm run get-token\`, keep every permission box ticked, and update that secret`);
+    } else {
+      try {
+        const cta = typeof commentCta === 'string' && commentCta.trim() ? commentCta : defaultCta(channel);
+        const result = await postFirstComment(youtube, videoId, cta);
+        if (result === 'posted') console.log(`[upload] posted first comment on ${videoId}`);
+        else console.log(`[upload] first comment skipped on ${videoId} (empty text or comments disabled)`);
+      } catch (error) {
+        console.warn(`[upload] first comment failed (non-fatal) on ${videoId}: ${error.message}`);
+      }
     }
   }
 
