@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Exploring the Dark Side of Mexico's Ancient Ruins",
     "Exploring NYC's Best Weather-Resistant Cafes for a Perfect Winter Day Out",
     "The Red Card Heard Around the World: A Look at Quansah's Controversial Moment and Its Impact on Social Media",
     "Red Sox Nation's Best Kept Secret: How Pittsburgh's Weather Inspired a Baseball Legend's Comeback",
@@ -199,16 +198,10 @@
     "Monaco Is Smaller Than Central Park",
     "Why Airplane Windows Have a Tiny Hole in Them",
     "At Point Nemo the Nearest People Are Often Astronauts Overhead",
-    "Why You Can't Open a Plane Door Mid-Flight"
+    "Why You Can't Open a Plane Door Mid-Flight",
+    "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface"
   ],
   "videos": [
-    {
-      "title": "What if shark brains had just 1 ventricle?",
-      "url": "https://youtu.be/M-Pk7C4P2Kc",
-      "format": "short",
-      "publishedAt": "2026-08-18T14:39:23.487Z",
-      "sourcePoolItem": "Sharks Existed Before Trees"
-    },
     {
       "title": "2,000 Year Old Tree Found in Europe",
       "url": "https://youtu.be/mdxmcDJYrE0",
@@ -3176,6 +3169,180 @@
         },
         {
           "title": "How Airplane Plug Doors Defeat Human Strength Mid-Flight",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why lightning is 5 times hotter than the sun",
+      "url": "https://youtu.be/Thw1ywX_QtI",
+      "format": "short",
+      "publishedAt": "2026-12-18T04:48:16.890Z",
+      "sourcePoolItem": "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface",
+      "pillar": "extremeNature",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 34491233,
+          "kind": "image",
+          "user": "Hami Durgut",
+          "pageUrl": "https://www.pexels.com/photo/dramatic-lightning-storm-at-night-34491233/",
+          "query": "lightning bolt electrical arc striking dark",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13031821,
+          "kind": "image",
+          "user": "Selin Arslan",
+          "pageUrl": "https://www.pexels.com/photo/lightning-flash-on-a-dark-sky-13031821/",
+          "query": "lightning bolt electrical arc striking dark",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 222308,
+          "kind": "video",
+          "user": "AlexPhoto83",
+          "pageUrl": "https://pixabay.com/videos/id-222308/",
+          "query": "lightning bolt descending from heavy storm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 28067,
+          "kind": "video",
+          "user": "Luis_Humanoide",
+          "pageUrl": "https://pixabay.com/videos/id-28067/",
+          "query": "lightning bolt descending from heavy storm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 53882,
+          "kind": "video",
+          "user": "SYG_Anime",
+          "pageUrl": "https://pixabay.com/videos/id-53882/",
+          "query": "Sun golden solar photosphere with granulation",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 149447,
+          "kind": "video",
+          "user": "Damnwell_Media",
+          "pageUrl": "https://pixabay.com/videos/id-149447/",
+          "query": "lightning ionizing into plasma electric current",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 11414,
+          "kind": "video",
+          "user": "anncapictures",
+          "pageUrl": "https://pixabay.com/videos/id-11414/",
+          "query": "lightning ionizing into plasma electric current",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 159089,
+          "kind": "video",
+          "user": "Luis_Humanoide",
+          "pageUrl": "https://pixabay.com/videos/id-159089/",
+          "query": "high voltage electrical arc",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 777,
+          "kind": "video",
+          "user": "Dieter_G",
+          "pageUrl": "https://pixabay.com/videos/id-777/",
+          "query": "high voltage electrical arc",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 33049,
+          "kind": "video",
+          "user": "Luis_Humanoide",
+          "pageUrl": "https://pixabay.com/videos/id-33049/",
+          "query": "lightning bolt strike",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 75016,
+          "kind": "video",
+          "user": "Mohamed_hassan",
+          "pageUrl": "https://pixabay.com/videos/id-75016/",
+          "query": "lightning bolt strike",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 75335,
+          "kind": "video",
+          "user": "TRAPHITHO",
+          "pageUrl": "https://pixabay.com/videos/id-75335/",
+          "query": "dark storm clouds rolling",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 239138,
+          "kind": "video",
+          "user": "TRAPHITHO",
+          "pageUrl": "https://pixabay.com/videos/id-239138/",
+          "query": "dark storm clouds rolling",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30661590,
+          "kind": "image",
+          "user": "Vladimir Srajber",
+          "pageUrl": "https://www.pexels.com/photo/rustic-wooden-utility-pole-against-cloudy-sky-30661590/",
+          "query": "utility pole weathered wooden surface with",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 181533149,
+          "kind": "image",
+          "user": "yoz123",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Russia,_Evenkija,_Tura_WMID2963910.jpg",
+          "query": "utility pole weathered wooden",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why lightning is 5 times hotter than the sun",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How a lightning bolt reaches 30,000 kelvin",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The extreme science behind lightning heat",
           "score": 4,
           "notes": [
             "over-30",
