@@ -337,311 +337,275 @@
     {
       "id": "channel2",
       "name": "Storytime Fables",
-      "niche": "counting, colors, shapes, ABCs, animal sounds, and simple sing-along nursery rhymes for babies and toddlers (ages 1-4). Style is CoComelon / Little Baby Bum / ChuChu TV: warm, highly repetitive, direct address to the child, familiar public-domain nursery rhymes, and one distinct mini-lesson or mini-story per video rather than counting alone. Calm cheerful encouragement throughout",
+      "niche": "tiny cartoon stories for toddlers (ages 2-5) with one recurring cast (Pip the toddler, Dot the dinosaur, Toothy the tooth, Bella the bunny and silly Germy). Each Short is one problem-then-fix story about an everyday healthy habit (brushing teeth, washing hands, sharing, bedtime, eating vegetables, small boo-boos) with counting 1-10 or colors learned along the way. Warm, cheerful, highly repetitive, direct address to the child",
       "format": "long",
       "voice": "en-US-AvaMultilingualNeural",
       "voiceRate": "-5%",
       "audioBed": "gentle",
       "madeForKids": true,
       "contentStyle": "babyLearning",
+      "visualStyle": "cartoon",
+      "shortTitleSuffix": " | Kids Songs #shorts",
       "brandColorB": "#3ec6ff",
       "refreshTokenEnv": "YT_REFRESH_TOKEN_CHANNEL2",
       "categoryId": "1",
       "tags": [
-        "baby songs",
-        "nursery rhymes",
-        "kids learning",
-        "counting for kids",
+        "kids songs",
+        "healthy habits for kids",
+        "brush your teeth",
+        "learn to count 1-10",
         "colors for kids",
-        "abc song",
-        "toddler songs",
-        "sing along"
+        "toddler learning",
+        "nursery rhymes",
+        "cartoon for kids"
       ],
       "topicPool": [
         {
-          "topic": "Twinkle Twinkle Little Star",
-          "pillar": "seasonalRoutine",
+          "topic": "Count to 10 While Brushing Teeth with Toothy",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Old MacDonald Had a Farm",
-          "pillar": "unusedRhymes",
+          "topic": "Count the Soap Bubbles While Washing Hands",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Mary Had a Little Lamb",
-          "pillar": "unusedRhymes",
+          "topic": "Dot the Dino Counts Apples for a Healthy Snack",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "The Alphabet Song with Animal Friends",
-          "pillar": "learning",
+          "topic": "Count 5 Toothbrush Scrubs Before Bed",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Hot Cross Buns",
-          "pillar": "unusedRhymes",
+          "topic": "Count Carrots with Bella the Bunny",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "London Bridge Is Falling Down",
-          "pillar": "unusedRhymes",
+          "topic": "Bedtime Countdown 5 4 3 2 1",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Itsy Bitsy Spider",
-          "pillar": "unusedRhymes",
+          "topic": "Count the Germs as They Wash Away",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Pop Goes the Weasel",
-          "pillar": "unusedRhymes",
+          "topic": "Count Bananas at Snack Time",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Little Bo Peep",
-          "pillar": "unusedRhymes",
+          "topic": "Count Rubber Ducks in the Bath",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Three Blind Mice",
-          "pillar": "unusedRhymes",
+          "topic": "Count Shoes When Getting Dressed",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Row Row Row Your Boat",
-          "pillar": "unusedRhymes",
+          "topic": "Count Broccoli Trees on the Plate",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Five Little Ducks",
-          "pillar": "countQuiz",
+          "topic": "Count Cups of Water on a Sunny Day",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "The Wheels on the Bus",
-          "pillar": "learning",
+          "topic": "Count the Stars Before Sleep",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Five Little Monkeys Jumping on the Bed",
-          "pillar": "countQuiz",
+          "topic": "Count Blocks While Cleaning Up Toys",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Counting from 1 to 10",
-          "pillar": "countQuiz",
+          "topic": "Count Birthday Balloons Then Brush After Cake",
+          "pillar": "habitCount",
           "hook": ""
         },
         {
-          "topic": "Animal Sounds for Toddlers",
-          "pillar": "learning",
+          "topic": "Oh No! Dot the Dino Has a Wobbly Tooth",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "The Colors of the Rainbow",
-          "pillar": "learning",
+          "topic": "Too Much Candy! Toothy Needs a Brush",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Head, Shoulders, Knees and Toes",
-          "pillar": "learning",
+          "topic": "Ouch! Pip Falls Down and Gets a Bandage",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "If You're Happy and You Know It",
-          "pillar": "learning",
+          "topic": "Sharing Is Caring: One Ice Cream for Two Friends",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Baa Baa Black Sheep",
-          "pillar": "countQuiz",
+          "topic": "Germy Hides on Dirty Hands",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Jack and Jill Went Up the Hill",
-          "pillar": "unusedRhymes",
+          "topic": "Pip Does Not Want to Go to Bed",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Humpty Dumpty",
-          "pillar": "unusedRhymes",
+          "topic": "Bella Will Not Eat Her Vegetables",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "This Little Piggy",
-          "pillar": "countQuiz",
+          "topic": "Dot Forgets to Wash Hands Before Lunch",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Hickory Dickory Dock",
-          "pillar": "countQuiz",
+          "topic": "Pip Learns to Say Please and Thank You",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "The Muffin Man",
-          "pillar": "unusedRhymes",
+          "topic": "Clean Up the Toys with Pip and Dot",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Rain Rain Go Away",
-          "pillar": "seasonalRoutine",
+          "topic": "Rainy Day: Stay Dry with an Umbrella",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Ring Around the Rosie",
-          "pillar": "unusedRhymes",
+          "topic": "Sneeze Into Your Elbow and Germy Goes Away",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "One Two Buckle My Shoe",
-          "pillar": "countQuiz",
+          "topic": "Morning Routine: Wake Up, Brush and Get Dressed",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Learning Shapes All Around Us",
-          "pillar": "learning",
+          "topic": "Snowy Day: Put On Warm Clothes",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Counting Farm Animals",
-          "pillar": "countQuiz",
+          "topic": "Sunny Beach Day: Hat, Shade and Water",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Learning the ABCs",
-          "pillar": "learning",
+          "topic": "Potty Time with Pip",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Days of the Week Song",
-          "pillar": "learning",
+          "topic": "Taking Turns on the Slide at the Park",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "Star Light Star Bright",
-          "pillar": "seasonalRoutine",
+          "topic": "Saying Sorry When Bella Is Sad",
+          "pillar": "habitStory",
           "hook": ""
         },
         {
-          "topic": "If You're Happy and You Know It: Pick the Happy Animal!",
-          "pillar": "learning",
-          "hook": "The child picks which animal looks happy. Public-domain singing game."
+          "topic": "Learn Colors with Toothbrushes",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "Baa Baa Black Sheep: Count the 3 Bags of Wool",
-          "pillar": "countQuiz",
-          "hook": "The rhyme names three bags. Public domain."
+          "topic": "Rainbow Fruit Snack: Learn Colors",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "Five Little Ducks: Count Them Swimming Away!",
-          "pillar": "countQuiz",
-          "hook": "Count down as each duck leaves. Public domain."
+          "topic": "Learn Colors with Balloons at the Park",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "The Colors of the Rainbow: Which Color Is Missing?",
-          "pillar": "learning",
-          "hook": "One color is missing and the child names it."
+          "topic": "Color Blocks Clean-Up Time",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "Animal Sounds for Toddlers: Guess Who Says Moo!",
-          "pillar": "learning",
-          "hook": "A sound plays and the child guesses the animal."
+          "topic": "Learn Colors with Ice Cream Scoops",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "The Alphabet Song: A Is for Alligator, B Is for Bear",
-          "pillar": "learning",
-          "hook": "Traditional alphabet song, one animal per letter for A and B only as the hook."
+          "topic": "Healthy or Not? Apple or Candy",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "The Wheels on the Bus: Pick the Right Color Bus",
-          "pillar": "learning",
-          "hook": "Public-domain bus song with a color choice."
+          "topic": "Big and Small with Dot the Dino",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "Opposites for Toddlers: Big and Small",
-          "pillar": "learning",
-          "hook": "Original lesson. One pair of opposites, acted out."
+          "topic": "Learn Colors with Beach Balls",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "First Words for Toddlers: Ball, Cup, Dog",
-          "pillar": "learning",
-          "hook": "Original lesson. Three first words, each shown once."
+          "topic": "Count and Color Holiday Presents",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "Shapes for Toddlers: Find the Circle",
-          "pillar": "learning",
-          "hook": "Original lesson. Find the circle among other shapes."
+          "topic": "Holiday Cookies, Then Brush Your Teeth",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "Ten in the Bed: Roll Over and Count Down",
-          "pillar": "countQuiz",
-          "hook": "Public-domain rhyme. Count down from ten."
+          "topic": "New Year Countdown 10 to 1 with Friends",
+          "pillar": "colorsShapes",
+          "hook": ""
         },
         {
-          "topic": "Five Little Speckled Frogs: Jump and Count",
-          "pillar": "countQuiz",
-          "hook": "Public-domain rhyme. Frogs jump off the log."
-        },
-        {
-          "topic": "Jingle Bells: Count the Reindeer",
-          "pillar": "seasonalRoutine",
-          "hook": "Public domain, 1857. December only.",
-          "season": "december"
-        },
-        {
-          "topic": "Twinkle Twinkle Little Star: Bedtime Lullaby",
-          "pillar": "seasonalRoutine",
-          "hook": "Public-domain lullaby. A bedtime routine, not a counting drill."
-        },
-        {
-          "topic": "Hickory Dickory Dock: Count the Clock Strikes to 12",
-          "pillar": "countQuiz",
-          "hook": "Public domain. The clock strikes and the child counts."
-        },
-        {
-          "topic": "This Is the Way We Brush Our Teeth",
-          "pillar": "seasonalRoutine",
-          "hook": "A brushing verse in the public-domain \"this is the way we\" singing game."
-        },
-        {
-          "topic": "Head, Shoulders, Knees and Toes: Fast and Slow",
-          "pillar": "learning",
-          "hook": "Public domain. The same song once fast and once slow."
-        },
-        {
-          "topic": "Little Bo Peep: Find the Lost Sheep",
-          "pillar": "unusedRhymes",
-          "hook": "Public domain. The child looks for the sheep."
+          "topic": "Hello Song: Meet Pip, Dot, Toothy and Bella",
+          "pillar": "colorsShapes",
+          "hook": ""
         }
       ],
       "pillars": [
         {
-          "id": "countQuiz",
-          "label": "Count and quiz songs",
-          "share": 0.4,
-          "search": "toddler counting song quiz",
+          "id": "habitCount",
+          "label": "Habit + counting stories",
+          "share": 0.45,
+          "search": "learn to count 1-10 brush your teeth kids song",
           "playlistId": ""
         },
         {
-          "id": "learning",
-          "label": "Learning lessons",
-          "share": 0.25,
-          "search": "toddler opposites shapes first words",
+          "id": "habitStory",
+          "label": "Healthy habit stories",
+          "share": 0.35,
+          "search": "healthy habits for kids song",
           "playlistId": ""
         },
         {
-          "id": "unusedRhymes",
-          "label": "Public-domain rhymes",
+          "id": "colorsShapes",
+          "label": "Colors, shapes and snacks",
           "share": 0.2,
-          "search": "nursery rhyme for toddlers",
-          "playlistId": ""
-        },
-        {
-          "id": "seasonalRoutine",
-          "label": "Seasonal and routine songs",
-          "share": 0.15,
-          "search": "toddler bedtime routine song",
+          "search": "learn colors for kids song",
           "playlistId": ""
         }
       ],

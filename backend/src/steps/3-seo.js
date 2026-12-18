@@ -13,8 +13,27 @@ import { countTitleShare } from '../lib/poolPolicy.js';
 const RECENT_TITLES_WINDOW = 15;
 const MAX_TITLE_FIX_ATTEMPTS = 2;
 
+// A series tag such as " | Kids Songs #shorts" goes on after the title is
+// picked, and comes off recent titles before they are compared: every title
+// sharing it would otherwise read as a near-duplicate.
+export function titleSuffixFor(channel) {
+  return channel.format === 'short' ? String(channel.shortTitleSuffix || '') : String(channel.longTitleSuffix || '');
+}
+
+export function stripSuffix(title, suffix) {
+  const text = String(title || '');
+  return suffix && text.endsWith(suffix) ? text.slice(0, -suffix.length).trim() : text;
+}
+
+export function withSuffix(title, suffix) {
+  const text = String(title || '').trim();
+  if (!suffix || text.endsWith(suffix) || (text + suffix).length > 100) return text;
+  return text + suffix;
+}
+
 export async function optimizeSeo(channel, topicInfo, script, history) {
-  const recentTitles = (history.videos || []).slice(-RECENT_TITLES_WINDOW).map(v => v.title);
+  const suffix = titleSuffixFor(channel);
+  const recentTitles = (history.videos || []).slice(-RECENT_TITLES_WINDOW).map(v => stripSuffix(v.title, suffix));
   const narrationExcerpt = script.narration
     ? script.narration.split(/\s+/).slice(0, 220).join(' ')
     : null;
@@ -34,7 +53,9 @@ Recently published titles on this channel - DO NOT reuse the same subject/angle 
 ${recentTitles.length ? recentTitles.map(t => `- ${t}`).join('\n') : '(no prior videos yet)'}
 
 Requirements:
-${channel.contentStyle === 'babyLearning' ? `- Toddler titles: start with the rhyme or lesson parents search for, then a specific hook. Prefer a digit or a quiz word (Which, Pick, Guess, Find) and an exclamation mark.
+${channel.visualStyle === 'cartoon' ? `- Toddler story titles have two parts joined by " | ": first the story's hook in a few words with an exclamation mark (the problem or the funny moment, naming the character), then the habit or skill parents search for (brushing teeth, washing hands, sharing, bedtime, counting 1-10, learning colors). Write the three candidates with different hooks.
+  Do not add "Kids Songs" or "#shorts" to the title; that is added later.
+` : channel.contentStyle === 'babyLearning' ? `- Toddler titles: start with the rhyme or lesson parents search for, then a specific hook. Prefer a digit or a quiz word (Which, Pick, Guess, Find) and an exclamation mark.
   Do not put "Count" in the title when the recent titles below are already full of counting.
 ` : ''}- "titles": exactly 3 different title candidates, each under 90 characters, no ALL-CAPS words. Each must name something specific FROM THIS VIDEO: a real place, number, or concrete thing. Longer than 30 characters. Include one number when the video has one.
   Do not attach the fact to a place, country, or person it is not about.
@@ -101,7 +122,9 @@ Recently published titles to avoid overlapping with:
 ${recentTitles.map(t => `- ${t}`).join('\n') || '(none)'}
 
 Rules: under 90 characters, no ALL-CAPS words, must name something
-specific (a real person, place, event, number, year, or concrete thing).${channel.contentStyle === 'babyLearning'
+specific (a real person, place, event, number, year, or concrete thing).${channel.visualStyle === 'cartoon'
+    ? '\nToddler story channel: keep the two-part shape "<hook with the character>! | <habit or skill>". Do not add "Kids Songs" or "#shorts".'
+    : channel.contentStyle === 'babyLearning'
     ? '\nToddler channel: start with the rhyme/song/lesson name; no counting, farm or named host unless the video is about them.'
     : ''}
 
@@ -119,6 +142,7 @@ Return JSON: { "title": "..." }
   }
   const finalChoice = pickTitle(rewritePool, titleOpts);
   if (finalChoice.winner?.title) result.title = finalChoice.winner.title;
+  result.title = withSuffix(stripSuffix(result.title, suffix), suffix);
 
   result.tags = result.tags || [];
   result.hashtags = result.hashtags || [];

@@ -10,7 +10,7 @@ Guidance for Claude Code when working in this repository.
  plan → per-scene Edge voice → free stock/illustration visuals → ffmpeg
  render of that plan → thumbnail → YouTube upload. Requires `GEMINI_API_KEY`.
   Three channels (`channel1` TeslaTravel facts, `channel2` Storytime Fables
-  toddler content, `channel3` History Unearthed long-form documentaries
+  toddler habit stories drawn with our own cartoon cast, `channel3` History Unearthed long-form documentaries
   whose daily Shorts tease the newest long), each on its own cron.
   `analytics.yml` pulls view counts daily into `data/analytics-<id>.json`,
   which topic selection reads.
@@ -40,7 +40,7 @@ three channels and look at frames from `out/`.
 | | Provider |
 |---|---|
 | LLM (topic, script, SEO, fact-check, edit plan, relevance) | Gemini chat completions (free tier), `FREE_MODELS` in order, `gemini-3.5-flash-lite` first (`GEMINI_MODEL` goes ahead of them) |
-| Visuals | Free only: Pexels/Pixabay/Commons/Openverse/NASA stock, free illustrations, title cards (`freeVisuals.js`). No paid image or video model |
+| Visuals | Free only: Pexels/Pixabay/Commons/Openverse/NASA stock, title cards (`freeVisuals.js`). `visualStyle: "cartoon"` channels (channel2) draw each scene from the script's `cartoon` spec with an original SVG cast (`cartoon.js`). No paid image or video model |
 | Voice | Edge TTS (msedge-tts) only — an Edge outage fails the run |
 | Edit execution | ffmpeg. Invalid model JSON falls back to the deterministic cut, not another model |
 
@@ -62,7 +62,8 @@ request limit across all channels.
              long: outline + 6 section calls with previous tail
 3-seo        title/description/tags/hashtags/thumbnailText/commentCta + guards
 4-voice      Edge TTS for each scene the edit kept; pause comes from the plan
-5-visuals    free stock clips/photos or illustrations per kept scene
+5-visuals    free stock clips/photos per kept scene, or cartoon.js scenes
+             (place/cast/mood/prop/count/caption spec, cast bobs in a clip)
 6-render     edit plan order/cuts/fades. Real clips are fit or looped to the
              voice. Camera moves only if that scene has no clip.
              Invalid plan → rotating cameras, hard cuts, 0.3s pauses
