@@ -142,7 +142,8 @@
     "Row Row Row Your Boat",
     "London Bridge Is Falling Down",
     "Five Little Speckled Frogs: Jump and Count",
-    "Jingle Bells: Count the Reindeer"
+    "Jingle Bells: Count the Reindeer",
+    "Count to 10 While Brushing Teeth with Toothy"
   ],
   "videos": [
     {
@@ -1510,6 +1511,94 @@
         },
         {
           "title": "Jingle Bells Sleigh Ride: Wave to 3 Reindeer!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Uh Oh Silly Germy Is Hiding! Counting 1 to 10 Brushing | Kids Songs #shorts",
+      "url": "https://youtu.be/INXaXIJGwFc",
+      "format": "short",
+      "publishedAt": "2026-12-18T04:44:26.579Z",
+      "sourcePoolItem": "Count to 10 While Brushing Teeth with Toothy",
+      "pillar": "habitCount",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Uh Oh Silly Germy Is Hiding! Counting 1 to 10 Brushing",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Pip and Toothy Brush 10 Times! Healthy Teeth Habit",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Toothy Has 10 Silly Germs! Brushing Teeth Habit",
           "score": 9,
           "notes": [
             "over-30",
