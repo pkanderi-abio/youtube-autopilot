@@ -144,7 +144,8 @@
     "Five Little Speckled Frogs: Jump and Count",
     "Jingle Bells: Count the Reindeer",
     "Count to 10 While Brushing Teeth with Toothy",
-    "Ouch! Pip Falls Down and Gets a Bandage"
+    "Ouch! Pip Falls Down and Gets a Bandage",
+    "Count the Soap Bubbles While Washing Hands"
   ],
   "videos": [
     {
@@ -1714,6 +1715,101 @@
             "number",
             "noun",
             "quiz"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pip and Dot Scrub Clean! Counting 1 to 10 Soap Bubbles | Kids Songs #shorts",
+      "url": "https://youtu.be/kUpyj_nUiH4",
+      "format": "short",
+      "publishedAt": "2026-12-18T05:58:44.717Z",
+      "sourcePoolItem": "Count the Soap Bubbles While Washing Hands",
+      "pillar": "habitCount",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bathroom"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Pip and Dot Scrub Clean! Counting 1 to 10 Soap Bubbles",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Bye Bye Germy! Wash Hands and Count 1 to 10 Bubbles",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Slippery Soap Bubbles! Wash Hands and Count 1 to 10",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
           ]
         }
       ]
