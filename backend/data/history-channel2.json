@@ -145,7 +145,8 @@
     "Jingle Bells: Count the Reindeer",
     "Count to 10 While Brushing Teeth with Toothy",
     "Ouch! Pip Falls Down and Gets a Bandage",
-    "Count the Soap Bubbles While Washing Hands"
+    "Count the Soap Bubbles While Washing Hands",
+    "London Bridge Is Falling Down: Block Tower Song"
   ],
   "videos": [
     {
@@ -2121,6 +2122,160 @@
             "number",
             "noun",
             "quiz",
+            "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Pip and Dot Stack Again! | Cleanup Time and Counting 10 Blocks | Kids Songs #shorts",
+      "url": "https://youtu.be/5UGfQv1bzIA",
+      "format": "short",
+      "publishedAt": "2026-12-18T06:17:23.757Z",
+      "sourcePoolItem": "London Bridge Is Falling Down: Block Tower Song",
+      "pillar": "classicRhymes",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "0-1",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-1",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-1",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-1",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-1",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-1",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-1",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-1",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Pip and Dot Stack Again! | Cleanup Time and Counting 10 Blocks",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Watch the Bridge Fall Down! | Playing with Toys and Clean Up Habits",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
+          ]
+        },
+        {
+          "title": "Oh No Tower Crash! | Building Bridge Blocks and Learning Colors",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
             "bang"
           ]
         }
