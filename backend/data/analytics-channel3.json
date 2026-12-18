@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T12:08:17.280Z",
+  "fetchedAt": "2026-12-18T11:48:35.409Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -8,10 +8,10 @@
       "publishedAt": "2026-12-17T00:50:13.361Z",
       "sourcePoolItem": "How Roman Concrete Repairs Its Own Cracks",
       "pillar": "ancientEngineering",
-      "viewCount": 213,
+      "viewCount": 221,
       "likeCount": 10,
       "commentCount": 1,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null,
       "comments": [
         {
@@ -19,6 +19,52 @@
           "text": "Would you trust ancient Roman concrete formulas to build modern skyscrapers today?",
           "publishedAt": "2026-12-17T00:50:13Z",
           "likeCount": 1,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/DH2UQKGOiuk",
+      "title": "How 500kg Stone Doors Protected Derinkuyu's City",
+      "format": "short",
+      "publishedAt": "2026-12-17T22:44:19.167Z",
+      "sourcePoolItem": "Derinkuyu: The Underground City Carved Many Floors Deep",
+      "pillar": "lostCities",
+      "viewCount": 934,
+      "likeCount": 39,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgytZH30jCA4jQQfNJN4AaABAg",
+          "text": "Would you have been brave enough to shelter in an 18-story underground city?",
+          "publishedAt": "2026-12-17T22:44:19Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/6C6w3N-Vl7s",
+      "title": "How 125 Years of Concrete Curing Was Defeated at Hoover Dam",
+      "format": "short",
+      "publishedAt": "2026-12-18T05:01:22.084Z",
+      "sourcePoolItem": "How the Hoover Dam's Concrete Was Cooled",
+      "pillar": "modernMarvels",
+      "viewCount": 137,
+      "likeCount": 4,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyQW8h4BYj58l2LMHJ4AaABAg",
+          "text": "Would you have trusted an untested cooling system to save the Hoover Dam?",
+          "publishedAt": "2026-12-18T05:01:22Z",
+          "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
         }
