@@ -1,7 +1,8 @@
 {
   "usedTopics": [
     "How Roman Concrete Repairs Its Own Cracks",
-    "Derinkuyu: The Underground City Carved Many Floors Deep"
+    "Derinkuyu: The Underground City Carved Many Floors Deep",
+    "How the Hoover Dam's Concrete Was Cooled"
   ],
   "videos": [
     {
@@ -326,6 +327,150 @@
         },
         {
           "title": "The Subterranean Metropolis Hidden Under Cappadocia",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 125 Years of Concrete Curing Was Defeated at Hoover Dam",
+      "url": "https://youtu.be/6C6w3N-Vl7s",
+      "format": "short",
+      "publishedAt": "2026-12-18T05:01:22.084Z",
+      "sourcePoolItem": "How the Hoover Dam's Concrete Was Cooled",
+      "pillar": "modernMarvels",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "card",
+          "id": "0-0",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 17394127,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Traveler_crane_handling_dump_bucket_at_top_of_side-wall_forms_in_diversion_tunnel_No._2._Concrete_is_dumped_from..._-_NARA_-_293676.jpg",
+          "query": "Hoover Dam concrete wall",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 30453536,
+          "kind": "image",
+          "user": "Dietmar Rabich",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hoover_Dam,_Nevada_(Arizona-Nevada,_USA)_--_2012_--_6099.jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 30453656,
+          "kind": "image",
+          "user": "Dietmar Rabich",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hoover_Dam,_Nevada_(Arizona-Nevada,_USA)_--_2012_--_6125.jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 27327598,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Looking_across_dam_from_upstream_cofferdam._Note_8-foot_wide_slot_through_middle_in_which_cooling_system_headers_are..._-_NARA_-_293919.jpg",
+          "query": "Hoover Dam cooling",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 114266575,
+          "kind": "image",
+          "user": "U. S. Bureau of Reclamation",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Downstream_Face_of_Dam_(214c06cd-56a3-4893-85ad-4dadcdb036f8).jpg",
+          "query": "Hoover Dam cooling",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 31347158,
+          "kind": "video",
+          "user": "Nina Krivitskaya",
+          "pageUrl": "https://www.pexels.com/video/mixing-cement-with-electric-mixer-in-construction-31347158/",
+          "query": "liquid cement grout wet cement poured construction",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35379337,
+          "kind": "video",
+          "user": "SÀI GÒN CÔNG TY CP SẢN XUẤT - THƯƠNG MẠI",
+          "pageUrl": "https://www.pexels.com/video/nighttime-construction-workers-using-cement-mixer-35379337/",
+          "query": "liquid cement grout wet cement poured construction",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 174096,
+          "kind": "video",
+          "user": "ECLoverde",
+          "pageUrl": "https://pixabay.com/videos/id-174096/",
+          "query": "Hoover Dam",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 63370708,
+          "kind": "image",
+          "user": "Mariordo (Mario Roberto Durán Ortiz)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:07_2005_Hoover_Dam_109.jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 177196403,
+          "kind": "image",
+          "user": "Dietmar Rabich",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hoover_Dam,_Nevada_(Arizona-Nevada,_USA),_Staumauer_--_2012_--_6102.jpg",
+          "query": "Hoover Dam monumental arch",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 174094,
+          "kind": "video",
+          "user": "ECLoverde",
+          "pageUrl": "https://pixabay.com/videos/id-174094/",
+          "query": "Hoover Dam",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 125 Years of Concrete Curing Was Defeated at Hoover Dam",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why the Hoover Dam Needed 600 Miles of Cooling Pipes",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The Ingenious Way Engineers Cooled the Hoover Dam",
           "score": 4,
           "notes": [
             "over-30",
