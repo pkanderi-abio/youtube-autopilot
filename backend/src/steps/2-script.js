@@ -297,13 +297,20 @@ async function visualsOnly(channel, topicInfo, count) {
   const out = await completeJSON(`
 Plan ${count} illustrations for a toddler sing-along video of "${topicInfo.topic}".
 Follow the traditional rhyme's story in order, one moment per illustration, then
-playful variations of the main characters for the remaining ones.
+playful variations of the main characters for the remaining ones.${isCartoon(channel) ? `\nCast (use only these, by name): ${Object.values(CAST).join('; ')}.` : ''}
 For each, give "lyric" (the matching line of the rhyme or "" if none) and "visual".
 ${visualRules(channel)}
 
 Return JSON: {"visualBible": "...", "scenes": [${isCartoon(channel) ? sceneShape(channel).replace('"narration": "..."', '"lyric": "..."') : '{"lyric": "...", "visual": "..."}'}]}`.trim(), {
     maxTokens: Math.min(3200, Math.max(1800, count * 90)),
-    mock: () => ({ visualBible: topicInfo.topic, scenes: mockScenes(topicInfo.topic, count).map((s) => ({ lyric: '', visual: s.visual })) })
+    mock: () => ({
+      visualBible: isCartoon(channel) ? cartoonBible() : topicInfo.topic,
+      scenes: mockScenes(topicInfo.topic, count).map((s) => ({
+        lyric: '',
+        visual: s.visual,
+        ...(isCartoon(channel) ? { cartoon: s.cartoon } : {})
+      }))
+    })
   });
   const scenes = (out.scenes || []).map((s) => ({
     narration: '', caption: String(s.lyric || ''), visual: String(s.visual || '').trim(),
@@ -312,7 +319,7 @@ Return JSON: {"visualBible": "...", "scenes": [${isCartoon(channel) ? sceneShape
     .filter((s) => s.visual);
   const minScenes = Math.min(count, Math.max(4, Math.floor(count * 0.5)));
   if (scenes.length < minScenes) throw new Error(`[script] too few sing-along scenes (${scenes.length}/${minScenes})`);
-  return { visualBible: String(out.visualBible || ''), scenes, sung: true };
+  return { visualBible: isCartoon(channel) ? cartoonBible() : String(out.visualBible || ''), scenes, sung: true };
 }
 
 export async function generateScript(channel, topicInfo, { sungSceneCount } = {}) {

@@ -10,12 +10,13 @@ export const UNKNOWN_ZERO_START = Date.parse('2026-09-04T00:00:00Z');
 export const UNKNOWN_ZERO_END = Date.parse('2026-10-03T23:59:59Z');
 
 export function normalizePoolItem(item) {
-  if (typeof item === 'string') return { topic: item, pillar: '', hook: '', season: '' };
+  if (typeof item === 'string') return { topic: item, pillar: '', hook: '', season: '', audio: '' };
   return {
     topic: String(item?.topic || '').trim(),
     pillar: String(item?.pillar || ''),
     hook: String(item?.hook || ''),
-    season: String(item?.season || '')
+    season: String(item?.season || ''),
+    audio: String(item?.audio || '').trim()
   };
 }
 

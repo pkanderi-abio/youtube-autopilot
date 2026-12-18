@@ -15,10 +15,10 @@ const AUDIO_DIR = path.resolve('audio/nursery');
 // Typical lengths popular kids channels publish; looping is the format.
 export const NURSERY_TARGET_DURATION = { short: 50, long: 240 };
 
-export async function resolveNurseryAudio(poolItem) {
-  if (!poolItem || !existsSync(MANIFEST_PATH)) return null;
+export async function resolveNurseryAudio(poolItemOrAudio) {
+  if (!poolItemOrAudio || !existsSync(MANIFEST_PATH)) return null;
   const manifest = JSON.parse(await readFile(MANIFEST_PATH, 'utf8'));
-  const entry = manifest.recordings.find((r) => r.topic === poolItem);
+  const entry = manifest.recordings.find((r) => r.filename === poolItemOrAudio || r.topic === poolItemOrAudio);
   if (!entry) return null;
   const filePath = path.join(AUDIO_DIR, entry.filename);
   return existsSync(filePath) ? { ...entry, path: filePath } : null;

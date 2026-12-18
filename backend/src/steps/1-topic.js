@@ -103,6 +103,7 @@ Return JSON: {"sourceIndex": <integer from the list>, "topic": "...", "angle": "
     angle: String(picked.angle || chosen?.hook || '').trim(),
     hook: chosen?.hook || '',
     sourcePoolItem,
+    audio: chosen?.audio || '',
     pillar: chosen?.pillar || pillar?.id || '',
     part: partNumber(history.videos, sourcePoolItem),
     trend: chosen?.kind === 'trend' ? chosen.text : null
