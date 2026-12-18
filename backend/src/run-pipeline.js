@@ -31,6 +31,12 @@ import { factCheckPackage } from './steps/fact-check.js';
 import { fixAllCapsTitle, titleLooksVague, titleTooSimilar } from './lib/titles.js';
 import { chooseShortVariant, normalizePool } from './lib/poolPolicy.js';
 import { attributionLine } from './lib/stock.js';
+import {
+  fitYoutubeDescription,
+  uniqueSourceEntries,
+  VISUAL_CREDIT_HEADER,
+  VISUAL_SOURCES_PREFIX
+} from './lib/youtubeDescription.js';
 import { assessGate, sceneRows } from './lib/quality.js';
 import { probeDuration, probeMaxVolumeDb } from './lib/ffmpeg.js';
 import { pickTrailerTarget, trailerTopic } from './lib/funnel.js';
@@ -103,19 +109,24 @@ async function resolveTopic(channel, history, topicArg) {
 }
 
 // Step 5: fold CC BY credit and the source list into the description.
-function appendVisualAttribution(visuals, seo, script) {
+// Repeated shots used to list the same asset once per scene. A long video
+// then blew past YouTube's description limit and videos.insert rejected it.
+export function appendVisualAttribution(visuals, seo, script) {
   if (!visuals.sources?.length) return;
   const credited = [...new Set(visuals.sources.map(attributionLine).filter(Boolean))];
-  const listed = visuals.sources
-    .filter((source) => source.provider !== 'card')
-    .map((source) => `${source.provider} ${source.kind || 'image'} ${source.id}${source.user ? ` (${source.user})` : ''}`)
-    .join(', ');
+  const entries = uniqueSourceEntries(visuals.sources);
   const blocks = [];
-  if (credited.length) blocks.push(`Visual attribution (CC BY / CC BY-SA):\n${credited.join('\n')}`);
-  if (listed) blocks.push(`Visual sources: ${listed}`);
+  if (credited.length) blocks.push(`${VISUAL_CREDIT_HEADER}\n${credited.join('\n')}`);
+  if (entries.length) blocks.push(`${VISUAL_SOURCES_PREFIX}${entries.join(', ')}`);
   if (blocks.length) {
-    seo.description = `${seo.description || ''}\n\n${blocks.join('\n\n')}`.trim();
-    console.log(`[stock] ${listed || credited.join('; ')}`);
+    const raw = `${seo.description || ''}\n\n${blocks.join('\n\n')}`.trim();
+    const fitted = fitYoutubeDescription(raw, seo.hashtags || []);
+    seo.description = fitted.description;
+    const shown = fitted.sources.join(', ') || fitted.credits.join('; ');
+    if (shown) console.log(`[stock] ${shown}`);
+    if (fitted.baseTrimmed || fitted.droppedSources || fitted.droppedCredits) {
+      console.log(`[stock] description shortened to fit YouTube's 5000-byte limit (kept ${fitted.sources.length} of ${entries.length} sources, ${fitted.credits.length} of ${credited.length} credits)`);
+    }
   }
   script.sources = visuals.sources;
 }

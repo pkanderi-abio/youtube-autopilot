@@ -11,6 +11,7 @@
 // Both are best-effort - if either fails, the video is already live so
 // we warn and move on rather than dying and losing history tracking.
 import { getYoutubeClient, getYoutubeAuth, grantedScopes, COMMENT_SCOPE } from '../lib/youtube.js';
+import { youtubeUploadDescription } from '../lib/youtubeDescription.js';
 import { createReadStream } from 'fs';
 import { withRetry } from '../lib/retry.js';
 
@@ -88,9 +89,10 @@ function defaultCta(channel) {
 }
 
 export async function uploadToYoutube(channel, { videoPath, thumbnailPath, title, description, tags, hashtags = [], commentCta }, { youtube = getYoutubeClient(channel) } = {}) {
-  const finalDescription = hashtags.length
-    ? `${description}\n\n${hashtags.join(' ')}`
-    : description;
+  // videos.insert rejects "<", ">", and a description past 5,000 bytes
+  // once hashtags are included. Fit it here so a long credit list cannot
+  // fail the upload after the video has already rendered.
+  const finalDescription = youtubeUploadDescription(description, hashtags);
 
   const res = await withRetry(() => {
     // Each attempt needs its own stream: a retry after a partial send would
