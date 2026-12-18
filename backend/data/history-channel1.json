@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Indonesia's 7,000+ Islands",
-      "url": "https://youtu.be/B7lPma7RHYE",
-      "format": "long",
-      "publishedAt": "2026-08-21T17:48:08.410Z",
-      "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth"
-    },
-    {
       "title": "San Marino's 2.5-Mile Border",
       "url": "https://youtu.be/O7C5QUZMhLI",
       "format": "short",
@@ -4610,6 +4603,746 @@
         },
         {
           "title": "How Saudi Arabia Turns Seawater Into Drinking Water",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 30 Million People Live Without a Natural River",
+      "url": "https://youtu.be/imJA9_hMhkw",
+      "format": "long",
+      "publishedAt": "2026-12-18T18:01:16.242Z",
+      "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
+      "pillar": "tinyPlaces",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 31543476,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543476/",
+          "query": "Saudi Arabia map desert terrain documentary",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31543469,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543469/",
+          "query": "Saudi Arabia map desert terrain documentary",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 19745264,
+          "kind": "video",
+          "user": "Aamir Somewhere",
+          "pageUrl": "https://www.pexels.com/video/desert-saudi-arabia-19745264/",
+          "query": "Saudi Arabia sand dunes desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 19745259,
+          "kind": "video",
+          "user": "Aamir Somewhere",
+          "pageUrl": "https://www.pexels.com/video/desert-saudi-arabia-19745259/",
+          "query": "Saudi Arabia sand dunes desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89769,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-89769/",
+          "query": "Saudi Arabia dry soil earth crust",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 248632,
+          "kind": "video",
+          "user": "ThamNTT_900",
+          "pageUrl": "https://pixabay.com/videos/id-248632/",
+          "query": "Saudi Arabia dry soil earth crust",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89835,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-89835/",
+          "query": "Saudi Arabia cracked desert basin dry",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89835,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-89835/",
+          "query": "Saudi Arabia cracked desert basin dry",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18819906,
+          "kind": "video",
+          "user": "Aamir Somewhere",
+          "pageUrl": "https://www.pexels.com/video/alula-old-town-saudi-arabia-18819906/",
+          "query": "Saudi Arabia underground water bedrock oasis",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31543478,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabian-terrain-31543478/",
+          "query": "Saudi Arabia underground water bedrock oasis",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 70872,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-70872/",
+          "query": "Saudi Arabia barren desert expanse population",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10053336,
+          "kind": "video",
+          "user": "Atif Dar",
+          "pageUrl": "https://www.pexels.com/video/view-from-air-on-barren-desert-10053336/",
+          "query": "Saudi Arabia barren desert expanse population",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 112360,
+          "kind": "video",
+          "user": "DesignwithRiyas",
+          "pageUrl": "https://pixabay.com/videos/id-112360/",
+          "query": "Saudi Arabia fossil water aquifers cross",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 198048,
+          "kind": "video",
+          "user": "muhammadarhamamin77800",
+          "pageUrl": "https://pixabay.com/videos/id-198048/",
+          "query": "Saudi Arabia fossil water aquifers cross",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 57237735,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(42).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 57237745,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(44).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 57237818,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(50).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 57237745,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(44).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 31543477,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543477/",
+          "query": "Saudi Arabia porous rock structure fresh",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31543477,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543477/",
+          "query": "Saudi Arabia porous rock structure fresh",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31543477,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543477/",
+          "query": "Saudi Arabia porous rock structure fresh",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41308710,
+          "kind": "video",
+          "user": "Carbell Sarfo",
+          "pageUrl": "https://www.pexels.com/video/industrial-drilling-at-night-with-workers-41308710/",
+          "query": "Saudi Arabia heavy industrial drill bedrock",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 57237741,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(43).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 57237751,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(45).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 184601464,
+          "kind": "video",
+          "user": "MaplesyrupSushi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Video_of_a_tube-well_in_Chugawan_village,_Moga_tehsil,_Moga_district,_Punjab,_India,_19_April_2023.webm",
+          "query": "water well",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 35098428,
+          "kind": "video",
+          "user": "Saulo Nulo",
+          "pageUrl": "https://www.pexels.com/video/tranquil-waterfall-into-ancient-stone-well-35098428/",
+          "query": "water well",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31638881,
+          "kind": "video",
+          "user": "Kashif Shah",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-rural-livestock-water-well-31638881/",
+          "query": "water well",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 225517,
+          "kind": "video",
+          "user": "SdCPro",
+          "pageUrl": "https://pixabay.com/videos/id-225517/",
+          "query": "arid farm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 370528,
+          "kind": "video",
+          "user": "Thomas-Ritter",
+          "pageUrl": "https://pixabay.com/videos/id-370528/",
+          "query": "arid farm",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34747307,
+          "kind": "video",
+          "user": "Md Amir Umar",
+          "pageUrl": "https://www.pexels.com/video/scenic-view-of-jeddah-corniche-saudi-arabia-34747307/",
+          "query": "Saudi Arabia coastal desalination plant facility",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34747307,
+          "kind": "video",
+          "user": "Md Amir Umar",
+          "pageUrl": "https://www.pexels.com/video/scenic-view-of-jeddah-corniche-saudi-arabia-34747307/",
+          "query": "Saudi Arabia coastal desalination plant facility",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 238542,
+          "kind": "video",
+          "user": "antonlukin",
+          "pageUrl": "https://pixabay.com/videos/id-238542/",
+          "query": "factory desalination plant",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 199788,
+          "kind": "video",
+          "user": "19168820",
+          "pageUrl": "https://pixabay.com/videos/id-199788/",
+          "query": "factory desalination plant",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33730364,
+          "kind": "video",
+          "user": "Sarowar Hussain",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-nuclear-power-plant-in-bangladesh-33730364/",
+          "query": "powerplant power plant",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6216793,
+          "kind": "video",
+          "user": "Andreu Marquès",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-a-power-plant-6216793/",
+          "query": "powerplant power plant",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 151152301,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - NASA/Shigeru Suzuki, NASA/JPL/Jinbo Wan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Global_sea_surface_height_by_the_Surface_Water_and_Ocean_Topography_(SWOT)_mission_%E2%80%93_the_first_21-day_cycle_(SVS31265).webm",
+          "query": "ocean sea water",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 164598151,
+          "kind": "video",
+          "user": "GOES imagery: CSU/CIRA & NOAA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sea_Surface_Water_Temperatures_in_the_Western_Hemisphere_(CIRA_2024-05-29_-_labels).webm",
+          "query": "ocean sea water",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 30243437,
+          "kind": "video",
+          "user": "Sergei Starostin",
+          "pageUrl": "https://www.pexels.com/video/industrial-pipelines-and-valves-system-30243437/",
+          "query": "industrial pipeline",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 114696,
+          "kind": "video",
+          "user": "21698102",
+          "pageUrl": "https://pixabay.com/videos/id-114696/",
+          "query": "industrial pipeline",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39273664,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/irrigation-system-in-green-field-at-mountain-base-39273664/",
+          "query": "center pivot irrigation system Saudi Arabian",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34182498,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/efficient-crop-irrigation-on-farmland-34182498/",
+          "query": "center pivot irrigation system Saudi Arabian",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34182495,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/lush-green-wheat-field-with-irrigation-system-34182495/",
+          "query": "center pivot irrigation system arm rotating",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34182497,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-sprinkler-irrigation-on-green-crops-34182497/",
+          "query": "center pivot irrigation system arm rotating",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41169665,
+          "kind": "video",
+          "user": "vijay kumar",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-sprinkler-irrigated-farmland-41169665/",
+          "query": "farm sprinkler",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 44765,
+          "kind": "video",
+          "user": "FreeCreativeStuff",
+          "pageUrl": "https://pixabay.com/videos/id-44765/",
+          "query": "farm sprinkler",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 195823849,
+          "kind": "video",
+          "user": "U.S. Army video by Monique Freemon",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fiscal_Year_2026_Well_Preventive_Maintenance_Program_(995480).webm",
+          "query": "groundwater pump",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 146710900,
+          "kind": "image",
+          "user": "Tara Gross",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cone_of_depression_-_Pumping_a_well_can_cause_water_level_lowering.png",
+          "query": "groundwater",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 154976,
+          "kind": "video",
+          "user": "Lvcomsol",
+          "pageUrl": "https://pixabay.com/videos/id-154976/",
+          "query": "sediment rock layers",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154976,
+          "kind": "video",
+          "user": "Lvcomsol",
+          "pageUrl": "https://pixabay.com/videos/id-154976/",
+          "query": "sediment rock layers",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 51485257,
+          "kind": "image",
+          "user": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NASA_Sees_Fields_of_Green_Spring_up_in_Saudi_Arabia_(7027523783).jpg",
+          "query": "center pivot irrigation system drying fields",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 197919501,
+          "kind": "image",
+          "user": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:ISS024-E-9009_-_View_of_Saudi_Arabia_-_Bi%27r_Ibn_Hirmas_-_Wady_dm_-_Tabuk_City_-_wady_alakhdr_(cropped).jpg",
+          "query": "center pivot irrigation system drying fields",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 36512856,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Inspection_of_the_MBR_(6499205389).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36512863,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Inspection_of_the_MBR_(6499204915).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36525798,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Membrane_bioreactor_(MBR)_(5729650689).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36512871,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Close_up_view_of_the_membrane_(6482109791).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36512940,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:MBR_unit_outside_its_container_after_sludge_removal_(6475850643).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36520388,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Membrane_bioreactor_(MBR)_(5984835036).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 28209110,
+          "kind": "video",
+          "user": "Felix",
+          "pageUrl": "https://www.pexels.com/video/a-water-pipe-with-a-faucet-in-the-middle-of-the-woods-28209110/",
+          "query": "water pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5535467,
+          "kind": "video",
+          "user": "Tom Fisk",
+          "pageUrl": "https://www.pexels.com/video/sewer-pipes-releasing-water-in-the-river-5535467/",
+          "query": "water pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5571839,
+          "kind": "video",
+          "user": "Monsieur  Sylvain",
+          "pageUrl": "https://www.pexels.com/video/water-dripping-on-welded-metal-pipes-5571839/",
+          "query": "water pipes",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 52578898,
+          "kind": "video",
+          "user": "ESO",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_ELT%27s_future_home.webm",
+          "query": "remote desert",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 52578898,
+          "kind": "video",
+          "user": "ESO",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_ELT%27s_future_home.webm",
+          "query": "remote desert",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 4781810,
+          "kind": "video",
+          "user": "Videas Cl",
+          "pageUrl": "https://www.pexels.com/video/a-water-pump-windmill-for-ground-water-sourcing-4781810/",
+          "query": "fossil aquifer depleted rural groundwater",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3696034,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/steel-pipes-used-in-pumping-water-from-the-ground-3696034/",
+          "query": "fossil aquifer depleted rural groundwater",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 178079188,
+          "kind": "video",
+          "user": "Mrshaxas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Manual_piston_water_pump.webm",
+          "query": "water pump",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 178079188,
+          "kind": "video",
+          "user": "Mrshaxas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Manual_piston_water_pump.webm",
+          "query": "water pump",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 83928,
+          "kind": "video",
+          "user": "xat-ch",
+          "pageUrl": "https://pixabay.com/videos/id-83928/",
+          "query": "fossil aquifer rock strata moisture",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9037881,
+          "kind": "video",
+          "user": "Sergey  Meshkov",
+          "pageUrl": "https://www.pexels.com/video/sand-falling-from-a-rocky-surface-9037881/",
+          "query": "fossil aquifer rock strata moisture",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39554104,
+          "kind": "video",
+          "user": "ProLens",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-industrial-facility-layout-39554104/",
+          "query": "desalination facility utility corridors",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39554104,
+          "kind": "video",
+          "user": "ProLens",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-industrial-facility-layout-39554104/",
+          "query": "desalination facility utility corridors",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36271574,
+          "kind": "video",
+          "user": "Giant Asparagus",
+          "pageUrl": "https://www.pexels.com/video/drone-aerial-view-of-school-solar-panel-array-36271574/",
+          "query": "desalination facility solar arrays",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7624665,
+          "kind": "video",
+          "user": "Kindel Media",
+          "pageUrl": "https://www.pexels.com/video/mirrors-in-the-ivanpah-solar-power-facility-7624665/",
+          "query": "desalination facility solar arrays",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7624657,
+          "kind": "video",
+          "user": "Kindel Media",
+          "pageUrl": "https://www.pexels.com/video/the-ivanpah-solar-power-facility-7624657/",
+          "query": "desalination facility solar arrays",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2717001,
+          "kind": "image",
+          "user": "DengdaiFengQi",
+          "pageUrl": "https://pixabay.com/photos/water-treatment-2717001/",
+          "query": "desalination facility filtration membrane",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2717001,
+          "kind": "image",
+          "user": "DengdaiFengQi",
+          "pageUrl": "https://pixabay.com/photos/water-treatment-2717001/",
+          "query": "desalination facility filtration membrane",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2717001,
+          "kind": "image",
+          "user": "DengdaiFengQi",
+          "pageUrl": "https://pixabay.com/photos/water-treatment-2717001/",
+          "query": "desalination facility filtration membrane",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 197905427,
+          "kind": "image",
+          "user": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:ISS055-E-111917_-_View_of_Saudi_Arabia_-_Tabuk_City_at_night_-_Duba_City_-_Neom_-_Sharm_el-Sheikh_-_Red_Sea_-_The_Nile_(cropped).jpg",
+          "query": "Neom",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 34617041,
+          "kind": "video",
+          "user": "Abdullah Alhindi",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-desert-road-interchange-34617041/",
+          "query": "Neom linear city desert",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 30 Million People Live Without a Natural River",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Saudi Arabia Survives Without a Single Permanent River",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside the Massive Country That Has Zero Rivers",
           "score": 4,
           "notes": [
             "over-30",
