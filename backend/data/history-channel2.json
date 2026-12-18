@@ -143,7 +143,8 @@
     "London Bridge Is Falling Down",
     "Five Little Speckled Frogs: Jump and Count",
     "Jingle Bells: Count the Reindeer",
-    "Count to 10 While Brushing Teeth with Toothy"
+    "Count to 10 While Brushing Teeth with Toothy",
+    "Ouch! Pip Falls Down and Gets a Bandage"
   ],
   "videos": [
     {
@@ -1606,6 +1607,113 @@
             "noun",
             "quiz",
             "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ouch! Pip Falls Down | Count to 3 and Get a Bandage | Kids Songs #shorts",
+      "url": "https://youtu.be/VTDFR_uzbkU",
+      "format": "short",
+      "publishedAt": "2026-12-18T04:58:41.858Z",
+      "sourcePoolItem": "Ouch! Pip Falls Down and Gets a Bandage",
+      "pillar": "habitStory",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Ouch! Pip Falls Down | Count to 3 and Get a Bandage",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Bella Helps Pip's Knee | Counting to 3 with Bandages",
+          "score": 8,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz"
+          ]
+        },
+        {
+          "title": "Uh Oh Pip Got a Scrape | Count 1 2 3 for Ouchies",
+          "score": 8,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz"
           ]
         }
       ]
