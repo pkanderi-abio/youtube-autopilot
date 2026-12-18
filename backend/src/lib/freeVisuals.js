@@ -162,10 +162,11 @@ export function salvageKeywordRows(raw) {
 
 function keywordPrompt(rows, script, kids) {
   return `
-${kids ? `For each scene name the one object a toddler would point at, in one or two ordinary words.
+${kids ? `For each scene name the one concrete animal or everyday object a toddler would point at, in one or two ordinary words (e.g. "mouse", "cheese", "lamb", "boat", "spider", "star", "bowl", "spoon", "kitten", "umbrella").
+NEVER use a material, color, or vague adjective alone (never "wooden", "ceramic", "plastic", "shiny", "tiny", "toy").
 Use the rhyme's own word. Do not swap it for a rare synonym, and do not avoid a short everyday word.
 Do not add style words such as cartoon, pastel, shiny, cute, or friendly, and do not name the camera.
-queries[0] is that object, with a color only when the picture depends on the color.
+queries[0] is that object alone (add a color only if the scene literally teaches that color).
 queries[1] is the object alone.
 queries[2] is the object plus the word clipart.
 No people, no scary subjects, no text in the picture.` : `For each scene name the subject the picture must show, then write search queries.
@@ -187,7 +188,7 @@ Return ONE JSON object with every scene in the same array: {"scenes": [{"index":
 function retryPrompt(rows, script, kids) {
   return `
 No usable picture was found for these scenes. Choose a simpler physical subject for each: ${kids
-    ? 'one common object a toddler knows that belongs with the line, in one or two ordinary words.'
+    ? 'one concrete, easy-to-draw animal or everyday object a toddler knows in 1-2 nouns (e.g. "mouse", "cheese", "kitchen", "cat", "boat", "star", "bowl", "spoon" — NEVER materials or adjectives like "wooden", "ceramic", "plastic", or "tiny").'
     : 'a well-known, concrete thing in 1-2 everyday words that free photo sites are sure to have (e.g. "compass", "telescope", "old map", "submersible", "iceberg", "notebook" — never 3-4 word adjective phrases like "vintage brass magnetic compass"). Prefer the place, building, material, or object over technical or tiny details.'}
 Write three short 1-3 word search queries for it. Each one must include the subject. No camera words.
 Scenes:

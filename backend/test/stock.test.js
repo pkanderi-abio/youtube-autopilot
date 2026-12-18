@@ -11,6 +11,7 @@ import {
   searchIllustrations,
   searchVideos
 } from '../src/lib/stock.js';
+import { keywordOverlap } from '../src/lib/relevance.js';
 import { planShots } from '../src/lib/freeVisuals.js';
 import { isTransientError, withRetry } from '../src/lib/retry.js';
 
@@ -142,6 +143,48 @@ describe('free stock', () => {
     assert.equal(hits.length, 4);
     assert.equal(urls.some((u) => u.includes('api.openverse.org/v1/images')), false);
     assert.equal(urls.some((u) => u.includes('api.pexels.com/v1/search')), false);
+  });
+
+  it('matches 3-letter entities like "sea ice" and still runs primary photo search after videos fill the pool', async () => {
+    assert.equal(keywordOverlap('sea ice', { title: 'Floating sea ice in the Weddell Sea' }).ok, true);
+    process.env.PIXABAY_API_KEY = 'pix';
+    const fetchImpl = async (url) => {
+      const target = String(url);
+      if (target.includes('pixabay.com/api/videos')) {
+        return {
+          ok: true,
+          json: async () => ({
+            hits: Array.from({ length: 4 }, (_, i) => ({
+              id: 200 + i,
+              tags: 'floating sea ice ocean',
+              pageURL: `https://pixabay.com/v/${i}`,
+              user: 'Vid',
+              videos: { medium: { url: `https://cdn.pixabay.com/ice-${i}.mp4`, width: 1920, height: 1080 } }
+            }))
+          })
+        };
+      }
+      if (target.includes('pixabay.com/api/')) {
+        return {
+          ok: true,
+          json: async () => ({
+            hits: [{
+              id: 300,
+              tags: 'arctic sea ice floes',
+              largeImageURL: 'https://pixabay.example/sea-ice.jpg',
+              pageURL: 'https://pixabay.com/sea-ice',
+              user: 'Cam',
+              imageWidth: 1920,
+              imageHeight: 1080
+            }]
+          })
+        };
+      }
+      return { ok: true, json: async () => ({ results: [], query: { pages: {} }, collection: { items: [] } }) };
+    };
+    const hits = await searchForShot({ queries: ['sea ice'], entity: 'sea ice', kids: false, vertical: false, limit: 6, fetchImpl });
+    assert.ok(hits.some((h) => h.kind === 'video'));
+    assert.ok(hits.some((h) => h.kind === 'image' && h.id === 300));
   });
 
   it('splits a long scene into moving shots that add up, on sentence boundaries', () => {
