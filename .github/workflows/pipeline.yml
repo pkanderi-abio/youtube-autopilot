@@ -44,7 +44,7 @@ on:
   workflow_dispatch:
     inputs:
       channel:
-        description: 'Channels to run: channel1, channel2, channel3, comma-separated list, or all (blank runs channel1 and channel2)'
+        description: 'Channels to run: channel1, channel2, channel3, comma-separated list, or all (blank runs all configured channels)'
         required: false
       format:
         description: 'Formats to run: short, long, comma-separated list, or all (leave blank to run both)'
@@ -63,7 +63,11 @@ jobs:
           INPUT_FORMAT: ${{ github.event.inputs.format }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            channels='["channel1","channel2"]'
+            if [ "$HAS_CHANNEL3_TOKEN" = "true" ]; then
+              channels='["channel1","channel2","channel3"]'
+            else
+              channels='["channel1","channel2"]'
+            fi
             formats='["short","long"]'
             trimmed_channel=$(printf '%s' "$INPUT_CHANNEL" | xargs)
             trimmed_format=$(printf '%s' "$INPUT_FORMAT" | xargs)
