@@ -8,6 +8,9 @@
 // gets the previous section's tail for continuity (a single 1,000-word ask
 // reliably undershoots). Fail loud if the total is too short.
 import { completeJSON, MOCK } from '../lib/llm.js';
+import { CAST, COLORS, MOODS, PLACES, PROPS } from '../lib/cartoon.js';
+
+const isCartoon = (channel) => channel.visualStyle === 'cartoon';
 
 const LIMITS = {
   short: { minWords: 90, targetWords: '120-150', scenes: '7-9', sceneSentences: '1-2' },
@@ -37,7 +40,26 @@ export function limitsFor(channel, format) {
 const words = (t) => String(t || '').split(/\s+/).filter(Boolean).length;
 const totalWords = (scenes) => scenes.reduce((n, s) => n + words(s.narration), 0);
 
+// The kids Shorts that get millions of views tell one tiny story with a
+// recurring cast: a problem ("Oh no!"), a healthy habit that fixes it, and a
+// count or a colour learned on the way.
+function cartoonVoiceRules() {
+  return `Audience: toddlers (ages 2-5), watched with a parent.
+- Cast (use only these, by name): ${Object.values(CAST).join('; ')}.
+- Story shape, in this order:
+  1. First sentence is the problem, said with surprise ("Oh no!", "Uh oh!", "Ouch!") and naming who has it. No greeting.
+  2. The habit that fixes it, shown step by step, with the child invited to copy each step.
+  3. Count out loud with the child (or name colours or shapes) WHILE doing the habit, one number per beat.
+  4. Happy ending: the problem is gone and a character praises the child.
+  5. Last line invites the child to sing or do it again.
+- Very short sentences (3-8 words), simple words, playful sounds, lots of repetition of the key line.
+- Germy is silly, never scary, and always leaves when the habit is done.
+- Warm and cheerful. Nothing frightening, no real injuries or blood, no medicine or doctor advice beyond everyday habits.
+- Write only spoken words: no stage directions, labels or emojis.`;
+}
+
 function voiceRules(channel) {
+  if (isCartoon(channel)) return cartoonVoiceRules();
   if (channel.contentStyle === 'babyLearning') {
     return `Audience: babies and toddlers (ages 1-4), watched with a parent.
 - The first sentence names this video's song or object. No "welcome to the video".
@@ -78,7 +100,20 @@ function bibleSubjects(channel) {
   return channel.contentStyle === 'babyLearning' ? 'characters/places/objects' : 'places, objects, and light (no people)';
 }
 
+function cartoonVisualRules() {
+  return `Each scene is drawn by our own cartoon renderer from a "cartoon" spec. Use ONLY these values:
+- "place": one of ${PLACES.join(', ')}. Keep the same place across scenes unless the story moves.
+- "cast": 1-3 of {"who": ${Object.keys(CAST).join('|')}, "mood": ${MOODS.join('|')}}; the one the line is about goes first.
+- "prop": one of ${PROPS.join(', ')}.
+- "count": 0, or the number being counted in THIS scene (1-10); that many props are drawn.
+- "color": "" or one of ${Object.keys(COLORS).join(', ')} (the prop's colour, when colours are taught).
+- "caption": 1-3 big words shown on screen: the number, the sound or the key word of this scene (e.g. a number, "Scrub!", "Uh oh"). Vary it.
+Moods follow the story: the problem scenes are surprised, sad or ouch; the fix is happy; the ending is excited.
+"visual" is one short sentence saying what the spec shows.`;
+}
+
 function visualRules(channel) {
+  if (isCartoon(channel)) return cartoonVisualRules();
   return `Each scene's "visual" describes what is on screen for stock/illustration search:
 - Describe ONE clear moment: main subject, what it's doing, setting, camera angle, lighting.
 - Must depict what THAT scene's narration is about - concrete and specific to this topic.
@@ -90,11 +125,18 @@ function visualRules(channel) {
 - Vary shots (wide, close-up, overhead, low angle) across scenes.`;
 }
 
+const sceneShape = (channel) => isCartoon(channel)
+  ? '{"narration": "...", "visual": "...", "cartoon": {"place": "...", "cast": [{"who": "...", "mood": "..."}], "prop": "...", "count": 0, "color": "", "caption": "..."}}'
+  : '{"narration": "...", "visual": "..."}';
+
+const cartoonBible = () => `Recurring cast: ${Object.values(CAST).join('; ')}. Bright flat cartoon, thick dark outlines.`;
+
 function cleanScenes(raw) {
   return (Array.isArray(raw) ? raw : [])
     .map((s) => ({
       narration: String(s?.narration || '').replace(/\s+/g, ' ').trim(),
-      visual: String(s?.visual || '').replace(/\s+/g, ' ').trim()
+      visual: String(s?.visual || '').replace(/\s+/g, ' ').trim(),
+      ...(s?.cartoon && typeof s.cartoon === 'object' ? { cartoon: s.cartoon } : {})
     }))
     .filter((s) => s.visual && (s.narration || s.narration === ''));
 }
@@ -112,9 +154,18 @@ function hasLoopedContent(scenes, tolerant) {
 }
 
 function mockScenes(topic, n, prefix = '') {
+  const who = Object.keys(CAST);
   return Array.from({ length: n }, (_, i) => ({
     narration: `${prefix}Scene ${i + 1} about ${topic}. ${prefix}detail number ${i + 1} is the surprising part that keeps you watching until the end.`,
-    visual: `${topic}, moment ${i + 1}, wide cinematic shot`
+    visual: `${topic}, moment ${i + 1}, wide cinematic shot`,
+    cartoon: {
+      place: PLACES[i % PLACES.length],
+      cast: [{ who: who[i % who.length], mood: MOODS[i % MOODS.length] }, ...(i % 2 ? [{ who: who[(i + 1) % who.length], mood: 'happy' }] : [])],
+      prop: PROPS[1 + (i % (PROPS.length - 1))],
+      count: i % 3 === 1 ? (i % 10) + 1 : 0,
+      color: '',
+      caption: i % 3 === 1 ? '' : `Step ${i + 1}!`
+    }
   }));
 }
 
@@ -136,13 +187,13 @@ ${best ? `\nYour previous attempt was only ${totalWords(best.scenes)} words - wr
 
 Return JSON: {
   "visualBible": "1-2 sentences fixing the look of recurring ${bibleSubjects(channel)}",
-  "scenes": [{"narration": "...", "visual": "..."}]
+  "scenes": [${sceneShape(channel)}]
 }`.trim(), {
-      maxTokens: 1600,
+      maxTokens: isCartoon(channel) ? 2400 : 1600,
       mock: () => ({ visualBible: `${topicInfo.topic}, consistent look`, scenes: mockScenes(topicInfo.topic, 8) })
     });
     const scenes = cleanScenes(out.scenes);
-    const candidate = { visualBible: String(out.visualBible || ''), scenes };
+    const candidate = { visualBible: isCartoon(channel) ? cartoonBible() : String(out.visualBible || ''), scenes };
     if (hasLoopedContent(scenes, channel.contentStyle === 'babyLearning')) {
       console.warn(`[script] attempt ${attempt + 1} repeated itself, retrying`);
       continue;
@@ -217,8 +268,8 @@ Split this section into ${L.sectionScenes} scenes of 1-3 sentences.
 ${visualRules(channel)}
 
 ${expandNote(sectionScenes, floor)}
-Return JSON: {"scenes": [{"narration": "...", "visual": "..."}]}`.trim(), {
-        maxTokens: 1400,
+Return JSON: {"scenes": [${sceneShape(channel)}]}`.trim(), {
+        maxTokens: isCartoon(channel) ? 2000 : 1400,
         mock: () => ({ scenes: mockScenes(topicInfo.topic, 6, `Part ${i + 1} `) })
       });
       const candidate = cleanScenes(out.scenes);
@@ -237,7 +288,7 @@ Return JSON: {"scenes": [{"narration": "...", "visual": "..."}]}`.trim(), {
   if (hasLoopedContent(scenes, channel.contentStyle === 'babyLearning')) {
     throw new Error('[script] long narration repeats itself - aborting');
   }
-  return { visualBible: String(outline.visualBible || ''), scenes };
+  return { visualBible: isCartoon(channel) ? cartoonBible() : String(outline.visualBible || ''), scenes };
 }
 
 // Sung-recording videos (bundled nursery audio): no narration, just a
@@ -250,11 +301,14 @@ playful variations of the main characters for the remaining ones.
 For each, give "lyric" (the matching line of the rhyme or "" if none) and "visual".
 ${visualRules(channel)}
 
-Return JSON: {"visualBible": "...", "scenes": [{"lyric": "...", "visual": "..."}]}`.trim(), {
+Return JSON: {"visualBible": "...", "scenes": [${isCartoon(channel) ? sceneShape(channel).replace('"narration": "..."', '"lyric": "..."') : '{"lyric": "...", "visual": "..."}'}]}`.trim(), {
     maxTokens: Math.min(3200, Math.max(1800, count * 90)),
     mock: () => ({ visualBible: topicInfo.topic, scenes: mockScenes(topicInfo.topic, count).map((s) => ({ lyric: '', visual: s.visual })) })
   });
-  const scenes = (out.scenes || []).map((s) => ({ narration: '', caption: String(s.lyric || ''), visual: String(s.visual || '').trim() }))
+  const scenes = (out.scenes || []).map((s) => ({
+    narration: '', caption: String(s.lyric || ''), visual: String(s.visual || '').trim(),
+    ...(s?.cartoon && typeof s.cartoon === 'object' ? { cartoon: s.cartoon } : {})
+  }))
     .filter((s) => s.visual);
   const minScenes = Math.min(count, Math.max(4, Math.floor(count * 0.5)));
   if (scenes.length < minScenes) throw new Error(`[script] too few sing-along scenes (${scenes.length}/${minScenes})`);
