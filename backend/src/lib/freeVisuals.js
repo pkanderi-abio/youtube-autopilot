@@ -186,10 +186,10 @@ Return ONE JSON object with every scene in the same array: {"scenes": [{"index":
 // too specific for a free photo site.
 function retryPrompt(rows, script, kids) {
   return `
-No usable picture was found for these scenes. Choose a different subject for each: ${kids
+No usable picture was found for these scenes. Choose a simpler physical subject for each: ${kids
     ? 'one common object a toddler knows that belongs with the line, in one or two ordinary words.'
-    : 'a well-known, physical thing that free photo sites are sure to have and that belongs on screen while the line is spoken. Prefer the place, building, material, or tool the line is really about over a technical detail.'}
-Write three short search queries for it. Each one must include the subject. No camera words.
+    : 'a well-known, concrete thing in 1-2 everyday words that free photo sites are sure to have (e.g. "compass", "telescope", "old map", "submersible", "iceberg", "notebook" — never 3-4 word adjective phrases like "vintage brass magnetic compass"). Prefer the place, building, material, or object over technical or tiny details.'}
+Write three short 1-3 word search queries for it. Each one must include the subject. No camera words.
 Scenes:
 ${rows.map((row) => `${row.index}. ${script.scenes[row.index].narration || script.scenes[row.index].visual || ''} | already tried: ${row.entity}`).join('\n')}
 Return ONE JSON object: {"scenes": [{"index": 0, "entity": "...", "queries": ["...", "...", "..."]}]}
@@ -403,22 +403,35 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
     for (const block of list) {
       const { item, scene, meta, groups } = block;
       const category = await categoryFor(meta.entity);
-      // Two shots of a scene often find the same file. It is checked once.
+      // Multi-shot scenes search once first; extra shots share those candidates
+      // unless too few were returned, avoiding 2-3x redundant API bursts.
       const rowFor = new Map();
+      const shared = await searchForShot({
+        queries: meta.queries,
+        entity: meta.entity,
+        category,
+        kids,
+        vertical,
+        fetchImpl,
+        used: reserved,
+        limit: Math.max(CANDIDATES_PER_SHOT, groups.length * 3)
+      });
       for (const group of groups) {
         const extra = group.shot ? [`${meta.entity} ${suffixes[group.shot % suffixes.length]}`.trim()] : [];
-        group.candidates = await searchForShot({
-          queries: [...meta.queries, ...extra],
-          entity: meta.entity,
-          category,
-          kids,
-          vertical,
-          fetchImpl,
-          used: reserved,
-          limit: CANDIDATES_PER_SHOT
-        });
-        const [best] = group.candidates;
-        if (best) reserved.add(`${best.provider}:${best.id}`);
+        group.candidates = group.shot === 0 || shared.length >= groups.length * 2
+          ? shared.map((candidate) => ({ ...candidate }))
+          : await searchForShot({
+            queries: [...meta.queries, ...extra],
+            entity: meta.entity,
+            category,
+            kids,
+            vertical,
+            fetchImpl,
+            used: reserved,
+            limit: CANDIDATES_PER_SHOT
+          });
+        const unused = group.candidates.find((candidate) => !reserved.has(`${candidate.provider}:${candidate.id}`));
+        if (unused) reserved.add(`${unused.provider}:${unused.id}`);
         for (const candidate of group.candidates) {
           const key = `${candidate.provider}:${candidate.id}`;
           if (!rowFor.has(key)) {
