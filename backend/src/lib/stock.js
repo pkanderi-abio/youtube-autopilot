@@ -663,7 +663,7 @@ export async function searchForShot({
   const context = { entity, sceneQuery, seen, kids };
   const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsJudge).length >= Math.min(3, limit);
   const stillCount = () => pool.filter((hit) => hit.kind !== 'video').length;
-  const enoughStills = () => stillCount() >= Math.max(limit, 4);
+  const enoughStills = () => pool.filter((hit) => hit.kind !== 'video' && !hit.needsJudge).length >= limit;
   // Each source stands alone: one that refuses must not skip the next.
   const addFrom = async (steps, query, label) => {
     for (const step of steps) {
@@ -705,9 +705,10 @@ export async function searchForShot({
       if (kids) {
         if (/\bclipart\b/i.test(query)) clipartTried = true;
         const steps = [
-          () => searchIllustrations(query, { vertical, kids: true, pexels: qi < 2 && pool.length < limit, fetchImpl }),
-          ...(qi < 2 || /\bclipart\b/i.test(query) ? [() => searchOpenverse(query, fetchImpl, { category: 'illustration' })] : []),
-          ...(/\bclipart\b/i.test(query) ? [() => searchCommonsClipArt(query, fetchImpl)] : [])
+          () => searchIllustrations(query, { vertical, kids: true, pexels: false, fetchImpl }),
+          ...(/\bclipart\b/i.test(query) ? [() => (stillCount() < limit ? searchCommonsClipArt(query, fetchImpl) : [])] : []),
+          ...(qi < 2 || /\bclipart\b/i.test(query) ? [() => (stillCount() < limit ? searchOpenverse(query, fetchImpl, { category: 'illustration' }) : [])] : []),
+          ...(qi < 2 ? [() => (stillCount() < limit ? searchIllustrations(query, { vertical, kids: true, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
         ];
         await addFrom(steps, query, 'still search');
       } else {

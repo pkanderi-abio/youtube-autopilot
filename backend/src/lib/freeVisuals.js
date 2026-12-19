@@ -6,7 +6,7 @@ import { readFile, rm, writeFile } from 'fs/promises';
 import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
-import { anchorQueries, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeLooks, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
+import { anchorQueries, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeLooks, judgeRelevance, keywordOverlap, kidsRetrySubject, kidsSearchQueries, rejectionReason } from './relevance.js';
 import { setUsageStage } from './gemini.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { mapLimit, withRetry } from './retry.js';
@@ -139,9 +139,12 @@ export function reusablePicture(sceneIndex, entity, accepted, kids = false) {
 }
 
 // Search terms built from the scene's own words, used when the model gives none.
-function sceneTerms(scene, kids, subject) {
+function sceneTerms(scene, kids, subject, topic = '') {
   const text = `${scene.visual || ''} ${scene.narration || ''} ${scene.caption || ''}`;
-  if (kids) return { entity: kidsEntityFromText(text), queries: fallbackQueries(scene, kids) };
+  if (kids) {
+    const entity = kidsRetrySubject(text, topic);
+    return { entity, queries: kidsSearchQueries(entity, [text]) };
+  }
   const named = entityFromScene(scene) || (subject && text.includes(subject) ? subject : '');
   const queries = fallbackQueries(scene, kids, named);
   return { entity: named || queries[0].split(' ').slice(0, 3).join(' '), queries };
@@ -162,10 +165,11 @@ export function salvageKeywordRows(raw) {
 
 function keywordPrompt(rows, script, kids) {
   return `
-${kids ? `For each scene name the one object a toddler would point at, in one or two ordinary words.
+${kids ? `For each scene name the one concrete animal or everyday object a toddler would point at, in one or two ordinary words (e.g. "mouse", "cheese", "lamb", "boat", "spider", "star", "bowl", "spoon", "kitten", "umbrella").
+NEVER use a material, color, or vague adjective alone (never "wooden", "ceramic", "plastic", "shiny", "tiny", "toy").
 Use the rhyme's own word. Do not swap it for a rare synonym, and do not avoid a short everyday word.
 Do not add style words such as cartoon, pastel, shiny, cute, or friendly, and do not name the camera.
-queries[0] is that object, with a color only when the picture depends on the color.
+queries[0] is that object alone (add a color only if the scene literally teaches that color).
 queries[1] is the object alone.
 queries[2] is the object plus the word clipart.
 No people, no scary subjects, no text in the picture.` : `For each scene name the subject the picture must show, then write search queries.
@@ -232,7 +236,7 @@ export function simplerPictureSubject({ entity = '', queries = [], topic = '', s
 function retryPrompt(rows, script, kids, topic = '') {
   return `
 No usable picture was found for these scenes. Choose a simpler physical subject for each: ${kids
-    ? 'one common object a toddler knows that belongs with the line, in one or two ordinary words.'
+    ? 'one concrete, easy-to-draw animal or everyday object a toddler knows in 1-2 nouns (e.g. "mouse", "cheese", "kitchen", "cat", "boat", "star", "bowl", "spoon" — NEVER materials or adjectives like "wooden", "ceramic", "plastic", or "tiny").'
     : 'a well-known, concrete thing in 1-2 everyday words that free photo sites are sure to have (e.g. "compass", "telescope", "old map", "submersible", "iceberg", "notebook" — never 3-4 word adjective phrases like "vintage brass magnetic compass"). Prefer the place, building, material, or object over technical or tiny details. Never pick a mood, atmosphere, or abstract idea such as darkness, abyss, mystery, or silence.'}${topic && !kids ? ` The video is about "${topic}". Keep each subject tied to that topic.` : ''}
 Write three short 1-3 word search queries for it. Each one must include the subject. No camera words.
 Scenes:
@@ -274,10 +278,10 @@ async function askKeywords(local, script, kids, complete, prompt = keywordPrompt
   return found;
 }
 
-export async function stockQueries(channel, script, plan, { complete = completeJSON, mock = MOCK } = {}) {
+export async function stockQueries(channel, script, plan, { complete = completeJSON, mock = MOCK, topic = '' } = {}) {
   const kids = Boolean(channel.madeForKids || channel.contentStyle === 'babyLearning');
   const subject = kids ? '' : mainSubject(script);
-  const local = plan.scenes.map((item) => ({ index: item.index, ...sceneTerms(script.scenes[item.index], kids, subject) }));
+  const local = plan.scenes.map((item) => ({ index: item.index, ...sceneTerms(script.scenes[item.index], kids, subject, topic) }));
   if (mock) return local;
   setUsageStage('keywords');
   const found = await askKeywords(local, script, kids, complete);
@@ -286,11 +290,12 @@ export async function stockQueries(channel, script, plan, { complete = completeJ
   return local.map((row) => {
     const source = found.get(row.index) || {};
     const rawEntity = cleanEntity(source.entity) || row.entity;
+    if (kids) {
+      const entity = kidsRetrySubject(rawEntity, topic, row.entity);
+      return { index: row.index, entity, queries: kidsSearchQueries(entity, source.queries || row.queries) };
+    }
     const queries = anchorQueries(rawEntity, (source.queries || row.queries).map((query) => cleanQuery(query, { kids })), kids);
-    const entity = kids
-      ? (queries.find((query) => !/\bclipart\b/i.test(query)) || rawEntity)
-      : rawEntity;
-    return { index: row.index, entity, queries };
+    return { index: row.index, entity: rawEntity, queries };
   });
 }
 
@@ -336,7 +341,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       const list = fallbackQueries(scene, kids);
       return { index: item.index, entity: entityFromScene(scene) || list[0], queries: list };
     })
-    : await stockQueries(channel, script, plan, { complete });
+    : await stockQueries(channel, script, plan, { complete, topic });
   const queryFor = new Map(queries.map((row) => {
     const entity = row.entity || row.queries?.[0] || '';
     return [row.index, { entity, queries: anchorQueries(entity, row.queries || [], kids) }];
@@ -523,26 +528,28 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       for (const block of empty) {
         const row = found.get(block.item.index);
         if (kids) {
-          if (!row) continue;
-          const entity = cleanEntity(row.entity);
-          block.meta = { entity, queries: anchorQueries(entity, row.queries.map((query) => cleanQuery(query, { kids })), kids) };
-        } else {
-          const previous = block.meta.entity;
-          const picked = simplerPictureSubject({
-            entity: row?.entity || '',
-            queries: row?.queries || [],
-            topic,
-            scene: block.scene,
-            previous
-          });
-          if (!row || picked.entity !== cleanEntity(row.entity)) {
-            console.log(`[stock] retry subject "${row?.entity || previous}" is not a picture - searching "${picked.entity}" instead`);
-          }
-          block.meta = { entity: picked.entity, queries: anchorQueries(picked.entity, picked.queries.map((query) => cleanQuery(query)), false) };
+          const proposed = row ? cleanEntity(row.entity) : '';
+          const entity = kidsRetrySubject(proposed || block.meta.entity, topic, block.meta.entity);
+          if (!entity || entity.toLowerCase() === String(block.meta.entity || '').toLowerCase()) continue;
+          block.meta = { entity, queries: kidsSearchQueries(entity, row?.queries || []) };
+          retry.push(block);
+          continue;
         }
+        const previous = block.meta.entity;
+        const picked = simplerPictureSubject({
+          entity: row?.entity || '',
+          queries: row?.queries || [],
+          topic,
+          scene: block.scene,
+          previous
+        });
+        if (!row || picked.entity !== cleanEntity(row.entity)) {
+          console.log(`[stock] retry subject "${row?.entity || previous}" is not a picture - searching "${picked.entity}" instead`);
+        }
+        block.meta = { entity: picked.entity, queries: anchorQueries(picked.entity, picked.queries.map((query) => cleanQuery(query)), false) };
         retry.push(block);
       }
-      await findPictures(retry);
+      if (retry.length) await findPictures(retry);
     }
   }
   for (const block of blocks) {

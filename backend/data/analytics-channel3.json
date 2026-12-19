@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T11:48:35.409Z",
+  "fetchedAt": "2026-12-19T11:16:16.256Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -8,7 +8,7 @@
       "publishedAt": "2026-12-17T00:50:13.361Z",
       "sourcePoolItem": "How Roman Concrete Repairs Its Own Cracks",
       "pillar": "ancientEngineering",
-      "viewCount": 221,
+      "viewCount": 222,
       "likeCount": 10,
       "commentCount": 1,
       "viewsAt7d": 0,
@@ -31,10 +31,10 @@
       "publishedAt": "2026-12-17T22:44:19.167Z",
       "sourcePoolItem": "Derinkuyu: The Underground City Carved Many Floors Deep",
       "pillar": "lostCities",
-      "viewCount": 934,
+      "viewCount": 931,
       "likeCount": 39,
       "commentCount": 1,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null,
       "comments": [
         {
@@ -54,10 +54,10 @@
       "publishedAt": "2026-12-18T05:01:22.084Z",
       "sourcePoolItem": "How the Hoover Dam's Concrete Was Cooled",
       "pillar": "modernMarvels",
-      "viewCount": 137,
+      "viewCount": 136,
       "likeCount": 4,
       "commentCount": 1,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null,
       "comments": [
         {
