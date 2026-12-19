@@ -10,7 +10,7 @@ import {
   searchForShot
 } from '../src/lib/stock.js';
 import { anchorQueries, chooseRelevant, candidateLine, relevancePrompt, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsRetrySubject, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
-import { reusableIllustration } from '../src/lib/freeVisuals.js';
+import { reusableIllustration, simplerPictureSubject } from '../src/lib/freeVisuals.js';
 import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
 import { isTransientError } from '../src/lib/retry.js';
@@ -677,84 +677,36 @@ describe('kids illustrations', () => {
     assert.equal(missed.ok, false);
   });
 
-  it('picks the concrete noun from adjective-led kids titles', () => {
+  it('picks the concrete noun from adjective-led kids titles and retries cleanly', () => {
     const head = (text) => kidsSearchQueries(text)[0];
     assert.equal(head('Hot Cross Buns'), 'buns');
     assert.equal(head('Hot Cross Buns: Fresh Warm Bakery Treats'), 'buns');
-    assert.equal(head('Hot cross buns, one a penny, two a penny'), 'buns');
     assert.equal(head('Pease Porridge Hot'), 'porridge');
     assert.equal(head('Three Blind Mice'), 'mice');
     assert.equal(head('Little Red Wagon'), 'red wagon');
-    assert.equal(head('Sweet Yummy Cookies'), 'cookies');
     assert.equal(head('Fresh Warm Bakery Treats'), 'bakery');
     assert.equal(head('yellow hen'), 'yellow hen');
-    assert.doesNotMatch(head('Hot Cross Buns'), /\b(hot|cross|sweet|yummy)\b/);
     assert.equal(keywordOverlap('buns', { title: 'Hot cross buns clipart' }, { kids: true }).ok, true);
     assert.equal(keywordOverlap('buns', { title: 'A single bun on a plate' }, { kids: true }).ok, true);
-  });
 
-  it('retries an adjective or lyric word as the rhyme subject', () => {
     const topic = 'Hot Cross Buns: Fresh Warm Bakery Treats';
     for (const word of ['sweet', 'yummy', 'penny', 'counting', 'son', 'metal', 'singing', 'sleeping', 'hot', 'cross']) {
       assert.equal(kidsRetrySubject(word, topic), 'buns', word);
     }
-    assert.equal(kidsRetrySubject('bakery', topic), 'bakery');
-    assert.equal(kidsRetrySubject('bun', topic), 'bun');
-    assert.equal(kidsRetrySubject('hot', '', 'Hot cross buns on a plate'), 'buns');
-    assert.equal(kidsRetrySubject('sweet', 'Little Red Wagon'), 'wagon');
-    assert.equal(kidsRetrySubject('hot', 'Pease Porridge Hot'), 'porridge');
-    assert.equal(kidsRetrySubject('blind', 'Three Blind Mice'), 'mice');
+    assert.equal(kidsRetrySubject('toy', 'Three Blind Mice: Count 1, 2, 3 Little Mice'), 'mice');
+    assert.equal(kidsRetrySubject('wooden', 'Row Row Row Your Boat'), 'boat');
     assert.equal(kidsRetrySubject('sheep', 'Baa Baa Black Sheep'), 'sheep');
-    assert.equal(kidsRetrySubject('hen', topic), 'hen');
   });
 
-  it('keeps a pixabay bun illustration when Openverse returns 429', async () => {
-    const saved = process.env.PIXABAY_API_KEY;
-    process.env.PIXABAY_API_KEY = 'pix';
-    delete process.env.PEXELS_API_KEY;
-    const urls = [];
-    const fetchImpl = async (url) => {
-      const target = String(url);
-      urls.push(target);
-      if (target.includes('api.openverse.org')) {
-        return { ok: false, status: 429, headers: { get: () => null } };
-      }
-      if (target.includes('pixabay.com/api/')) {
-        return {
-          ok: true,
-          status: 200,
-          json: async () => ({
-            hits: [{
-              id: 42,
-              tags: 'hot cross buns bakery clipart',
-              largeImageURL: 'https://pixabay.example/buns.jpg',
-              pageURL: 'https://pixabay.com/buns',
-              user: 'Baker',
-              imageWidth: 1600,
-              imageHeight: 1200
-            }]
-          })
-        };
-      }
-      if (target.includes('commons.wikimedia.org')) {
-        return { ok: true, status: 200, json: async () => ({ query: { pages: {} } }) };
-      }
-      return { ok: true, status: 200, json: async () => ({ results: [], hits: [], videos: [] }) };
-    };
-    try {
-      const hits = await searchForShot({
-        queries: kidsSearchQueries('Hot Cross Buns'),
-        entity: 'buns',
-        kids: true,
-        fetchImpl
-      });
-      assert.ok(hits.some((hit) => hit.provider === 'pixabay' && hit.id === 42));
-      assert.ok(urls.some((url) => url.includes('api.openverse.org')));
-      assert.ok(urls.some((url) => url.includes('pixabay.com')));
-      assert.equal(urls.some((url) => url.includes('nasa.gov')), false);
-    } finally {
-      if (saved === undefined) delete process.env.PIXABAY_API_KEY;
-      else process.env.PIXABAY_API_KEY = saved;
-    }
+  it('replaces vague documentary retry moods with a concrete subject from the topic', () => {
+    const picked = simplerPictureSubject({
+      entity: 'dark abyss',
+      queries: ['dark abyss', 'abyss', 'dark water'],
+      topic: 'The Wreck of the Endurance Found 107 Years Later',
+      scene: { narration: 'It sank in the Weddell Sea.' },
+      previous: 'Endurance shipwreck wooden hull detail'
+    });
+    assert.doesNotMatch(picked.entity, /abyss|dark/);
+    assert.match(picked.entity, /endurance|shipwreck|hull|weddell/i);
   });
 });

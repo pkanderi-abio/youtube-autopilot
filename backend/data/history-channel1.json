@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Red Sox Nation's Best Kept Secret: How Pittsburgh's Weather Inspired a Baseball Legend's Comeback",
     "The Viral Fallout of GTA Online's Newest Heist: How It Reflects the Gaming Community's Love for High-Stakes Entertainment",
     "What the Recent NFL Top 100 List Says About the State of Quarterback Play in the League",
     "How social media influencers are cashing in on NFL teams' summer league hype",
@@ -199,30 +198,10 @@
     "Why You Can't Open a Plane Door Mid-Flight",
     "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface",
     "What Would Happen to a Person at the Bottom of the Mariana Trench",
-    "Saudi Arabia Is the Largest Country With No Permanent River"
+    "Saudi Arabia Is the Largest Country With No Permanent River",
+    "The Animal That Survived the Vacuum of Space"
   ],
   "videos": [
-    {
-      "title": "Indonesia's 7,000+ Islands",
-      "url": "https://youtu.be/B7lPma7RHYE",
-      "format": "long",
-      "publishedAt": "2026-08-21T17:48:08.410Z",
-      "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth"
-    },
-    {
-      "title": "San Marino's 2.5-Mile Border",
-      "url": "https://youtu.be/O7C5QUZMhLI",
-      "format": "short",
-      "publishedAt": "2026-08-21T22:27:59.558Z",
-      "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes"
-    },
-    {
-      "title": "Fiji's Rabbit Island: A 40-Kilometer Shore Overrun with 100 to 1 Rabbits to People",
-      "url": "https://youtu.be/coTduEAmQUI",
-      "format": "short",
-      "publishedAt": "2026-08-22T14:26:16.866Z",
-      "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1"
-    },
     {
       "title": "The Hotel Built Entirely From Salt",
       "url": "https://youtu.be/jcptgY3lcxw",
@@ -4613,6 +4592,1582 @@
           "score": 4,
           "notes": [
             "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 30 Million People Live Without a Natural River",
+      "url": "https://youtu.be/imJA9_hMhkw",
+      "format": "long",
+      "publishedAt": "2026-12-18T18:01:16.242Z",
+      "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
+      "pillar": "tinyPlaces",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 31543476,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543476/",
+          "query": "Saudi Arabia map desert terrain documentary",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31543469,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543469/",
+          "query": "Saudi Arabia map desert terrain documentary",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 19745264,
+          "kind": "video",
+          "user": "Aamir Somewhere",
+          "pageUrl": "https://www.pexels.com/video/desert-saudi-arabia-19745264/",
+          "query": "Saudi Arabia sand dunes desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 19745259,
+          "kind": "video",
+          "user": "Aamir Somewhere",
+          "pageUrl": "https://www.pexels.com/video/desert-saudi-arabia-19745259/",
+          "query": "Saudi Arabia sand dunes desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89769,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-89769/",
+          "query": "Saudi Arabia dry soil earth crust",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 248632,
+          "kind": "video",
+          "user": "ThamNTT_900",
+          "pageUrl": "https://pixabay.com/videos/id-248632/",
+          "query": "Saudi Arabia dry soil earth crust",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89835,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-89835/",
+          "query": "Saudi Arabia cracked desert basin dry",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89835,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-89835/",
+          "query": "Saudi Arabia cracked desert basin dry",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18819906,
+          "kind": "video",
+          "user": "Aamir Somewhere",
+          "pageUrl": "https://www.pexels.com/video/alula-old-town-saudi-arabia-18819906/",
+          "query": "Saudi Arabia underground water bedrock oasis",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31543478,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabian-terrain-31543478/",
+          "query": "Saudi Arabia underground water bedrock oasis",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 70872,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-70872/",
+          "query": "Saudi Arabia barren desert expanse population",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10053336,
+          "kind": "video",
+          "user": "Atif Dar",
+          "pageUrl": "https://www.pexels.com/video/view-from-air-on-barren-desert-10053336/",
+          "query": "Saudi Arabia barren desert expanse population",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 112360,
+          "kind": "video",
+          "user": "DesignwithRiyas",
+          "pageUrl": "https://pixabay.com/videos/id-112360/",
+          "query": "Saudi Arabia fossil water aquifers cross",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 198048,
+          "kind": "video",
+          "user": "muhammadarhamamin77800",
+          "pageUrl": "https://pixabay.com/videos/id-198048/",
+          "query": "Saudi Arabia fossil water aquifers cross",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 57237735,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(42).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 57237745,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(44).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 57237818,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(50).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 57237745,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(44).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 31543477,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543477/",
+          "query": "Saudi Arabia porous rock structure fresh",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31543477,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543477/",
+          "query": "Saudi Arabia porous rock structure fresh",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31543477,
+          "kind": "video",
+          "user": "Asad  Ansari",
+          "pageUrl": "https://www.pexels.com/video/desert-off-road-adventure-in-saudi-arabia-31543477/",
+          "query": "Saudi Arabia porous rock structure fresh",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41308710,
+          "kind": "video",
+          "user": "Carbell Sarfo",
+          "pageUrl": "https://www.pexels.com/video/industrial-drilling-at-night-with-workers-41308710/",
+          "query": "Saudi Arabia heavy industrial drill bedrock",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 57237741,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(43).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 57237751,
+          "kind": "image",
+          "user": "AAlsaiad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-02-23_-_panoramio_(45).jpg",
+          "query": "Saudi Arabia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 184601464,
+          "kind": "video",
+          "user": "MaplesyrupSushi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Video_of_a_tube-well_in_Chugawan_village,_Moga_tehsil,_Moga_district,_Punjab,_India,_19_April_2023.webm",
+          "query": "water well",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 35098428,
+          "kind": "video",
+          "user": "Saulo Nulo",
+          "pageUrl": "https://www.pexels.com/video/tranquil-waterfall-into-ancient-stone-well-35098428/",
+          "query": "water well",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31638881,
+          "kind": "video",
+          "user": "Kashif Shah",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-rural-livestock-water-well-31638881/",
+          "query": "water well",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 225517,
+          "kind": "video",
+          "user": "SdCPro",
+          "pageUrl": "https://pixabay.com/videos/id-225517/",
+          "query": "arid farm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 370528,
+          "kind": "video",
+          "user": "Thomas-Ritter",
+          "pageUrl": "https://pixabay.com/videos/id-370528/",
+          "query": "arid farm",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34747307,
+          "kind": "video",
+          "user": "Md Amir Umar",
+          "pageUrl": "https://www.pexels.com/video/scenic-view-of-jeddah-corniche-saudi-arabia-34747307/",
+          "query": "Saudi Arabia coastal desalination plant facility",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34747307,
+          "kind": "video",
+          "user": "Md Amir Umar",
+          "pageUrl": "https://www.pexels.com/video/scenic-view-of-jeddah-corniche-saudi-arabia-34747307/",
+          "query": "Saudi Arabia coastal desalination plant facility",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 238542,
+          "kind": "video",
+          "user": "antonlukin",
+          "pageUrl": "https://pixabay.com/videos/id-238542/",
+          "query": "factory desalination plant",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 199788,
+          "kind": "video",
+          "user": "19168820",
+          "pageUrl": "https://pixabay.com/videos/id-199788/",
+          "query": "factory desalination plant",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33730364,
+          "kind": "video",
+          "user": "Sarowar Hussain",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-nuclear-power-plant-in-bangladesh-33730364/",
+          "query": "powerplant power plant",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6216793,
+          "kind": "video",
+          "user": "Andreu Marquès",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-a-power-plant-6216793/",
+          "query": "powerplant power plant",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 151152301,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - NASA/Shigeru Suzuki, NASA/JPL/Jinbo Wan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Global_sea_surface_height_by_the_Surface_Water_and_Ocean_Topography_(SWOT)_mission_%E2%80%93_the_first_21-day_cycle_(SVS31265).webm",
+          "query": "ocean sea water",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 164598151,
+          "kind": "video",
+          "user": "GOES imagery: CSU/CIRA & NOAA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sea_Surface_Water_Temperatures_in_the_Western_Hemisphere_(CIRA_2024-05-29_-_labels).webm",
+          "query": "ocean sea water",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 30243437,
+          "kind": "video",
+          "user": "Sergei Starostin",
+          "pageUrl": "https://www.pexels.com/video/industrial-pipelines-and-valves-system-30243437/",
+          "query": "industrial pipeline",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 114696,
+          "kind": "video",
+          "user": "21698102",
+          "pageUrl": "https://pixabay.com/videos/id-114696/",
+          "query": "industrial pipeline",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39273664,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/irrigation-system-in-green-field-at-mountain-base-39273664/",
+          "query": "center pivot irrigation system Saudi Arabian",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34182498,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/efficient-crop-irrigation-on-farmland-34182498/",
+          "query": "center pivot irrigation system Saudi Arabian",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34182495,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/lush-green-wheat-field-with-irrigation-system-34182495/",
+          "query": "center pivot irrigation system arm rotating",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34182497,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-sprinkler-irrigation-on-green-crops-34182497/",
+          "query": "center pivot irrigation system arm rotating",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41169665,
+          "kind": "video",
+          "user": "vijay kumar",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-sprinkler-irrigated-farmland-41169665/",
+          "query": "farm sprinkler",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 44765,
+          "kind": "video",
+          "user": "FreeCreativeStuff",
+          "pageUrl": "https://pixabay.com/videos/id-44765/",
+          "query": "farm sprinkler",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 195823849,
+          "kind": "video",
+          "user": "U.S. Army video by Monique Freemon",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fiscal_Year_2026_Well_Preventive_Maintenance_Program_(995480).webm",
+          "query": "groundwater pump",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 146710900,
+          "kind": "image",
+          "user": "Tara Gross",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cone_of_depression_-_Pumping_a_well_can_cause_water_level_lowering.png",
+          "query": "groundwater",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 154976,
+          "kind": "video",
+          "user": "Lvcomsol",
+          "pageUrl": "https://pixabay.com/videos/id-154976/",
+          "query": "sediment rock layers",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154976,
+          "kind": "video",
+          "user": "Lvcomsol",
+          "pageUrl": "https://pixabay.com/videos/id-154976/",
+          "query": "sediment rock layers",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 51485257,
+          "kind": "image",
+          "user": "NASA Goddard Space Flight Center from Greenbelt, MD, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NASA_Sees_Fields_of_Green_Spring_up_in_Saudi_Arabia_(7027523783).jpg",
+          "query": "center pivot irrigation system drying fields",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 197919501,
+          "kind": "image",
+          "user": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:ISS024-E-9009_-_View_of_Saudi_Arabia_-_Bi%27r_Ibn_Hirmas_-_Wady_dm_-_Tabuk_City_-_wady_alakhdr_(cropped).jpg",
+          "query": "center pivot irrigation system drying fields",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 36512856,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Inspection_of_the_MBR_(6499205389).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36512863,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Inspection_of_the_MBR_(6499204915).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36525798,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Membrane_bioreactor_(MBR)_(5729650689).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36512871,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Close_up_view_of_the_membrane_(6482109791).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36512940,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:MBR_unit_outside_its_container_after_sludge_removal_(6475850643).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36520388,
+          "kind": "image",
+          "user": "SuSanA Secretariat",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Membrane_bioreactor_(MBR)_(5984835036).jpg",
+          "query": "membrane bioreactor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 28209110,
+          "kind": "video",
+          "user": "Felix",
+          "pageUrl": "https://www.pexels.com/video/a-water-pipe-with-a-faucet-in-the-middle-of-the-woods-28209110/",
+          "query": "water pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5535467,
+          "kind": "video",
+          "user": "Tom Fisk",
+          "pageUrl": "https://www.pexels.com/video/sewer-pipes-releasing-water-in-the-river-5535467/",
+          "query": "water pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5571839,
+          "kind": "video",
+          "user": "Monsieur  Sylvain",
+          "pageUrl": "https://www.pexels.com/video/water-dripping-on-welded-metal-pipes-5571839/",
+          "query": "water pipes",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 52578898,
+          "kind": "video",
+          "user": "ESO",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_ELT%27s_future_home.webm",
+          "query": "remote desert",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 52578898,
+          "kind": "video",
+          "user": "ESO",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_ELT%27s_future_home.webm",
+          "query": "remote desert",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 4781810,
+          "kind": "video",
+          "user": "Videas Cl",
+          "pageUrl": "https://www.pexels.com/video/a-water-pump-windmill-for-ground-water-sourcing-4781810/",
+          "query": "fossil aquifer depleted rural groundwater",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3696034,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/steel-pipes-used-in-pumping-water-from-the-ground-3696034/",
+          "query": "fossil aquifer depleted rural groundwater",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 178079188,
+          "kind": "video",
+          "user": "Mrshaxas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Manual_piston_water_pump.webm",
+          "query": "water pump",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 178079188,
+          "kind": "video",
+          "user": "Mrshaxas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Manual_piston_water_pump.webm",
+          "query": "water pump",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 83928,
+          "kind": "video",
+          "user": "xat-ch",
+          "pageUrl": "https://pixabay.com/videos/id-83928/",
+          "query": "fossil aquifer rock strata moisture",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9037881,
+          "kind": "video",
+          "user": "Sergey  Meshkov",
+          "pageUrl": "https://www.pexels.com/video/sand-falling-from-a-rocky-surface-9037881/",
+          "query": "fossil aquifer rock strata moisture",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39554104,
+          "kind": "video",
+          "user": "ProLens",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-industrial-facility-layout-39554104/",
+          "query": "desalination facility utility corridors",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39554104,
+          "kind": "video",
+          "user": "ProLens",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-industrial-facility-layout-39554104/",
+          "query": "desalination facility utility corridors",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36271574,
+          "kind": "video",
+          "user": "Giant Asparagus",
+          "pageUrl": "https://www.pexels.com/video/drone-aerial-view-of-school-solar-panel-array-36271574/",
+          "query": "desalination facility solar arrays",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7624665,
+          "kind": "video",
+          "user": "Kindel Media",
+          "pageUrl": "https://www.pexels.com/video/mirrors-in-the-ivanpah-solar-power-facility-7624665/",
+          "query": "desalination facility solar arrays",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7624657,
+          "kind": "video",
+          "user": "Kindel Media",
+          "pageUrl": "https://www.pexels.com/video/the-ivanpah-solar-power-facility-7624657/",
+          "query": "desalination facility solar arrays",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2717001,
+          "kind": "image",
+          "user": "DengdaiFengQi",
+          "pageUrl": "https://pixabay.com/photos/water-treatment-2717001/",
+          "query": "desalination facility filtration membrane",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2717001,
+          "kind": "image",
+          "user": "DengdaiFengQi",
+          "pageUrl": "https://pixabay.com/photos/water-treatment-2717001/",
+          "query": "desalination facility filtration membrane",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2717001,
+          "kind": "image",
+          "user": "DengdaiFengQi",
+          "pageUrl": "https://pixabay.com/photos/water-treatment-2717001/",
+          "query": "desalination facility filtration membrane",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 197905427,
+          "kind": "image",
+          "user": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:ISS055-E-111917_-_View_of_Saudi_Arabia_-_Tabuk_City_at_night_-_Duba_City_-_Neom_-_Sharm_el-Sheikh_-_Red_Sea_-_The_Nile_(cropped).jpg",
+          "query": "Neom",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 34617041,
+          "kind": "video",
+          "user": "Abdullah Alhindi",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-desert-road-interchange-34617041/",
+          "query": "Neom linear city desert",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 30 Million People Live Without a Natural River",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Saudi Arabia Survives Without a Single Permanent River",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside the Massive Country That Has Zero Rivers",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why 2007 space experiments proved tardigrades can pause time",
+      "url": "https://youtu.be/MqlTrFqMuKE",
+      "format": "short",
+      "publishedAt": "2026-12-18T18:35:36.159Z",
+      "sourcePoolItem": "The Animal That Survived the Vacuum of Space",
+      "pillar": "animalsSpace",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 104019986,
+          "kind": "video",
+          "user": "Andrei Savitsky",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B8%D1%85%D0%BE%D1%85%D0%BE%D0%B4%D0%BA%D0%B0_%D0%B8%D0%B7_%D0%BC%D1%85%D0%B0.webm",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 178894215,
+          "kind": "video",
+          "user": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tard%C3%ADgrado_en_musgo.webm",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 145367,
+          "kind": "video",
+          "user": "Gucellos",
+          "pageUrl": "https://pixabay.com/videos/id-145367/",
+          "query": "satellite orbiting above Earth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 37713,
+          "kind": "video",
+          "user": "Luis_Humanoide",
+          "pageUrl": "https://pixabay.com/videos/id-37713/",
+          "query": "satellite orbiting above Earth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 100197,
+          "kind": "video",
+          "user": "Photoman61",
+          "pageUrl": "https://pixabay.com/videos/id-100197/",
+          "query": "tardigrade curling inward",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 124488939,
+          "kind": "image",
+          "user": "DSparrow14",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tardigrade_under_microscope.jpg",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 142673358,
+          "kind": "image",
+          "user": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tardigrado_del_orden_Echiniscoidea_en_campo_oscuro.jpg",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 142673358,
+          "kind": "image",
+          "user": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tardigrado_del_orden_Echiniscoidea_en_campo_oscuro.jpg",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 34394843,
+          "kind": "video",
+          "user": "Natallia  Vlasenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-mossy-tree-bark-in-autumn-park-34394843/",
+          "query": "moss close",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 224727,
+          "kind": "video",
+          "user": "McPix22",
+          "pageUrl": "https://pixabay.com/videos/id-224727/",
+          "query": "moss close",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 150033799,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - KBR Wyle Services, LLC/Scott Wiessinger",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Continuing_Strong_Solar_Flares-_May_15-16,_2024_(SVS14593).webm",
+          "query": "Sun solar flares erupting space",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 144642048,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - Scott Wiessinger, Denise Hill",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Strong_Solar_Erupts_from_Sun_on_January_10,_2023_(SVS14276_-_JHV_2023-01-10_18_44_04).webm",
+          "query": "Sun solar flares erupting space",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 28101621,
+          "kind": "video",
+          "user": "https://www.youtube.com/user/FreeSwissVideo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Night_sky_time_lapse.webm",
+          "query": "stars night sky",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 39141193,
+          "kind": "video",
+          "user": "Thomas Bresson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Starry_sky_with_North_Star_circled.webm",
+          "query": "stars night sky",
+          "license": "CC BY 3.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why 2007 space experiments proved tardigrades can pause time",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How tardigrades survived the vacuum of space in 2007",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "What happens when tardigrades face low Earth orbit",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Microscopic Water Bears Survived 10 Days in Space Vacuum",
+      "url": "https://youtu.be/JkFqSAzWjrA",
+      "format": "long",
+      "publishedAt": "2026-12-18T21:18:07.804Z",
+      "sourcePoolItem": "The Animal That Survived the Vacuum of Space",
+      "pillar": "animalsSpace",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 142479342,
+          "kind": "image",
+          "user": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tard%C3%ADgrado_g%C3%A9nero_Milnesium.jpg",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 142673347,
+          "kind": "image",
+          "user": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tardigrado_del_orden_Echiniscoidea_en_campo_claro.jpg",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 8553219,
+          "kind": "video",
+          "user": "RDNE Stock project",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-moss-in-a-rock-8553219/",
+          "query": "moss microscopic habitat",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10454980,
+          "kind": "video",
+          "user": "Alexandr  Shangin",
+          "pageUrl": "https://www.pexels.com/video/close-view-on-moss-covered-stones-in-stream-10454980/",
+          "query": "moss microscopic habitat",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 262188,
+          "kind": "video",
+          "user": "Kost9n4",
+          "pageUrl": "https://pixabay.com/videos/id-262188/",
+          "query": "microscope laboratory equipment",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 86259,
+          "kind": "video",
+          "user": "lumosajans",
+          "pageUrl": "https://pixabay.com/videos/id-86259/",
+          "query": "microscope laboratory equipment",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 104019986,
+          "kind": "video",
+          "user": "Andrei Savitsky",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%B8%D1%85%D0%BE%D1%85%D0%BE%D0%B4%D0%BA%D0%B0_%D0%B8%D0%B7_%D0%BC%D1%85%D0%B0.webm",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 178894215,
+          "kind": "video",
+          "user": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tard%C3%ADgrado_en_musgo.webm",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 145367,
+          "kind": "video",
+          "user": "Gucellos",
+          "pageUrl": "https://pixabay.com/videos/id-145367/",
+          "query": "spacecraft orbiting earth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 115017,
+          "kind": "video",
+          "user": "julientromeur",
+          "pageUrl": "https://pixabay.com/videos/id-115017/",
+          "query": "spacecraft orbiting earth",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 30667391,
+          "kind": "video",
+          "user": "Dschwen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Albuquerque_Aquarium_tank_cleaning.webm",
+          "query": "aquarium tank",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 131649163,
+          "kind": "video",
+          "user": "The Fun Chronicles",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:V03_Round_Ray_Touch_Tank,_Waves_Gallery.webm",
+          "query": "aquarium tank",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 187889222,
+          "kind": "video",
+          "user": "NASA Kennedy Space Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Psyche_Prelaunch_Spacecraft_Processing_(KSC-20230626-MH-CSH01_0001-3332984).webm",
+          "query": "spacecraft",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 187889222,
+          "kind": "video",
+          "user": "NASA Kennedy Space Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Psyche_Prelaunch_Spacecraft_Processing_(KSC-20230626-MH-CSH01_0001-3332984).webm",
+          "query": "spacecraft",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 6102,
+          "kind": "video",
+          "user": "sbtlneet",
+          "pageUrl": "https://pixabay.com/videos/id-6102/",
+          "query": "cell membrane rupture animation",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 85064,
+          "kind": "video",
+          "user": "SquirrelMonkey",
+          "pageUrl": "https://pixabay.com/videos/id-85064/",
+          "query": "cell membrane rupture animation",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 76024949,
+          "kind": "video",
+          "user": "NASA Goddard Space Flight Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Solar_Eclipse_-_November_13,_2012_(video).webm",
+          "query": "solar radiation space",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 76024949,
+          "kind": "video",
+          "user": "NASA Goddard Space Flight Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Solar_Eclipse_-_November_13,_2012_(video).webm",
+          "query": "solar radiation space",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 76024949,
+          "kind": "video",
+          "user": "NASA Goddard Space Flight Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Solar_Eclipse_-_November_13,_2012_(video).webm",
+          "query": "solar radiation space",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 124488939,
+          "kind": "image",
+          "user": "DSparrow14",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tardigrade_under_microscope.jpg",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 142673358,
+          "kind": "image",
+          "user": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tardigrado_del_orden_Echiniscoidea_en_campo_oscuro.jpg",
+          "query": "tardigrade",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 5445,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-5445/",
+          "query": "microscope laboratory technology",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5445,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-5445/",
+          "query": "microscope laboratory technology",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 195777998,
+          "kind": "video",
+          "user": "Ckazilek",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Laser_Scanning_Confocal_Stack_of_Handmade_Silk_Fiber_Paper.webm",
+          "query": "microscope imaging sample",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 148146019,
+          "kind": "video",
+          "user": "Tavoromann",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sublimation_of_Iodine.webm",
+          "query": "microscope imaging sample",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 177738362,
+          "kind": "video",
+          "user": "X-ray: NASA/CXC/CfA/D.Evans et al.; Optical/UV: NASA/STScI; Radio: NSF/VLA/CfA/D",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:3C321-_Black_Hole_Fires_at_Neighboring_Galaxy_(2007-3c321).webm",
+          "query": "cosmic ray particle radiation",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 170505,
+          "kind": "video",
+          "user": "Krimker",
+          "pageUrl": "https://pixabay.com/videos/id-170505/",
+          "query": "cosmic ray particle radiation",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 383969,
+          "kind": "video",
+          "user": "MrWashingt0n",
+          "pageUrl": "https://pixabay.com/videos/id-383969/",
+          "query": "microscope cellular structure visualization",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35637992,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/vibrant-cellular-animation-in-blue-and-purple-tones-35637992/",
+          "query": "microscope cellular structure visualization",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 100196,
+          "kind": "video",
+          "user": "Photoman61",
+          "pageUrl": "https://pixabay.com/videos/id-100196/",
+          "query": "tardigrade group swimming",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 100196,
+          "kind": "video",
+          "user": "Photoman61",
+          "pageUrl": "https://pixabay.com/videos/id-100196/",
+          "query": "tardigrade group swimming",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8325995,
+          "kind": "video",
+          "user": "Kindel Media",
+          "pageUrl": "https://www.pexels.com/video/a-scientist-observing-a-specimen-under-the-microscope-8325995/",
+          "query": "microscope specimen observation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8392604,
+          "kind": "video",
+          "user": "Anna Tarazevich",
+          "pageUrl": "https://www.pexels.com/video/woman-looking-at-a-specimen-through-a-microscope-8392604/",
+          "query": "microscope specimen observation",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 143707170,
+          "kind": "image",
+          "user": "Thomas Shahan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Macrobiotid_tardigrade_-_waterbear_at_20x,_Oklahoma_-_Flickr_-_Thomas_Shahan_3.jpg",
+          "query": "tardigrade",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 143707170,
+          "kind": "image",
+          "user": "Thomas Shahan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Macrobiotid_tardigrade_-_waterbear_at_20x,_Oklahoma_-_Flickr_-_Thomas_Shahan_3.jpg",
+          "query": "tardigrade",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 204511058,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - ADNET Systems, Inc./AJ Christensen, eMI",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%E2%80%9CFilament%E2%80%9D_Structure_Found_at_Solar_System%E2%80%99s_Edge_with_NASA%E2%80%99s_IMAP_(SVS5693_-_Constant_11-18-2026b_heliosphere).webm",
+          "query": "hourglass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 204511058,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio - ADNET Systems, Inc./AJ Christensen, eMI",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%E2%80%9CFilament%E2%80%9D_Structure_Found_at_Solar_System%E2%80%99s_Edge_with_NASA%E2%80%99s_IMAP_(SVS5693_-_Constant_11-18-2026b_heliosphere).webm",
+          "query": "hourglass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 34992134,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/dynamic-abstract-molecular-structure-animation-34992134/",
+          "query": "trehalose sugar molecular matrix animation",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 15643651,
+          "kind": "image",
+          "user": "Bin im Garten",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Trehalose_Molek%C3%BClbaukasten_9552.JPG",
+          "query": "trehalose",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 233539,
+          "kind": "video",
+          "user": "julientromeur",
+          "pageUrl": "https://pixabay.com/videos/id-233539/",
+          "query": "metal shield",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 277166,
+          "kind": "video",
+          "user": "Positive_Hedgehog",
+          "pageUrl": "https://pixabay.com/videos/id-277166/",
+          "query": "metal shield",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 33649328,
+          "kind": "video",
+          "user": "Frank Vincentz",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Radevormwald_-_Raindrops_on_a_window_10_(1)_ies.webm",
+          "query": "raindrops",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 33649508,
+          "kind": "video",
+          "user": "Frank Vincentz",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Radevormwald_-_Raindrops_on_a_window_11_(1)_ies.webm",
+          "query": "raindrops",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 35977110,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/glowing-neon-pink-dna-helix-animation-35977110/",
+          "query": "tardigrade DNA repair mechanism animation",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 27019,
+          "kind": "video",
+          "user": "motionstock",
+          "pageUrl": "https://pixabay.com/videos/id-27019/",
+          "query": "tardigrade DNA repair mechanism animation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30769473,
+          "kind": "video",
+          "user": "Tommaso Raso",
+          "pageUrl": "https://www.pexels.com/video/abstract-3d-dna-helix-animation-in-4k-30769473/",
+          "query": "Dsup protein DNA chromatin binding animation",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 174944,
+          "kind": "video",
+          "user": "gustavorezende",
+          "pageUrl": "https://pixabay.com/videos/id-174944/",
+          "query": "Dsup protein DNA chromatin binding animation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9837848,
+          "kind": "video",
+          "user": "TSGLY HA",
+          "pageUrl": "https://www.pexels.com/video/close-up-on-whirling-dna-strand-9837848/",
+          "query": "Dsup protein shielding DNA from radiation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34862407,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/glowing-dna-helix-with-colorful-particle-animation-34862407/",
+          "query": "Dsup protein shielding DNA from radiation",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 32479,
+          "kind": "video",
+          "user": "motionstock",
+          "pageUrl": "https://pixabay.com/videos/id-32479/",
+          "query": "DNA double helix phosphate backbone fracture",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 32268,
+          "kind": "video",
+          "user": "killy555",
+          "pageUrl": "https://pixabay.com/videos/id-32268/",
+          "query": "DNA double helix phosphate backbone fracture",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 141412,
+          "kind": "video",
+          "user": "zala_mayursinh",
+          "pageUrl": "https://pixabay.com/videos/id-141412/",
+          "query": "dna helix dna strand",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 32667,
+          "kind": "video",
+          "user": "motionstock",
+          "pageUrl": "https://pixabay.com/videos/id-32667/",
+          "query": "dna helix dna strand",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 34042,
+          "kind": "video",
+          "user": "Dieter_G",
+          "pageUrl": "https://pixabay.com/videos/id-34042/",
+          "query": "cracked glass",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 219140,
+          "kind": "video",
+          "user": "DELUSMOS",
+          "pageUrl": "https://pixabay.com/videos/id-219140/",
+          "query": "cracked glass",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6621238,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/close-up-video-of-a-frozen-lake-6621238/",
+          "query": "tardigrade frozen ice crystals microscopic",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6621238,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/close-up-video-of-a-frozen-lake-6621238/",
+          "query": "tardigrade frozen ice crystals microscopic",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 117867792,
+          "kind": "video",
+          "user": "Pittigrilli",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Video_of_wave-like_moving_chain_curtain_running_on_laptop_with_90_degrees_turn_and_filmed.webm",
+          "query": "computer laptop",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 124446983,
+          "kind": "video",
+          "user": "Pittigrilli",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Glasses_lying_on_laptop_touchpad_and_erroneously_producing_strange_effect_on_scrren.webm",
+          "query": "computer laptop",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 5987685,
+          "kind": "video",
+          "user": "Alexander Fritz",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-sugar-cubes-5987685/",
+          "query": "sugar cubes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5987260,
+          "kind": "video",
+          "user": "Alexander Fritz",
+          "pageUrl": "https://www.pexels.com/video/a-parson-stacking-sugar-cubes-5987260/",
+          "query": "sugar cubes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5987613,
+          "kind": "video",
+          "user": "Alexander Fritz",
+          "pageUrl": "https://www.pexels.com/video/close-up-shot-of-sugar-cubes-5987613/",
+          "query": "sugar cubes",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 165923783,
+          "kind": "video",
+          "user": "BLM Oregon & Washington",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Alvord_Desert_(35486793703).webm",
+          "query": "dry desert",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 165923823,
+          "kind": "video",
+          "user": "BLM Oregon & Washington",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Alvord_Desert_(36291851745).webm",
+          "query": "dry desert",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 165924136,
+          "kind": "video",
+          "user": "BLM Oregon & Washington",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Alvord_Desert_(36125658302).webm",
+          "query": "dry desert",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 194197106,
+          "kind": "video",
+          "user": "Acabashi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Easton_Lodge_Walled_Kitchen_Garden_wall_scan_Little_Easton_Essex,_England.webm",
+          "query": "red bricks",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 194197106,
+          "kind": "video",
+          "user": "Acabashi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Easton_Lodge_Walled_Kitchen_Garden_wall_scan_Little_Easton_Essex,_England.webm",
+          "query": "red bricks",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 96297422,
+          "kind": "video",
+          "user": "NASA Goddard",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NASA_Models_Methane_Sources,_Movement_Around_Globe_c2_nZx1pLhw.webm",
+          "query": "world globe",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 5194,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-5194/",
+          "query": "world globe",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4788,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-4788/",
+          "query": "world globe",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Microscopic Water Bears Survived 10 Days in Space Vacuum",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why 0.05mm Water Bears Don't Explode in the Vacuum of Space",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 0.05mm Creature That Survived Open Space - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
             "noun"
           ]
         }

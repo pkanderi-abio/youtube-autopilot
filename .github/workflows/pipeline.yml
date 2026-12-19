@@ -117,7 +117,11 @@ jobs:
     runs-on: ubuntu-latest
     # Long-form documentaries render dozens of ffmpeg segments; keep enough
     # headroom without stalling the concurrency group for hours if hung.
-    timeout-minutes: 60
+    # A History Unearthed long on Dec 18 reached rendering at minute 55
+    # (stock search plus Gemini timeouts took ~40 min) and was cancelled at
+    # the old 60-minute limit; the run before it needed 52 minutes. Longs
+    # get 120 minutes, shorts keep 60.
+    timeout-minutes: ${{ matrix.format == 'long' && 120 || 60 }}
     # fail-fast is off so a TeslaTravel failure does not cancel Storytime,
     # and the other way around. notify-on-failure still opens one issue.
     strategy:

@@ -13,10 +13,12 @@ const STOP = new Set(['a', 'an', 'the', 'of', 'and', 'in', 'on', 'for', 'with', 
 const ALLOWED_MIME = /^(image\/(jpeg|jpg|png|webp)|video\/(webm|ogg|mp4)|application\/ogg)$/i;
 
 export function distinctiveTokens(entity) {
-  return String(entity || '')
+  const words = String(entity || '')
     .toLowerCase()
     .split(/[^a-z0-9]+/)
-    .filter((word) => word.length >= 4 && !STOP.has(word));
+    .filter((word) => !STOP.has(word));
+  const long = words.filter((word) => word.length >= 4);
+  return long.length ? long : words.filter((word) => word.length >= 3);
 }
 
 export function cleanEntity(text) {
@@ -45,8 +47,8 @@ const KIDS_COLORS = new Set(['red', 'blue', 'green', 'yellow', 'pink', 'purple',
 // the food, not the temperature.
 const KIDS_MODIFIERS = new Set([
   'hot', 'warm', 'fresh', 'sweet', 'yummy', 'tasty', 'golden', 'cozy', 'crispy', 'delicious', 'gooey', 'sticky',
-  'soft', 'fluffy', 'fuzzy', 'nice', 'pretty', 'lovely', 'new', 'old', 'blind', 'cross',
-  'wooden', 'ceramic', 'plastic', 'metal', 'sour', 'salty', 'sugary', 'buttered', 'glazed', 'spicy',
+  'soft', 'fluffy', 'fuzzy', 'nice', 'pretty', 'lovely', 'new', 'old', 'blind', 'cross', 'glowing', 'sparkling',
+  'steaming', 'wooden', 'ceramic', 'plastic', 'metal', 'sour', 'salty', 'sugary', 'buttered', 'glazed', 'spicy',
   'story', 'stories', 'song', 'songs', 'rhyme', 'rhymes', 'fun', 'bedtime', 'mealtime', 'adventure'
 ]);
 
@@ -62,9 +64,12 @@ const KIDS_VERBS = new Set([
 // When a title starts with a sound ("Baa Baa Black Sheep"), the picture is the
 // animal, not the first word. Used only to pick among words already in the text.
 const KIDS_OBJECTS = new Set([
-  'sheep', 'lamb', 'hen', 'chicken', 'duck', 'cow', 'pig', 'dog', 'cat', 'horse', 'bird', 'mouse', 'mice', 'frog', 'fish', 'bee', 'bun', 'buns', 'bakery', 'porridge',
+  'sheep', 'lamb', 'hen', 'chicken', 'duck', 'cow', 'pig', 'dog', 'cat', 'horse', 'bird', 'mouse', 'mice', 'frog', 'fish', 'bee',
+  'bun', 'buns', 'bakery', 'porridge',
   'star', 'moon', 'sun', 'shoe', 'door', 'knocker', 'stick', 'sticks', 'grass', 'tree', 'flower', 'cake', 'ball',
-  'hat', 'bed', 'bus', 'car', 'train', 'boat', 'egg', 'wool', 'bear', 'fox', 'owl', 'spider', 'clock', 'bridge'
+  'hat', 'bed', 'bus', 'car', 'train', 'boat', 'egg', 'wool', 'bear', 'fox', 'owl', 'spider', 'clock', 'bridge',
+  'kitchen', 'cheese', 'bowl', 'spoon', 'kitten', 'mittens', 'boot', 'rain', 'cloud', 'rainbow', 'bell', 'well',
+  'balloon', 'bucket', 'apple', 'bread', 'pie', 'pot', 'teddy', 'lantern', 'puddle', 'umbrella'
 ]);
 
 const KIDS_ALIAS = {
@@ -86,6 +91,7 @@ const KIDS_ALIAS = {
   cat: ['cat', 'kitten'],
   bird: ['bird'],
   mouse: ['mouse', 'mice'],
+  mice: ['mice', 'mouse'],
   fish: ['fish'],
   frog: ['frog'],
   bus: ['bus'],
@@ -105,7 +111,6 @@ const KIDS_ALIAS = {
   bun: ['bun', 'buns'],
   buns: ['buns', 'bun'],
   bakery: ['bakery'],
-  mice: ['mice', 'mouse'],
   porridge: ['porridge']
 };
 

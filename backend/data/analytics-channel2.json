@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T11:48:35.108Z",
+  "fetchedAt": "2026-12-19T11:16:15.862Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -2221,7 +2221,7 @@
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2234,7 +2234,7 @@
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2247,7 +2247,7 @@
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2260,7 +2260,7 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2273,7 +2273,7 @@
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
+      "viewsAt7d": 0,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2283,6 +2283,45 @@
       "publishedAt": "2026-12-18T06:20:38.327Z",
       "sourcePoolItem": "London Bridge Is Falling Down: Block Tower Song",
       "pillar": "classicRhymes",
+      "viewCount": 1,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": 0,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/GJgSYiGCZ3s",
+      "title": "Three Blind Mice: Count 3 Tiny Mice Playing in the Kitchen!",
+      "format": "long",
+      "publishedAt": "2026-12-18T13:15:48.371Z",
+      "sourcePoolItem": "Three Blind Mice: Count 1, 2, 3 Little Mice",
+      "pillar": "animalCountingRhymes",
+      "viewCount": 6,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/Xtek3A1dNIQ",
+      "title": "Old MacDonald Had a Farm: 1 Cow and 2 Pigs! | Nursery Rhymes #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-18T17:14:23.314Z",
+      "sourcePoolItem": "Old MacDonald Had a Farm: Count the Farm Animals",
+      "pillar": "animalCountingRhymes",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/H5HR5_0Na2w",
+      "title": "Old MacDonald Had a Farm: Meet 3 Friendly Animals!",
+      "format": "long",
+      "publishedAt": "2026-12-18T17:24:42.600Z",
+      "sourcePoolItem": "Old MacDonald Had a Farm: Meet the Friendly Animals",
+      "pillar": "animalCountingRhymes",
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
