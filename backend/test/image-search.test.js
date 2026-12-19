@@ -62,6 +62,39 @@ describe('search terms', () => {
     });
     assert.equal(calls, 1);
   });
+
+  it('searches the concrete kids subject when every model is out of quota', async () => {
+    const kids = { contentStyle: 'babyLearning', madeForKids: true };
+    const script = {
+      scenes: [
+        { narration: 'Hot cross buns, one a penny.', visual: 'Hot cross buns on a plate' },
+        { narration: 'Give them to your sons.', visual: 'A child sleeping' }
+      ]
+    };
+    const topic = 'Hot Cross Buns: Fresh Warm Bakery Treats';
+    const down = await stockQueries(kids, script, planFor(script), {
+      mock: false,
+      topic,
+      complete: async () => { throw Object.assign(new Error('per day'), { credit: true }); }
+    });
+    assert.deepEqual(down.map((row) => row.entity), ['buns', 'buns']);
+    assert.equal(down[0].queries[0], 'buns');
+    assert.doesNotMatch(down.map((row) => row.queries.join(' ')).join(' '), /\b(hot|sweet|yummy|sleeping|son|sons)\b/);
+
+    const adjective = await stockQueries(kids, script, planFor(script), {
+      mock: false,
+      topic,
+      complete: async () => ({
+        scenes: [
+          { index: 0, entity: 'hot', queries: ['hot', 'hot clipart'] },
+          { index: 1, entity: 'sweet', queries: ['sweet', 'yummy', 'penny'] }
+        ]
+      })
+    });
+    assert.deepEqual(adjective.map((row) => row.entity), ['buns', 'buns']);
+    assert.deepEqual(adjective[0].queries, ['buns', 'buns clipart']);
+    assert.equal(adjective[1].queries[0], 'buns');
+  });
 });
 
 describe('stock requests', () => {

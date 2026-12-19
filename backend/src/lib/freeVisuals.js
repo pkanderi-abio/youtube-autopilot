@@ -6,7 +6,7 @@ import { readFile, rm, writeFile } from 'fs/promises';
 import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
-import { anchorQueries, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeLooks, judgeRelevance, keywordOverlap, kidsSearchQueries, rejectionReason } from './relevance.js';
+import { anchorQueries, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeLooks, judgeRelevance, keywordOverlap, kidsRetrySubject, kidsSearchQueries, rejectionReason } from './relevance.js';
 import { setUsageStage } from './gemini.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { mapLimit, withRetry } from './retry.js';
@@ -139,9 +139,12 @@ export function reusablePicture(sceneIndex, entity, accepted, kids = false) {
 }
 
 // Search terms built from the scene's own words, used when the model gives none.
-function sceneTerms(scene, kids, subject) {
+function sceneTerms(scene, kids, subject, topic = '') {
   const text = `${scene.visual || ''} ${scene.narration || ''} ${scene.caption || ''}`;
-  if (kids) return { entity: kidsEntityFromText(text), queries: fallbackQueries(scene, kids) };
+  if (kids) {
+    const entity = kidsRetrySubject(text, topic);
+    return { entity, queries: kidsSearchQueries(entity, [text]) };
+  }
   const named = entityFromScene(scene) || (subject && text.includes(subject) ? subject : '');
   const queries = fallbackQueries(scene, kids, named);
   return { entity: named || queries[0].split(' ').slice(0, 3).join(' '), queries };
@@ -229,10 +232,10 @@ async function askKeywords(local, script, kids, complete, prompt = keywordPrompt
   return found;
 }
 
-export async function stockQueries(channel, script, plan, { complete = completeJSON, mock = MOCK } = {}) {
+export async function stockQueries(channel, script, plan, { complete = completeJSON, mock = MOCK, topic = '' } = {}) {
   const kids = Boolean(channel.madeForKids || channel.contentStyle === 'babyLearning');
   const subject = kids ? '' : mainSubject(script);
-  const local = plan.scenes.map((item) => ({ index: item.index, ...sceneTerms(script.scenes[item.index], kids, subject) }));
+  const local = plan.scenes.map((item) => ({ index: item.index, ...sceneTerms(script.scenes[item.index], kids, subject, topic) }));
   if (mock) return local;
   setUsageStage('keywords');
   const found = await askKeywords(local, script, kids, complete);
@@ -241,11 +244,12 @@ export async function stockQueries(channel, script, plan, { complete = completeJ
   return local.map((row) => {
     const source = found.get(row.index) || {};
     const rawEntity = cleanEntity(source.entity) || row.entity;
+    if (kids) {
+      const entity = kidsRetrySubject(rawEntity, topic, row.entity);
+      return { index: row.index, entity, queries: kidsSearchQueries(entity, source.queries || row.queries) };
+    }
     const queries = anchorQueries(rawEntity, (source.queries || row.queries).map((query) => cleanQuery(query, { kids })), kids);
-    const entity = kids
-      ? (queries.find((query) => !/\bclipart\b/i.test(query)) || rawEntity)
-      : rawEntity;
-    return { index: row.index, entity, queries };
+    return { index: row.index, entity: rawEntity, queries };
   });
 }
 
@@ -291,7 +295,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       const list = fallbackQueries(scene, kids);
       return { index: item.index, entity: entityFromScene(scene) || list[0], queries: list };
     })
-    : await stockQueries(channel, script, plan, { complete });
+    : await stockQueries(channel, script, plan, { complete, topic });
   const queryFor = new Map(queries.map((row) => {
     const entity = row.entity || row.queries?.[0] || '';
     return [row.index, { entity, queries: anchorQueries(entity, row.queries || [], kids) }];
@@ -474,13 +478,23 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       console.log(`[stock] no approved picture for ${empty.length} scenes - trying a simpler subject`);
       setUsageStage('keywords');
       const found = await askKeywords(empty.map(({ item, meta }) => ({ index: item.index, ...meta })), script, kids, complete, retryPrompt);
-      const retry = empty.filter(({ item }) => found.has(item.index));
-      for (const block of retry) {
+      const retry = [];
+      for (const block of empty) {
         const row = found.get(block.item.index);
+        if (kids) {
+          const proposed = row ? cleanEntity(row.entity) : '';
+          const entity = kidsRetrySubject(proposed || block.meta.entity, topic, block.meta.entity);
+          if (!entity || entity.toLowerCase() === String(block.meta.entity || '').toLowerCase()) continue;
+          block.meta = { entity, queries: kidsSearchQueries(entity, row?.queries || []) };
+          retry.push(block);
+          continue;
+        }
+        if (!row) continue;
         const entity = cleanEntity(row.entity);
         block.meta = { entity, queries: anchorQueries(entity, row.queries.map((query) => cleanQuery(query, { kids })), kids) };
+        retry.push(block);
       }
-      await findPictures(retry);
+      if (retry.length) await findPictures(retry);
     }
   }
   for (const block of blocks) {
