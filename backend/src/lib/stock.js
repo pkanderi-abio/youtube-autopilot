@@ -617,10 +617,31 @@ function rankPool(pool, limit, sceneQuery, kids = false) {
     const cartoon = /\bcartoon\b/.test(title) ? 0.2 : 0;
     return base + clip + cartoon;
   };
-  return [...pool].sort((a, b) => rank(b) - rank(a)
+  const byRank = (a, b) => rank(b) - rank(a)
     || Number(b.kind === 'video') - Number(a.kind === 'video')
     || b.score - a.score
-    || Number(b.origin === 'category') - Number(a.origin === 'category')).slice(0, limit);
+    || Number(b.origin === 'category') - Number(a.origin === 'category');
+  const ranked = [...pool].sort(byRank);
+  if (kids || limit < 2) return ranked.slice(0, limit);
+  // Videos win ties, so a full video list would otherwise hide every still.
+  // Historic wrecks and other named subjects often exist only as photographs.
+  const stills = ranked.filter((hit) => hit.kind !== 'video');
+  const videos = ranked.filter((hit) => hit.kind === 'video');
+  if (!stills.length || !videos.length) return ranked.slice(0, limit);
+  const stillSlots = Math.min(stills.length, Math.max(1, Math.ceil(limit / 3)));
+  const videoSlots = Math.min(videos.length, limit - stillSlots);
+  const chosen = [...videos.slice(0, videoSlots), ...stills.slice(0, limit - videoSlots)];
+  if (chosen.length < limit) {
+    const used = new Set(chosen.map((hit) => `${hit.provider}:${hit.id}`));
+    for (const hit of ranked) {
+      if (chosen.length >= limit) break;
+      const key = `${hit.provider}:${hit.id}`;
+      if (used.has(key)) continue;
+      chosen.push(hit);
+      used.add(key);
+    }
+  }
+  return chosen.sort(byRank).slice(0, limit);
 }
 
 // Video first, then stills. Text search and the Commons category are ranked
@@ -641,7 +662,8 @@ export async function searchForShot({
   const sceneQuery = queries[0] || entity;
   const context = { entity, sceneQuery, seen, kids };
   const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsJudge).length >= Math.min(3, limit);
-  const enoughForNow = () => pool.filter((hit) => !hit.needsJudge).length >= Math.max(limit * 2, 6);
+  const stillCount = () => pool.filter((hit) => hit.kind !== 'video').length;
+  const enoughStills = () => stillCount() >= Math.max(limit, 4);
   // Each source stands alone: one that refuses must not skip the next.
   const addFrom = async (steps, query, label) => {
     for (const step of steps) {
@@ -670,7 +692,7 @@ export async function searchForShot({
       ], query, 'video search');
     }
   }
-  if (!kids && category && !filled()) {
+  if (!kids && category && stillCount() < limit) {
     try {
       addHits(pool, await searchCommonsCategory(category, { video: false, fetchImpl }), entity, context);
     } catch (error) {
@@ -678,7 +700,7 @@ export async function searchForShot({
     }
   }
   for (const [qi, query] of list.entries()) {
-    if (kids ? (filled() && clipartTried) : (filled() || enoughForNow())) break;
+    if (kids ? (filled() && clipartTried) : (stillCount() >= limit || (qi > 0 && enoughStills()))) break;
     try {
       if (kids) {
         if (/\bclipart\b/i.test(query)) clipartTried = true;
@@ -692,9 +714,9 @@ export async function searchForShot({
         await addFrom([
           () => searchIllustrations(query, { vertical, kids: false, pexels: false, fetchImpl }),
           () => searchCommons(query, { video: false, fetchImpl }),
-          ...(qi < 2 ? [() => (pool.length < limit ? searchNasa(query, fetchImpl) : [])] : []),
-          ...(qi === 0 ? [() => (pool.length < limit ? searchOpenverse(query, fetchImpl) : [])] : []),
-          ...(qi < 2 ? [() => (pool.length < limit ? searchIllustrations(query, { vertical, kids: false, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
+          ...(qi < 2 ? [() => (stillCount() < limit ? searchNasa(query, fetchImpl) : [])] : []),
+          ...(qi === 0 ? [() => (stillCount() < limit ? searchOpenverse(query, fetchImpl) : [])] : []),
+          ...(qi < 2 ? [() => (stillCount() < limit ? searchIllustrations(query, { vertical, kids: false, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
         ], query, 'still search');
       }
     } catch (error) {
