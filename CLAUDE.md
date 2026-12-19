@@ -112,6 +112,24 @@ publishedAt,sourcePoolItem?}]`), shared by both formats of a channel.
   scheduled runs are healthy. The workflow concurrency group keeps two
   publishes from overlapping.
 
+## YouTube research with TubeAlfred
+
+When the TubeAlfred plugin is available, use its skills for any research on
+these channels instead of guessing: `youtube-keyword-ideas` and
+`youtube-competitor` for topics, `youtube-seo-audit` for a published video,
+`youtube-sentiment` for comments, `youtube-channel-audit` and `youtube-shorts`
+for channel-level questions, `youtube-transcript` to check what a video says.
+Video URLs are in `data/history-<id>.json`.
+
+- The pipeline itself never calls TubeAlfred — it stays free and Gemini-only.
+- Findings go in `research/` (see `research/README.md` for layout and the
+  weekly and post-publish routines).
+- Research changes videos only through new `topicPool` entries, proposed in a
+  PR, never pushed to `main`. Run `node scripts/check-topic-pool.js` and
+  `npm test` before opening it.
+- Hooks must be true as written: the topic step passes them straight to the
+  model. No search-volume claims — TubeAlfred has no such data.
+
 ## Workflow scheduling
 
 `.github/workflows/pipeline.yml`: one cron line per (channel, format) and a
