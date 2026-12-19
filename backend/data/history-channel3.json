@@ -3,7 +3,8 @@
     "How Roman Concrete Repairs Its Own Cracks",
     "Derinkuyu: The Underground City Carved Many Floors Deep",
     "How the Hoover Dam's Concrete Was Cooled",
-    "The Lost Franklin Expedition and the Ships Found 170 Years Later"
+    "The Lost Franklin Expedition and the Ships Found 170 Years Later",
+    "The Clock That Solved the Longitude Problem"
   ],
   "videos": [
     {
@@ -1855,6 +1856,1513 @@
           "score": 4,
           "notes": [
             "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The 20,000 Pound Bounty That Solved the Longitude Problem",
+      "url": "https://youtu.be/si3Rul9aTw8",
+      "format": "long",
+      "publishedAt": "2026-12-19T19:55:58.926Z",
+      "sourcePoolItem": "The Clock That Solved the Longitude Problem",
+      "pillar": "inventionsTurningPoints",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 25380309,
+          "kind": "image",
+          "user": "bengt-re from Sweden",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Klockan_(4213242214).jpg",
+          "query": "marine chronometer",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 45968685,
+          "kind": "image",
+          "user": "User:Ktr101",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Frodsham_chronometer_mechanism.jpg",
+          "query": "marine chronometer",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 5302807,
+          "kind": "image",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-rolled-maps-5302807/",
+          "query": "navigational chart wooden table",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13661114,
+          "kind": "video",
+          "user": "Natasha Cherie Farina",
+          "pageUrl": "https://www.pexels.com/video/wind-moving-pages-of-atlas-13661114/",
+          "query": "navigational chart wooden table",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5302807,
+          "kind": "image",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-rolled-maps-5302807/",
+          "query": "navigational chart wooden table",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 965964,
+          "kind": "image",
+          "user": "David Monniaux",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Berthoud_clock_24_p1040260.jpg",
+          "query": "marine chronometer",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 976118,
+          "kind": "image",
+          "user": "Rama",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Horloge_marine_n%C2%B09_CNAM-film70.jpg",
+          "query": "marine chronometer",
+          "license": "CC BY-SA 2.0 fr"
+        },
+        {
+          "provider": "commons",
+          "id": 8483950,
+          "kind": "image",
+          "user": "Bjoertvedt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Chronometer_01.JPG",
+          "query": "marine chronometer",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 63752924,
+          "kind": "image",
+          "user": "Txllxt TxllxT",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Greenwich_-_Processional_Route_-_View_SSE_towards_Queen%27s_House_%26_Royal_Observatory.jpg",
+          "query": "Royal Observatory",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 21470,
+          "kind": "video",
+          "user": "ChristianBodhi",
+          "pageUrl": "https://pixabay.com/videos/id-21470/",
+          "query": "Royal Observatory Greenwich exterior",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 36231655,
+          "kind": "image",
+          "user": "Bonaventura Peeters the Elder",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bonaventura_Peeters_(I)_-_Sunlight_on_a_Stormy_Sea.jpg",
+          "query": "sailing ship wooden deck storm",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 311,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-311/",
+          "query": "sailing ship wooden deck storm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7424265,
+          "kind": "image",
+          "user": "sharkolot",
+          "pageUrl": "https://pixabay.com/photos/sailing-vessel-ship-deck-roaps-7424265/",
+          "query": "sailing ship wooden deck storm",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39808153,
+          "kind": "video",
+          "user": "Joshua Woroniecki",
+          "pageUrl": "https://www.pexels.com/video/rusty-shipwrecks-along-the-patagonian-coast-39808153/",
+          "query": "shipwreck coast",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 95241,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-95241/",
+          "query": "shipwreck coast",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 111609,
+          "kind": "video",
+          "user": "moshehar",
+          "pageUrl": "https://pixabay.com/videos/id-111609/",
+          "query": "shipwreck coast",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1362879,
+          "kind": "image",
+          "user": "cocoparisienne",
+          "pageUrl": "https://pixabay.com/photos/s%C3%BCtterlin-handwriting-typography-1362879/",
+          "query": "Longitude Act parchment document",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1869579,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/desk-ink-feather-quill-pen-1869579/",
+          "query": "Longitude Act parchment document",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 207982,
+          "kind": "video",
+          "user": "TungArt7",
+          "pageUrl": "https://pixabay.com/videos/id-207982/",
+          "query": "Longitude Act parchment document",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 37330197,
+          "kind": "image",
+          "user": "CGP Grey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2005-03-31_-_United_Kingdom_-_England_-_London_-_Greenwich_-_Royal_Greenwich_Observatory_-_Print_cop_4887166051.jpg",
+          "query": "Royal Observatory",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 21472,
+          "kind": "video",
+          "user": "ChristianBodhi",
+          "pageUrl": "https://pixabay.com/videos/id-21472/",
+          "query": "Royal Observatory Greenwich building",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 147162381,
+          "kind": "video",
+          "user": "geckzilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Galactic_Center_Variable_Stars_(13149638943).webm",
+          "query": "telescope stars",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 197188887,
+          "kind": "video",
+          "user": "ESA/Webb, NASA & CSA, M. Reiter Acknowledgement: M. H. Özsaraç",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Webb_opens_a_Treasure_Chest_filled_with_stars_(potm2607a).webm",
+          "query": "telescope stars",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 147162381,
+          "kind": "video",
+          "user": "geckzilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Galactic_Center_Variable_Stars_(13149638943).webm",
+          "query": "telescope stars",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 28101621,
+          "kind": "video",
+          "user": "https://www.youtube.com/user/FreeSwissVideo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Night_sky_time_lapse.webm",
+          "query": "night sky stars",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 39141193,
+          "kind": "video",
+          "user": "Thomas Bresson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Starry_sky_with_North_Star_circled.webm",
+          "query": "night sky stars",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 47674447,
+          "kind": "video",
+          "user": "Discovering Antarctica / Kenrick Turner",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Time-lapse_of_night_sky_in_Antarctica.webm",
+          "query": "night sky stars",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 200245,
+          "kind": "video",
+          "user": "harrisonmiller",
+          "pageUrl": "https://pixabay.com/videos/id-200245/",
+          "query": "tall ship wooden rigging and sails",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 374656,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-374656/",
+          "query": "tall ship wooden rigging and sails",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40350152,
+          "kind": "video",
+          "user": "Joolsmagools  ®️",
+          "pageUrl": "https://www.pexels.com/video/majestic-tall-ships-docked-at-vibrant-city-harbor-40350152/",
+          "query": "tall ship wooden rigging and sails",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322044,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/backside-of-a-pocket-watch-8322044/",
+          "query": "pocket watch gears",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 4676531,
+          "kind": "image",
+          "user": "PHGCOM",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:1785_Breguet_watch.jpg",
+          "query": "pocket watch",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 32455878,
+          "kind": "image",
+          "user": "Zeigerpaar",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:02_Georg_Favbe_Jacot_von_1870.JPG",
+          "query": "pocket watch",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 162125,
+          "kind": "video",
+          "user": "AttilaPergel",
+          "pageUrl": "https://pixabay.com/videos/id-162125/",
+          "query": "Parliament building historic interior",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 162125,
+          "kind": "video",
+          "user": "AttilaPergel",
+          "pageUrl": "https://pixabay.com/videos/id-162125/",
+          "query": "Parliament building historic interior",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 6868067,
+          "kind": "image",
+          "user": "Linda Spashett Storye book",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cliffecastlemus_031.jpg",
+          "query": "workbench",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 6868067,
+          "kind": "image",
+          "user": "Linda Spashett Storye book",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cliffecastlemus_031.jpg",
+          "query": "workbench",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 204446975,
+          "kind": "video",
+          "user": "Acabashi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Crossness_Pumping_Station_Valve_House_and_Workshop_London_England.webm",
+          "query": "workbench",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 30181682,
+          "kind": "image",
+          "user": "ProjectManhattan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Car_workshop.jpg",
+          "query": "workbench",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5818266,
+          "kind": "image",
+          "user": "Abarmot",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bakaut.jpg",
+          "query": "lignum vitae",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 5818266,
+          "kind": "image",
+          "user": "Abarmot",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bakaut.jpg",
+          "query": "lignum vitae",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 5818266,
+          "kind": "image",
+          "user": "Abarmot",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bakaut.jpg",
+          "query": "lignum vitae",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 9966041,
+          "kind": "video",
+          "user": "Olena Ilinska",
+          "pageUrl": "https://www.pexels.com/video/close-up-on-working-gears-9966041/",
+          "query": "clock gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31592458,
+          "kind": "video",
+          "user": "Aurelijus U.",
+          "pageUrl": "https://www.pexels.com/video/intricate-clock-mechanism-in-motion-31592458/",
+          "query": "clock gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 856199,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/close-up-video-of-clock-ticking-856199/",
+          "query": "clock gears",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 3230201,
+          "kind": "image",
+          "user": "Tamorlan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PendulumRejilla.jpg",
+          "query": "gridiron pendulum",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3230201,
+          "kind": "image",
+          "user": "Tamorlan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PendulumRejilla.jpg",
+          "query": "gridiron pendulum",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3230201,
+          "kind": "image",
+          "user": "Tamorlan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PendulumRejilla.jpg",
+          "query": "gridiron pendulum",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 80230546,
+          "kind": "video",
+          "user": "Unknown author Unknown author LondonsScreenArchive",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_London_Street_Scenes_(1903).webm",
+          "query": "london street",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 80230546,
+          "kind": "video",
+          "user": "Unknown author Unknown author LondonsScreenArchive",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_London_Street_Scenes_(1903).webm",
+          "query": "london street",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 117617007,
+          "kind": "video",
+          "user": "Nesnad",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Grandfather_clock_-_kanagawa_japan_-_2022_may_2.webm",
+          "query": "grandfather clock",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 8322164,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/person-repairing-a-grandfather-clock-8322164/",
+          "query": "grandfather clock",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 60743326,
+          "kind": "image",
+          "user": "Sima shimony",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_wicker_and_wood_wheelchair_and_a_grandfather_clock.jpg",
+          "query": "grandfather clock",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 8321898,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/person-repairing-a-clock-8321898/",
+          "query": "Marine Timekeeper balance spring",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321891,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-person-fixing-the-components-of-a-vintage-clock-8321891/",
+          "query": "Marine Timekeeper balance spring",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322338,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-person-repairing-a-clock-8322338/",
+          "query": "Marine Timekeeper balance spring",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321898,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/person-repairing-a-clock-8321898/",
+          "query": "Marine Timekeeper balance spring",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321898,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/person-repairing-a-clock-8321898/",
+          "query": "Marine Timekeeper balance spring",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321915,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-a-man-repairing-a-watch-8321915/",
+          "query": "Marine Timekeeper brass component",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321915,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-a-man-repairing-a-watch-8321915/",
+          "query": "Marine Timekeeper brass component",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321915,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-a-man-repairing-a-watch-8321915/",
+          "query": "Marine Timekeeper brass component",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321915,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-a-man-repairing-a-watch-8321915/",
+          "query": "Marine Timekeeper brass component",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 34855,
+          "kind": "video",
+          "user": "Danil_Shostak",
+          "pageUrl": "https://pixabay.com/videos/id-34855/",
+          "query": "Marine Timekeeper mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1205634,
+          "kind": "image",
+          "user": "Couleur",
+          "pageUrl": "https://pixabay.com/photos/clock-pocket-watch-clockwork-1205634/",
+          "query": "Marine Timekeeper mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 34855,
+          "kind": "video",
+          "user": "Danil_Shostak",
+          "pageUrl": "https://pixabay.com/videos/id-34855/",
+          "query": "Marine Timekeeper mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321892,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-person-setting-an-an-antique-clock-8321892/",
+          "query": "Marine Chronometer workbench",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322278,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/tools-and-a-pocket-watch-8322278/",
+          "query": "Marine Chronometer workbench",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322286,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-tired-elderly-man-working-8322286/",
+          "query": "Marine Chronometer workbench",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 136740,
+          "kind": "video",
+          "user": "fotoblend",
+          "pageUrl": "https://pixabay.com/videos/id-136740/",
+          "query": "Marine Chronometer pocket watch movement",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13719546,
+          "kind": "video",
+          "user": "Reiner Pfesdorf",
+          "pageUrl": "https://www.pexels.com/video/tips-of-pocket-watch-running-backwards-13719546/",
+          "query": "Marine Chronometer pocket watch movement",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 854314,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/close-up-video-of-clock-hands-854314/",
+          "query": "Marine Chronometer balance wheel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7482752,
+          "kind": "video",
+          "user": "Lilo",
+          "pageUrl": "https://www.pexels.com/video/a-mechanical-system-7482752/",
+          "query": "Marine Chronometer balance wheel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 854314,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/close-up-video-of-clock-hands-854314/",
+          "query": "Marine Chronometer balance wheel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 854314,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/close-up-video-of-clock-hands-854314/",
+          "query": "Marine Chronometer balance wheel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9180712,
+          "kind": "video",
+          "user": "whiterecord",
+          "pageUrl": "https://www.pexels.com/video/pieces-of-precious-diamond-karats-on-a-case-9180712/",
+          "query": "Marine Chronometer diamond pallet bearings",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10284259,
+          "kind": "video",
+          "user": "Ron Lach",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-a-pocket-watch-10284259/",
+          "query": "Marine Chronometer diamond pallet bearings",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9180712,
+          "kind": "video",
+          "user": "whiterecord",
+          "pageUrl": "https://www.pexels.com/video/pieces-of-precious-diamond-karats-on-a-case-9180712/",
+          "query": "Marine Chronometer diamond pallet bearings",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9180712,
+          "kind": "video",
+          "user": "whiterecord",
+          "pageUrl": "https://www.pexels.com/video/pieces-of-precious-diamond-karats-on-a-case-9180712/",
+          "query": "Marine Chronometer diamond pallet bearings",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2905507,
+          "kind": "image",
+          "user": "AlLes",
+          "pageUrl": "https://pixabay.com/photos/clock-pocket-watch-gold-valuable-2905507/",
+          "query": "Marine Chronometer portable instrument case",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2905507,
+          "kind": "image",
+          "user": "AlLes",
+          "pageUrl": "https://pixabay.com/photos/clock-pocket-watch-gold-valuable-2905507/",
+          "query": "Marine Chronometer portable instrument case",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2905507,
+          "kind": "image",
+          "user": "AlLes",
+          "pageUrl": "https://pixabay.com/photos/clock-pocket-watch-gold-valuable-2905507/",
+          "query": "Marine Chronometer portable instrument case",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4571675,
+          "kind": "video",
+          "user": "ArtHouse Studio",
+          "pageUrl": "https://www.pexels.com/video/ships-sailing-in-the-ocean-4571675/",
+          "query": "sail ship ocean",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28409851,
+          "kind": "video",
+          "user": "Tatiana Tzviatkova",
+          "pageUrl": "https://www.pexels.com/video/a-pirate-ship-is-sailing-in-the-ocean-28409851/",
+          "query": "sail ship ocean",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 675847,
+          "kind": "image",
+          "user": "851878",
+          "pageUrl": "https://pixabay.com/photos/sunset-ship-sails-boat-sea-ocean-675847/",
+          "query": "sail ship ocean",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 79013809,
+          "kind": "video",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cilinderspeeldoos_met_bellen_uit_omstreeks_1880_Kijk_en_Luistermuseum_800558.webm",
+          "query": "wooden box",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 7301862,
+          "kind": "video",
+          "user": "Cup of  Couple",
+          "pageUrl": "https://www.pexels.com/video/paint-tubes-in-a-wooden-case-7301862/",
+          "query": "wooden box",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 79013809,
+          "kind": "video",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cilinderspeeldoos_met_bellen_uit_omstreeks_1880_Kijk_en_Luistermuseum_800558.webm",
+          "query": "wooden box",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 162155831,
+          "kind": "video",
+          "user": "JayCubby",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Waltham_pocket_watch.webm",
+          "query": "pocket watch",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 32455879,
+          "kind": "image",
+          "user": "Zeigerpaar",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:01_Georg_Favbe_Jacot_von_1870.JPG",
+          "query": "pocket watch",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 162155831,
+          "kind": "video",
+          "user": "JayCubby",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Waltham_pocket_watch.webm",
+          "query": "pocket watch",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 868179,
+          "kind": "image",
+          "user": "Tama66",
+          "pageUrl": "https://pixabay.com/photos/compass-seafaring-navigation-868179/",
+          "query": "ship compass",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 868179,
+          "kind": "image",
+          "user": "Tama66",
+          "pageUrl": "https://pixabay.com/photos/compass-seafaring-navigation-868179/",
+          "query": "ship compass",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 868179,
+          "kind": "image",
+          "user": "Tama66",
+          "pageUrl": "https://pixabay.com/photos/compass-seafaring-navigation-868179/",
+          "query": "ship compass",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 868179,
+          "kind": "image",
+          "user": "Tama66",
+          "pageUrl": "https://pixabay.com/photos/compass-seafaring-navigation-868179/",
+          "query": "ship compass",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1461795,
+          "kind": "image",
+          "user": "AlamaCreative",
+          "pageUrl": "https://pixabay.com/photos/watch-time-clock-duration-1461795/",
+          "query": "Marine Chronometer internal gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322056,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/internal-parts-of-a-watch-8322056/",
+          "query": "Marine Chronometer internal gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5895647,
+          "kind": "image",
+          "user": "Rotate Watches",
+          "pageUrl": "https://www.pexels.com/photo/mechanism-of-a-wristwatch-5895647/",
+          "query": "Marine Chronometer internal gears",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1659717,
+          "kind": "image",
+          "user": "garten-gg",
+          "pageUrl": "https://pixabay.com/photos/christmas-background-book-read-old-1659717/",
+          "query": "old book",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 436498,
+          "kind": "image",
+          "user": "jarmoluk",
+          "pageUrl": "https://pixabay.com/photos/old-books-book-old-library-436498/",
+          "query": "old book",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1659717,
+          "kind": "image",
+          "user": "garten-gg",
+          "pageUrl": "https://pixabay.com/photos/christmas-background-book-read-old-1659717/",
+          "query": "old book",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 381127,
+          "kind": "video",
+          "user": "MoonpetalMedia",
+          "pageUrl": "https://pixabay.com/videos/id-381127/",
+          "query": "pocket watch",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 381127,
+          "kind": "video",
+          "user": "MoonpetalMedia",
+          "pageUrl": "https://pixabay.com/videos/id-381127/",
+          "query": "pocket watch",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 381127,
+          "kind": "video",
+          "user": "MoonpetalMedia",
+          "pageUrl": "https://pixabay.com/videos/id-381127/",
+          "query": "pocket watch",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 28035,
+          "kind": "video",
+          "user": "Danil_Shostak",
+          "pageUrl": "https://pixabay.com/videos/id-28035/",
+          "query": "watch movement brass gears and balance",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154410,
+          "kind": "video",
+          "user": "fotoblend",
+          "pageUrl": "https://pixabay.com/videos/id-154410/",
+          "query": "watch movement brass gears and balance",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 63292681,
+          "kind": "image",
+          "user": "Maurizio.besostri",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:004-Ref83-Interno002.jpg",
+          "query": "watch movement",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 22709225,
+          "kind": "image",
+          "user": "Peter Southwood",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchor_at_Het_Huis_te_Kraaiestein_DSC00340.JPG",
+          "query": "anchor",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 22709225,
+          "kind": "image",
+          "user": "Peter Southwood",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchor_at_Het_Huis_te_Kraaiestein_DSC00340.JPG",
+          "query": "anchor",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 22709225,
+          "kind": "image",
+          "user": "Peter Southwood",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Anchor_at_Het_Huis_te_Kraaiestein_DSC00340.JPG",
+          "query": "anchor",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 67637331,
+          "kind": "image",
+          "user": "Jacobo Russo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Navigational_Map_of_Europe_-_1885P1759.jpg",
+          "query": "navigational map",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 67637701,
+          "kind": "image",
+          "user": "Jacobo Russo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Navigational_Map_of_Europe_-_Jacobo_Russo_-_1885P1759_-_detail_03.jpg",
+          "query": "navigational map",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 67637702,
+          "kind": "image",
+          "user": "Jacobo Russo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Navigational_Map_of_Europe_-_Jacobo_Russo_-_1885P1759_-_detail_02.jpg",
+          "query": "navigational map",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 67637703,
+          "kind": "image",
+          "user": "Jacobo Russo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Navigational_Map_of_Europe_-_Jacobo_Russo_-_1885P1759_-_detail_01.jpg",
+          "query": "navigational map",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 7851929,
+          "kind": "image",
+          "user": "David Gonzales",
+          "pageUrl": "https://www.pexels.com/photo/gold-and-white-analog-watch-7851929/",
+          "query": "chronometer case held person period attire",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7851929,
+          "kind": "image",
+          "user": "David Gonzales",
+          "pageUrl": "https://www.pexels.com/photo/gold-and-white-analog-watch-7851929/",
+          "query": "chronometer case held person period attire",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7851929,
+          "kind": "image",
+          "user": "David Gonzales",
+          "pageUrl": "https://www.pexels.com/photo/gold-and-white-analog-watch-7851929/",
+          "query": "chronometer case held person period attire",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7851929,
+          "kind": "image",
+          "user": "David Gonzales",
+          "pageUrl": "https://www.pexels.com/photo/gold-and-white-analog-watch-7851929/",
+          "query": "chronometer case held person period attire",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1452986,
+          "kind": "image",
+          "user": "Pavlofox",
+          "pageUrl": "https://pixabay.com/photos/macro-focus-gear-engine-vintage-1452986/",
+          "query": "John Harrison marine chronometer brass gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327819,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/a-detailed-look-at-a-watch-mechanism-8327819/",
+          "query": "John Harrison marine chronometer brass gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4824781,
+          "kind": "video",
+          "user": "emirkhan bal",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-rotating-cogwheels-4824781/",
+          "query": "John Harrison marine chronometer brass gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322042,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/man-repairing-a-clock-while-wearing-an-eyeglass-magnifier-8322042/",
+          "query": "John Harrison marine chronometer brass gears",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 198876085,
+          "kind": "video",
+          "user": "JRennocks",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Time_ball_drop_only.webm",
+          "query": "Royal Observatory",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 198876121,
+          "kind": "video",
+          "user": "JRennocks",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Time_ball_drop_10x_speed.webm",
+          "query": "Royal Observatory",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 198877078,
+          "kind": "video",
+          "user": "JRennocks",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Time_ball_drop-_full.webm",
+          "query": "Royal Observatory",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 37330315,
+          "kind": "image",
+          "user": "CGP Grey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2005-03-31_-_United_Kingdom_-_England_-_London_-_Greenwich_-_Royal_Greenwich_Observatory_2_4887770570.jpg",
+          "query": "Royal Observatory",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 37330379,
+          "kind": "image",
+          "user": "CGP Grey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2005-03-31_-_United_Kingdom_-_England_-_London_-_Greenwich_-_Royal_Greenwich_Observatory_1_4887166595.jpg",
+          "query": "Royal Observatory",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 41468660,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/burning-candles-with-totem-and-celestial-symbols-41468660/",
+          "query": "celestial chart studied candle light 18th",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41468660,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/burning-candles-with-totem-and-celestial-symbols-41468660/",
+          "query": "celestial chart studied candle light 18th",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41468660,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/burning-candles-with-totem-and-celestial-symbols-41468660/",
+          "query": "celestial chart studied candle light 18th",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41468660,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/burning-candles-with-totem-and-celestial-symbols-41468660/",
+          "query": "celestial chart studied candle light 18th",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41468660,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/burning-candles-with-totem-and-celestial-symbols-41468660/",
+          "query": "celestial chart studied candle light 18th",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 106610,
+          "kind": "video",
+          "user": "Tolmachev_Alexander",
+          "pageUrl": "https://pixabay.com/videos/id-106610/",
+          "query": "wooden workbench",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 106715,
+          "kind": "video",
+          "user": "Tolmachev_Alexander",
+          "pageUrl": "https://pixabay.com/videos/id-106715/",
+          "query": "wooden workbench",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 106713,
+          "kind": "video",
+          "user": "Tolmachev_Alexander",
+          "pageUrl": "https://pixabay.com/videos/id-106713/",
+          "query": "wooden workbench",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 106614,
+          "kind": "video",
+          "user": "Tolmachev_Alexander",
+          "pageUrl": "https://pixabay.com/videos/id-106614/",
+          "query": "wooden workbench",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 106610,
+          "kind": "video",
+          "user": "Tolmachev_Alexander",
+          "pageUrl": "https://pixabay.com/videos/id-106610/",
+          "query": "wooden workbench",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4939,
+          "kind": "video",
+          "user": "motion5",
+          "pageUrl": "https://pixabay.com/videos/id-4939/",
+          "query": "timepiece movement",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4939,
+          "kind": "video",
+          "user": "motion5",
+          "pageUrl": "https://pixabay.com/videos/id-4939/",
+          "query": "timepiece movement",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4939,
+          "kind": "video",
+          "user": "motion5",
+          "pageUrl": "https://pixabay.com/videos/id-4939/",
+          "query": "timepiece movement",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4939,
+          "kind": "video",
+          "user": "motion5",
+          "pageUrl": "https://pixabay.com/videos/id-4939/",
+          "query": "timepiece movement",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4939,
+          "kind": "video",
+          "user": "motion5",
+          "pageUrl": "https://pixabay.com/videos/id-4939/",
+          "query": "timepiece movement",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4490241,
+          "kind": "image",
+          "user": "bohdanchreptak",
+          "pageUrl": "https://pixabay.com/photos/sailing-boating-water-sailboat-sea-4490241/",
+          "query": "HMS Deptford wooden deck dusk",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11436309,
+          "kind": "video",
+          "user": "Boris Ivas",
+          "pageUrl": "https://www.pexels.com/video/wooden-ship-moored-11436309/",
+          "query": "HMS Deptford wooden deck dusk",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15840776,
+          "kind": "image",
+          "user": "Francois Matthysen",
+          "pageUrl": "https://www.pexels.com/photo/mast-on-a-ship-15840776/",
+          "query": "HMS Deptford wooden deck dusk",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4490241,
+          "kind": "image",
+          "user": "bohdanchreptak",
+          "pageUrl": "https://pixabay.com/photos/sailing-boating-water-sailboat-sea-4490241/",
+          "query": "HMS Deptford wooden deck dusk",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 855669,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/video-of-crowns-focusing-855669/",
+          "query": "royal crown",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 855669,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/video-of-crowns-focusing-855669/",
+          "query": "royal crown",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 855669,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/video-of-crowns-focusing-855669/",
+          "query": "royal crown",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 40594954,
+          "kind": "image",
+          "user": "Photograph by Clem Rutter, Rochester, Kent. ( www.clemrutter.net ).",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_Royal_Observatory,_Greenwich_6407.JPG",
+          "query": "Royal Observatory",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 40594954,
+          "kind": "image",
+          "user": "Photograph by Clem Rutter, Rochester, Kent. ( www.clemrutter.net ).",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_Royal_Observatory,_Greenwich_6407.JPG",
+          "query": "Royal Observatory",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 40594954,
+          "kind": "image",
+          "user": "Photograph by Clem Rutter, Rochester, Kent. ( www.clemrutter.net ).",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Entrance_to_Royal_Observatory,_Greenwich_6407.JPG",
+          "query": "Royal Observatory",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 11197029,
+          "kind": "image",
+          "user": "Ladd Observatory",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Brocking.JPG",
+          "query": "marine chronometer",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 15245773,
+          "kind": "image",
+          "user": "Graeme Bartlett",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Beagle_Chronometer_V_front.jpg",
+          "query": "marine chronometer",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 12163205,
+          "kind": "video",
+          "user": "Quang Viet Nguyen",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-clock-mechanism-12163205/",
+          "query": "marine chronometer mechanism oak table",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 18134091,
+          "kind": "image",
+          "user": "Cliff from Arlington, Virginia, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:1960_Rome_Olympic_Games,_Gold_Medal,_Al_Oerter_,_Track_and_Field_Discus_Throw_(2913311489).jpg",
+          "query": "gold medal",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 18134091,
+          "kind": "image",
+          "user": "Cliff from Arlington, Virginia, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:1960_Rome_Olympic_Games,_Gold_Medal,_Al_Oerter_,_Track_and_Field_Discus_Throw_(2913311489).jpg",
+          "query": "gold medal",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 18134091,
+          "kind": "image",
+          "user": "Cliff from Arlington, Virginia, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:1960_Rome_Olympic_Games,_Gold_Medal,_Al_Oerter_,_Track_and_Field_Discus_Throw_(2913311489).jpg",
+          "query": "gold medal",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 15245790,
+          "kind": "image",
+          "user": "Graeme Bartlett",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Beagle_Chronometer_V_left_side.jpg",
+          "query": "marine chronometer",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 15824337,
+          "kind": "image",
+          "user": "User:Piotrus",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Independence_Seaport_Museum_007.JPG",
+          "query": "marine chronometer",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 18079930,
+          "kind": "image",
+          "user": "Pastorius",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Chronometr.jpg",
+          "query": "marine chronometer",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 153914,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-153914/",
+          "query": "wooden ship",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 136603,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-136603/",
+          "query": "wooden ship",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 153914,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-153914/",
+          "query": "wooden ship",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "The 20,000 Pound Bounty That Solved the Longitude Problem",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How John Harrison's H4 Chronometer Defeated the Atlantic",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 1761 Jamaica Voyage That Saved Britain's Sailors",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
             "noun"
           ]
         }
