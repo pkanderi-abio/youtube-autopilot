@@ -2,7 +2,8 @@
   "usedTopics": [
     "How Roman Concrete Repairs Its Own Cracks",
     "Derinkuyu: The Underground City Carved Many Floors Deep",
-    "How the Hoover Dam's Concrete Was Cooled"
+    "How the Hoover Dam's Concrete Was Cooled",
+    "The Lost Franklin Expedition and the Ships Found 170 Years Later"
   ],
   "videos": [
     {
@@ -471,6 +472,1386 @@
         },
         {
           "title": "The Ingenious Way Engineers Cooled the Hoover Dam",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inside the 1845 Franklin Expedition That Vanished in the Arctic",
+      "url": "https://youtu.be/14lDlJwzvl0",
+      "format": "long",
+      "publishedAt": "2026-12-19T18:01:25.308Z",
+      "sourcePoolItem": "The Lost Franklin Expedition and the Ships Found 170 Years Later",
+      "pillar": "expeditionsWrecks",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 305488,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wfm_king_william_island.png",
+          "query": "King William Island",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 11975767,
+          "kind": "image",
+          "user": "King_William_Island.png : The original uploader was Kennonv at English Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:King_William_Island_ES.svg",
+          "query": "King William Island",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 63459572,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Erebus_(1826);_Terror_(1813)_RMG_S0807.jpg",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 63033421,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:FURY_1814_RMG_J1413.png",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 63459572,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Erebus_(1826);_Terror_(1813)_RMG_S0807.jpg",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 29513326,
+          "kind": "video",
+          "user": "SALAR ♛",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-frozen-arctic-landscape-29513326/",
+          "query": "Arctic pack ice aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8016861,
+          "kind": "video",
+          "user": "Sergei Starostin",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-frosty-atlantic-ocean-8016861/",
+          "query": "Arctic pack ice aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36292389,
+          "kind": "video",
+          "user": "Aaron Burden",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-broken-ice-on-frozen-surface-36292389/",
+          "query": "Arctic pack ice aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13661114,
+          "kind": "video",
+          "user": "Natasha Cherie Farina",
+          "pageUrl": "https://www.pexels.com/video/wind-moving-pages-of-atlas-13661114/",
+          "query": "Royal Navy navigation chart 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13661114,
+          "kind": "video",
+          "user": "Natasha Cherie Farina",
+          "pageUrl": "https://www.pexels.com/video/wind-moving-pages-of-atlas-13661114/",
+          "query": "Royal Navy navigation chart 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13661114,
+          "kind": "video",
+          "user": "Natasha Cherie Farina",
+          "pageUrl": "https://www.pexels.com/video/wind-moving-pages-of-atlas-13661114/",
+          "query": "Royal Navy navigation chart 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13661114,
+          "kind": "video",
+          "user": "Natasha Cherie Farina",
+          "pageUrl": "https://www.pexels.com/video/wind-moving-pages-of-atlas-13661114/",
+          "query": "Royal Navy navigation chart 19th century",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 18092589,
+          "kind": "image",
+          "user": "Kennonv at English Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:King_William_Island.svg",
+          "query": "King William Island",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 18092589,
+          "kind": "image",
+          "user": "Kennonv at English Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:King_William_Island.svg",
+          "query": "King William Island",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 18092589,
+          "kind": "image",
+          "user": "Kennonv at English Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:King_William_Island.svg",
+          "query": "King William Island",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334013,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bottle_with_Scwatka%27s_note_found_in_a_cairn_at_Cape_Felix,_King_William_Island_in_1989.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334015,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cairn_where_Schwatka%27s_note_was_found_in_1989_at_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334016,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Franklin%27s_Summer_Camp_site_3.3_miles_south_of_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2905507,
+          "kind": "image",
+          "user": "AlLes",
+          "pageUrl": "https://pixabay.com/photos/clock-pocket-watch-gold-valuable-2905507/",
+          "query": "Royal Navy chronometer antique instrument",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321892,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-person-setting-an-an-antique-clock-8321892/",
+          "query": "Royal Navy chronometer antique instrument",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9839453,
+          "kind": "image",
+          "user": "giselavankreij",
+          "pageUrl": "https://pixabay.com/photos/time-clock-watch-pocket-watch-9839453/",
+          "query": "Royal Navy chronometer antique instrument",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2905507,
+          "kind": "image",
+          "user": "AlLes",
+          "pageUrl": "https://pixabay.com/photos/clock-pocket-watch-gold-valuable-2905507/",
+          "query": "Royal Navy chronometer antique instrument",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1307590,
+          "kind": "image",
+          "user": "Tomy1978",
+          "pageUrl": "https://pixabay.com/photos/stones-happiness-canada-lucky-charm-1307590/",
+          "query": "Arctic stone cairn landmark",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 110893,
+          "kind": "video",
+          "user": "Ambient_Nature_Atmosphere",
+          "pageUrl": "https://pixabay.com/videos/id-110893/",
+          "query": "Arctic stone cairn landmark",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 21187,
+          "kind": "video",
+          "user": "ChristianBodhi",
+          "pageUrl": "https://pixabay.com/videos/id-21187/",
+          "query": "Arctic stone cairn landmark",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1854199,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/maps-pages-papers-vintage-1854199/",
+          "query": "Admiralty navigation chart historical document",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1854199,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/maps-pages-papers-vintage-1854199/",
+          "query": "Admiralty navigation chart historical document",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1854199,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/maps-pages-papers-vintage-1854199/",
+          "query": "Admiralty navigation chart historical document",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 188710,
+          "kind": "video",
+          "user": "stefaniejockschat",
+          "pageUrl": "https://pixabay.com/videos/id-188710/",
+          "query": "Victorian shipping ledger open book",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 188710,
+          "kind": "video",
+          "user": "stefaniejockschat",
+          "pageUrl": "https://pixabay.com/videos/id-188710/",
+          "query": "Victorian shipping ledger open book",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35073886,
+          "kind": "video",
+          "user": "Gylfi Gylfason",
+          "pageUrl": "https://www.pexels.com/video/arctic-winter-coastline-at-dusk-35073886/",
+          "query": "Arctic coastline frozen twilight",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 65334018,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Camp_near_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334019,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Franklin_Summer_camp.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334020,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Remains_of_cairn_at_the_Franklin_Summer_Camp_site_near_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334018,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Camp_near_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334018,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Camp_near_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334018,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Camp_near_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334018,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Camp_near_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 65334018,
+          "kind": "image",
+          "user": "Stephen Trafton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Camp_near_Cape_Felix,_King_William_Island.jpg",
+          "query": "King William Island",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 92802694,
+          "kind": "video",
+          "user": "Slovakian company, WOODOO ART L.t.d https://www.anatomyka.com/who-we-are/",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Skeleton_by_Anatomyka.webm",
+          "query": "human skeleton",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 8471396,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/a-plastic-human-skeleton-and-sticky-notes-on-a-whiteboard-8471396/",
+          "query": "human skeleton",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8471399,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/a-plastic-human-skeleton-hanging-on-a-whiteboard-8471399/",
+          "query": "human skeleton",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 85006,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-85006/",
+          "query": "human skeleton",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 84708,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-84708/",
+          "query": "human skeleton",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 84709,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-84709/",
+          "query": "human skeleton",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 84707,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-84707/",
+          "query": "human skeleton",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4990721,
+          "kind": "image",
+          "user": "Damian_Konietzny",
+          "pageUrl": "https://pixabay.com/photos/can-old-rusty-historical-tin-can-4990721/",
+          "query": "Royal Navy food tin 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6398611,
+          "kind": "video",
+          "user": "alleksana",
+          "pageUrl": "https://www.pexels.com/video/person-opening-can-of-anchovies-6398611/",
+          "query": "Royal Navy food tin 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4990721,
+          "kind": "image",
+          "user": "Damian_Konietzny",
+          "pageUrl": "https://pixabay.com/photos/can-old-rusty-historical-tin-can-4990721/",
+          "query": "Royal Navy food tin 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4990721,
+          "kind": "image",
+          "user": "Damian_Konietzny",
+          "pageUrl": "https://pixabay.com/photos/can-old-rusty-historical-tin-can-4990721/",
+          "query": "Royal Navy food tin 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4990721,
+          "kind": "image",
+          "user": "Damian_Konietzny",
+          "pageUrl": "https://pixabay.com/photos/can-old-rusty-historical-tin-can-4990721/",
+          "query": "Royal Navy food tin 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4990721,
+          "kind": "image",
+          "user": "Damian_Konietzny",
+          "pageUrl": "https://pixabay.com/photos/can-old-rusty-historical-tin-can-4990721/",
+          "query": "Royal Navy food tin 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4990721,
+          "kind": "image",
+          "user": "Damian_Konietzny",
+          "pageUrl": "https://pixabay.com/photos/can-old-rusty-historical-tin-can-4990721/",
+          "query": "Royal Navy food tin 19th century",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 31324,
+          "kind": "video",
+          "user": "PHNguyen",
+          "pageUrl": "https://pixabay.com/videos/id-31324/",
+          "query": "silverware set",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 67768,
+          "kind": "video",
+          "user": "Kmeel_com",
+          "pageUrl": "https://pixabay.com/videos/id-67768/",
+          "query": "silverware set",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 19167,
+          "kind": "video",
+          "user": "GreenCardShow",
+          "pageUrl": "https://pixabay.com/videos/id-19167/",
+          "query": "silverware",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7123322,
+          "kind": "video",
+          "user": "Kmeel.com Videos",
+          "pageUrl": "https://www.pexels.com/video/close-up-video-of-fork-and-knives-on-a-box-7123322/",
+          "query": "silverware set",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5900580,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/fork-and-knife-on-table-5900580/",
+          "query": "silverware set",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6443850,
+          "kind": "video",
+          "user": "Pavel Danilyuk",
+          "pageUrl": "https://www.pexels.com/video/top-view-of-a-table-setting-6443850/",
+          "query": "silverware set",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 88189,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-88189/",
+          "query": "silverware set",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 385077,
+          "kind": "video",
+          "user": "Gylfi",
+          "pageUrl": "https://pixabay.com/videos/id-385077/",
+          "query": "arctic wilderness",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 385074,
+          "kind": "video",
+          "user": "Gylfi",
+          "pageUrl": "https://pixabay.com/videos/id-385074/",
+          "query": "arctic wilderness",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 27983,
+          "kind": "video",
+          "user": "dcpweb",
+          "pageUrl": "https://pixabay.com/videos/id-27983/",
+          "query": "arctic wilderness",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 376,
+          "kind": "video",
+          "user": "FlickrVideos",
+          "pageUrl": "https://pixabay.com/videos/id-376/",
+          "query": "arctic wilderness",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11449469,
+          "kind": "video",
+          "user": "Serg Alesenko",
+          "pageUrl": "https://www.pexels.com/video/snow-covered-mountains-11449469/",
+          "query": "arctic wilderness",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 19142790,
+          "kind": "video",
+          "user": "Julien Goettelmann",
+          "pageUrl": "https://www.pexels.com/video/water-and-ice-19142790/",
+          "query": "arctic wilderness",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14413889,
+          "kind": "video",
+          "user": "Tobias Bjørkli",
+          "pageUrl": "https://www.pexels.com/video/winter-wonderland-in-norway-14413889/",
+          "query": "arctic wilderness",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 266294,
+          "kind": "video",
+          "user": "borystr74",
+          "pageUrl": "https://pixabay.com/videos/id-266294/",
+          "query": "Queen Maud Gulf pack ice aerial",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 266294,
+          "kind": "video",
+          "user": "borystr74",
+          "pageUrl": "https://pixabay.com/videos/id-266294/",
+          "query": "Queen Maud Gulf pack ice aerial",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 266294,
+          "kind": "video",
+          "user": "borystr74",
+          "pageUrl": "https://pixabay.com/videos/id-266294/",
+          "query": "Queen Maud Gulf pack ice aerial",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 145017143,
+          "kind": "video",
+          "user": "Freestocks",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dog_Sled_-_Free_Stock_Creative_Commons_Video.webm",
+          "query": "dog sled",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 151485260,
+          "kind": "video",
+          "user": "Brian Johnson & Dane Kantner",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dog_sledding.webm",
+          "query": "dog sled",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 37483076,
+          "kind": "video",
+          "user": "Robin Godefridi",
+          "pageUrl": "https://www.pexels.com/video/scenic-dog-sledding-adventure-at-sunset-37483076/",
+          "query": "dog sled",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 57294,
+          "kind": "video",
+          "user": "davidfoxx",
+          "pageUrl": "https://pixabay.com/videos/id-57294/",
+          "query": "wooden hull",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 57294,
+          "kind": "video",
+          "user": "davidfoxx",
+          "pageUrl": "https://pixabay.com/videos/id-57294/",
+          "query": "wooden hull",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 57294,
+          "kind": "video",
+          "user": "davidfoxx",
+          "pageUrl": "https://pixabay.com/videos/id-57294/",
+          "query": "wooden hull",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36005634,
+          "kind": "video",
+          "user": "Jakub Zerdzicki",
+          "pageUrl": "https://www.pexels.com/video/stunning-aerial-view-of-frozen-arctic-landscape-36005634/",
+          "query": "arctic sea ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 207981,
+          "kind": "video",
+          "user": "TungArt7",
+          "pageUrl": "https://pixabay.com/videos/id-207981/",
+          "query": "arctic sea ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3344,
+          "kind": "video",
+          "user": "brigachtal",
+          "pageUrl": "https://pixabay.com/videos/id-3344/",
+          "query": "arctic sea ice",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 164617363,
+          "kind": "video",
+          "user": "Himawari imagery: CSU/CIRA & JMA/JAXA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Clouds_Streaming_Over_the_Sea_of_Japan_(CIRA_2023-12-20_-_nolabels).webm",
+          "query": "frigid ocean water",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 164617402,
+          "kind": "video",
+          "user": "Himawari imagery: CSU/CIRA & JMA/JAXA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Clouds_Streaming_Over_the_Sea_of_Japan_(CIRA_2023-12-20_-_labels).webm",
+          "query": "frigid ocean water",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 164617363,
+          "kind": "video",
+          "user": "Himawari imagery: CSU/CIRA & JMA/JAXA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Clouds_Streaming_Over_the_Sea_of_Japan_(CIRA_2023-12-20_-_nolabels).webm",
+          "query": "frigid ocean water",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 16160,
+          "kind": "video",
+          "user": "Macb3t",
+          "pageUrl": "https://pixabay.com/videos/id-16160/",
+          "query": "dark ocean",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 71122,
+          "kind": "video",
+          "user": "RostislavUzunov",
+          "pageUrl": "https://pixabay.com/videos/id-71122/",
+          "query": "dark ocean",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 215484,
+          "kind": "video",
+          "user": "xBriantcx",
+          "pageUrl": "https://pixabay.com/videos/id-215484/",
+          "query": "dark ocean",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 27700628,
+          "kind": "video",
+          "user": "Çağrı KANMAZ",
+          "pageUrl": "https://www.pexels.com/video/ocean-waves-and-currents-27700628/",
+          "query": "ocean currents",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 65562,
+          "kind": "video",
+          "user": "missdeena",
+          "pageUrl": "https://pixabay.com/videos/id-65562/",
+          "query": "ocean currents",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 204035,
+          "kind": "video",
+          "user": "Mezba96",
+          "pageUrl": "https://pixabay.com/videos/id-204035/",
+          "query": "ocean currents",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2179,
+          "kind": "video",
+          "user": "bellergy",
+          "pageUrl": "https://pixabay.com/videos/id-2179/",
+          "query": "snowy peninsula",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2179,
+          "kind": "video",
+          "user": "bellergy",
+          "pageUrl": "https://pixabay.com/videos/id-2179/",
+          "query": "snowy peninsula",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2179,
+          "kind": "video",
+          "user": "bellergy",
+          "pageUrl": "https://pixabay.com/videos/id-2179/",
+          "query": "snowy peninsula",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 327761,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-327761/",
+          "query": "arctic storm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 339930,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-339930/",
+          "query": "arctic storm",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30885551,
+          "kind": "video",
+          "user": "Eren Ataselim",
+          "pageUrl": "https://www.pexels.com/video/intense-winter-snowstorm-by-a-rocky-shoreline-30885551/",
+          "query": "arctic storm",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 9543326,
+          "kind": "image",
+          "user": "Petty Officer 1st class David C. Lloyd, U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sonar.jpg",
+          "query": "sonar screen",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 69478791,
+          "kind": "image",
+          "user": "LBM1948",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Milford_Sound_16.jpg",
+          "query": "sonar screen",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 9543326,
+          "kind": "image",
+          "user": "Petty Officer 1st class David C. Lloyd, U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sonar.jpg",
+          "query": "sonar screen",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 63033888,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:EREBUS_1826_RMG_J1526.png",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 63035407,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:EREBUS_1826_RMG_J1528.png",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 63035897,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:EREBUS_1826_RMG_J1527.png",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 178815530,
+          "kind": "video",
+          "user": "null null",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_Nautile_effectuant_des_op%C3%A9rations_de_maintenance_en_environnement_profond_lors_de_la_campagne_MoMARSAT_2025_(Ifremer_00975-108646_-_57328).webm",
+          "query": "deep submersible",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 178815536,
+          "kind": "video",
+          "user": "null null",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_Nautile_effectuant_des_op%C3%A9rations_de_maintenance_en_environnement_profond_lors_de_la_campagne_MoMARSAT_2025_(Ifremer_00975-108646_-_57329).webm",
+          "query": "deep submersible",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 1969809,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Franklin_exp.jpg",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 1969809,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Franklin_exp.jpg",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 19331635,
+          "kind": "image",
+          "user": "francis watt, m. a. (Life time: 18??)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Erebus_%26_terror.png",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 44516438,
+          "kind": "image",
+          "user": "Ross, James Clark, Sir",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_voyage_of_discovery_and_research_in_the_southern_and_Antarctic_regions,_during_the_years_1839-43_BHL46550988.jpg",
+          "query": "HMS Erebus",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 8251887,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-a-used-paintbrush-8251887/",
+          "query": "paintbrush underwater",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321930,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-different-paintbrushes-8321930/",
+          "query": "paintbrush underwater",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8037247,
+          "kind": "video",
+          "user": "Kampus Production",
+          "pageUrl": "https://www.pexels.com/video/using-a-paintbrush-to-mix-paints-8037247/",
+          "query": "paintbrush underwater",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8251887,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-a-used-paintbrush-8251887/",
+          "query": "paintbrush underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 134739,
+          "kind": "video",
+          "user": "partnerkonten",
+          "pageUrl": "https://pixabay.com/videos/id-134739/",
+          "query": "HMS Erebus shipwreck cannon marine growth",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30161535,
+          "kind": "video",
+          "user": "Magda Ehlers",
+          "pageUrl": "https://www.pexels.com/video/underwater-shipwreck-aquarium-scene-with-fish-30161535/",
+          "query": "HMS Erebus shipwreck cannon marine growth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 134739,
+          "kind": "video",
+          "user": "partnerkonten",
+          "pageUrl": "https://pixabay.com/videos/id-134739/",
+          "query": "HMS Erebus shipwreck cannon marine growth",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10083057,
+          "kind": "video",
+          "user": "Dimitar Dimitrov",
+          "pageUrl": "https://www.pexels.com/video/hand-of-man-holding-pocket-watch-10083057/",
+          "query": "pocket watch ice",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10284259,
+          "kind": "video",
+          "user": "Ron Lach",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-a-pocket-watch-10284259/",
+          "query": "pocket watch ice",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10216198,
+          "kind": "video",
+          "user": "Ammad Rasool",
+          "pageUrl": "https://www.pexels.com/video/pocket-watch-eyeglasses-and-book-10216198/",
+          "query": "pocket watch ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8587004,
+          "kind": "image",
+          "user": "makabera",
+          "pageUrl": "https://pixabay.com/photos/coast-island-mountain-atlantic-8587004/",
+          "query": "King William Island Arctic coast freezing",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6887993,
+          "kind": "video",
+          "user": "Yaroslav Shuraev",
+          "pageUrl": "https://www.pexels.com/video/a-drone-footage-of-a-coastal-area-of-arctic-ocean-6887993/",
+          "query": "King William Island Arctic coast freezing",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6878142,
+          "kind": "video",
+          "user": "Yaroslav Shuraev",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-a-snow-covered-coast-6878142/",
+          "query": "King William Island Arctic coast freezing",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40302723,
+          "kind": "video",
+          "user": "Sergei Starostin",
+          "pageUrl": "https://www.pexels.com/video/cargo-ship-navigating-ice-in-arctic-sunset-40302723/",
+          "query": "research ship arctic",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29541529,
+          "kind": "video",
+          "user": "Sergei Starostin",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-cargo-ship-in-arctic-waters-29541529/",
+          "query": "research ship arctic",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 16928077,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PSM_V66_D572_The_intrepid.png",
+          "query": "research ship",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 34448587,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/underwater-ocean-floor-with-coral-and-rocks-34448587/",
+          "query": "ocean floor dark",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34435938,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/underwater-serenity-smooth-ocean-floor-view-34435938/",
+          "query": "ocean floor",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33924272,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/serene-underwater-scene-with-ocean-floor-33924272/",
+          "query": "ocean floor",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34494257,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/underwater-exploration-of-rocky-ocean-floor-34494257/",
+          "query": "ocean floor",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34448587,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/underwater-ocean-floor-with-coral-and-rocks-34448587/",
+          "query": "ocean floor dark",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2045380,
+          "kind": "image",
+          "user": "Daria-Yakovleva",
+          "pageUrl": "https://pixabay.com/photos/wood-boards-texture-wooden-brown-2045380/",
+          "query": "HMS Terror shipwreck wooden planks seabed",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1557993,
+          "kind": "image",
+          "user": "AS_Photography",
+          "pageUrl": "https://pixabay.com/photos/vintage-wood-texture-wooden-wall-1557993/",
+          "query": "HMS Terror shipwreck wooden planks seabed",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2045380,
+          "kind": "image",
+          "user": "Daria-Yakovleva",
+          "pageUrl": "https://pixabay.com/photos/wood-boards-texture-wooden-brown-2045380/",
+          "query": "HMS Terror shipwreck wooden planks seabed",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7237090,
+          "kind": "video",
+          "user": "Alena Darmel",
+          "pageUrl": "https://www.pexels.com/video/empty-glasses-and-glass-bottles-7237090/",
+          "query": "glass bottle underwater",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7237090,
+          "kind": "video",
+          "user": "Alena Darmel",
+          "pageUrl": "https://www.pexels.com/video/empty-glasses-and-glass-bottles-7237090/",
+          "query": "glass bottle underwater",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7237090,
+          "kind": "video",
+          "user": "Alena Darmel",
+          "pageUrl": "https://www.pexels.com/video/empty-glasses-and-glass-bottles-7237090/",
+          "query": "glass bottle underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2136169,
+          "kind": "image",
+          "user": "Mayya666",
+          "pageUrl": "https://pixabay.com/photos/ice-winter-snow-frost-cold-nature-2136169/",
+          "query": "Queen Maud Gulf sea ice blocks",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2062433,
+          "kind": "image",
+          "user": "8moments",
+          "pageUrl": "https://pixabay.com/photos/ice-iceberg-ice-floes-winter-cold-2062433/",
+          "query": "Queen Maud Gulf sea ice blocks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34492363,
+          "kind": "video",
+          "user": "Caio Cezar",
+          "pageUrl": "https://www.pexels.com/video/drone-view-of-arctic-icebergs-in-pristine-waters-34492363/",
+          "query": "Queen Maud Gulf sea ice blocks",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 236893,
+          "kind": "video",
+          "user": "Cristian-Manieri",
+          "pageUrl": "https://pixabay.com/videos/id-236893/",
+          "query": "King William Island desolate expanse Arctic",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 236893,
+          "kind": "video",
+          "user": "Cristian-Manieri",
+          "pageUrl": "https://pixabay.com/videos/id-236893/",
+          "query": "King William Island desolate expanse Arctic",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6887987,
+          "kind": "video",
+          "user": "Yaroslav Shuraev",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-a-frozen-seascape-6887987/",
+          "query": "Royal Navy artifacts frozen tundra brass",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6887987,
+          "kind": "video",
+          "user": "Yaroslav Shuraev",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-a-frozen-seascape-6887987/",
+          "query": "Royal Navy artifacts frozen tundra brass",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 207982,
+          "kind": "video",
+          "user": "TungArt7",
+          "pageUrl": "https://pixabay.com/videos/id-207982/",
+          "query": "old book pages",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6981523,
+          "kind": "video",
+          "user": "KoolShooters",
+          "pageUrl": "https://www.pexels.com/video/a-poet-searching-in-a-book-6981523/",
+          "query": "old book pages",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29276173,
+          "kind": "video",
+          "user": "Rodolfo Angulo A.",
+          "pageUrl": "https://www.pexels.com/video/bible-pages-turning-in-bright-daylight-29276173/",
+          "query": "old book pages",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 379281,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-379281/",
+          "query": "wooden ship wreck",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38789917,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/underwater-shipwreck-exploration-in-deep-blue-ocean-38789917/",
+          "query": "wooden ship wreck",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 379281,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-379281/",
+          "query": "wooden ship wreck",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 53906,
+          "kind": "video",
+          "user": "spalla67",
+          "pageUrl": "https://pixabay.com/videos/id-53906/",
+          "query": "frozen ocean ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 112643,
+          "kind": "video",
+          "user": "john_mitrich",
+          "pageUrl": "https://pixabay.com/videos/id-112643/",
+          "query": "frozen ocean ice",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30135227,
+          "kind": "video",
+          "user": "Damir K",
+          "pageUrl": "https://www.pexels.com/video/winter-ice-sheet-overlapping-ocean-waves-30135227/",
+          "query": "frozen ocean ice",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Inside the 1845 Franklin Expedition That Vanished in the Arctic",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Finding HMS Erebus and HMS Terror 170 Years After Disappearing",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Inuit Oral History and Sonar Found the Lost Franklin Ships",
           "score": 4,
           "notes": [
             "over-30",
