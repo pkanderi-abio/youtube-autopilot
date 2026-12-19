@@ -149,7 +149,8 @@
     "London Bridge Is Falling Down: Block Tower Song",
     "Three Blind Mice: Count 1, 2, 3 Little Mice",
     "Old MacDonald Had a Farm: Count the Farm Animals",
-    "Old MacDonald Had a Farm: Meet the Friendly Animals"
+    "Old MacDonald Had a Farm: Meet the Friendly Animals",
+    "Hot Cross Buns: Fresh Warm Bakery Treats"
   ],
   "videos": [
     {
@@ -3508,6 +3509,408 @@
         },
         {
           "title": "Old MacDonald Had a Farm: Wave Hello to Bessie the Cow!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hot Cross Buns: Tap the Table 3 Times!",
+      "url": "https://youtu.be/mCJ8Hu1DU7M",
+      "format": "long",
+      "publishedAt": "2026-12-19T18:06:16.911Z",
+      "sourcePoolItem": "Hot Cross Buns: Fresh Warm Bakery Treats",
+      "pillar": "classicRhymes",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 306914,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-bakery-bun-loaf-baguette-306914/",
+          "query": "bread",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 152162,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/rat-mouse-cheese-animal-mammal-152162/",
+          "query": "mouse",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 312012,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/mouse-white-mouse-field-animal-rat-312012/",
+          "query": "mouse",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28460872,
+          "kind": "image",
+          "user": "Nano Erdozain",
+          "pageUrl": "https://www.pexels.com/photo/delicious-bao-buns-with-fresh-toppings-28460872/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10298082,
+          "kind": "image",
+          "user": "TUBARONES PHOTOGRAPHY",
+          "pageUrl": "https://www.pexels.com/photo/bread-buns-on-a-table-10298082/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 303588,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/mouse-mice-animal-rodent-small-303588/",
+          "query": "mouse clipart",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2026371,
+          "kind": "image",
+          "user": "Suzy Hazelwood",
+          "pageUrl": "https://www.pexels.com/photo/baked-bread-2026371/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 310797,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/mouse-face-animal-mammal-pink-310797/",
+          "query": "mouse clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 25205,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-loaf-white-bread-25205/",
+          "query": "bread clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2121414,
+          "kind": "image",
+          "user": "LMoonlight",
+          "pageUrl": "https://pixabay.com/illustrations/mouse-watercolor-isolated-2121414/",
+          "query": "mouse clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2856531,
+          "kind": "image",
+          "user": "JenDigitalArt",
+          "pageUrl": "https://pixabay.com/illustrations/cat-cat-and-mouse-cute-mouse-2856531/",
+          "query": "mouse",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 309558,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-loaf-cut-white-isolated-309558/",
+          "query": "bread clipart",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 29006,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-food-slice-french-loaf-29006/",
+          "query": "bread clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 306914,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-bakery-bun-loaf-baguette-306914/",
+          "query": "bread",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5499459,
+          "kind": "image",
+          "user": "misaiasmg",
+          "pageUrl": "https://pixabay.com/illustrations/bread-loaf-food-aliment-cartoon-5499459/",
+          "query": "bread clipart",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 306914,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-bakery-bun-loaf-baguette-306914/",
+          "query": "bread",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 152162,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/rat-mouse-cheese-animal-mammal-152162/",
+          "query": "mouse",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9926596,
+          "kind": "image",
+          "user": "tanrıca",
+          "pageUrl": "https://pixabay.com/vectors/ai-generated-baker-baking-bakery-9926596/",
+          "query": "bread",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 152162,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/rat-mouse-cheese-animal-mammal-152162/",
+          "query": "mouse",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 576777,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/bread-snacks-foods-loaf-slices-576777/",
+          "query": "bread",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 306914,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-bakery-bun-loaf-baguette-306914/",
+          "query": "bread",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 306914,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/bread-bakery-bun-loaf-baguette-306914/",
+          "query": "bread",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33650321,
+          "kind": "image",
+          "user": "James Collington",
+          "pageUrl": "https://www.pexels.com/photo/delicious-morning-buns-on-bakery-display-33650321/",
+          "query": "bun",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 90113109,
+          "kind": "image",
+          "user": "Openclipart",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bakery_buns.svg",
+          "query": "bun clipart",
+          "license": "CC0"
+        },
+        {
+          "provider": "pexels",
+          "id": 6411488,
+          "kind": "image",
+          "user": "César Guel",
+          "pageUrl": "https://www.pexels.com/photo/fresh-bread-served-in-basket-6411488/",
+          "query": "buns clipart",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7015324,
+          "kind": "image",
+          "user": "Dmitry Sidorov difoto",
+          "pageUrl": "https://www.pexels.com/photo/photo-of-mini-burgers-7015324/",
+          "query": "buns clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2639739,
+          "kind": "image",
+          "user": "MahuaSarkar",
+          "pageUrl": "https://pixabay.com/vectors/rabbit-cooking-carrot-food-healthy-2639739/",
+          "query": "kitchen clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 152162,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/rat-mouse-cheese-animal-mammal-152162/",
+          "query": "mouse",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1539016,
+          "kind": "image",
+          "user": "Conmongt",
+          "pageUrl": "https://pixabay.com/illustrations/cradle-cot-infant-graphic-1539016/",
+          "query": "bed clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2717442,
+          "kind": "image",
+          "user": "kpuljek",
+          "pageUrl": "https://pixabay.com/vectors/star-heart-vector-icon-glossy-2717442/",
+          "query": "star clipart",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14942404,
+          "kind": "image",
+          "user": "Yuen Tou  Zan",
+          "pageUrl": "https://www.pexels.com/photo/dim-sum-dish-in-bamboo-streamer-14942404/",
+          "query": "buns",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3214756,
+          "kind": "image",
+          "user": "ptra",
+          "pageUrl": "https://pixabay.com/vectors/laptop-workspace-flat-design-3214756/",
+          "query": "mouse",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Hot Cross Buns: Tap the Table 3 Times!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Hot Cross Buns: Which Bun Has Sweet Spice?",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "noun",
+            "quiz"
+          ]
+        },
+        {
+          "title": "Hot Cross Buns: Smell the Sweet Fresh Bread!",
           "score": 5,
           "notes": [
             "over-30",
