@@ -3367,6 +3367,171 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Marine Number Four: The Clock That Won the 20,000 Pound Bounty",
+      "url": "https://youtu.be/jErZAIu3154",
+      "format": "short",
+      "publishedAt": "2026-12-19T21:53:31.156Z",
+      "sourcePoolItem": "The Clock That Solved the Longitude Problem",
+      "pillar": "inventionsTurningPoints",
+      "trailerFor": "https://youtu.be/si3Rul9aTw8",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 68062,
+          "kind": "video",
+          "user": "JustYøu",
+          "pageUrl": "https://pixabay.com/videos/id-68062/",
+          "query": "eighteenth century brass clock face documentary",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 68062,
+          "kind": "video",
+          "user": "JustYøu",
+          "pageUrl": "https://pixabay.com/videos/id-68062/",
+          "query": "eighteenth century brass clock face documentary",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8028798,
+          "kind": "video",
+          "user": "Anastasia  Shuraeva",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-a-compass-8028798/",
+          "query": "brass navigational compass old map",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8028798,
+          "kind": "video",
+          "user": "Anastasia  Shuraeva",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-a-compass-8028798/",
+          "query": "brass navigational compass old map",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10466970,
+          "kind": "image",
+          "user": "Pnguy",
+          "pageUrl": "https://pixabay.com/photos/wall-clock-pendulum-wooden-clock-10466970/",
+          "query": "brass pendulum swinging against wooden backdrop",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10466968,
+          "kind": "image",
+          "user": "Pnguy",
+          "pageUrl": "https://pixabay.com/photos/clock-antique-frame-pendulum-10466968/",
+          "query": "brass pendulum swinging against wooden backdrop",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 21222,
+          "kind": "video",
+          "user": "ha11ok",
+          "pageUrl": "https://pixabay.com/videos/id-21222/",
+          "query": "wooden clock",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7548,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-7548/",
+          "query": "wooden clock",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 965964,
+          "kind": "image",
+          "user": "David Monniaux",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Berthoud_clock_24_p1040260.jpg",
+          "query": "marine chronometer",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 976118,
+          "kind": "image",
+          "user": "Rama",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Horloge_marine_n%C2%B09_CNAM-film70.jpg",
+          "query": "marine chronometer",
+          "license": "CC BY-SA 2.0 fr"
+        },
+        {
+          "provider": "pixabay",
+          "id": 378903,
+          "kind": "image",
+          "user": "RonPorter",
+          "pageUrl": "https://pixabay.com/photos/books-bookcase-old-books-historical-378903/",
+          "query": "leather bound ledgers and quill pens",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 107143,
+          "kind": "video",
+          "user": "Joe_hackney",
+          "pageUrl": "https://pixabay.com/videos/id-107143/",
+          "query": "leather bound ledgers and quill pens",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 136740,
+          "kind": "video",
+          "user": "fotoblend",
+          "pageUrl": "https://pixabay.com/videos/id-136740/",
+          "query": "brass marine timekeeper mechanism gleaming",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 28035,
+          "kind": "video",
+          "user": "Danil_Shostak",
+          "pageUrl": "https://pixabay.com/videos/id-28035/",
+          "query": "brass marine timekeeper mechanism gleaming",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Marine Number Four: The Clock That Won the 20,000 Pound Bounty",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How John Harrison Defeated the Deadly Longitude Problem at Sea",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Pendulum Clocks Failed to Measure Longitude on the Ocean",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
