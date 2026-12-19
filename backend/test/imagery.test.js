@@ -9,8 +9,8 @@ import {
   cleanQuery,
   searchForShot
 } from '../src/lib/stock.js';
-import { anchorQueries, chooseRelevant, candidateLine, relevancePrompt, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
-import { reusableIllustration } from '../src/lib/freeVisuals.js';
+import { anchorQueries, chooseRelevant, candidateLine, relevancePrompt, extractRelevanceAnswers, keywordFallbackOk, keywordOverlap, kidsRetrySubject, kidsSearchQueries, rejectionReason, shotSearchQueries, usableWikidataHit } from '../src/lib/relevance.js';
+import { reusableIllustration, simplerPictureSubject } from '../src/lib/freeVisuals.js';
 import { parseJsonLoose } from '../src/lib/llm.js';
 import { assessGate, sceneRows } from '../src/lib/quality.js';
 import { isTransientError } from '../src/lib/retry.js';
@@ -675,5 +675,38 @@ describe('kids illustrations', () => {
       maxVolumeDb: -12
     });
     assert.equal(missed.ok, false);
+  });
+
+  it('picks the concrete noun from adjective-led kids titles and retries cleanly', () => {
+    const head = (text) => kidsSearchQueries(text)[0];
+    assert.equal(head('Hot Cross Buns'), 'buns');
+    assert.equal(head('Hot Cross Buns: Fresh Warm Bakery Treats'), 'buns');
+    assert.equal(head('Pease Porridge Hot'), 'porridge');
+    assert.equal(head('Three Blind Mice'), 'mice');
+    assert.equal(head('Little Red Wagon'), 'red wagon');
+    assert.equal(head('Fresh Warm Bakery Treats'), 'bakery');
+    assert.equal(head('yellow hen'), 'yellow hen');
+    assert.equal(keywordOverlap('buns', { title: 'Hot cross buns clipart' }, { kids: true }).ok, true);
+    assert.equal(keywordOverlap('buns', { title: 'A single bun on a plate' }, { kids: true }).ok, true);
+
+    const topic = 'Hot Cross Buns: Fresh Warm Bakery Treats';
+    for (const word of ['sweet', 'yummy', 'penny', 'counting', 'son', 'metal', 'singing', 'sleeping', 'hot', 'cross']) {
+      assert.equal(kidsRetrySubject(word, topic), 'buns', word);
+    }
+    assert.equal(kidsRetrySubject('toy', 'Three Blind Mice: Count 1, 2, 3 Little Mice'), 'mice');
+    assert.equal(kidsRetrySubject('wooden', 'Row Row Row Your Boat'), 'boat');
+    assert.equal(kidsRetrySubject('sheep', 'Baa Baa Black Sheep'), 'sheep');
+  });
+
+  it('replaces vague documentary retry moods with a concrete subject from the topic', () => {
+    const picked = simplerPictureSubject({
+      entity: 'dark abyss',
+      queries: ['dark abyss', 'abyss', 'dark water'],
+      topic: 'The Wreck of the Endurance Found 107 Years Later',
+      scene: { narration: 'It sank in the Weddell Sea.' },
+      previous: 'Endurance shipwreck wooden hull detail'
+    });
+    assert.doesNotMatch(picked.entity, /abyss|dark/);
+    assert.match(picked.entity, /endurance|shipwreck|hull|weddell/i);
   });
 });

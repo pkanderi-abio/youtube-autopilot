@@ -617,10 +617,31 @@ function rankPool(pool, limit, sceneQuery, kids = false) {
     const cartoon = /\bcartoon\b/.test(title) ? 0.2 : 0;
     return base + clip + cartoon;
   };
-  return [...pool].sort((a, b) => rank(b) - rank(a)
+  const byRank = (a, b) => rank(b) - rank(a)
     || Number(b.kind === 'video') - Number(a.kind === 'video')
     || b.score - a.score
-    || Number(b.origin === 'category') - Number(a.origin === 'category')).slice(0, limit);
+    || Number(b.origin === 'category') - Number(a.origin === 'category');
+  const ranked = [...pool].sort(byRank);
+  if (kids || limit < 2) return ranked.slice(0, limit);
+  // Videos win ties, so a full video list would otherwise hide every still.
+  // Historic wrecks and other named subjects often exist only as photographs.
+  const stills = ranked.filter((hit) => hit.kind !== 'video');
+  const videos = ranked.filter((hit) => hit.kind === 'video');
+  if (!stills.length || !videos.length) return ranked.slice(0, limit);
+  const stillSlots = Math.min(stills.length, Math.max(1, Math.ceil(limit / 3)));
+  const videoSlots = Math.min(videos.length, limit - stillSlots);
+  const chosen = [...videos.slice(0, videoSlots), ...stills.slice(0, limit - videoSlots)];
+  if (chosen.length < limit) {
+    const used = new Set(chosen.map((hit) => `${hit.provider}:${hit.id}`));
+    for (const hit of ranked) {
+      if (chosen.length >= limit) break;
+      const key = `${hit.provider}:${hit.id}`;
+      if (used.has(key)) continue;
+      chosen.push(hit);
+      used.add(key);
+    }
+  }
+  return chosen.sort(byRank).slice(0, limit);
 }
 
 // Video first, then stills. Text search and the Commons category are ranked
@@ -671,7 +692,7 @@ export async function searchForShot({
       ], query, 'video search');
     }
   }
-  if (!kids && category && !filled()) {
+  if (!kids && category && stillCount() < limit) {
     try {
       addHits(pool, await searchCommonsCategory(category, { video: false, fetchImpl }), entity, context);
     } catch (error) {
@@ -679,7 +700,7 @@ export async function searchForShot({
     }
   }
   for (const [qi, query] of list.entries()) {
-    if (kids ? (filled() && clipartTried) : (qi > 0 && (filled() || enoughStills()))) break;
+    if (kids ? (filled() && clipartTried) : (stillCount() >= limit || (qi > 0 && enoughStills()))) break;
     try {
       if (kids) {
         if (/\bclipart\b/i.test(query)) clipartTried = true;

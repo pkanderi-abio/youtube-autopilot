@@ -33,7 +33,6 @@ const KIDS_DROP = new Set([
   'pastel', 'shiny', 'friendly', 'plump', 'cute', 'adorable', 'whimsical', 'colorful', 'colourful', 'bright', 'soft',
   'gentle', 'sunny', 'happy', 'smiling', 'waving', 'simple', 'flat', 'digital', 'painted', 'watercolor', 'watercolour',
   'sketch', 'animated', 'animation', 'style', 'styles',
-  'wooden', 'ceramic', 'plastic', 'metal', 'fuzzy', 'fluffy', 'cozy', 'warm', 'fresh', 'tasty', 'steaming', 'glowing', 'sparkling', 'bright',
   'close', 'wide', 'shot', 'shots', 'detail', 'overhead', 'angle', 'lighting', 'cinematic', 'view', 'scene', 'frame',
   'background', 'foreground', 'picture', 'image', 'video',
   'lifted', 'lifting', 'standing', 'sitting', 'looking', 'showing', 'holding', 'picked', 'picking',
@@ -44,10 +43,29 @@ const KIDS_DROP = new Set([
 
 const KIDS_COLORS = new Set(['red', 'blue', 'green', 'yellow', 'pink', 'purple', 'orange', 'black', 'white', 'brown', 'gold', 'grey', 'gray']);
 
+// Adjectives and title filler. "Hot Cross Buns" and "Pease Porridge Hot" name
+// the food, not the temperature.
+const KIDS_MODIFIERS = new Set([
+  'hot', 'warm', 'fresh', 'sweet', 'yummy', 'tasty', 'golden', 'cozy', 'crispy', 'delicious', 'gooey', 'sticky',
+  'soft', 'fluffy', 'fuzzy', 'nice', 'pretty', 'lovely', 'new', 'old', 'blind', 'cross', 'glowing', 'sparkling',
+  'steaming', 'wooden', 'ceramic', 'plastic', 'metal', 'sour', 'salty', 'sugary', 'buttered', 'glazed', 'spicy',
+  'story', 'stories', 'song', 'songs', 'rhyme', 'rhymes', 'fun', 'bedtime', 'mealtime', 'adventure'
+]);
+
+// Lyric actions are not picture subjects. "singing" and "sleeping" were searched
+// after "Hot Cross Buns" failed to find a bun.
+const KIDS_VERBS = new Set([
+  'singing', 'sleeping', 'counting', 'jumping', 'running', 'walking', 'playing', 'eating', 'smelling',
+  'baking', 'cooking', 'sharing', 'clapping', 'dancing', 'reading', 'flying', 'swimming', 'climbing',
+  'ringing', 'popping', 'going', 'goes', 'finding', 'giving', 'having', 'helping', 'splashing',
+  'waking', 'falling', 'rowing', 'count', 'pop'
+]);
+
 // When a title starts with a sound ("Baa Baa Black Sheep"), the picture is the
 // animal, not the first word. Used only to pick among words already in the text.
 const KIDS_OBJECTS = new Set([
-  'sheep', 'lamb', 'hen', 'chicken', 'duck', 'cow', 'pig', 'dog', 'cat', 'horse', 'bird', 'mouse', 'frog', 'fish', 'bee',
+  'sheep', 'lamb', 'hen', 'chicken', 'duck', 'cow', 'pig', 'dog', 'cat', 'horse', 'bird', 'mouse', 'mice', 'frog', 'fish', 'bee',
+  'bun', 'buns', 'bakery', 'porridge',
   'star', 'moon', 'sun', 'shoe', 'door', 'knocker', 'stick', 'sticks', 'grass', 'tree', 'flower', 'cake', 'ball',
   'hat', 'bed', 'bus', 'car', 'train', 'boat', 'egg', 'wool', 'bear', 'fox', 'owl', 'spider', 'clock', 'bridge',
   'kitchen', 'cheese', 'bowl', 'spoon', 'kitten', 'mittens', 'boot', 'rain', 'cloud', 'rainbow', 'bell', 'well',
@@ -73,6 +91,7 @@ const KIDS_ALIAS = {
   cat: ['cat', 'kitten'],
   bird: ['bird'],
   mouse: ['mouse', 'mice'],
+  mice: ['mice', 'mouse'],
   fish: ['fish'],
   frog: ['frog'],
   bus: ['bus'],
@@ -88,7 +107,11 @@ const KIDS_ALIAS = {
   ball: ['ball'],
   book: ['book'],
   hat: ['hat'],
-  bed: ['bed']
+  bed: ['bed'],
+  bun: ['bun', 'buns'],
+  buns: ['buns', 'bun'],
+  bakery: ['bakery'],
+  porridge: ['porridge']
 };
 
 export function normalizeKidsText(text) {
@@ -100,13 +123,32 @@ export function normalizeKidsText(text) {
     .trim();
 }
 
+function kidsSkip(word) {
+  return KIDS_DROP.has(word) || KIDS_MODIFIERS.has(word) || KIDS_VERBS.has(word);
+}
+
 export function kidsConcreteWords(text) {
   const seen = [];
   for (const word of normalizeKidsText(text).toLowerCase().split(/[^a-z0-9]+/)) {
-    if (word.length < 3 || KIDS_DROP.has(word) || seen.includes(word)) continue;
+    if (word.length < 3 || kidsSkip(word) || seen.includes(word)) continue;
     seen.push(word);
   }
   return seen;
+}
+
+// "buns" stays "buns" when that word is listed. "stars" becomes "star".
+function canonicalObject(word) {
+  if (KIDS_OBJECTS.has(word)) return word;
+  if (word.endsWith('ies') && word.length > 4) {
+    const singular = `${word.slice(0, -3)}y`;
+    if (KIDS_OBJECTS.has(singular)) return singular;
+  }
+  if (word.endsWith('s') && !word.endsWith('ss') && word.length > 3) {
+    const singular = word.slice(0, -1);
+    if (KIDS_OBJECTS.has(singular)) return singular;
+  }
+  if (KIDS_OBJECTS.has(`${word}s`)) return `${word}s`;
+  return '';
 }
 
 function kidsCompound(nouns) {
@@ -119,10 +161,38 @@ function kidsCompound(nouns) {
 
 // "shoe buckle" clip art is flags and alphabets. "shoe clipart" is a shoe.
 // "door knocker" clip art is a knocker, so that compound stays whole.
+// Otherwise a known object wins ("buns" inside "one a penny, hot cross buns").
+// The leftover head noun is the last word, so "Little Red Wagon" is wagon.
 function kidsHead(nouns, compound) {
   if (compound === 'shoe buckle' || compound === 'shoe lace') return 'shoe';
   if (compound) return compound;
-  return nouns.find((word) => KIDS_OBJECTS.has(word)) || nouns[0] || 'animal';
+  for (const word of nouns) {
+    const known = canonicalObject(word);
+    if (known) return known;
+  }
+  return nouns.at(-1) || '';
+}
+
+export function kidsSubject(text) {
+  const words = kidsConcreteWords(text);
+  const nouns = words.filter((word) => !KIDS_COLORS.has(word));
+  return kidsHead(nouns, kidsCompound(nouns));
+}
+
+function isKnownKidsSubject(subject) {
+  const parts = String(subject || '').split(/\s+/).filter(Boolean);
+  return parts.length > 0 && parts.every((part) => canonicalObject(part));
+}
+
+// Simpler-subject retry. A known picture object ("hen", "bakery") is kept.
+// An adjective, verb, or lyric word ("sweet", "singing", "penny", "son")
+// becomes the rhyme's own object, from the topic, then from the scene.
+export function kidsRetrySubject(proposed, topic = '', sceneText = '') {
+  const picked = kidsSubject(proposed);
+  if (picked && isKnownKidsSubject(picked)) return picked;
+  const fallback = kidsSubject(topic) || kidsSubject(sceneText);
+  if (fallback) return fallback;
+  return picked || 'animal';
 }
 
 // Specific phrase, the object alone, then a child-safe clip-art query.
@@ -135,7 +205,7 @@ export function kidsSearchQueries(entity, queries = []) {
   const color = [...fromEntity, ...fromQueries].find((word) => KIDS_COLORS.has(word));
   const nouns = source.filter((word) => !KIDS_COLORS.has(word));
   const compound = kidsCompound(nouns);
-  const head = kidsHead(nouns, compound);
+  const head = kidsHead(nouns, compound) || 'animal';
   const alone = head;
   const out = [];
   const push = (value) => {
@@ -153,7 +223,7 @@ export function kidsSubjectTokens(entity) {
   const words = kidsConcreteWords(entity);
   const nouns = words.filter((word) => !KIDS_COLORS.has(word));
   const compound = kidsCompound(nouns);
-  const head = kidsHead(nouns, compound);
+  const head = kidsHead(nouns, compound) || 'animal';
   const parts = String(head).split(/\s+/).filter(Boolean);
   const tokens = parts.flatMap((part) => KIDS_ALIAS[part] || [part]);
   return [...new Set(tokens)];

@@ -187,6 +187,54 @@ describe('free stock', () => {
     assert.ok(hits.some((h) => h.kind === 'image' && h.id === 300));
   });
 
+  it('reserves still slots when videos and photos tie so historic stills are not crowded out', async () => {
+    process.env.PIXABAY_API_KEY = 'pix';
+    const fetchImpl = async (url) => {
+      const target = String(url);
+      if (target.includes('pixabay.com/api/videos')) {
+        return {
+          ok: true,
+          json: async () => ({
+            hits: Array.from({ length: 6 }, (_, i) => ({
+              id: 500 + i,
+              tags: 'underwater shipwreck ocean',
+              pageURL: `https://pixabay.com/v/${i}`,
+              user: 'Vid',
+              videos: { medium: { url: `https://cdn.pixabay.com/v-${i}.mp4`, width: 1080, height: 1920 } }
+            }))
+          })
+        };
+      }
+      if (target.includes('pixabay.com/api/')) {
+        return {
+          ok: true,
+          json: async () => ({
+            hits: Array.from({ length: 4 }, (_, i) => ({
+              id: 600 + i,
+              tags: 'endurance shipwreck stern seabed',
+              largeImageURL: `https://pixabay.example/wreck-${i}.jpg`,
+              pageURL: `https://pixabay.com/wreck-${i}`,
+              user: 'Cam',
+              imageWidth: 1920,
+              imageHeight: 1080
+            }))
+          })
+        };
+      }
+      return { ok: true, json: async () => ({ results: [], query: { pages: {} }, collection: { items: [] } }) };
+    };
+    const hits = await searchForShot({
+      queries: ['Endurance shipwreck'],
+      entity: 'Endurance shipwreck',
+      kids: false,
+      vertical: true,
+      limit: 4,
+      fetchImpl
+    });
+    assert.ok(hits.some((h) => h.kind === 'video'));
+    assert.ok(hits.some((h) => h.kind === 'image'), 'must keep stills alongside videos');
+  });
+
   it('splits a long scene into moving shots that add up, on sentence boundaries', () => {
     const shots = planShots('The window has a tiny hole. It keeps the cabin pressure even.', 9);
     assert.ok(shots.length >= 2);
