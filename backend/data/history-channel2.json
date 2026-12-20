@@ -153,7 +153,8 @@
     "Hot Cross Buns: Fresh Warm Bakery Treats",
     "Row Row Row Your Boat: Sunny River Adventure",
     "Row Row Row Your Boat: Bath Time Rubber Ducks",
-    "Which Shape Can Fix the Little Train? A Wheel Puzzle for Toddlers"
+    "Which Shape Can Fix the Little Train? A Wheel Puzzle for Toddlers",
+    "The Alphabet Song: Colorful Letters with Animal Friends"
   ],
   "videos": [
     {
@@ -4141,6 +4142,94 @@
       "publishedAt": "2026-12-20T02:30:19.919Z",
       "shortVariant": "illustrated",
       "titleCandidates": []
+    },
+    {
+      "title": "Learn the ABCs: 4 Animal Friends and Blocks! | Nursery Rhymes #shorts",
+      "url": "https://youtu.be/M2SF40_Pous",
+      "format": "short",
+      "publishedAt": "2026-12-20T13:43:35.675Z",
+      "sourcePoolItem": "The Alphabet Song: Colorful Letters with Animal Friends",
+      "pillar": "classicRhymes",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 31182856,
+          "kind": "video",
+          "user": "Nicky Pe",
+          "pageUrl": "https://www.pexels.com/video/fresh-red-apples-hanging-on-tree-branches-31182856/",
+          "query": "red apple",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18148735,
+          "kind": "video",
+          "user": "Gabriele Brancati",
+          "pageUrl": "https://www.pexels.com/video/bear-in-flowers-18148735/",
+          "query": "brown bear",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 133587,
+          "kind": "video",
+          "user": "RoyBuri",
+          "pageUrl": "https://pixabay.com/videos/id-133587/",
+          "query": "orange cat",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5631,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-5631/",
+          "query": "dog",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28962683,
+          "kind": "video",
+          "user": "SiD Agastia",
+          "pageUrl": "https://www.pexels.com/video/double-rainbow-over-kazakhstan-hills-28962683/",
+          "query": "rainbow",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Learn the ABCs: 4 Animal Friends and Blocks!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "ABC Song: Find the Alligator and Bear!",
+          "score": 7,
+          "notes": [
+            "over-30",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Alphabet Song: Which Animal Blocks Can You See?",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "noun",
+            "quiz"
+          ]
+        }
+      ]
     }
   ]
 }
