@@ -336,7 +336,7 @@
     },
     {
       "id": "channel2",
-      "name": "Storytime Fables",
+      "name": "Rainbow Little Learners",
       "niche": "spoken nursery rhymes, bedtime stories, and playful toddler learning (ages 1-4) set over gentle classic nursery tunes. Each video pairs a warm spoken rhyme or mini-story with colorful picture-book illustrations and classic subjects like stars, farm animals, lambs, spiders, kittens, and boats.",
       "format": "long",
       "voice": "en-US-BrianMultilingualNeural",
@@ -643,7 +643,7 @@
     },
     {
       "id": "channel3",
-      "name": "History Unearthed",
+      "name": "History Uncovered",
       "niche": "long-form history documentaries about how great things were built, lost cities, famous expeditions and shipwrecks, and inventions that changed the world. Story-driven like a TV documentary: a mystery or question up front, real people with names and dates, a clear narrative arc, and what historians actually know versus what is still debated. Accurate and sourced from well-established history; never invent quotes, numbers or events, and say plainly when something is uncertain. Not news, not politics, not sensational.",
       "format": "long",
       "longLimits": {

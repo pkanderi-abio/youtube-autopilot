@@ -37,8 +37,8 @@ The December 19 public snapshot has 382 video records across three channels. Amo
 | Channel | Shorts median (sample) | Long median (sample) | Next experiment |
 |---|---:|---:|---|
 | TeslaTravel | 39 (135) | 9 (23) | Open with a physical puzzle. Compare an animated demonstration with a narrated stock explanation on a different, equally specific topic. |
-| Storytime Fables | 2 (121) | 1 (40) | Give the child one choice and time to answer. Try matching a shadow to a toy next. Keep the made-for-kids setting. |
-| History Unearthed | 222 (3) | No observations | Pair a reconstruction with a longer documentary. Set its related video in Studio when available. Three Shorts cannot establish a trend. |
+| Rainbow Little Learners | 2 (121) | 1 (40) | Give the child one choice and time to answer. Try matching a shadow to a toy next. Keep the made-for-kids setting. |
+| History Uncovered | 222 (3) | No observations | Pair a reconstruction with a longer documentary. Set its related video in Studio when available. Three Shorts cannot establish a trend. |
 
 Run `npm run growth` weekly on a private machine. Grant yt-analytics.readonly and enable the YouTube Analytics API for each account to see private metrics. The report covers a 28-day window ending three UTC dates ago and matches up to 200 top videos to channel history. It excludes missing topic groups. Minutes are estimated watch minutes, not YouTube Partner Program qualifying hours. The percentage column is a view-weighted average of reported video percentages. Subscribers are gross gains, not net change. Subscriber gains divided by views times 1,000 are a descriptive rate.
 
