@@ -150,7 +150,8 @@
     "Three Blind Mice: Count 1, 2, 3 Little Mice",
     "Old MacDonald Had a Farm: Count the Farm Animals",
     "Old MacDonald Had a Farm: Meet the Friendly Animals",
-    "Hot Cross Buns: Fresh Warm Bakery Treats"
+    "Hot Cross Buns: Fresh Warm Bakery Treats",
+    "Row Row Row Your Boat: Sunny River Adventure"
   ],
   "videos": [
     {
@@ -3916,6 +3917,119 @@
             "over-30",
             "noun",
             "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Row Row Row Your Boat: 2 Friendly Animal Friends! | Nursery Rhymes #shorts",
+      "url": "https://youtu.be/YkjQD5kXIQc",
+      "format": "short",
+      "publishedAt": "2026-12-20T01:16:36.219Z",
+      "sourcePoolItem": "Row Row Row Your Boat: Sunny River Adventure",
+      "pillar": "classicRhymes",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 2028574,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/pirate-ship-ship-pirates-sail-2028574/",
+          "query": "boat clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 155364,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/pirate-sailing-ship-sailing-ship-155364/",
+          "query": "boat clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 312099,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/duck-face-standing-odd-strange-312099/",
+          "query": "duck clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8656589,
+          "kind": "image",
+          "user": "tanrıca",
+          "pageUrl": "https://pixabay.com/vectors/created-by-ai-duckling-duck-yellow-8656589/",
+          "query": "duck clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 309481,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/anchor-shiny-symbol-design-icon-309481/",
+          "query": "boat clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1293071,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/boat-sailing-sail-ship-nautical-1293071/",
+          "query": "boat clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 153812,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/sailboat-boat-sail-sailing-153812/",
+          "query": "boat clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 32476,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/anchor-ship-boat-park-ocean-sea-32476/",
+          "query": "boat clipart",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Row Row Row Your Boat: 2 Friendly Animal Friends!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Row Row Row Your Boat Down the Sunny River!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
+          ]
+        },
+        {
+          "title": "Row Row Row Your Boat: Can You Quack Like a Duck?",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
           ]
         }
       ]
