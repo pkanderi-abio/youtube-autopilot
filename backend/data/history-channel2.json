@@ -158,7 +158,8 @@
     "London Bridge Is Falling Down: Building a Toy Bridge",
     "Mary Had a Little Lamb: Sunny Walk to School",
     "The Empty Side of the Bed",
-    "The Quietest Birthday Wish"
+    "The Quietest Birthday Wish",
+    "Two Goodnight Windows"
   ],
   "videos": [
     {
@@ -5408,6 +5409,228 @@
           "kind": "video",
           "license": "original",
           "query": "night"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "The Two Goodnight Windows | Bedtime Story for Kids",
+      "url": "https://youtu.be/2SXjcXu8yyg",
+      "format": "long",
+      "publishedAt": "2026-12-20T18:13:43.487Z",
+      "sourcePoolItem": "Two Goodnight Windows",
+      "pillar": "bigDays",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "9-0",
+          "kind": "video",
+          "license": "original",
+          "query": "kitchen"
+        },
+        {
+          "provider": "cartoon",
+          "id": "10-0",
+          "kind": "video",
+          "license": "original",
+          "query": "kitchen"
+        },
+        {
+          "provider": "cartoon",
+          "id": "11-0",
+          "kind": "video",
+          "license": "original",
+          "query": "kitchen"
+        },
+        {
+          "provider": "cartoon",
+          "id": "12-0",
+          "kind": "video",
+          "license": "original",
+          "query": "kitchen"
+        },
+        {
+          "provider": "cartoon",
+          "id": "13-0",
+          "kind": "video",
+          "license": "original",
+          "query": "kitchen"
+        },
+        {
+          "provider": "cartoon",
+          "id": "14-0",
+          "kind": "video",
+          "license": "original",
+          "query": "kitchen"
+        },
+        {
+          "provider": "cartoon",
+          "id": "15-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "16-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "17-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "18-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "19-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "20-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "21-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "22-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "23-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "24-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "25-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "26-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "27-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "28-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "29-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
         }
       ],
       "titleCandidates": []
