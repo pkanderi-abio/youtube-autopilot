@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Beringia's 2,500-Year-Old Land Bridge",
-      "url": "https://youtu.be/Up9XAnbAiYk",
-      "format": "short",
-      "publishedAt": "2026-08-24T14:49:40.869Z",
-      "sourcePoolItem": "You Can Almost Walk From Alaska to Russia"
-    },
-    {
       "title": "Death Valley's Abandoned Underground Town",
       "url": "https://youtu.be/4TS1-Xtw4cQ",
       "format": "long",
@@ -6545,6 +6538,839 @@
           "score": 4,
           "notes": [
             "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why the Falkirk Wheel Needs the Power of Just One Kettle - Part 2",
+      "url": "https://youtu.be/teCexAr-QZc",
+      "format": "long",
+      "publishedAt": "2026-12-20T14:30:34.916Z",
+      "sourcePoolItem": "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
+      "pillar": "howItWorks",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 2840049,
+          "kind": "image",
+          "user": "Lowattboy at English Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Approaching_top_with_Highlands2.jpg",
+          "query": "Falkirk Wheel",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3523644,
+          "kind": "image",
+          "user": "I, the copyright holder of this work, hereby publish it under the following lice",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2007-07-04-06151_GreatBritain_Falkirk.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 14639592,
+          "kind": "image",
+          "user": "www.Gernot-Keller.com",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2007-07-04-06134_GreatBritain_Falkirk.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0 de"
+        },
+        {
+          "provider": "commons",
+          "id": 15935837,
+          "kind": "image",
+          "user": "KENNETH BARKER",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:ALMOST_BLUE.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 163353162,
+          "kind": "image",
+          "user": "Jim Smillie",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Barge_on_Forth_%5E_Clyde_Canal_-_geograph.org.uk_-_7528301.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 163353162,
+          "kind": "image",
+          "user": "Jim Smillie",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Barge_on_Forth_%5E_Clyde_Canal_-_geograph.org.uk_-_7528301.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 163353162,
+          "kind": "image",
+          "user": "Jim Smillie",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Barge_on_Forth_%5E_Clyde_Canal_-_geograph.org.uk_-_7528301.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 163353162,
+          "kind": "image",
+          "user": "Jim Smillie",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Barge_on_Forth_%5E_Clyde_Canal_-_geograph.org.uk_-_7528301.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 163353162,
+          "kind": "image",
+          "user": "Jim Smillie",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Barge_on_Forth_%5E_Clyde_Canal_-_geograph.org.uk_-_7528301.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 59145649,
+          "kind": "image",
+          "user": "Henk Monster",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_genious_construction_to_lift_boats_in_Scotland,_in_rest_-_panoramio.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 59145965,
+          "kind": "image",
+          "user": "Henk Monster",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_genious_construction_to_lift_boats_in_Scotland,_in_action._An_image_from_my_son_Bas_-_panoramio.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91830523,
+          "kind": "image",
+          "user": "Bewahrerderwerte",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(38)_Falkirk_Wheel.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91830524,
+          "kind": "image",
+          "user": "Bewahrerderwerte",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(42).jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 4547564,
+          "kind": "image",
+          "user": "MargaretKebble",
+          "pageUrl": "https://pixabay.com/photos/falkirk-wheel-engineering-attraction-4547564/",
+          "query": "Falkirk Wheel modern boat Scottish landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3684831,
+          "kind": "image",
+          "user": "Efraimstochter",
+          "pageUrl": "https://pixabay.com/photos/falkirk-scotland-falkirk-wheel-lock-3684831/",
+          "query": "Falkirk Wheel modern boat Scottish landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 983556,
+          "kind": "image",
+          "user": "wallner",
+          "pageUrl": "https://pixabay.com/photos/scotland-falkirk-lock-mood-983556/",
+          "query": "Falkirk Wheel modern boat Scottish landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1329953,
+          "kind": "image",
+          "user": "2396584",
+          "pageUrl": "https://pixabay.com/photos/falkirk-wheel-canal-engineering-1329953/",
+          "query": "Falkirk Wheel modern boat Scottish landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3679493,
+          "kind": "image",
+          "user": "Efraimstochter",
+          "pageUrl": "https://pixabay.com/photos/falkirk-lock-modern-technology-3679493/",
+          "query": "Falkirk Wheel modern boat Scottish landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3646749,
+          "kind": "image",
+          "user": "Efraimstochter",
+          "pageUrl": "https://pixabay.com/photos/falkirk-lock-falkirk-wheel-3646749/",
+          "query": "Falkirk Wheel modern boat Scottish landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1207439,
+          "kind": "image",
+          "user": "1681551",
+          "pageUrl": "https://pixabay.com/photos/falkirk-wheel-scotland-uk-1207439/",
+          "query": "Falkirk Wheel overhead view steel structure",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 33693641,
+          "kind": "video",
+          "user": "Diliff",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_Timelapse,_Scotland_-_Diliff.webm",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1207439,
+          "kind": "image",
+          "user": "1681551",
+          "pageUrl": "https://pixabay.com/photos/falkirk-wheel-scotland-uk-1207439/",
+          "query": "Falkirk Wheel overhead view steel structure",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1207439,
+          "kind": "image",
+          "user": "1681551",
+          "pageUrl": "https://pixabay.com/photos/falkirk-wheel-scotland-uk-1207439/",
+          "query": "Falkirk Wheel overhead view steel structure",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1207439,
+          "kind": "image",
+          "user": "1681551",
+          "pageUrl": "https://pixabay.com/photos/falkirk-wheel-scotland-uk-1207439/",
+          "query": "Falkirk Wheel overhead view steel structure",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 102472363,
+          "kind": "image",
+          "user": "Alan Findlay",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boat_exiting_the_Falkirk_Wheel_-_geograph.org.uk_-_1838380.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 102472363,
+          "kind": "image",
+          "user": "Alan Findlay",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boat_exiting_the_Falkirk_Wheel_-_geograph.org.uk_-_1838380.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 102472363,
+          "kind": "image",
+          "user": "Alan Findlay",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boat_exiting_the_Falkirk_Wheel_-_geograph.org.uk_-_1838380.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 250772,
+          "kind": "video",
+          "user": "jeffjacobs1990",
+          "pageUrl": "https://pixabay.com/videos/id-250772/",
+          "query": "ancient scroll",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1410168,
+          "kind": "image",
+          "user": "zofiaEliyahu",
+          "pageUrl": "https://pixabay.com/photos/scroll-feather-ink-caligraphy-1410168/",
+          "query": "ancient scroll",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 63004,
+          "kind": "image",
+          "user": "WikiImages",
+          "pageUrl": "https://pixabay.com/photos/papyrus-hieroglyphs-ancient-egyptian-63004/",
+          "query": "ancient scroll",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 109977074,
+          "kind": "image",
+          "user": "Peter Barr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boat_going_up_-_geograph.org.uk_-_2612594.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 109977074,
+          "kind": "image",
+          "user": "Peter Barr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boat_going_up_-_geograph.org.uk_-_2612594.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 109977074,
+          "kind": "image",
+          "user": "Peter Barr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boat_going_up_-_geograph.org.uk_-_2612594.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 14256953,
+          "kind": "image",
+          "user": "Bin im Garten",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boot_auf_der_Boatfit_Bremen_2011_01.JPG",
+          "query": "boat hull",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 14256960,
+          "kind": "image",
+          "user": "Bin im Garten",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boot_auf_der_Boatfit_Bremen_2011_02.JPG",
+          "query": "boat hull",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 41273679,
+          "kind": "video",
+          "user": "Phil Parker from Leamington Spa, UK",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Trix_2051_electric_motor.webm",
+          "query": "electric motor",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 79000101,
+          "kind": "video",
+          "user": "Maximilian Schönherr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Crouzet_82432_Timer_Motor.webm",
+          "query": "electric motor",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 14665164,
+          "kind": "image",
+          "user": "Auledas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:3_motors_de_corrent_continu.JPG",
+          "query": "electric motor",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91830526,
+          "kind": "image",
+          "user": "Bewahrerderwerte",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(40).jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91830529,
+          "kind": "image",
+          "user": "Bewahrerderwerte",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(43).jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91830530,
+          "kind": "image",
+          "user": "Bewahrerderwerte",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(46).jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91830530,
+          "kind": "image",
+          "user": "Bewahrerderwerte",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(46).jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1207438,
+          "kind": "image",
+          "user": "1681551",
+          "pageUrl": "https://pixabay.com/photos/falkirk-wheel-scotland-uk-1207438/",
+          "query": "Falkirk Wheel engineering marvel turning",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 983557,
+          "kind": "image",
+          "user": "wallner",
+          "pageUrl": "https://pixabay.com/photos/scotland-falkirk-lock-mood-983557/",
+          "query": "Falkirk Wheel engineering marvel turning",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 91830531,
+          "kind": "image",
+          "user": "Bewahrerderwerte",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(48).jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91830535,
+          "kind": "image",
+          "user": "Bewahrerderwerte",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2018_07_07_Schottland_(49).jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 6358,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-6358/",
+          "query": "metal gear",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 146301,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-146301/",
+          "query": "metal gear",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 37920191,
+          "kind": "video",
+          "user": "Christian A. Schröder ( ChristianSchd )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Anderten_lock_locking_time_lapse_animation_Anderten_Hannover_Germany.webm",
+          "query": "canal lock",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 75053657,
+          "kind": "video",
+          "user": "Sound, photo & video: Antti Makkonen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Paatela_Lock_of_the_Keitele_Canal.webm",
+          "query": "canal lock",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5515331,
+          "kind": "image",
+          "user": "User:J JMesserly",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Electricity_grid_schema-_lang-none.jpg",
+          "query": "power grid",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5515331,
+          "kind": "image",
+          "user": "User:J JMesserly",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Electricity_grid_schema-_lang-none.jpg",
+          "query": "power grid",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 68069146,
+          "kind": "video",
+          "user": "Z22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_Timelapse_from_Inside_a_Boat.webm",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 68069146,
+          "kind": "video",
+          "user": "Z22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_Timelapse_from_Inside_a_Boat.webm",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 68069146,
+          "kind": "video",
+          "user": "Z22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_Timelapse_from_Inside_a_Boat.webm",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 162515096,
+          "kind": "video",
+          "user": "Best Tech Nick 25",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Getriebemodell_3achsig_3dDruck,_TU_Wien,_BEST25.webm",
+          "query": "gear train",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 203837894,
+          "kind": "video",
+          "user": "Astra ( Alexander Mayorov )",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Verge_and_foliot_clock_-_full_mechanism_-_square.webm",
+          "query": "gear train",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 76479,
+          "kind": "video",
+          "user": "sergeyhopes",
+          "pageUrl": "https://pixabay.com/videos/id-76479/",
+          "query": "gear train",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 146300,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-146300/",
+          "query": "gear train",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18394226,
+          "kind": "image",
+          "user": "Phil McIntosh",
+          "pageUrl": "https://www.pexels.com/photo/illuminated-falkirk-wheel-18394226/",
+          "query": "Falkirk Wheel gondola boat rotation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18394226,
+          "kind": "image",
+          "user": "Phil McIntosh",
+          "pageUrl": "https://www.pexels.com/photo/illuminated-falkirk-wheel-18394226/",
+          "query": "Falkirk Wheel gondola boat rotation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18394226,
+          "kind": "image",
+          "user": "Phil McIntosh",
+          "pageUrl": "https://www.pexels.com/photo/illuminated-falkirk-wheel-18394226/",
+          "query": "Falkirk Wheel gondola boat rotation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18394226,
+          "kind": "image",
+          "user": "Phil McIntosh",
+          "pageUrl": "https://www.pexels.com/photo/illuminated-falkirk-wheel-18394226/",
+          "query": "Falkirk Wheel gondola boat rotation",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2159029,
+          "kind": "image",
+          "user": "dagrimshaw",
+          "pageUrl": "https://pixabay.com/photos/canal-lift-boat-transportation-2159029/",
+          "query": "Falkirk Wheel epicyclic gearing mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28679021,
+          "kind": "image",
+          "user": "Clément Proust",
+          "pageUrl": "https://www.pexels.com/photo/aerial-view-of-the-iconic-falkirk-wheel-in-scotland-28679021/",
+          "query": "Falkirk Wheel epicyclic gearing mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2159029,
+          "kind": "image",
+          "user": "dagrimshaw",
+          "pageUrl": "https://pixabay.com/photos/canal-lift-boat-transportation-2159029/",
+          "query": "Falkirk Wheel epicyclic gearing mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2159029,
+          "kind": "image",
+          "user": "dagrimshaw",
+          "pageUrl": "https://pixabay.com/photos/canal-lift-boat-transportation-2159029/",
+          "query": "Falkirk Wheel epicyclic gearing mechanism",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 31001130,
+          "kind": "video",
+          "user": "Frédéric BISSON from Rouen, France",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matique_de_la_pompe_Girodias_expos%C3%A9e_au_Centre_d%E2%80%99Histoire_Sociale_de_Haute-Normandie,_Expotec_103,_%C3%A0_Rouen.webm",
+          "query": "machine gears",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 4913309,
+          "kind": "image",
+          "user": "BernhardFalkinger",
+          "pageUrl": "https://pixabay.com/photos/gear-gears-mechanics-transmission-4913309/",
+          "query": "machine gears",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 31001130,
+          "kind": "video",
+          "user": "Frédéric BISSON from Rouen, France",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matique_de_la_pompe_Girodias_expos%C3%A9e_au_Centre_d%E2%80%99Histoire_Sociale_de_Haute-Normandie,_Expotec_103,_%C3%A0_Rouen.webm",
+          "query": "machine gears",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 898660,
+          "kind": "image",
+          "user": "ludex2014",
+          "pageUrl": "https://pixabay.com/photos/tube-steel-metal-stainless-steel-898660/",
+          "query": "steel tube",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 898660,
+          "kind": "image",
+          "user": "ludex2014",
+          "pageUrl": "https://pixabay.com/photos/tube-steel-metal-stainless-steel-898660/",
+          "query": "steel tube",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 88249969,
+          "kind": "video",
+          "user": "Luke081515",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Schachtschleuse_Unterhaupt_Torsequenz.webm",
+          "query": "canal gate",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 326916,
+          "kind": "image",
+          "user": "Bluesnap",
+          "pageUrl": "https://pixabay.com/photos/watergate-lock-water-canal-canal-326916/",
+          "query": "canal gate",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 740259,
+          "kind": "image",
+          "user": "22612",
+          "pageUrl": "https://pixabay.com/photos/people-faces-man-women-eyes-head-740259/",
+          "query": "tourist crowd",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 740259,
+          "kind": "image",
+          "user": "22612",
+          "pageUrl": "https://pixabay.com/photos/people-faces-man-women-eyes-head-740259/",
+          "query": "tourist crowd",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 740259,
+          "kind": "image",
+          "user": "22612",
+          "pageUrl": "https://pixabay.com/photos/people-faces-man-women-eyes-head-740259/",
+          "query": "tourist crowd",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 740259,
+          "kind": "image",
+          "user": "22612",
+          "pageUrl": "https://pixabay.com/photos/people-faces-man-women-eyes-head-740259/",
+          "query": "tourist crowd",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1314862,
+          "kind": "image",
+          "user": "czu_czu_PL",
+          "pageUrl": "https://pixabay.com/photos/falkirk-wheel-rotary-elevator-lock-1314862/",
+          "query": "Falkirk Wheel rotating boat lift caisson",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 192167911,
+          "kind": "image",
+          "user": "Steve Knight",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_(55274731650).jpg",
+          "query": "Falkirk Wheel rotating boat",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 192167913,
+          "kind": "image",
+          "user": "Steve Knight",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_(55273420312).jpg",
+          "query": "Falkirk Wheel rotating boat",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 192167914,
+          "kind": "image",
+          "user": "Steve Knight",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Falkirk_Wheel_(55274731670).jpg",
+          "query": "Falkirk Wheel rotating boat",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 105687,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-105687/",
+          "query": "electric kettle",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 105688,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-105688/",
+          "query": "electric kettle",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 233902,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-233902/",
+          "query": "electric kettle",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 126512122,
+          "kind": "video",
+          "user": "Steven Pavlov",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2022-12-08,_212th_Way_SE_Bridge_over_the_Green_River_,_Auburn,_Washington,_video1.webm",
+          "query": "bridge",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 126512137,
+          "kind": "video",
+          "user": "Steven Pavlov",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2022-12-08,_212th_Way_SE_Bridge_over_the_Green_River_,_Auburn,_Washington,_video2.webm",
+          "query": "bridge",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 126512145,
+          "kind": "video",
+          "user": "Steven Pavlov",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2022-12-08,_212th_Way_SE_Bridge_over_the_Green_River_,_Auburn,_Washington,_video3.webm",
+          "query": "bridge",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why the Falkirk Wheel Needs the Power of Just One Kettle - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How the Falkirk Wheel Lifts Boats 79 Feet Using Almost No Energy",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Scotland Replaced 11 Locks With a Massive Rotating Boat Lift",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
             "noun"
           ]
         }
