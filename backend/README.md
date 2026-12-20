@@ -147,7 +147,7 @@ video is already live.
 `src/lib/freeVisuals.js` picks them and `src/lib/stock.js` searches.
 
 1. The model names each scene's subject and writes search terms for it.
-2. TeslaTravel and History Unearthed search for video first, then photos, on
+2. TeslaTravel and History Uncovered search for video first, then photos, on
    Wikimedia Commons, Openverse, Pexels, Pixabay, and NASA.
 3. Storytime uses illustrations only, and never NASA or stock video.
 4. Scans, PDFs, locator maps, AI-generated files, and pictures that are too
@@ -170,8 +170,8 @@ those licenses need go in the video description.
 | Channel | Schedule (UTC) |
 |---|---|
 | `channel1` TeslaTravel, surprising facts | Short daily at 14:00 and 22:00. Long Mon, Wed, Fri at 17:00 |
-| `channel2` Storytime Fables, toddlers | Short daily at 13:00. Long Wed, Sat, Sun at 14:00 |
-| `channel3` History Unearthed, documentaries | Long Tue/Thu/Sat at 16:00. Short daily at 19:00 |
+| `channel2` Rainbow Little Learners, toddlers | Short daily at 13:00. Long Wed, Sat, Sun at 14:00 |
+| `channel3` History Uncovered, documentaries | Long Tue/Thu/Sat at 16:00. Short daily at 19:00 |
 
 | Field | Meaning |
 |---|---|
@@ -206,7 +206,7 @@ On the first of each month `pool-refresh.yml` writes new topic ideas to
 `data/pending-pool-<channel>.json`. They are not used until someone copies them
 into `topicPool`.
 
-### History Unearthed
+### History Uncovered
 
 This channel is built for long videos of about 11 minutes, because long videos
 earn more than Shorts and can carry mid-roll ads past 8 minutes. Its Shorts

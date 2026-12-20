@@ -11,6 +11,11 @@ const fps = 24,
     .readFileSync(id + '.txt', 'utf8')
     .trim()
     .split('\n');
+const channelName = JSON.parse(
+  fs.readFileSync(new URL('../../config/channels.json', import.meta.url), 'utf8'),
+).channels.find(channel => channel.id === id).name;
+const brand = channelName.toUpperCase()
+  .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const ink = '#10243a',
   white = '#fff9ea',
   gold = '#ffcc59',
@@ -341,7 +346,7 @@ for (const [i, l] of lines.entries()) {
     const p = j / count,
       t = frames / fps,
       c = kids ? ink : gold;
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280">${rect(0, 0, 720, 1280, kids ? '#c4f2ff' : space ? '#081630' : '#122535')}${kids ? '' : stars}${kids ? train(i, p, t) : space ? orbit(i, p, t) : ancient(i, p, t)}${txt(347, 133, kids ? 'STORYTIME FABLES' : space ? 'TESLA TRAVEL' : 'HISTORY UNEARTHED', 24, c)}${txt(348, 228, titles[i], titles[i].length > 15 ? 49 : 59, kids ? ink : white)}${kids ? rect(0, 880, 720, 400, '#ffe7b0') : ''}${caption(l)}${rect(65, 1140, (550 * (i + p)) / lines.length, 6, kids ? '#0786ad' : gold, 3)}</svg>`;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280">${rect(0, 0, 720, 1280, kids ? '#c4f2ff' : space ? '#081630' : '#122535')}${kids ? '' : stars}${kids ? train(i, p, t) : space ? orbit(i, p, t) : ancient(i, p, t)}${txt(347, 133, brand, 24, c)}${txt(348, 228, titles[i], titles[i].length > 15 ? 49 : 59, kids ? ink : white)}${kids ? rect(0, 880, 720, 400, '#ffe7b0') : ''}${caption(l)}${rect(65, 1140, (550 * (i + p)) / lines.length, 6, kids ? '#0786ad' : gold, 3)}</svg>`;
     const frame = sharp(Buffer.from(svg)).removeAlpha();
     if (i === 2 && j === 1)
       await frame
