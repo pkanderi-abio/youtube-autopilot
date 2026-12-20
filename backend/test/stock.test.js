@@ -323,6 +323,54 @@ describe('free stock', () => {
     assert.ok(hits.some((h) => h.kind === 'image'), 'must keep stills alongside videos');
   });
 
+  it('searches safe video clips for kids and ranks moving clips above clipart', async () => {
+    process.env.PIXABAY_API_KEY = 'pix';
+    const fetchImpl = async (url) => {
+      const target = String(url);
+      if (target.includes('pixabay.com/api/videos')) {
+        return {
+          ok: true,
+          json: async () => ({
+            hits: [{
+              id: 700,
+              tags: 'yellow rubber duck water',
+              pageURL: 'https://pixabay.com/v/700',
+              user: 'VidMaker',
+              videos: { medium: { url: 'https://cdn.pixabay.com/duck.mp4', width: 1080, height: 1920 } }
+            }]
+          })
+        };
+      }
+      if (target.includes('pixabay.com/api/')) {
+        return {
+          ok: true,
+          json: async () => ({
+            hits: [{
+              id: 701,
+              tags: 'duck clipart vector',
+              largeImageURL: 'https://pixabay.example/duck-clipart.png',
+              pageURL: 'https://pixabay.com/duck-701',
+              user: 'OpenClipart-Vectors',
+              imageWidth: 1200,
+              imageHeight: 1200
+            }]
+          })
+        };
+      }
+      return { ok: true, json: async () => ({ results: [], query: { pages: {} }, collection: { items: [] }, hits: [], videos: [] }) };
+    };
+    const hits = await searchForShot({
+      queries: ['rubber duck', 'duck', 'duck clipart'],
+      entity: 'duck',
+      kids: true,
+      vertical: true,
+      limit: 4,
+      fetchImpl
+    });
+    assert.equal(hits[0].kind, 'video');
+    assert.equal(hits[0].id, 700);
+  });
+
   it('splits a long scene into moving shots that add up, on sentence boundaries', () => {
     const shots = planShots('The window has a tiny hole. It keeps the cabin pressure even.', 9);
     assert.ok(shots.length >= 2);

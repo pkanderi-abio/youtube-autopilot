@@ -165,13 +165,13 @@ export function salvageKeywordRows(raw) {
 
 function keywordPrompt(rows, script, kids) {
   return `
-${kids ? `For each scene name the one concrete animal or everyday object a toddler would point at, in one or two ordinary words (e.g. "mouse", "cheese", "lamb", "boat", "spider", "star", "bowl", "spoon", "kitten", "umbrella").
+${kids ? `For each scene name the concrete animal or everyday object shown in THAT specific scene's narration/visual, in one or two ordinary words (e.g. "duck", "bubbles", "bathtub", "boat", "lamb", "stars", "rainbow", "kitten").
+Vary the subjects across scenes to match each line (e.g. scene 1 "boat", scene 2 "river", scene 3 "rubber duck", scene 4 "soap bubbles") instead of repeating the exact same noun for every scene.
 NEVER use a material, color, or vague adjective alone (never "wooden", "ceramic", "plastic", "shiny", "tiny", "toy").
-Use the rhyme's own word. Do not swap it for a rare synonym, and do not avoid a short everyday word.
 Do not add style words such as cartoon, pastel, shiny, cute, or friendly, and do not name the camera.
-queries[0] is that object alone (add a color only if the scene literally teaches that color).
-queries[1] is the object alone.
-queries[2] is the object plus the word clipart.
+queries[0] is that scene's concrete subject (add a color only if the scene literally teaches that color).
+queries[1] is the subject alone.
+queries[2] is the subject plus the word illustration.
 No people, no scary subjects, no text in the picture.` : `For each scene name the subject the picture must show, then write search queries.
 The entity is a place, vehicle, machine, or part, such as "Baarle-Nassau", "Falkirk Wheel", "aircraft carrier", or "tailhook". Never a vague word like door, building, street, view, or scene.
 The first two queries must include that entity. The third is a shorter fallback that still names the entity.

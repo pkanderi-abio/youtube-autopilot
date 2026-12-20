@@ -400,7 +400,7 @@ export async function searchIllustrations(query, {
   const { pexels, pixabay } = stockKeys();
   const hits = [];
   const orientation = vertical ? 'vertical' : 'horizontal';
-  const imageTypes = kids ? ['illustration', 'vector'] : ['photo'];
+  const imageTypes = kids ? ['illustration', 'photo'] : ['photo'];
   if (pixabay && allowPixabay) {
     for (const imageType of imageTypes) {
       try {
@@ -409,6 +409,15 @@ export async function searchIllustrations(query, {
         hits.push(...normalizePixabayImages(payload));
       } catch (error) {
         warnSearch(`pixabay ${imageType} search`, error);
+      }
+    }
+    if (kids && hits.length < 4) {
+      try {
+        const url = `${PIXABAY}/?key=${encodeURIComponent(pixabay)}&q=${encodeURIComponent(query)}&image_type=vector&orientation=${orientation}&safesearch=true&per_page=8`;
+        const payload = await getJson(url, {}, fetchImpl);
+        hits.push(...normalizePixabayImages(payload));
+      } catch (error) {
+        warnSearch(`pixabay vector search`, error);
       }
     }
   }
@@ -613,11 +622,12 @@ function rankPool(pool, limit, sceneQuery, kids = false) {
     const base = (Number(hit.sceneScore) || 0) + actionBias(sceneQuery || hit.query, hit);
     if (!kids) return base;
     const title = `${hit.title || ''} ${hit.categories || ''}`.toLowerCase();
+    const video = hit.kind === 'video' ? 0.6 : 0;
     const illustration = /\billustration\b/.test(title) ? 0.35 : 0;
     const clip = /clip\s?art|clipart/.test(title) ? 0.2 : 0;
     const cartoon = /\bcartoon\b/.test(title) ? 0.2 : 0;
     const iconUser = /openclipart|clker-free-vector/.test(String(hit.user || '').toLowerCase()) ? -0.25 : 0;
-    return base + illustration + clip + cartoon + iconUser;
+    return base + video + illustration + clip + cartoon + iconUser;
   };
   const byRank = (a, b) => rank(b) - rank(a)
     || Number(b.kind === 'video') - Number(a.kind === 'video')
@@ -684,7 +694,16 @@ export async function searchForShot({
       warnSearch(`category video search`, error);
     }
   }
-  if (!kids) {
+  if (kids) {
+    // Toddlers respond far better to real moving clips (rubber ducks, bubbles,
+    // animals, boats) than static clipart alone. Use curated Pexels/Pixabay safe search.
+    for (const [qi, query] of list.slice(0, 2).entries()) {
+      if (filled() || pool.length >= limit) break;
+      await addFrom([
+        () => searchVideos(query, { vertical, pexels: qi === 0 && pool.length < limit, fetchImpl })
+      ], query, 'video search');
+    }
+  } else {
     for (const [qi, query] of list.entries()) {
       if (filled() || pool.length >= limit) break;
       await addFrom([

@@ -71,7 +71,7 @@ async function renderMusicBed(musicPath, seconds, out) {
   await ffmpeg([
     '-stream_loop', '-1', '-i', musicPath,
     '-t', duration,
-    '-af', 'loudnorm=I=-24:TP=-3:LRA=11,lowpass=f=4500',
+    '-af', 'loudnorm=I=-24:TP=-3:LRA=11,lowpass=f=2200,aecho=0.8:0.7:35:0.2',
     '-ar', '44100', '-ac', '1',
     '-c:a', 'aac', '-b:a', '128k', out
   ]);
@@ -98,7 +98,7 @@ export async function mixVoiceWithBed({ voicePath, outPath, duration, cuts, bed,
     : path.join(work, `bed-${bed.id}.m4a`);
   if (music?.path) await renderMusicBed(music.path, duration, pad);
   else await renderPad(bed, duration, pad);
-  const bedGain = music?.path ? '0.35' : '0.16';
+  const bedGain = music?.path ? '0.24' : '0.16';
   const args = ['-i', voicePath, '-i', pad];
   const filters = [`[1:a]volume=${bedGain}[bed]`, '[0:a]asplit=2[dry][sc]', '[bed][sc]sidechaincompress=threshold=0.02:ratio=12:attack=12:release=420[duck]'];
   const mixInputs = ['[dry]', '[duck]'];
