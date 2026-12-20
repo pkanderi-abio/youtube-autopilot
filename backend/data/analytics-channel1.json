@@ -1,32 +1,6 @@
 {
-  "fetchedAt": "2026-12-19T11:16:14.038Z",
+  "fetchedAt": "2026-12-20T11:25:34.823Z",
   "videos": [
-    {
-      "url": "https://youtu.be/jcptgY3lcxw",
-      "title": "The Hotel Built Entirely From Salt",
-      "format": "short",
-      "publishedAt": "2026-08-22T22:25:09.131Z",
-      "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "pillar": null,
-      "viewCount": 470,
-      "likeCount": 5,
-      "commentCount": 0,
-      "viewsAt7d": 470,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
-    },
-    {
-      "url": "https://youtu.be/XyYe_cKHBPA",
-      "title": "209 Decibels: Saturn V Rocket Launch Captures Loudest Sound Ever Recorded",
-      "format": "short",
-      "publishedAt": "2026-08-23T14:27:14.155Z",
-      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "pillar": null,
-      "viewCount": 1493,
-      "likeCount": 29,
-      "commentCount": 2,
-      "viewsAt7d": 1482,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
-    },
     {
       "url": "https://youtu.be/_WtghY58HqQ",
       "title": "Mauritius' Hidden 650-Foot Underwater Waterfall",
@@ -37,8 +11,8 @@
       "viewCount": 14,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 14,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Up9XAnbAiYk",
@@ -50,8 +24,8 @@
       "viewCount": 178,
       "likeCount": 3,
       "commentCount": 0,
-      "viewsAt7d": 178,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/4TS1-Xtw4cQ",
@@ -63,8 +37,8 @@
       "viewCount": 12,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 9,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/h0_nquMlFWQ",
@@ -76,8 +50,8 @@
       "viewCount": 135,
       "likeCount": 4,
       "commentCount": 0,
-      "viewsAt7d": 135,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/9PMh9bbq3p8",
@@ -89,8 +63,8 @@
       "viewCount": 80,
       "likeCount": 6,
       "commentCount": 0,
-      "viewsAt7d": 79,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/1KuNelZOMOE",
@@ -102,8 +76,8 @@
       "viewCount": 1195,
       "likeCount": 28,
       "commentCount": 1,
-      "viewsAt7d": 1195,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/lJamhjgwxUQ",
@@ -115,8 +89,8 @@
       "viewCount": 1085,
       "likeCount": 18,
       "commentCount": 0,
-      "viewsAt7d": 1085,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/-erCx_8wQYE",
@@ -128,8 +102,8 @@
       "viewCount": 10,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 10,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/O1RtiTbpPYk",
@@ -141,8 +115,8 @@
       "viewCount": 290,
       "likeCount": 5,
       "commentCount": 0,
-      "viewsAt7d": 289,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/CXbrsXZRjpQ",
@@ -154,8 +128,8 @@
       "viewCount": 78,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 78,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RiXVFgHuWbQ",
@@ -167,8 +141,8 @@
       "viewCount": 1052,
       "likeCount": 10,
       "commentCount": 0,
-      "viewsAt7d": 1050,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/vfOlHOv6K1M",
@@ -180,8 +154,8 @@
       "viewCount": 1129,
       "likeCount": 32,
       "commentCount": 0,
-      "viewsAt7d": 1129,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/_g783tOKHEE",
@@ -193,8 +167,8 @@
       "viewCount": 850,
       "likeCount": 24,
       "commentCount": 1,
-      "viewsAt7d": 850,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/V2fmIigZe-4",
@@ -206,8 +180,8 @@
       "viewCount": 270,
       "likeCount": 9,
       "commentCount": 0,
-      "viewsAt7d": 270,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/5JJOZHBQB8Q",
@@ -219,8 +193,8 @@
       "viewCount": 195,
       "likeCount": 7,
       "commentCount": 0,
-      "viewsAt7d": 194,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/D3F7ynTAF7E",
@@ -232,8 +206,8 @@
       "viewCount": 20,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 20,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/BvEPz8egcyA",
@@ -245,8 +219,8 @@
       "viewCount": 355,
       "likeCount": 10,
       "commentCount": 0,
-      "viewsAt7d": 355,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/LHugW6QTniA",
@@ -255,11 +229,11 @@
       "publishedAt": "2026-09-01T17:44:15.358Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
       "pillar": null,
-      "viewCount": 986,
+      "viewCount": 987,
       "likeCount": 22,
       "commentCount": 0,
-      "viewsAt7d": 986,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/St7Dnsok34g",
@@ -271,8 +245,8 @@
       "viewCount": 1045,
       "likeCount": 24,
       "commentCount": 2,
-      "viewsAt7d": 1040,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/EuxpGx6uJfk",
@@ -284,8 +258,8 @@
       "viewCount": 1127,
       "likeCount": 51,
       "commentCount": 1,
-      "viewsAt7d": 1127,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/fySNyH4NcAI",
@@ -297,8 +271,8 @@
       "viewCount": 5,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 5,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/LrYPvxWozUs",
@@ -310,8 +284,8 @@
       "viewCount": 1088,
       "likeCount": 28,
       "commentCount": 1,
-      "viewsAt7d": 1088,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/eUCL-30cy-c",
@@ -323,8 +297,8 @@
       "viewCount": 983,
       "likeCount": 16,
       "commentCount": 1,
-      "viewsAt7d": 983,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RKguOc0_69g",
@@ -336,8 +310,8 @@
       "viewCount": 1191,
       "likeCount": 14,
       "commentCount": 1,
-      "viewsAt7d": 1189,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/JXDtcyN_2zc",
@@ -388,8 +362,8 @@
       "viewCount": 383,
       "likeCount": 5,
       "commentCount": 1,
-      "viewsAt7d": 383,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Zbzl_2-CQOM",
@@ -453,8 +427,8 @@
       "viewCount": 169,
       "likeCount": 3,
       "commentCount": null,
-      "viewsAt7d": 168,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/9d3XWgu5vJI",
@@ -466,8 +440,8 @@
       "viewCount": 1064,
       "likeCount": 19,
       "commentCount": 2,
-      "viewsAt7d": 1064,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/L8ERN8-ar54",
@@ -479,8 +453,8 @@
       "viewCount": 1158,
       "likeCount": 27,
       "commentCount": 1,
-      "viewsAt7d": 1157,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/UwA8vG9Z1Xw",
@@ -492,8 +466,8 @@
       "viewCount": 8,
       "likeCount": 1,
       "commentCount": null,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/eB0IPcSFBGE",
@@ -505,8 +479,8 @@
       "viewCount": 991,
       "likeCount": 16,
       "commentCount": null,
-      "viewsAt7d": 991,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/ifL5KpvhpkY",
@@ -515,11 +489,11 @@
       "publishedAt": "2026-09-12T16:49:40.336Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 76,
+      "viewCount": 77,
       "likeCount": 2,
       "commentCount": null,
-      "viewsAt7d": 73,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/qiTmDZj3Xzc",
@@ -531,8 +505,8 @@
       "viewCount": 102,
       "likeCount": 1,
       "commentCount": null,
-      "viewsAt7d": 102,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/2Uz45U4ERYM",
@@ -544,8 +518,8 @@
       "viewCount": 68,
       "likeCount": 1,
       "commentCount": null,
-      "viewsAt7d": 68,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/hx1lv0OgqJQ",
@@ -1012,8 +986,8 @@
       "viewCount": 1169,
       "likeCount": 10,
       "commentCount": null,
-      "viewsAt7d": 1169,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RsmvI-z3eTA",
@@ -1025,8 +999,8 @@
       "viewCount": 31,
       "likeCount": 1,
       "commentCount": null,
-      "viewsAt7d": 31,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/34z9OkP3aNY",
@@ -1038,8 +1012,8 @@
       "viewCount": 1079,
       "likeCount": 7,
       "commentCount": 0,
-      "viewsAt7d": 1078,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/JKmRePqLZHY",
@@ -1051,8 +1025,8 @@
       "viewCount": 1106,
       "likeCount": 11,
       "commentCount": 0,
-      "viewsAt7d": 1106,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/hvXKgFjOzk8",
@@ -1064,8 +1038,8 @@
       "viewCount": 162,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 161,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/vhIuhF5W-J8",
@@ -1077,8 +1051,8 @@
       "viewCount": 121,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 121,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RNOU5XYkSuQ",
@@ -1090,8 +1064,8 @@
       "viewCount": 8,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/4-HCqGueTjQ",
@@ -1103,8 +1077,8 @@
       "viewCount": 55,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 55,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/VNj43m7F6oI",
@@ -1116,8 +1090,8 @@
       "viewCount": 151,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 151,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/lCzBUfQFOc8",
@@ -1129,8 +1103,8 @@
       "viewCount": 141,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 140,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/CW95xAbsiGo",
@@ -1142,8 +1116,8 @@
       "viewCount": 42,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 42,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/t_ECjh6qric",
@@ -1155,8 +1129,8 @@
       "viewCount": 184,
       "likeCount": 4,
       "commentCount": 0,
-      "viewsAt7d": 184,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/YrqewA6w6IY",
@@ -1168,8 +1142,8 @@
       "viewCount": 2,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/0Qcx8q6i5J8",
@@ -1181,8 +1155,8 @@
       "viewCount": 29,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 29,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/5B32l0Nrn-8",
@@ -1194,8 +1168,8 @@
       "viewCount": 39,
       "likeCount": 3,
       "commentCount": 0,
-      "viewsAt7d": 39,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/0hDpnFNhbC8",
@@ -1207,8 +1181,8 @@
       "viewCount": 114,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 114,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/UDflTUMOxGM",
@@ -1220,8 +1194,8 @@
       "viewCount": 35,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 35,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/VEBKDU5D-NA",
@@ -1233,8 +1207,8 @@
       "viewCount": 31,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 31,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/DeM0IetBDis",
@@ -1246,8 +1220,8 @@
       "viewCount": 930,
       "likeCount": 10,
       "commentCount": 0,
-      "viewsAt7d": 930,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Kf4xjT5X4ZA",
@@ -1259,8 +1233,8 @@
       "viewCount": 134,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 132,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/NZHkp2abE5M",
@@ -1272,8 +1246,8 @@
       "viewCount": 32,
       "likeCount": 3,
       "commentCount": 0,
-      "viewsAt7d": 32,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/jQ67UakM2XM",
@@ -1285,8 +1259,8 @@
       "viewCount": 17,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 17,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/H94K0b_JvAk",
@@ -1298,8 +1272,8 @@
       "viewCount": 8,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/j48tiEhbPzs",
@@ -1311,8 +1285,8 @@
       "viewCount": 11,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 11,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/pF2bdoMYL2k",
@@ -1324,8 +1298,8 @@
       "viewCount": 30,
       "likeCount": 4,
       "commentCount": 1,
-      "viewsAt7d": 30,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Q3phYgHdnfw",
@@ -1337,8 +1311,8 @@
       "viewCount": 19,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 19,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/YVi-V12CBPE",
@@ -1350,8 +1324,8 @@
       "viewCount": 237,
       "likeCount": 8,
       "commentCount": 0,
-      "viewsAt7d": 237,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/rvHxEP7Uzdo",
@@ -1363,8 +1337,8 @@
       "viewCount": 3,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/o6q4yOuaZMI",
@@ -1376,8 +1350,8 @@
       "viewCount": 10,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 10,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/baprckTSyTw",
@@ -1389,8 +1363,8 @@
       "viewCount": 7,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 7,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/JAPU_kLhwTk",
@@ -1402,8 +1376,8 @@
       "viewCount": 8,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/X1FmYfdN13M",
@@ -1415,8 +1389,8 @@
       "viewCount": 2,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/AT2qLxcgyiM",
@@ -1428,8 +1402,8 @@
       "viewCount": 46,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 46,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/B0Oy4qam_4Y",
@@ -1441,8 +1415,8 @@
       "viewCount": 31,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 29,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/1rWEYjo_5hQ",
@@ -1454,8 +1428,8 @@
       "viewCount": 25,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 25,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/UKLqmZcbtpY",
@@ -1467,8 +1441,8 @@
       "viewCount": 6,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 6,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/hMPvewDVdR8",
@@ -1480,8 +1454,8 @@
       "viewCount": 8,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/KmIUtXo1VxM",
@@ -1493,8 +1467,8 @@
       "viewCount": 15,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 15,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/8OlzBVglmsE",
@@ -1506,8 +1480,8 @@
       "viewCount": 3,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/BpQhMEH97oU",
@@ -1519,8 +1493,8 @@
       "viewCount": 65,
       "likeCount": 4,
       "commentCount": 0,
-      "viewsAt7d": 65,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/7h2ueoDe1EM",
@@ -1532,8 +1506,8 @@
       "viewCount": 41,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 41,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/O5AUVdAh_dI",
@@ -1545,8 +1519,8 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/L0N1sLeHOHg",
@@ -1558,8 +1532,8 @@
       "viewCount": 225,
       "likeCount": 9,
       "commentCount": 0,
-      "viewsAt7d": 225,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/pah30bYSb_g",
@@ -1571,8 +1545,8 @@
       "viewCount": 128,
       "likeCount": 11,
       "commentCount": 0,
-      "viewsAt7d": 128,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/vGKsSY1-6f8",
@@ -1584,8 +1558,8 @@
       "viewCount": 614,
       "likeCount": 22,
       "commentCount": 1,
-      "viewsAt7d": 614,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/AIgMb6kuenc",
@@ -1597,8 +1571,8 @@
       "viewCount": 11,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 11,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/U21Q8Rg-O3E",
@@ -1610,8 +1584,8 @@
       "viewCount": 34,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 34,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/TG1keCSeqOw",
@@ -1623,8 +1597,8 @@
       "viewCount": 74,
       "likeCount": 6,
       "commentCount": 0,
-      "viewsAt7d": 74,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/fDhkzCu3-VI",
@@ -1636,8 +1610,8 @@
       "viewCount": 95,
       "likeCount": 7,
       "commentCount": 0,
-      "viewsAt7d": 95,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/jFTg51Shxo8",
@@ -1649,8 +1623,8 @@
       "viewCount": 237,
       "likeCount": 3,
       "commentCount": 0,
-      "viewsAt7d": 237,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/KjLmOh-inEA",
@@ -1662,8 +1636,8 @@
       "viewCount": 16,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 16,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/md4oEa2jWJ0",
@@ -1675,8 +1649,8 @@
       "viewCount": 6,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 6,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RGNUaw0T6lw",
@@ -1688,8 +1662,8 @@
       "viewCount": 32,
       "likeCount": 3,
       "commentCount": 0,
-      "viewsAt7d": 32,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/ewa06grMSTc",
@@ -1701,8 +1675,8 @@
       "viewCount": 89,
       "likeCount": 4,
       "commentCount": 0,
-      "viewsAt7d": 89,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/g6RJCCkM7zw",
@@ -1711,11 +1685,11 @@
       "publishedAt": "2026-11-09T23:17:46.084Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
       "pillar": null,
-      "viewCount": 51,
+      "viewCount": 54,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 49,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/N0X1WEoVIQM",
@@ -1727,8 +1701,8 @@
       "viewCount": 8,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/gDrcwCFVUcM",
@@ -1740,8 +1714,8 @@
       "viewCount": 84,
       "likeCount": 7,
       "commentCount": 1,
-      "viewsAt7d": 84,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/_mL-O3_CRYY",
@@ -1753,8 +1727,8 @@
       "viewCount": 47,
       "likeCount": 4,
       "commentCount": 0,
-      "viewsAt7d": 47,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/uuXsinP2FXw",
@@ -1766,8 +1740,8 @@
       "viewCount": 105,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 105,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/NQwucrIjmF4",
@@ -1779,8 +1753,8 @@
       "viewCount": 21,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 21,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/lepU8__1BMI",
@@ -1792,8 +1766,8 @@
       "viewCount": 17,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 17,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/7JzFSlH3dxc",
@@ -1805,8 +1779,8 @@
       "viewCount": 18,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 18,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/UcKIoBEoHo0",
@@ -1818,8 +1792,8 @@
       "viewCount": 31,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 31,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/CiX422_pluU",
@@ -1831,8 +1805,8 @@
       "viewCount": 16,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 16,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/PCzhK7txxY4",
@@ -1844,8 +1818,8 @@
       "viewCount": 621,
       "likeCount": 14,
       "commentCount": 0,
-      "viewsAt7d": 621,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/y3y6vdxdWTY",
@@ -1857,8 +1831,8 @@
       "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 7,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/chWSKWNQUjs",
@@ -1870,8 +1844,8 @@
       "viewCount": 35,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 35,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/JJAJq0EE19k",
@@ -1883,8 +1857,8 @@
       "viewCount": 54,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 53,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/1wRl4UeR86c",
@@ -1896,8 +1870,8 @@
       "viewCount": 10,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 10,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/PkzPi-a2BYE",
@@ -1909,8 +1883,8 @@
       "viewCount": 91,
       "likeCount": 6,
       "commentCount": 0,
-      "viewsAt7d": 91,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/om763n3WEpo",
@@ -1922,8 +1896,8 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/PGs3Koyye4U",
@@ -1935,8 +1909,8 @@
       "viewCount": 18,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 18,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/zK7NaJiUgD0",
@@ -1948,8 +1922,8 @@
       "viewCount": 8,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/M5KbI7Ehrao",
@@ -1961,8 +1935,8 @@
       "viewCount": 34,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 34,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/CGbwkUn1lro",
@@ -1974,8 +1948,8 @@
       "viewCount": 10,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 5,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/KWIkgf5GUmA",
@@ -1987,8 +1961,8 @@
       "viewCount": 36,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 36,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RrH3gLRXJmI",
@@ -2000,8 +1974,8 @@
       "viewCount": 16,
       "likeCount": 3,
       "commentCount": 0,
-      "viewsAt7d": 16,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/hb7lue9UOkM",
@@ -2013,8 +1987,8 @@
       "viewCount": 1150,
       "likeCount": 33,
       "commentCount": 2,
-      "viewsAt7d": 1139,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/boP6cQW_ifY",
@@ -2026,8 +2000,8 @@
       "viewCount": 9,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 9,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/c6qhp5vHuhc",
@@ -2036,11 +2010,11 @@
       "publishedAt": "2026-11-28T20:36:39.242Z",
       "sourcePoolItem": "The Train Route With No Roads for 1,700 Miles",
       "pillar": null,
-      "viewCount": 144,
+      "viewCount": 145,
       "likeCount": 5,
       "commentCount": 0,
-      "viewsAt7d": 144,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/JbGUzQP7MOI",
@@ -2052,8 +2026,8 @@
       "viewCount": 143,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 143,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/QgvuZd9Xbfc",
@@ -2062,11 +2036,11 @@
       "publishedAt": "2026-11-29T02:50:12.159Z",
       "sourcePoolItem": "The Village Where Every House Is Painted the Same Color",
       "pillar": null,
-      "viewCount": 1053,
-      "likeCount": 39,
+      "viewCount": 1054,
+      "likeCount": 40,
       "commentCount": 1,
-      "viewsAt7d": 1053,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/oFSmXRYqse8",
@@ -2078,8 +2052,8 @@
       "viewCount": 104,
       "likeCount": 5,
       "commentCount": 0,
-      "viewsAt7d": 104,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/-76gbBnudyI",
@@ -2091,8 +2065,8 @@
       "viewCount": 46,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 46,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/dkQgfH2aeqo",
@@ -2104,8 +2078,8 @@
       "viewCount": 10,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 10,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/h9NU4mLAeUc",
@@ -2117,8 +2091,8 @@
       "viewCount": 38,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 36,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/BfeqNJ6cah4",
@@ -2130,8 +2104,8 @@
       "viewCount": 10,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 10,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/xOSRIEwA4Rc",
@@ -2143,8 +2117,8 @@
       "viewCount": 11,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 7,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/M9IyRq94O3U",
@@ -2156,8 +2130,8 @@
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:13.688Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/lAHOFc2y3Os",
@@ -2195,7 +2169,7 @@
       "viewCount": 83,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2208,7 +2182,7 @@
       "viewCount": 37,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2221,7 +2195,7 @@
       "viewCount": 40,
       "likeCount": 5,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2234,7 +2208,7 @@
       "viewCount": 30,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2247,7 +2221,7 @@
       "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2260,7 +2234,7 @@
       "viewCount": 17,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2273,7 +2247,7 @@
       "viewCount": 12,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2286,7 +2260,7 @@
       "viewCount": 12,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2296,10 +2270,10 @@
       "publishedAt": "2026-12-10T04:55:08.066Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
       "pillar": null,
-      "viewCount": 26,
+      "viewCount": 27,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2312,7 +2286,7 @@
       "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2325,7 +2299,7 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2338,7 +2312,7 @@
       "viewCount": 11,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2351,7 +2325,7 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2364,7 +2338,7 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2377,7 +2351,7 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2390,7 +2364,7 @@
       "viewCount": 5,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2403,7 +2377,7 @@
       "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2416,7 +2390,7 @@
       "viewCount": 6,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2429,7 +2403,7 @@
       "viewCount": 6,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2442,7 +2416,7 @@
       "viewCount": 5,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2452,10 +2426,10 @@
       "publishedAt": "2026-12-17T02:08:24.773Z",
       "sourcePoolItem": "Why Airplane Windows Have a Tiny Hole in Them",
       "pillar": "howItWorks",
-      "viewCount": 18,
+      "viewCount": 19,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2468,7 +2442,7 @@
       "viewCount": 5,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2481,7 +2455,7 @@
       "viewCount": 9,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2494,7 +2468,7 @@
       "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2507,7 +2481,7 @@
       "viewCount": 5,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2517,10 +2491,10 @@
       "publishedAt": "2026-12-18T06:02:52.319Z",
       "sourcePoolItem": "Monaco Is Smaller Than Central Park",
       "pillar": "tinyPlaces",
-      "viewCount": 14,
+      "viewCount": 20,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2543,7 +2517,7 @@
       "publishedAt": "2026-12-18T13:26:19.483Z",
       "sourcePoolItem": "What Would Happen to a Person at the Bottom of the Mariana Trench",
       "pillar": "whatIfBody",
-      "viewCount": 4,
+      "viewCount": 64,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2556,7 +2530,7 @@
       "publishedAt": "2026-12-18T17:17:09.564Z",
       "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
       "pillar": "tinyPlaces",
-      "viewCount": 6,
+      "viewCount": 14,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2569,7 +2543,7 @@
       "publishedAt": "2026-12-18T18:01:16.242Z",
       "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
       "pillar": "tinyPlaces",
-      "viewCount": 4,
+      "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2582,7 +2556,7 @@
       "publishedAt": "2026-12-18T18:35:36.159Z",
       "sourcePoolItem": "The Animal That Survived the Vacuum of Space",
       "pillar": "animalsSpace",
-      "viewCount": 0,
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2595,7 +2569,33 @@
       "publishedAt": "2026-12-18T21:18:07.804Z",
       "sourcePoolItem": "The Animal That Survived the Vacuum of Space",
       "pillar": "animalsSpace",
-      "viewCount": 1,
+      "viewCount": 3,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/WrD7sEVJ-Uo",
+      "title": "Why jungle vines are eating 30 hectares of steel and concrete",
+      "format": "short",
+      "publishedAt": "2026-12-20T00:19:22.707Z",
+      "sourcePoolItem": "The Abandoned Amusement Park Reclaimed by Nature",
+      "pillar": "extremeNature",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/EaciXeJwhcM",
+      "title": "Inside the 660-Ton Ball Saving Taipei 101 - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-20T01:30:32.714Z",
+      "sourcePoolItem": "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
+      "pillar": "howItWorks",
+      "viewCount": 6,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,

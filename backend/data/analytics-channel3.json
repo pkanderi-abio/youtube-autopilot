@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T11:16:16.256Z",
+  "fetchedAt": "2026-12-20T11:25:35.459Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -11,7 +11,7 @@
       "viewCount": 222,
       "likeCount": 10,
       "commentCount": 1,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
       "comments": [
         {
@@ -31,10 +31,10 @@
       "publishedAt": "2026-12-17T22:44:19.167Z",
       "sourcePoolItem": "Derinkuyu: The Underground City Carved Many Floors Deep",
       "pillar": "lostCities",
-      "viewCount": 931,
+      "viewCount": 933,
       "likeCount": 39,
       "commentCount": 1,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
       "comments": [
         {
@@ -54,16 +54,85 @@
       "publishedAt": "2026-12-18T05:01:22.084Z",
       "sourcePoolItem": "How the Hoover Dam's Concrete Was Cooled",
       "pillar": "modernMarvels",
-      "viewCount": 136,
+      "viewCount": 139,
       "likeCount": 4,
       "commentCount": 1,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
       "comments": [
         {
           "id": "UgyQW8h4BYj58l2LMHJ4AaABAg",
           "text": "Would you have trusted an untested cooling system to save the Hoover Dam?",
           "publishedAt": "2026-12-18T05:01:22Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/14lDlJwzvl0",
+      "title": "Inside the 1845 Franklin Expedition That Vanished in the Arctic",
+      "format": "long",
+      "publishedAt": "2026-12-19T18:01:25.308Z",
+      "sourcePoolItem": "The Lost Franklin Expedition and the Ships Found 170 Years Later",
+      "pillar": "expeditionsWrecks",
+      "viewCount": 1,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugw6xGYMZ-yCftqLU-94AaABAg",
+          "text": "Which detail of the Franklin expedition surprises you the most?",
+          "publishedAt": "2026-12-19T18:01:25Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/si3Rul9aTw8",
+      "title": "The 20,000 Pound Bounty That Solved the Longitude Problem",
+      "format": "long",
+      "publishedAt": "2026-12-19T19:55:58.926Z",
+      "sourcePoolItem": "The Clock That Solved the Longitude Problem",
+      "pillar": "inventionsTurningPoints",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyrxZk0mt7cD2NioFJ4AaABAg",
+          "text": "Would you have trusted your life to a mechanical watch on a wooden ship in 1761?",
+          "publishedAt": "2026-12-19T19:55:58Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/jErZAIu3154",
+      "title": "Marine Number Four: The Clock That Won the 20,000 Pound Bounty",
+      "format": "short",
+      "publishedAt": "2026-12-19T21:53:31.156Z",
+      "sourcePoolItem": "The Clock That Solved the Longitude Problem",
+      "pillar": "inventionsTurningPoints",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgypFblAkgKIl4QyIZh4AaABAg",
+          "text": "Would you have trusted an experimental clock to guide your ship across the ocean in the 1700s?",
+          "publishedAt": "2026-12-19T21:53:31Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
