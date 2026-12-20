@@ -156,7 +156,8 @@
     "Which Shape Can Fix the Little Train? A Wheel Puzzle for Toddlers",
     "The Alphabet Song: Colorful Letters with Animal Friends",
     "London Bridge Is Falling Down: Building a Toy Bridge",
-    "Mary Had a Little Lamb: Sunny Walk to School"
+    "Mary Had a Little Lamb: Sunny Walk to School",
+    "The Empty Side of the Bed"
   ],
   "videos": [
     {
@@ -5030,6 +5031,74 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Dot and the New Room | Bedtime Story for Kids",
+      "url": "https://youtu.be/K4J_rLhX7bo",
+      "format": "short",
+      "publishedAt": "2026-12-20T15:23:24.068Z",
+      "sourcePoolItem": "The Empty Side of the Bed",
+      "pillar": "bigDays",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
     }
   ]
 }
