@@ -5,7 +5,8 @@
     "How the Hoover Dam's Concrete Was Cooled",
     "The Lost Franklin Expedition and the Ships Found 170 Years Later",
     "The Clock That Solved the Longitude Problem",
-    "How the Great Pyramid Was Built Without Wheels or Iron Tools"
+    "How the Great Pyramid Was Built Without Wheels or Iron Tools",
+    "Cahokia: The Forgotten City on the Mississippi"
   ],
   "videos": [
     {
@@ -5210,6 +5211,1430 @@
         },
         {
           "title": "The physics trick behind Great Pyramid stone transport",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The 12th Century Mississippi City That Vanished Before Europe Arrived",
+      "url": "https://youtu.be/KnMBNEgFApE",
+      "format": "long",
+      "publishedAt": "2026-12-20T14:52:31.443Z",
+      "sourcePoolItem": "Cahokia: The Forgotten City on the Mississippi",
+      "pillar": "lostCities",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 216718,
+          "kind": "video",
+          "user": "Kililla",
+          "pageUrl": "https://pixabay.com/videos/id-216718/",
+          "query": "Mississippi River floodplains landscape aerial",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 35128546,
+          "kind": "image",
+          "user": "Gayinspandex",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Barge_Traffic_Eagle_Point_Locks_Mississippi_RiverDubuque_Iowa_(9).JPG",
+          "query": "Mississippi River",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 34028235,
+          "kind": "image",
+          "user": "W. R. Brink & Co.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_monks_mound_McAdams_1887.jpg",
+          "query": "Monks Mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 34028235,
+          "kind": "image",
+          "user": "W. R. Brink & Co.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_monks_mound_McAdams_1887.jpg",
+          "query": "Monks Mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 34028235,
+          "kind": "image",
+          "user": "W. R. Brink & Co.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_monks_mound_McAdams_1887.jpg",
+          "query": "Monks Mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 34028235,
+          "kind": "image",
+          "user": "W. R. Brink & Co.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_monks_mound_McAdams_1887.jpg",
+          "query": "Monks Mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 5833683,
+          "kind": "image",
+          "user": "trilemedia",
+          "pageUrl": "https://pixabay.com/photos/portrait-girl-asian-asian-girl-5833683/",
+          "query": "woven basket",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5833683,
+          "kind": "image",
+          "user": "trilemedia",
+          "pageUrl": "https://pixabay.com/photos/portrait-girl-asian-asian-girl-5833683/",
+          "query": "woven basket",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5833683,
+          "kind": "image",
+          "user": "trilemedia",
+          "pageUrl": "https://pixabay.com/photos/portrait-girl-asian-asian-girl-5833683/",
+          "query": "woven basket",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5833683,
+          "kind": "image",
+          "user": "trilemedia",
+          "pageUrl": "https://pixabay.com/photos/portrait-girl-asian-asian-girl-5833683/",
+          "query": "woven basket",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 56488208,
+          "kind": "image",
+          "user": "hakkun",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Between_the_Twin_Mounds_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 56488242,
+          "kind": "image",
+          "user": "hakkun",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Atop_Monk%27s_Mound_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 56488208,
+          "kind": "image",
+          "user": "hakkun",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Between_the_Twin_Mounds_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 84841594,
+          "kind": "image",
+          "user": "Flyover Hangover",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Birdman_tablet_Cahokia.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 179003890,
+          "kind": "image",
+          "user": "Antony-22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_2025e.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 179003892,
+          "kind": "image",
+          "user": "Antony-22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_2025f.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 19308,
+          "kind": "video",
+          "user": "Caravel-Productions",
+          "pageUrl": "https://pixabay.com/videos/id-19308/",
+          "query": "Mississippi River fertile floodplain landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 19308,
+          "kind": "video",
+          "user": "Caravel-Productions",
+          "pageUrl": "https://pixabay.com/videos/id-19308/",
+          "query": "Mississippi River fertile floodplain landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 19308,
+          "kind": "video",
+          "user": "Caravel-Productions",
+          "pageUrl": "https://pixabay.com/videos/id-19308/",
+          "query": "Mississippi River fertile floodplain landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 19308,
+          "kind": "video",
+          "user": "Caravel-Productions",
+          "pageUrl": "https://pixabay.com/videos/id-19308/",
+          "query": "Mississippi River fertile floodplain landscape",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 51369352,
+          "kind": "video",
+          "user": "NASA's Scientific Visualization Studio",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Rivers_of_the_Mississippi_Watershed.webm",
+          "query": "Mississippi River",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 122817416,
+          "kind": "video",
+          "user": "Missvain",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Crossing_over_the_Mississippi_on_the_California_Zephyr_-_June_2022_-_Sarah_Stierch.webm",
+          "query": "Mississippi River",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 164123304,
+          "kind": "video",
+          "user": "JPSS imagery: CSU/CIRA & NOAA/NESDIS",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Flooding_in_the_Lower_Mississippi_River_(CIRA_2025-02-17_-_nolabels_portrait).webm",
+          "query": "Mississippi River",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 165969031,
+          "kind": "video",
+          "user": "U.S. Fish and Wildlife Service - Midwest Region",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sheets_of_Ice_on_the_Mississippi_River_(15405314334).webm",
+          "query": "Mississippi River",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 43972054,
+          "kind": "image",
+          "user": "Project Apollo Archive",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AS09-21-3303_(21728244458).jpg",
+          "query": "Mississippi River",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 130888691,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_(3392559828).jpg",
+          "query": "Monks Mound",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 130888694,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_(3391748349).jpg",
+          "query": "Monks Mound",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 130888695,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_(3680443947).jpg",
+          "query": "Monks Mound",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53838000,
+          "kind": "image",
+          "user": "Christian Mandel",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53838000,
+          "kind": "image",
+          "user": "Christian Mandel",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53838000,
+          "kind": "image",
+          "user": "Christian Mandel",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53838000,
+          "kind": "image",
+          "user": "Christian Mandel",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 41858,
+          "kind": "video",
+          "user": "dlabiebrzy",
+          "pageUrl": "https://pixabay.com/videos/id-41858/",
+          "query": "Mississippi River ancient channel floodplains aerial",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 216722,
+          "kind": "video",
+          "user": "Kililla",
+          "pageUrl": "https://pixabay.com/videos/id-216722/",
+          "query": "Mississippi River ancient channel floodplains aerial",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39129489,
+          "kind": "video",
+          "user": "Sergey Guk",
+          "pageUrl": "https://www.pexels.com/video/tranquil-aerial-view-of-hungarian-river-landscape-39129489/",
+          "query": "Mississippi River ancient channel floodplains aerial",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39129495,
+          "kind": "video",
+          "user": "Sergey Guk",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-serene-hungarian-floodplains-39129495/",
+          "query": "Mississippi River ancient channel floodplains aerial",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 62512251,
+          "kind": "image",
+          "user": "j_m_d_imagery",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Approaching_Monks_Mound_at_Cahokia.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 62512253,
+          "kind": "image",
+          "user": "j_m_d_imagery",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Descending_Monks_Mound.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 72919318,
+          "kind": "image",
+          "user": "Steven Greenwell",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia-Monks-Mound.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 80295595,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Historic_Route_66_-_Family_at_Cahokia_Mounds_-_NARA_-_7719430.jpg",
+          "query": "Monks Mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 130888696,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_(3391748119).jpg",
+          "query": "Monks Mound",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 80294564,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Great_River_Road_-_An_Aerial_View_of_Monks_Mound_-_NARA_-_7718947.jpg",
+          "query": "Monks Mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 80295412,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Historic_National_Road_-_Cahokia_Mounds_Historical_Site_-_NARA_-_7719382.jpg",
+          "query": "Monks Mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 82753551,
+          "kind": "image",
+          "user": "Aemurray wustl",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Climb_in_Blue.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 82753552,
+          "kind": "image",
+          "user": "Aemurray wustl",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cresting_Cahokia.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 84841540,
+          "kind": "image",
+          "user": "Terry Robinson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_shot_Monks_Mound.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3523997,
+          "kind": "image",
+          "user": "Skubasteve834 at English Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Atop-monks-mound.JPG",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 56488253,
+          "kind": "image",
+          "user": "hakkun",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Descending_Monk%27s_Mound_-_panoramio.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 82753550,
+          "kind": "image",
+          "user": "Aemurray wustl",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Greening_Monks_Mound.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 130888682,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds,_top_of_Monk%27s_Mound_(3392562252).jpg",
+          "query": "Monks Mound",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 86176,
+          "kind": "video",
+          "user": "Kililla",
+          "pageUrl": "https://pixabay.com/videos/id-86176/",
+          "query": "Mississippi River floodplain wetlands landscape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38774226,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-lush-river-landscape-38774226/",
+          "query": "Mississippi River floodplain wetlands landscape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9906034,
+          "kind": "video",
+          "user": "Tom Fisk",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-the-mississippi-river-9906034/",
+          "query": "Mississippi River",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 36059,
+          "kind": "video",
+          "user": "minehart",
+          "pageUrl": "https://pixabay.com/videos/id-36059/",
+          "query": "Mississippi River",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 86176,
+          "kind": "video",
+          "user": "Kililla",
+          "pageUrl": "https://pixabay.com/videos/id-86176/",
+          "query": "Mississippi River floodplain wetlands landscape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29209197,
+          "kind": "video",
+          "user": "LayG Traveller",
+          "pageUrl": "https://www.pexels.com/video/exploring-ancient-khmer-temple-ruins-in-cambodia-29209197/",
+          "query": "ancient temple",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29104184,
+          "kind": "video",
+          "user": "LayG Traveller",
+          "pageUrl": "https://www.pexels.com/video/majestic-ancient-temple-ruins-in-cambodia-29104184/",
+          "query": "ancient temple",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29104222,
+          "kind": "video",
+          "user": "LayG Traveller",
+          "pageUrl": "https://www.pexels.com/video/ancient-khmer-temple-ruins-in-cambodia-29104222/",
+          "query": "ancient temple",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29209209,
+          "kind": "video",
+          "user": "LayG Traveller",
+          "pageUrl": "https://www.pexels.com/video/ancient-khmer-temple-ruins-in-siem-reap-29209209/",
+          "query": "ancient temple",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 6609874,
+          "kind": "image",
+          "user": "Rklawton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Cahokia_Courthouse.JPG",
+          "query": "cahokia",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 82753554,
+          "kind": "image",
+          "user": "Aemurray wustl",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Stairway_to_Heaven%3F_Cahokia_Mounds!.jpg",
+          "query": "cahokia",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 6609874,
+          "kind": "image",
+          "user": "Rklawton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Cahokia_Courthouse.JPG",
+          "query": "cahokia",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 6609874,
+          "kind": "image",
+          "user": "Rklawton",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Old_Cahokia_Courthouse.JPG",
+          "query": "cahokia",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 128186,
+          "kind": "video",
+          "user": "MRubs",
+          "pageUrl": "https://pixabay.com/videos/id-128186/",
+          "query": "corn maize plant",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 123288,
+          "kind": "video",
+          "user": "NickyPe",
+          "pageUrl": "https://pixabay.com/videos/id-123288/",
+          "query": "corn maize plant",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 86568,
+          "kind": "video",
+          "user": "Tolmachev_Alexander",
+          "pageUrl": "https://pixabay.com/videos/id-86568/",
+          "query": "corn maize plant",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 232602,
+          "kind": "video",
+          "user": "19168820",
+          "pageUrl": "https://pixabay.com/videos/id-232602/",
+          "query": "corn maize plant",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 15392324,
+          "kind": "image",
+          "user": "QuartierLatin1968",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Woodhenge_Cahokia_3998.jpg",
+          "query": "Cahokia woodhenge",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 21633518,
+          "kind": "image",
+          "user": "Caroline",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_in_2010.JPG",
+          "query": "Cahokia woodhenge",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 56488269,
+          "kind": "image",
+          "user": "hakkun",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Woodhenge_-_panoramio.jpg",
+          "query": "Cahokia woodhenge",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 95662070,
+          "kind": "image",
+          "user": "Julia King",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Woodhenge_at_dawn.png",
+          "query": "Cahokia woodhenge",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2153673,
+          "kind": "image",
+          "user": "Seaq68",
+          "pageUrl": "https://pixabay.com/photos/elbe-elbe-bank-flow-nature-tree-2153673/",
+          "query": "Mississippi floodplains landscape bottomlands",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 835166,
+          "kind": "image",
+          "user": "LubosHouska",
+          "pageUrl": "https://pixabay.com/photos/forest-luhy-floodplain-water-river-835166/",
+          "query": "Mississippi floodplains landscape bottomlands",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2867882,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/snail-whelk-shell-buccinum-undatum-2867882/",
+          "query": "lightning whelk shell bead copper sheet",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2867882,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/snail-whelk-shell-buccinum-undatum-2867882/",
+          "query": "lightning whelk shell bead copper sheet",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2867882,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/snail-whelk-shell-buccinum-undatum-2867882/",
+          "query": "lightning whelk shell bead copper sheet",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 210918,
+          "kind": "video",
+          "user": "Bergheimatfilm",
+          "pageUrl": "https://pixabay.com/videos/id-210918/",
+          "query": "Mississippi river confluence aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33775167,
+          "kind": "video",
+          "user": "Reggie A Brown",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-church-by-mississippi-river-33775167/",
+          "query": "Mississippi river confluence aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30988816,
+          "kind": "video",
+          "user": "Jabriel",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-mississippi-river-waterfront-30988816/",
+          "query": "Mississippi river confluence aerial view",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1888929,
+          "kind": "image",
+          "user": "Andreas Mensert",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dugout_canoe_on_land.jpg",
+          "query": "dugout canoe",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 124483643,
+          "kind": "image",
+          "user": "Photograph by Mike Peel ( www.mikepeel.net ).",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:At_Palmetum_de_Santa_Cruz_de_Tenerife_2022_001.jpg",
+          "query": "dugout canoe",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2349401,
+          "kind": "image",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/photos/lagoon-dugout-canoe-paddling-canoe-2349401/",
+          "query": "dugout canoe riverbank reeds",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8528338,
+          "kind": "image",
+          "user": "OldMaschine",
+          "pageUrl": "https://pixabay.com/photos/canoes-river-water-fishing-boats-8528338/",
+          "query": "dugout canoe riverbank reeds",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 179003872,
+          "kind": "image",
+          "user": "Antony-22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_2025a.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 179003877,
+          "kind": "image",
+          "user": "Antony-22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_2025b.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 9891,
+          "kind": "video",
+          "user": "scym",
+          "pageUrl": "https://pixabay.com/videos/id-9891/",
+          "query": "seashell marine shell",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 95605,
+          "kind": "video",
+          "user": "Kmeel_com",
+          "pageUrl": "https://pixabay.com/videos/id-95605/",
+          "query": "seashell marine shell",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 222367,
+          "kind": "video",
+          "user": "Asif_Bukhari112233",
+          "pageUrl": "https://pixabay.com/videos/id-222367/",
+          "query": "seashell marine shell",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 369686,
+          "kind": "video",
+          "user": "MoonpetalMedia",
+          "pageUrl": "https://pixabay.com/videos/id-369686/",
+          "query": "seashell marine shell",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 179003884,
+          "kind": "image",
+          "user": "Antony-22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_2025c.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 179003884,
+          "kind": "image",
+          "user": "Antony-22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_2025c.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 95662069,
+          "kind": "image",
+          "user": "Julia King",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mound_72.png",
+          "query": "Mound 72",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1170963,
+          "kind": "image",
+          "user": "soramang",
+          "pageUrl": "https://pixabay.com/photos/tree-plant-nature-curve-twig-1170963/",
+          "query": "Mound Cahokia archaeological site",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 95662069,
+          "kind": "image",
+          "user": "Julia King",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mound_72.png",
+          "query": "Mound 72",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 95662069,
+          "kind": "image",
+          "user": "Julia King",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mound_72.png",
+          "query": "Mound 72",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 41388,
+          "kind": "video",
+          "user": "taliibaer",
+          "pageUrl": "https://pixabay.com/videos/id-41388/",
+          "query": "Mississippian pottery Birdman motif",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 41387,
+          "kind": "video",
+          "user": "taliibaer",
+          "pageUrl": "https://pixabay.com/videos/id-41387/",
+          "query": "Mississippian pottery Birdman motif",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 41394,
+          "kind": "video",
+          "user": "taliibaer",
+          "pageUrl": "https://pixabay.com/videos/id-41394/",
+          "query": "Mississippian pottery Birdman motif",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 45455,
+          "kind": "video",
+          "user": "Josh_Malic",
+          "pageUrl": "https://pixabay.com/videos/id-45455/",
+          "query": "Mississippian pottery Birdman motif",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 3019271,
+          "kind": "image",
+          "user": "Skubasteve834",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Monks_Mound_in_July.JPG",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 179003887,
+          "kind": "image",
+          "user": "Antony-22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_2025d.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3019271,
+          "kind": "image",
+          "user": "Skubasteve834",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Monks_Mound_in_July.JPG",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3019271,
+          "kind": "image",
+          "user": "Skubasteve834",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Monks_Mound_in_July.JPG",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 3728967,
+          "kind": "image",
+          "user": "gerwitt",
+          "pageUrl": "https://pixabay.com/photos/archaeology-burial-mound-hill-3728967/",
+          "query": "burial mound",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2851149,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/megalith-facility-harhoog-2851149/",
+          "query": "burial mound",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 82656142,
+          "kind": "image",
+          "user": "Storrs-Fox, Edwin Aubrey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Burial_Mounds_in_Bahrain_1918.jpg",
+          "query": "burial mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 30485429,
+          "kind": "video",
+          "user": "Samir Smier",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-ancient-archeological-site-30485429/",
+          "query": "burial mound",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 58210,
+          "kind": "video",
+          "user": "LadislavBur",
+          "pageUrl": "https://pixabay.com/videos/id-58210/",
+          "query": "Cahokia palisade",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 58208,
+          "kind": "video",
+          "user": "LadislavBur",
+          "pageUrl": "https://pixabay.com/videos/id-58208/",
+          "query": "Cahokia palisade",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 19682218,
+          "kind": "image",
+          "user": "Selbymay",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Abbaretz_-_Chataignier_Nonneries_01.jpg",
+          "query": "tree ring",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 32978978,
+          "kind": "image",
+          "user": "Famartin",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2014-05-14_14_39_33_Stump_of_a_removed_Pin_Oak_infected_with_bacterial_leaf_scorch_in_Ewing,_New_Jersey.JPG",
+          "query": "tree ring",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 58207,
+          "kind": "video",
+          "user": "LadislavBur",
+          "pageUrl": "https://pixabay.com/videos/id-58207/",
+          "query": "Cahokia palisade",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3584793,
+          "kind": "image",
+          "user": "MikeGoad",
+          "pageUrl": "https://pixabay.com/photos/fort-parker-palisade-fort-parker-3584793/",
+          "query": "Cahokia palisade defensive wall floodplains",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 910297,
+          "kind": "image",
+          "user": "WikimediaImages",
+          "pageUrl": "https://pixabay.com/photos/biskupin-bronze-age-settlement-910297/",
+          "query": "Cahokia palisade defensive wall floodplains",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 86707775,
+          "kind": "image",
+          "user": "Visviva",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:North_from_Monks_Mound.jpg",
+          "query": "Monks Mound",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 126790327,
+          "kind": "image",
+          "user": "Clarinetguy097",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Monks_Mound-55.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 150167285,
+          "kind": "image",
+          "user": "Skubasteve834",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Monks_Mound_-_Summer_2024.jpg",
+          "query": "Monks Mound",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 46211159,
+          "kind": "video",
+          "user": "Michael hunter",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Tailed_Deer_1_Red_Hill_Valley.webm",
+          "query": "white tailed deer",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 46223633,
+          "kind": "video",
+          "user": "Michael hunter",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Tailed_Deer_Red_Hill_Valley_2.webm",
+          "query": "white tailed deer",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 46621651,
+          "kind": "video",
+          "user": "Michael hunter",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:White_Tailed_Deer_Red_Hill_Valley_3.webm",
+          "query": "white tailed deer",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 3425457,
+          "kind": "image",
+          "user": "Schwoaze",
+          "pageUrl": "https://pixabay.com/photos/flow-riparian-zone-trees-forest-3425457/",
+          "query": "Mississippi floodplains aerial landscape sparse vegetation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35035435,
+          "kind": "video",
+          "user": "NGUYỄN THÀNH NHƠN",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-a-vast-flooded-landscape-35035435/",
+          "query": "Mississippi floodplains",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35035439,
+          "kind": "video",
+          "user": "NGUYỄN THÀNH NHƠN",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-flooded-rural-landscape-35035439/",
+          "query": "Mississippi floodplains",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10258355,
+          "kind": "image",
+          "user": "MrHà",
+          "pageUrl": "https://pixabay.com/photos/pottery-handcraft-ceramic-vessel-10258355/",
+          "query": "Mississippian pottery",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10568950,
+          "kind": "image",
+          "user": "u_zxva745y03",
+          "pageUrl": "https://pixabay.com/photos/pottery-potter-craftsman-clay-pots-10568950/",
+          "query": "Mississippian pottery",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2179091,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/ancient-pottery-pots-clay-antique-2179091/",
+          "query": "Mississippian pottery",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1971,
+          "kind": "video",
+          "user": "RelaxVideos",
+          "pageUrl": "https://pixabay.com/videos/id-1971/",
+          "query": "fireplace cold hearth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 190776,
+          "kind": "video",
+          "user": "MountainDweller",
+          "pageUrl": "https://pixabay.com/videos/id-190776/",
+          "query": "fireplace cold hearth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 240502,
+          "kind": "video",
+          "user": "BFCMUSIC",
+          "pageUrl": "https://pixabay.com/videos/id-240502/",
+          "query": "fireplace cold hearth",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37081851,
+          "kind": "video",
+          "user": "Dominiquemel16 Ramos",
+          "pageUrl": "https://www.pexels.com/video/artisan-sculpting-clay-pottery-by-hand-37081851/",
+          "query": "Mississippian pottery",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6023073,
+          "kind": "video",
+          "user": "Kampus Production",
+          "pageUrl": "https://www.pexels.com/video/person-doing-pottery-6023073/",
+          "query": "Mississippian pottery",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1837073,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/art-pottery-clay-craft-hands-man-1837073/",
+          "query": "Mississippian pottery scattered soil",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31007017,
+          "kind": "video",
+          "user": "Jabriel",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-louisiana-farmlands-and-mississippi-river-31007017/",
+          "query": "Mississippi floodplains",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5916628,
+          "kind": "image",
+          "user": "LionMountain",
+          "pageUrl": "https://pixabay.com/photos/river-aerial-meander-trees-forests-5916628/",
+          "query": "Mississippi floodplains meandering river aerial",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 328725,
+          "kind": "video",
+          "user": "NguyenTham_NTB",
+          "pageUrl": "https://pixabay.com/videos/id-328725/",
+          "query": "Mississippi floodplains meandering river aerial",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41468660,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/burning-candles-with-totem-and-celestial-symbols-41468660/",
+          "query": "sun symbol",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41468660,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/burning-candles-with-totem-and-celestial-symbols-41468660/",
+          "query": "sun symbol",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41468660,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/burning-candles-with-totem-and-celestial-symbols-41468660/",
+          "query": "sun symbol",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 58212,
+          "kind": "video",
+          "user": "LadislavBur",
+          "pageUrl": "https://pixabay.com/videos/id-58212/",
+          "query": "wooden palisade",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 58211,
+          "kind": "video",
+          "user": "LadislavBur",
+          "pageUrl": "https://pixabay.com/videos/id-58211/",
+          "query": "wooden palisade",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33217669,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/scenic-aerial-view-of-tennessee-river-valley-33217669/",
+          "query": "river valley",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33393621,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-river-valley-at-dusk-33393621/",
+          "query": "river valley",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 129055617,
+          "kind": "image",
+          "user": "Txllxt TxllxT",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Avignon_-_Jardin_des_Doms_(Rocher_des_Doms)_-_Panorama_View_on_Ramparts_of_Avignon,_Pont_Saint-B%C3%A9n%C3%A9zet_(Pont_d%27Avignon)_1177-85_%26_Rh%C3%B4ne_valley_03.jpg",
+          "query": "river valley",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 20233986,
+          "kind": "image",
+          "user": "HeritageDaily",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Archaeology_Trowel.jpg",
+          "query": "trowel",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 41804901,
+          "kind": "image",
+          "user": "Janine McFarland, U.S. Forest Service",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cyrus_Homestead_nom26_-_Crooked_River_NG_Oregon.jpg",
+          "query": "trowel",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 8066023,
+          "kind": "video",
+          "user": "Los Muertos Crew",
+          "pageUrl": "https://www.pexels.com/video/a-view-of-potteries-8066023/",
+          "query": "Mississippian pottery",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8066023,
+          "kind": "video",
+          "user": "Los Muertos Crew",
+          "pageUrl": "https://www.pexels.com/video/a-view-of-potteries-8066023/",
+          "query": "Mississippian pottery",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8066023,
+          "kind": "video",
+          "user": "Los Muertos Crew",
+          "pageUrl": "https://www.pexels.com/video/a-view-of-potteries-8066023/",
+          "query": "Mississippian pottery",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1588767,
+          "kind": "image",
+          "user": "Efraimstochter",
+          "pageUrl": "https://pixabay.com/photos/fence-palisades-door-gate-locked-1588767/",
+          "query": "wooden palisades historical wall",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1588767,
+          "kind": "image",
+          "user": "Efraimstochter",
+          "pageUrl": "https://pixabay.com/photos/fence-palisades-door-gate-locked-1588767/",
+          "query": "wooden palisades historical wall",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 45726744,
+          "kind": "image",
+          "user": "Romerito Pontes from São Carlos",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:(2015-10-28)_Visita_%C3%A0s_terras_Kaiow%C3%A1s_60_Romerito_Pontes_(22137168433).jpg",
+          "query": "feather",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 45726744,
+          "kind": "image",
+          "user": "Romerito Pontes from São Carlos",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:(2015-10-28)_Visita_%C3%A0s_terras_Kaiow%C3%A1s_60_Romerito_Pontes_(22137168433).jpg",
+          "query": "feather",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 203923,
+          "kind": "video",
+          "user": "RuslanSikunov",
+          "pageUrl": "https://pixabay.com/videos/id-203923/",
+          "query": "grass field",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 66810,
+          "kind": "video",
+          "user": "JustYøu",
+          "pageUrl": "https://pixabay.com/videos/id-66810/",
+          "query": "grass field",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "The 12th Century Mississippi City That Vanished Before Europe Arrived",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside Cahokia: The Forgotten Metropolis Larger Than Medieval London",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Monks Mound Was Built Without Wheels or Beasts of Burden",
           "score": 4,
           "notes": [
             "over-30",
