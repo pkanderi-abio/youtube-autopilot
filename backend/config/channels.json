@@ -2,7 +2,7 @@
   "channels": [
     {
       "id": "channel1",
-      "name": "TeslaTravel",
+      "name": "Beyond Ordinary",
       "niche": "quick surprising-fact videos in the Zack D Films / 'Did You Know' style: the most interesting current trending subjects plus bite-sized science, history, nature, technology, culture, and occasional defense/current-affairs explainers. Format is a punchy fact or promise up front, one payoff per video. Cover any current trend with a factual explainer angle; do not force travel, destinations, lifestyle, or defense into unrelated trends. Defense topics must stay factual, non-graphic, and focused on technology, history, or publicly reported capabilities.",
       "format": "short",
       "formats": {
@@ -336,7 +336,7 @@
     },
     {
       "id": "channel2",
-      "name": "Rainbow Little Learners",
+      "name": "Goodnight Tomorrow",
       "niche": "spoken nursery rhymes, bedtime stories, and playful toddler learning (ages 1-4) set over gentle classic nursery tunes. Each video pairs a warm spoken rhyme or mini-story with colorful picture-book illustrations and classic subjects like stars, farm animals, lambs, spiders, kittens, and boats.",
       "format": "long",
       "voice": "en-US-BrianMultilingualNeural",

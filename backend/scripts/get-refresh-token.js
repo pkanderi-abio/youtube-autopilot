@@ -1,73 +1,92 @@
-// One-time local helper: run this once PER CHANNEL to mint a YouTube
-// OAuth refresh token, using the channel's own Google/YouTube login.
-// Usage: node scripts/get-refresh-token.js
-//
-// Prereqs: a Google Cloud project with the YouTube Data API v3 enabled,
-// and an OAuth 2.0 Client ID of type "Desktop app". Put its client id/
-// secret in .env as YT_CLIENT_ID / YT_CLIENT_SECRET (see README for the
-// full walkthrough).
+// Local only. One Google consent per destination. No grant is printed or written to disk.
 import 'dotenv/config';
 import { google } from 'googleapis';
-import http from 'http';
+import http from 'node:http';
+import { randomUUID } from 'node:crypto';
+import { spawnSync } from 'node:child_process';
+import { once } from 'node:events';
+import { readFile } from 'node:fs/promises';
+import { createInterface } from 'node:readline/promises';
 import open from 'open';
-import { REQUIRED_SCOPES, OPTIONAL_SCOPES, missingScopes } from '../src/lib/youtube.js';
+import { REQUIRED_SCOPES, OPTIONAL_SCOPES } from '../src/lib/youtube.js';
+import { checkPublisher, targets } from '../src/lib/publishAuth.js';
 
-const REDIRECT_URI = 'http://localhost:8765/oauth2callback';
+const repo = 'github.com/pkanderi-abio/youtube-autopilot';
+const callback = 'http://127.0.0.1:8765/oauth2callback';
 
-async function main() {
-  const oauth2 = new google.auth.OAuth2(
-    process.env.YT_CLIENT_ID,
-    process.env.YT_CLIENT_SECRET,
-    REDIRECT_URI
-  );
-
-  const authUrl = oauth2.generateAuthUrl({
-    access_type: 'offline',
-    prompt: 'consent', // forces a refresh_token every time
-    // youtube.force-ssl is required by commentThreads.insert (first comment).
-    // yt-analytics.readonly is required for subscribers gained, average view
-    // percentage, and traffic source. Both are requested together so one
-    // re-consent covers comments and analytics. Old tokens keep working for
-    // upload until you replace them; analytics is skipped until you do.
+async function consent(auth) {
+  const state = randomUUID();
+  const { codeVerifier, codeChallenge } = await auth.generateCodeVerifierAsync();
+  const url = auth.generateAuthUrl({
+    access_type: 'offline', prompt: 'select_account consent', state,
+    code_challenge_method: 'S256', code_challenge: codeChallenge,
     scope: [...Object.keys(REQUIRED_SCOPES), ...Object.keys(OPTIONAL_SCOPES)]
   });
-
-  console.log('\nOpen this URL and sign in with the Google account that owns the channel');
-  console.log('you want a token for (a browser tab will also open automatically):\n');
-  console.log(authUrl + '\n');
-  open(authUrl);
-
-  const code = await new Promise((resolve) => {
-    const server = http.createServer((req, res) => {
-      const url = new URL(req.url, REDIRECT_URI);
-      const code = url.searchParams.get('code');
-      if (code) {
-        res.end('Success! You can close this tab and return to the terminal.');
-        server.close();
-        resolve(code);
-      }
+  const server = http.createServer();
+  let timer;
+  try {
+    server.listen(8765, '127.0.0.1');
+    await once(server, 'listening');
+    const code = await new Promise((resolve, reject) => {
+      timer = setTimeout(() => reject(new Error()), 300000);
+      server.on('request', (req, res) => {
+        let u;
+        try { u = new URL(req.url, callback); } catch { return res.writeHead(400).end(); }
+        if (req.method !== 'GET' || u.origin !== new URL(callback).origin ||
+            u.pathname !== '/oauth2callback' || u.searchParams.get('state') !== state) {
+          return res.writeHead(400).end();
+        }
+        res.writeHead(200, { 'Content-Type': 'text/plain', 'Cache-Control': 'no-store' });
+        res.end('Return to Terminal for the channel verification result.');
+        const value = u.searchParams.get('code');
+        if (value) resolve(value);
+        else reject(new Error());
+      });
+      open(url).catch(reject);
     });
-    server.listen(8765);
-  });
-
-  const { tokens } = await oauth2.getToken(code);
-
-  // Google's consent screen lets each permission be unticked, and a token
-  // without youtube.force-ssl silently breaks the first comment on every
-  // run. Refuse to hand out a token that lacks a required scope.
-  const missing = missingScopes(tokens.scope);
-  if (missing.length) {
-    console.error('\nThis token is missing permissions the pipeline needs, so it was NOT printed:');
-    for (const scope of missing) console.error(`  - ${scope} (${REQUIRED_SCOPES[scope]})`);
-    console.error('\nRun this again and leave every permission box ticked on Google\'s consent screen.');
-    process.exit(1);
+    return (await auth.getToken({ code, codeVerifier })).tokens;
+  } finally {
+    clearTimeout(timer);
+    server.close();
+    server.closeAllConnections();
   }
-  for (const scope of missingScopes(tokens.scope, Object.keys(OPTIONAL_SCOPES))) {
-    console.warn(`\nNote: ${scope} was not granted, so ${OPTIONAL_SCOPES[scope]} will be skipped.`);
-  }
-  console.log('\nSave this as a GitHub repo secret for this channel (e.g. YT_REFRESH_TOKEN_CHANNEL1):\n');
-  console.log(tokens.refresh_token);
-  console.log('\n(YT_CLIENT_ID and YT_CLIENT_SECRET are shared across all channels - store those as secrets too.)');
 }
 
-main();
+async function main() {
+  const key = process.argv[2];
+  if (!Object.hasOwn(targets, key) || process.env.CI || !process.stdin.isTTY) {
+    throw new Error('Use a local terminal: npm run get-token -- channel1 (or channel2, channel3)');
+  }
+  const { channels } = JSON.parse(await readFile('config/channels.json', 'utf8'));
+  const channel = channels.find(c => c.id === key);
+  if (channel?.refreshTokenEnv !== 'YT_REFRESH_TOKEN_' + key.toUpperCase()) throw new Error('Check channel configuration.');
+  const { YT_CLIENT_ID, YT_CLIENT_SECRET } = process.env;
+  if (!YT_CLIENT_ID || !YT_CLIENT_SECRET) throw new Error('Configure the existing Desktop client in backend/.env.');
+  if (spawnSync('gh', ['auth','status','--hostname','github.com'], { stdio: 'ignore' }).status !== 0) {
+    throw new Error('Install GitHub CLI and run gh auth login for github.com first.');
+  }
+  console.log('In Google choose @' + targets[key] + '. Use the same Desktop client as Actions.');
+  const auth = new google.auth.OAuth2(YT_CLIENT_ID, YT_CLIENT_SECRET, callback);
+  const tokens = await consent(auth).catch(() => {
+    throw new Error('Consent failed. Check the Desktop client, local port 8765 and Google permissions.');
+  });
+  if (!tokens.refresh_token) throw new Error('No offline grant received. Nothing saved.');
+  // Verify a real refresh, rather than trusting the initial access token.
+  auth.setCredentials({ refresh_token: tokens.refresh_token });
+  const id = await checkPublisher(channel, auth);
+  const cli = createInterface({ input: process.stdin, output: process.stdout });
+  try {
+    const answer = await cli.question('Verified @' + targets[key] + ' (' + id + '). Replace ' +
+      channel.refreshTokenEnv + ' in ' + repo + '? Type yes to save: ');
+    if (answer.trim() !== 'yes') return console.log('Repository unchanged.');
+  } finally { cli.close(); }
+  const result = spawnSync('gh', ['secret','set',channel.refreshTokenEnv,'--repo',repo], {
+    input: auth.credentials.refresh_token, stdio: ['pipe','ignore','ignore'], timeout: 60000
+  });
+  if (result.status !== 0) throw new Error('GitHub secret update not confirmed. Check repository access and secret timestamp.');
+  console.log('Updated', channel.refreshTokenEnv, 'for @' + targets[key]);
+}
+main().catch(error => {
+  console.error(error.message);
+  process.exitCode = 1;
+});
