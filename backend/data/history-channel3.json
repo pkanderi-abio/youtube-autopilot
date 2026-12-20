@@ -4,7 +4,8 @@
     "Derinkuyu: The Underground City Carved Many Floors Deep",
     "How the Hoover Dam's Concrete Was Cooled",
     "The Lost Franklin Expedition and the Ships Found 170 Years Later",
-    "The Clock That Solved the Longitude Problem"
+    "The Clock That Solved the Longitude Problem",
+    "How the Great Pyramid Was Built Without Wheels or Iron Tools"
   ],
   "videos": [
     {
@@ -3700,6 +3701,1368 @@
         },
         {
           "title": "Inside the Wreck of HMS Erebus Off King William Island",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 2.3 Million Stone Blocks Were Raised Without Iron Tools",
+      "url": "https://youtu.be/b1fVeEF6J_M",
+      "format": "long",
+      "publishedAt": "2026-12-20T14:00:37.204Z",
+      "sourcePoolItem": "How the Great Pyramid Was Built Without Wheels or Iron Tools",
+      "pillar": "ancientEngineering",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 41326884,
+          "kind": "video",
+          "user": "Ludovic Delot",
+          "pageUrl": "https://www.pexels.com/video/stunning-sunset-over-great-pyramid-of-giza-41326884/",
+          "query": "Great Pyramid mid construction under warm",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20284255,
+          "kind": "video",
+          "user": "Matheus De Moraes Gugelmim",
+          "pageUrl": "https://www.pexels.com/video/great-pyramids-of-giza-cairo-queops-khufu-quefren-and-menkaure-mikerinos-timelapse-20284255/",
+          "query": "Great Pyramid mid construction under warm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 55718,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-55718/",
+          "query": "Great Pyramid limestone blocks against desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32537584,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/tourists-at-the-great-pyramid-of-giza-32537584/",
+          "query": "Great Pyramid limestone blocks against desert",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1565,
+          "kind": "video",
+          "user": "Peggy_Marco",
+          "pageUrl": "https://pixabay.com/videos/id-1565/",
+          "query": "Great Pyramid stone base surrounded desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41326892,
+          "kind": "video",
+          "user": "Ludovic Delot",
+          "pageUrl": "https://www.pexels.com/video/majestic-close-up-of-the-great-pyramid-of-giza-41326892/",
+          "query": "Great Pyramid stone base surrounded desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32537704,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/stunning-view-of-the-great-pyramids-in-giza-32537704/",
+          "query": "Great Pyramid unpolished limestone blocks and",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 19026572,
+          "kind": "image",
+          "user": "H. Grobe",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aegypten1959-090_hg.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 38345929,
+          "kind": "image",
+          "user": "Photography.EGYPT.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Badr_photography.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 113292456,
+          "kind": "image",
+          "user": "Nina R from Africa",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egypt_(39932569813).jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 117042461,
+          "kind": "image",
+          "user": "VT-Ingenieur",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:CheopsEingang.png",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 113292456,
+          "kind": "image",
+          "user": "Nina R from Africa",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egypt_(39932569813).jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 117552911,
+          "kind": "image",
+          "user": "Peppe64",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Egitto_Cairo_Giza_piramide_Cheope.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 162997809,
+          "kind": "image",
+          "user": "Caoimheen3",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Camels_resting_at_the_Pyramids_of_Giza.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 175767233,
+          "kind": "image",
+          "user": "Bilal Detailz",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:BOLD_HISTORY.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 41629289,
+          "kind": "video",
+          "user": "Brad Hines",
+          "pageUrl": "https://www.pexels.com/video/stunning-view-of-the-great-pyramid-of-giza-41629289/",
+          "query": "Great Pyramid limestone block wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 179787146,
+          "kind": "image",
+          "user": "Melissamarzo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Camellos_y_jinete_frente_a_las_pir%C3%A1mides_de_Giza,_2024.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1756946,
+          "kind": "image",
+          "user": "Walkerssk",
+          "pageUrl": "https://pixabay.com/photos/giza-pyramid-pyramids-1756946/",
+          "query": "Great Pyramid limestone blocks Giza plateau",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2141073,
+          "kind": "image",
+          "user": "Milla-Riina",
+          "pageUrl": "https://pixabay.com/photos/egypt-pyramids-giza-ancient-2141073/",
+          "query": "Great Pyramid limestone blocks Giza plateau",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 106313,
+          "kind": "image",
+          "user": "PixelAnarchy",
+          "pageUrl": "https://pixabay.com/photos/egypt-pyramids-pharaoh-desert-106313/",
+          "query": "Great Pyramid limestone blocks Giza plateau",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10719349,
+          "kind": "video",
+          "user": "Blanka OG",
+          "pageUrl": "https://www.pexels.com/video/the-pyramids-of-the-giza-necropolis-in-cairo-10719349/",
+          "query": "Great Pyramid limestone blocks Giza plateau",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4971106,
+          "kind": "image",
+          "user": "AJS1",
+          "pageUrl": "https://pixabay.com/photos/pyramid-nature-pyramids-4971106/",
+          "query": "Great Pyramid stone pounding balls limestone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2137978,
+          "kind": "image",
+          "user": "Staleybk",
+          "pageUrl": "https://pixabay.com/photos/egypt-pyramids-giza-stone-desert-2137978/",
+          "query": "Great Pyramid stone pounding balls limestone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174113,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/video-footage-of-the-great-pyramid-of-egypt-4174113/",
+          "query": "Great Pyramid stone pounding balls limestone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4971106,
+          "kind": "image",
+          "user": "AJS1",
+          "pageUrl": "https://pixabay.com/photos/pyramid-nature-pyramids-4971106/",
+          "query": "Great Pyramid stone pounding balls limestone",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 181641386,
+          "kind": "image",
+          "user": "Holger Uwe Schmitt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%2B146,6_Meter_hoch_war_urspr%C3%BCnglich_die_Cheopspyramide._01.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 181641388,
+          "kind": "image",
+          "user": "Holger Uwe Schmitt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%2B146,6_Meter_hoch_war_urspr%C3%BCnglich_die_Cheopspyramide._03.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 41326895,
+          "kind": "video",
+          "user": "Ludovic Delot",
+          "pageUrl": "https://www.pexels.com/video/giza-pyramids-and-sphinx-on-a-sunny-day-41326895/",
+          "query": "Great Pyramid copper chisels and limestone",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 60511748,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Copper_Chisel_with_Figures_MET_1987.394.149_a.jpg",
+          "query": "copper chisel",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 60514359,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Copper_Chisel_with_Head_MET_vs1987_394_583.jpg",
+          "query": "copper chisel",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 77670315,
+          "kind": "image",
+          "user": "Gary Todd",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Copper_Alloy_Chisel,_Harpoons,_Lance_and_Spear_Heads.jpg",
+          "query": "copper chisel",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 60511748,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Copper_Chisel_with_Figures_MET_1987.394.149_a.jpg",
+          "query": "copper chisel",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 181641389,
+          "kind": "image",
+          "user": "Holger Uwe Schmitt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%2B146,6_Meter_hoch_war_urspr%C3%BCnglich_die_Cheopspyramide._02.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 185308584,
+          "kind": "image",
+          "user": "Schoschi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Eastern_mastaba_field_at_Giza,_4th_dynasty_(39%2B40).jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 185586353,
+          "kind": "image",
+          "user": "Luigi Mayer",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:180._circa_Luigi_Mayer_print_H20198-L410949060_original.jpg",
+          "query": "Great Pyramid",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 200315759,
+          "kind": "image",
+          "user": "Hossam4477",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:1_Khufu_pyramid.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 200629856,
+          "kind": "image",
+          "user": "Sphotography13",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Birds_Flying_Over_the_Great_Pyramid_of_Giza.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 31959094,
+          "kind": "image",
+          "user": "Kokyo K",
+          "pageUrl": "https://www.pexels.com/photo/great-pyramid-of-giza-under-clear-sky-31959094/",
+          "query": "Great Pyramid wooden sledge carrying limestone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15127306,
+          "kind": "image",
+          "user": "Diego F. Parra",
+          "pageUrl": "https://www.pexels.com/photo/pyramids-and-sphinx-statue-in-desert-15127306/",
+          "query": "Great Pyramid wooden sledge carrying limestone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174119,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/a-panning-shot-of-pyramids-4174119/",
+          "query": "Great Pyramid wooden sledge carrying limestone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5584652,
+          "kind": "image",
+          "user": "henryleester",
+          "pageUrl": "https://pixabay.com/photos/landscape-pyramids-desert-sand-5584652/",
+          "query": "Great Pyramid damp sand grains clustering",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1002916,
+          "kind": "image",
+          "user": "jarekgrafik",
+          "pageUrl": "https://pixabay.com/photos/egypt-ancient-archeology-pyramids-1002916/",
+          "query": "Great Pyramid damp sand grains clustering",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20284253,
+          "kind": "video",
+          "user": "Matheus De Moraes Gugelmim",
+          "pageUrl": "https://www.pexels.com/video/great-pyramids-of-giza-queops-khufu-quefren-and-menkaure-mikerinos-timelapse-20284253/",
+          "query": "Great Pyramid damp sand grains clustering",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 339,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-339/",
+          "query": "Great Pyramid damp sand grains clustering",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41180920,
+          "kind": "video",
+          "user": "Beyza Koeken",
+          "pageUrl": "https://www.pexels.com/video/vibrant-giza-pyramids-scene-with-camels-and-tourists-41180920/",
+          "query": "Great Pyramid damp sand grains clustering",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36505454,
+          "kind": "image",
+          "user": "Alexey K.",
+          "pageUrl": "https://www.pexels.com/photo/the-great-pyramids-of-giza-under-a-clear-blue-sky-36505454/",
+          "query": "Great Pyramid workers pulling wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174142,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/riding-a-camel-while-sightseeing-the-pyramids-4174142/",
+          "query": "Great Pyramid workers pulling wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41326757,
+          "kind": "video",
+          "user": "Ludovic Delot",
+          "pageUrl": "https://www.pexels.com/video/majestic-view-of-giza-pyramids-in-egypt-41326757/",
+          "query": "Great Pyramid workers pulling wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36505454,
+          "kind": "image",
+          "user": "Alexey K.",
+          "pageUrl": "https://www.pexels.com/photo/the-great-pyramids-of-giza-under-a-clear-blue-sky-36505454/",
+          "query": "Great Pyramid workers pulling wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36890693,
+          "kind": "image",
+          "user": "Zak H",
+          "pageUrl": "https://www.pexels.com/photo/the-great-pyramids-of-giza-in-the-desert-36890693/",
+          "query": "Great Pyramid water poured onto desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18291197,
+          "kind": "image",
+          "user": "Chibili  Mugala",
+          "pageUrl": "https://www.pexels.com/photo/the-great-pyramid-of-giza-18291197/",
+          "query": "Great Pyramid water poured onto desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18291194,
+          "kind": "image",
+          "user": "Chibili  Mugala",
+          "pageUrl": "https://www.pexels.com/photo/ancient-great-pyramid-of-giza-in-egypt-18291194/",
+          "query": "Great Pyramid water poured onto desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 1166011,
+          "kind": "image",
+          "user": "Simon Berger",
+          "pageUrl": "https://www.pexels.com/photo/photo-of-great-pyramid-of-giza-1166011/",
+          "query": "Great Pyramid construction site tracks desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174146,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/the-great-pyramid-in-egypt-4174146/",
+          "query": "Great Pyramid construction site tracks desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 1166011,
+          "kind": "image",
+          "user": "Simon Berger",
+          "pageUrl": "https://www.pexels.com/photo/photo-of-great-pyramid-of-giza-1166011/",
+          "query": "Great Pyramid construction site tracks desert",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2371501,
+          "kind": "image",
+          "user": "TheDigitalArtist",
+          "pageUrl": "https://pixabay.com/photos/pyramids-egypt-egyptian-ancient-2371501/",
+          "query": "Lost City the Pyramids ancient stone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2371501,
+          "kind": "image",
+          "user": "TheDigitalArtist",
+          "pageUrl": "https://pixabay.com/photos/pyramids-egypt-egyptian-ancient-2371501/",
+          "query": "Lost City the Pyramids ancient stone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2371501,
+          "kind": "image",
+          "user": "TheDigitalArtist",
+          "pageUrl": "https://pixabay.com/photos/pyramids-egypt-egyptian-ancient-2371501/",
+          "query": "Lost City the Pyramids ancient stone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2371501,
+          "kind": "image",
+          "user": "TheDigitalArtist",
+          "pageUrl": "https://pixabay.com/photos/pyramids-egypt-egyptian-ancient-2371501/",
+          "query": "Lost City the Pyramids ancient stone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2371501,
+          "kind": "image",
+          "user": "TheDigitalArtist",
+          "pageUrl": "https://pixabay.com/photos/pyramids-egypt-egyptian-ancient-2371501/",
+          "query": "Lost City the Pyramids ancient stone",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 63768813,
+          "kind": "video",
+          "user": "Alexandre Promio",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Les_Pyramides,_1897.webm",
+          "query": "Great Pyramid",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 9540748,
+          "kind": "image",
+          "user": "Denis Nazvantsev",
+          "pageUrl": "https://www.pexels.com/photo/the-great-pyramid-of-giza-9540748/",
+          "query": "Great Pyramid copper chisels limestone block",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20840220,
+          "kind": "image",
+          "user": "Dimitra M.K",
+          "pageUrl": "https://www.pexels.com/photo/great-sphinx-of-giza-20840220/",
+          "query": "Great Pyramid copper chisels limestone block",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20840216,
+          "kind": "image",
+          "user": "Dimitra M.K",
+          "pageUrl": "https://www.pexels.com/photo/people-in-front-of-a-pyramid-in-giza-20840216/",
+          "query": "Great Pyramid copper chisels limestone block",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35549791,
+          "kind": "image",
+          "user": "Tito Zzzz",
+          "pageUrl": "https://www.pexels.com/photo/majestic-view-of-the-great-pyramid-of-giza-35549791/",
+          "query": "Great Pyramid copper chisels limestone block",
+          "license": ""
+        },
+        {
+          "provider": "nasa",
+          "id": "iss032e009123",
+          "kind": "image",
+          "user": "                                ",
+          "pageUrl": "https://images-assets.nasa.gov/image/iss032e009123/iss032e009123~medium.jpg",
+          "query": "Great Pyramid",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 3217765,
+          "kind": "image",
+          "user": "8moments",
+          "pageUrl": "https://pixabay.com/photos/desert-camel-sand-pyramid-dry-3217765/",
+          "query": "Great Pyramid wooden sledges desert sands",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10719817,
+          "kind": "video",
+          "user": "Blanka OG",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-on-cairo-and-pyramids-10719817/",
+          "query": "Great Pyramid wooden sledges desert sands",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7532358,
+          "kind": "video",
+          "user": "The Instagrapher",
+          "pageUrl": "https://www.pexels.com/video/pyramids-in-egypt-7532358/",
+          "query": "Great Pyramid wooden sledges desert sands",
+          "license": ""
+        },
+        {
+          "provider": "nasa",
+          "id": "iss032e009123",
+          "kind": "image",
+          "user": "                                ",
+          "pageUrl": "https://images-assets.nasa.gov/image/iss032e009123/iss032e009123~medium.jpg",
+          "query": "Great Pyramid",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 36549457,
+          "kind": "image",
+          "user": "Alexey K.",
+          "pageUrl": "https://www.pexels.com/photo/iconic-view-of-the-great-pyramid-of-giza-36549457/",
+          "query": "Great Pyramid archaeologists grid markings desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14441632,
+          "kind": "image",
+          "user": "Richard Bowden",
+          "pageUrl": "https://www.pexels.com/photo/a-pyramid-under-blue-sky-14441632/",
+          "query": "Great Pyramid archaeologists grid markings desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41663892,
+          "kind": "image",
+          "user": "Ryan Guo",
+          "pageUrl": "https://www.pexels.com/photo/great-pyramid-of-giza-under-blue-sky-41663892/",
+          "query": "Great Pyramid",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8134952,
+          "kind": "video",
+          "user": "Blanka OG",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-a-pyramid-8134952/",
+          "query": "Great Pyramid archaeologists grid markings desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36549457,
+          "kind": "image",
+          "user": "Alexey K.",
+          "pageUrl": "https://www.pexels.com/photo/iconic-view-of-the-great-pyramid-of-giza-36549457/",
+          "query": "Great Pyramid archaeologists grid markings desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29625998,
+          "kind": "image",
+          "user": "Hossam Ashoor",
+          "pageUrl": "https://www.pexels.com/photo/majestic-pyramids-of-giza-in-bright-sunlight-29625998/",
+          "query": "Great Pyramid mid construction earthen ramps",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10717893,
+          "kind": "video",
+          "user": "Blanka OG",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-on-pyramids-in-cairo-10717893/",
+          "query": "Great Pyramid mid construction earthen ramps",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29625998,
+          "kind": "image",
+          "user": "Hossam Ashoor",
+          "pageUrl": "https://www.pexels.com/photo/majestic-pyramids-of-giza-in-bright-sunlight-29625998/",
+          "query": "Great Pyramid mid construction earthen ramps",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29625998,
+          "kind": "image",
+          "user": "Hossam Ashoor",
+          "pageUrl": "https://www.pexels.com/photo/majestic-pyramids-of-giza-in-bright-sunlight-29625998/",
+          "query": "Great Pyramid mid construction earthen ramps",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29625998,
+          "kind": "image",
+          "user": "Hossam Ashoor",
+          "pageUrl": "https://www.pexels.com/photo/majestic-pyramids-of-giza-in-bright-sunlight-29625998/",
+          "query": "Great Pyramid mid construction earthen ramps",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2408960,
+          "kind": "image",
+          "user": "Jositos59",
+          "pageUrl": "https://pixabay.com/photos/egypt-giz%C3%A1-pyramids-gizeh-2408960/",
+          "query": "Great Pyramid Giza plateau wide wooden",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29392782,
+          "kind": "image",
+          "user": "hayriyenur .",
+          "pageUrl": "https://www.pexels.com/photo/majestic-view-of-giza-pyramids-in-egypt-29392782/",
+          "query": "Great Pyramid Giza plateau wide wooden",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3478575,
+          "kind": "image",
+          "user": "8moments",
+          "pageUrl": "https://pixabay.com/photos/pyramid-giza-egypt-royal-tomb-3478575/",
+          "query": "Great Pyramid Giza plateau wide wooden",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 178061146,
+          "kind": "video",
+          "user": "Quahadi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_canal_123741.webm",
+          "query": "canal",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 179607266,
+          "kind": "video",
+          "user": "Andy Mabbett",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tame_Valley_Canal_overflow_into_River_Tame_-_2023-06-03_-_Andy_Mabbett.webm",
+          "query": "canal",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 2882406,
+          "kind": "video",
+          "user": "Matthias Groeneveld",
+          "pageUrl": "https://www.pexels.com/video/the-hull-of-a-wooden-boat-2882406/",
+          "query": "wooden boat",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38976191,
+          "kind": "video",
+          "user": "Joel leger",
+          "pageUrl": "https://www.pexels.com/video/abandoned-wooden-boat-on-serene-lake-shore-38976191/",
+          "query": "wooden boat",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 162645290,
+          "kind": "video",
+          "user": "Arqpalazzo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pedra_solta-Lajes_do_Pico-canteiro_Raul-220716-9499.webm",
+          "query": "stone wall",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 162645290,
+          "kind": "video",
+          "user": "Arqpalazzo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pedra_solta-Lajes_do_Pico-canteiro_Raul-220716-9499.webm",
+          "query": "stone wall",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 20284256,
+          "kind": "video",
+          "user": "Matheus De Moraes Gugelmim",
+          "pageUrl": "https://www.pexels.com/video/great-pyramids-of-giza-cairo-queops-khufu-quefren-and-menkaure-mikerinos-timelapse-20284256/",
+          "query": "Great Pyramid artificial basin silt copper",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38944953,
+          "kind": "image",
+          "user": "Andras Stefuca",
+          "pageUrl": "https://www.pexels.com/photo/majestic-night-view-of-the-giza-pyramids-38944953/",
+          "query": "Great Pyramid artificial basin silt copper",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1621569,
+          "kind": "image",
+          "user": "Eurico Zimbres",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Concrete_wall_drainage.jpg",
+          "query": "retaining wall",
+          "license": "CC BY-SA 2.5"
+        },
+        {
+          "provider": "commons",
+          "id": 1621569,
+          "kind": "image",
+          "user": "Eurico Zimbres",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Concrete_wall_drainage.jpg",
+          "query": "retaining wall",
+          "license": "CC BY-SA 2.5"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1961660,
+          "kind": "image",
+          "user": "photosforyou",
+          "pageUrl": "https://pixabay.com/photos/wall-stones-structure-stone-wall-1961660/",
+          "query": "limestone block",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1518719,
+          "kind": "image",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/photos/texture-masonry-stones-old-wall-1518719/",
+          "query": "limestone block",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3297436,
+          "kind": "image",
+          "user": "anaterate",
+          "pageUrl": "https://pixabay.com/photos/limestone-wall-quarry-stone-wall-3297436/",
+          "query": "limestone block",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3298499,
+          "kind": "image",
+          "user": "anaterate",
+          "pageUrl": "https://pixabay.com/photos/flood-wall-flood-protection-3298499/",
+          "query": "limestone block",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32537604,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/pyramids-of-giza-with-tourists-and-camels-32537604/",
+          "query": "Great Pyramid wooden sledges limestone blocks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32537604,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/pyramids-of-giza-with-tourists-and-camels-32537604/",
+          "query": "Great Pyramid wooden sledges limestone blocks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32537604,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/pyramids-of-giza-with-tourists-and-camels-32537604/",
+          "query": "Great Pyramid wooden sledges limestone blocks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18445359,
+          "kind": "image",
+          "user": "Kaan  Keskin",
+          "pageUrl": "https://www.pexels.com/photo/the-great-pyramid-of-giza-egypt-18445359/",
+          "query": "Great Pyramid Giza plateau scale models",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18445359,
+          "kind": "image",
+          "user": "Kaan  Keskin",
+          "pageUrl": "https://www.pexels.com/photo/the-great-pyramid-of-giza-egypt-18445359/",
+          "query": "Great Pyramid Giza plateau scale models",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18445359,
+          "kind": "image",
+          "user": "Kaan  Keskin",
+          "pageUrl": "https://www.pexels.com/photo/the-great-pyramid-of-giza-egypt-18445359/",
+          "query": "Great Pyramid Giza plateau scale models",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1002911,
+          "kind": "image",
+          "user": "jarekgrafik",
+          "pageUrl": "https://pixabay.com/photos/egypt-ancient-archeology-pyramids-1002911/",
+          "query": "Great Pyramid limestone corner scaffolding earthen",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34949758,
+          "kind": "image",
+          "user": "Agung Pandit Wiguna",
+          "pageUrl": "https://www.pexels.com/photo/close-up-view-of-the-great-pyramid-of-giza-34949758/",
+          "query": "Great Pyramid limestone corner scaffolding earthen",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2359,
+          "kind": "image",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/photo/great-sphinx-and-pyramid-of-giza-egypt-2359/",
+          "query": "Great Pyramid limestone corner scaffolding earthen",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3847177,
+          "kind": "image",
+          "user": "Nick115",
+          "pageUrl": "https://pixabay.com/photos/egypt-giza-pyramid-cairo-ancient-3847177/",
+          "query": "Great Pyramid limestone corner scaffolding earthen",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4796260,
+          "kind": "image",
+          "user": "Squirrel_photos",
+          "pageUrl": "https://pixabay.com/photos/egypt-giza-pyramid-sphinx-cairo-4796260/",
+          "query": "Great Pyramid limestone blocks debris quarry",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9675156,
+          "kind": "image",
+          "user": "kendincefotograf",
+          "pageUrl": "https://www.pexels.com/photo/ancient-egyptian-pyramids-9675156/",
+          "query": "Great Pyramid limestone blocks debris quarry",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4796260,
+          "kind": "image",
+          "user": "Squirrel_photos",
+          "pageUrl": "https://pixabay.com/photos/egypt-giza-pyramid-sphinx-cairo-4796260/",
+          "query": "Great Pyramid limestone blocks debris quarry",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4796260,
+          "kind": "image",
+          "user": "Squirrel_photos",
+          "pageUrl": "https://pixabay.com/photos/egypt-giza-pyramid-sphinx-cairo-4796260/",
+          "query": "Great Pyramid limestone blocks debris quarry",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1760402,
+          "kind": "image",
+          "user": "joduma",
+          "pageUrl": "https://pixabay.com/photos/scroll-antique-write-writing-1760402/",
+          "query": "papyrus scroll",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1760402,
+          "kind": "image",
+          "user": "joduma",
+          "pageUrl": "https://pixabay.com/photos/scroll-antique-write-writing-1760402/",
+          "query": "papyrus scroll",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1760402,
+          "kind": "image",
+          "user": "joduma",
+          "pageUrl": "https://pixabay.com/photos/scroll-antique-write-writing-1760402/",
+          "query": "papyrus scroll",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38207879,
+          "kind": "image",
+          "user": "Fernando B M",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-pyramid-stones-in-giza-egypt-38207879/",
+          "query": "Great Pyramid wooden sledges stone blocks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38207879,
+          "kind": "image",
+          "user": "Fernando B M",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-pyramid-stones-in-giza-egypt-38207879/",
+          "query": "Great Pyramid wooden sledges stone blocks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38207879,
+          "kind": "image",
+          "user": "Fernando B M",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-pyramid-stones-in-giza-egypt-38207879/",
+          "query": "Great Pyramid wooden sledges stone blocks",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2968,
+          "kind": "image",
+          "user": "LoggaWiggler",
+          "pageUrl": "https://pixabay.com/photos/citadel-hill-amman-jordan-vacations-2968/",
+          "query": "Diary Merer papyrus document fragment",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 63004,
+          "kind": "image",
+          "user": "WikiImages",
+          "pageUrl": "https://pixabay.com/photos/papyrus-hieroglyphs-ancient-egyptian-63004/",
+          "query": "Diary Merer papyrus document fragment",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2968,
+          "kind": "image",
+          "user": "LoggaWiggler",
+          "pageUrl": "https://pixabay.com/photos/citadel-hill-amman-jordan-vacations-2968/",
+          "query": "Diary Merer papyrus document fragment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15127311,
+          "kind": "image",
+          "user": "Diego F. Parra",
+          "pageUrl": "https://www.pexels.com/photo/the-great-sphinx-of-giza-15127311/",
+          "query": "Great Pyramid construction ramps",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15127311,
+          "kind": "image",
+          "user": "Diego F. Parra",
+          "pageUrl": "https://www.pexels.com/photo/the-great-sphinx-of-giza-15127311/",
+          "query": "Great Pyramid construction ramps",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15127311,
+          "kind": "image",
+          "user": "Diego F. Parra",
+          "pageUrl": "https://www.pexels.com/photo/the-great-sphinx-of-giza-15127311/",
+          "query": "Great Pyramid construction ramps",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41326768,
+          "kind": "video",
+          "user": "Ludovic Delot",
+          "pageUrl": "https://www.pexels.com/video/majestic-sphinx-and-pyramid-in-egypt-41326768/",
+          "query": "Great Pyramid limestone blocks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41326768,
+          "kind": "video",
+          "user": "Ludovic Delot",
+          "pageUrl": "https://www.pexels.com/video/majestic-sphinx-and-pyramid-in-egypt-41326768/",
+          "query": "Great Pyramid limestone blocks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41487099,
+          "kind": "image",
+          "user": "Morysshots .",
+          "pageUrl": "https://www.pexels.com/photo/majestic-view-of-giza-pyramids-in-egypt-s-desert-41487099/",
+          "query": "Great Pyramid base desert sands",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41487099,
+          "kind": "image",
+          "user": "Morysshots .",
+          "pageUrl": "https://www.pexels.com/photo/majestic-view-of-giza-pyramids-in-egypt-s-desert-41487099/",
+          "query": "Great Pyramid base desert sands",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174108,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/people-looking-at-the-big-pyramid-4174108/",
+          "query": "Great Pyramid merkhet sighting tool",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7532357,
+          "kind": "video",
+          "user": "The Instagrapher",
+          "pageUrl": "https://www.pexels.com/video/a-person-looking-pyramids-7532357/",
+          "query": "Great Pyramid merkhet sighting tool",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174108,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/people-looking-at-the-big-pyramid-4174108/",
+          "query": "Great Pyramid merkhet sighting tool",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 16180909,
+          "kind": "image",
+          "user": "Jebulon",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fil_%C3%A0_plomb_Roque_Saint_Christophe.jpg",
+          "query": "plumb line",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 143208943,
+          "kind": "image",
+          "user": "Salil Kumar Mukherjee",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Plumb_bob_with_string.jpg",
+          "query": "plumb line",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 12882274,
+          "kind": "image",
+          "user": "Hala Ezzat",
+          "pageUrl": "https://www.pexels.com/photo/brown-pyramid-on-brown-sand-under-blue-sky-12882274/",
+          "query": "Great Pyramid limestone blocks wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 12882274,
+          "kind": "image",
+          "user": "Hala Ezzat",
+          "pageUrl": "https://www.pexels.com/photo/brown-pyramid-on-brown-sand-under-blue-sky-12882274/",
+          "query": "Great Pyramid limestone blocks wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 204559982,
+          "kind": "image",
+          "user": "Digitized Sky Survey (STScI/NASA)/D. De Martin/NOIRLab/NSF/AURA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:DSS2_-_All_Sky.jpg",
+          "query": "star chart",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 204559982,
+          "kind": "image",
+          "user": "Digitized Sky Survey (STScI/NASA)/D. De Martin/NOIRLab/NSF/AURA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:DSS2_-_All_Sky.jpg",
+          "query": "star chart",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 360197,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-360197/",
+          "query": "Great Pyramid Giza desert",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4796249,
+          "kind": "image",
+          "user": "Squirrel_photos",
+          "pageUrl": "https://pixabay.com/photos/pyramids-egypt-desert-ancient-4796249/",
+          "query": "Great Pyramid Giza desert sands",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174112,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/egipto-4174112/",
+          "query": "Great Pyramid limestone blocks wooden sledges",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174112,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/egipto-4174112/",
+          "query": "Great Pyramid limestone blocks wooden sledges",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4174112,
+          "kind": "video",
+          "user": "Rafael  Castro",
+          "pageUrl": "https://www.pexels.com/video/egipto-4174112/",
+          "query": "Great Pyramid limestone blocks wooden sledges",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7033925,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-a-measuring-tape-7033925/",
+          "query": "measuring tape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9511487,
+          "kind": "video",
+          "user": "Matthew  Twin",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-a-measuring-tape-in-their-hand-9511487/",
+          "query": "measuring tape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7033925,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-a-measuring-tape-7033925/",
+          "query": "measuring tape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36890698,
+          "kind": "image",
+          "user": "Zak H",
+          "pageUrl": "https://www.pexels.com/photo/breathtaking-view-of-the-giza-pyramids-in-egypt-36890698/",
+          "query": "Great Pyramid desert landscape overhead",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3689859,
+          "kind": "image",
+          "user": "Mouad Mabrouk",
+          "pageUrl": "https://www.pexels.com/photo/people-riding-a-camel-near-pyramid-under-blue-sky-3689859/",
+          "query": "Great Pyramid",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36890698,
+          "kind": "image",
+          "user": "Zak H",
+          "pageUrl": "https://www.pexels.com/photo/breathtaking-view-of-the-giza-pyramids-in-egypt-36890698/",
+          "query": "Great Pyramid desert landscape overhead",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 2.3 Million Stone Blocks Were Raised Without Iron Tools",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside the Giza Quarry That Built the 146-Meter Pyramid",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Building the Great Pyramid Without Wheels or Iron",
           "score": 4,
           "notes": [
             "over-30",
