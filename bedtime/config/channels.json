@@ -1,0 +1,375 @@
+{
+  "channels": [
+    {
+      "id": "bedtime",
+      "name": "Goodnight Tomorrow",
+      "niche": "Original bedtime stories for children aged 3–6 about the night before a big day. Each friend has one small worry, finds a gentle way to prepare and settles down for the night.",
+      "format": "long",
+      "voice": "en-US-BrianMultilingualNeural",
+      "voiceRate": "-14%",
+      "audioBed": "gentle",
+      "madeForKids": true,
+      "contentStyle": "bedtime",
+      "brandColorB": "#b7afff",
+      "refreshTokenEnv": "YT_REFRESH_TOKEN_BEDTIME",
+      "categoryId": "1",
+      "tags": [
+        "bedtime stories for kids",
+        "gentle bedtime story",
+        "original children’s stories",
+        "sleepy stories",
+        "Goodnight Tomorrow"
+      ],
+      "topicPool": [
+        {
+          "topic": "The Empty Side of the Bed",
+          "hook": "On the first night in a new bedroom, Dot finds a familiar shadow in a different place.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Quietest Birthday Wish",
+          "hook": "On the eve of his birthday Pip thinks he has to wake up different.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Night Before the Dentist",
+          "hook": "Dot rehearses saying ah with his toy duck, then puts the duck to bed.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The First Library Card",
+          "hook": "Bella wonders how to choose one book tomorrow when she likes them all.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Night Before the Trip",
+          "hook": "Pip tries to fit the whole bedroom in his suitcase before choosing one special book.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The New Friend Next Door",
+          "hook": "Bella practices a tiny hello before meeting a neighbor.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "Two Goodnight Windows",
+          "hook": "Before a parent travels, Pip makes a plan to say good night under the same sky.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Night Before the Class Picture",
+          "hook": "Dot practices fancy smiles and finds a real smile by sharing a memory.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Very First Show and Tell",
+          "hook": "Pip finds a small object that tells a big story.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Night Before a New Teacher",
+          "hook": "Bella saves a question to ask the new teacher tomorrow.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Sleepy Suitcase",
+          "hook": "Dot makes a picture to remember the way back home.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Big Bed",
+          "hook": "Pip helps his toy duck feel at home on a bigger pillow.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Last Night in Our Old House",
+          "hook": "Bella thanks the rooms for the memories she can take with her.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Night Before a Rainy Picnic",
+          "hook": "Dot imagines a cozy picnic at home if it rains.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Morning Bus",
+          "hook": "Pip and Bella imagine where to sit on the school bus.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Night Before a New Game",
+          "hook": "Dot discovers he can watch a turn before joining.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "The Night Before the Family Visit",
+          "hook": "Bella thinks of one quiet way to welcome lots of cousins.",
+          "pillar": "bigDays"
+        },
+        {
+          "topic": "Bella and the Last Page",
+          "pillar": "cozyHome",
+          "hook": "A paper star marks the first page so a favorite story can begin again tomorrow."
+        },
+        {
+          "topic": "The Pocket of Quiet",
+          "pillar": "cozyHome",
+          "hook": "Pip collects the softest sounds of the house and gives one to Bella."
+        },
+        {
+          "topic": "Dot Saves a Seat",
+          "pillar": "cozyHome",
+          "hook": "Dot keeps a place beside a book for a friend who reads slowly."
+        },
+        {
+          "topic": "The Upside Down Book",
+          "pillar": "cozyHome",
+          "hook": "Bella tells a new story by looking at the pictures from the other side."
+        },
+        {
+          "topic": "The Best Part of the Day",
+          "pillar": "cozyHome",
+          "hook": "Pip discovers that two friends remember the same small moment."
+        },
+        {
+          "topic": "The Pillow Post Office",
+          "pillar": "cozyHome",
+          "hook": "Dot delivers a whispered good night to each toy."
+        },
+        {
+          "topic": "The Book of Little Things",
+          "pillar": "cozyHome",
+          "hook": "Bella draws a book of small kindnesses Pip missed."
+        },
+        {
+          "topic": "A Present for Tomorrow",
+          "pillar": "cozyHome",
+          "hook": "Pip leaves a picture by the window for his morning self."
+        },
+        {
+          "topic": "The Warm Side of the Quilt",
+          "pillar": "cozyHome",
+          "hook": "Bella and Dot find a way to share a small patch of warmth."
+        },
+        {
+          "topic": "The Sleepy Blue Cup",
+          "pillar": "cozyHome",
+          "hook": "Pip notices the cup looks like a bell and invents a silent chime."
+        },
+        {
+          "topic": "A Name for the Moon",
+          "pillar": "cozyHome",
+          "hook": "Dot and Bella let the moon keep both their nicknames."
+        },
+        {
+          "topic": "The Quietest Parade",
+          "pillar": "cozyHome",
+          "hook": "Toys cross the playroom on tiptoe to their shelves."
+        },
+        {
+          "topic": "A Story in One Picture",
+          "pillar": "cozyHome",
+          "hook": "Pip remembers a whole afternoon from a single drawing."
+        },
+        {
+          "topic": "The Empty Gift Box",
+          "pillar": "cozyHome",
+          "hook": "Bella fills a box with memories of her friends."
+        },
+        {
+          "topic": "The Star Between Two Beds",
+          "pillar": "cozyHome",
+          "hook": "A paper star shares its light from the middle of the room."
+        },
+        {
+          "topic": "The Last Little Block",
+          "pillar": "cozyHome",
+          "hook": "Dot uses one leftover block to make a doorstep for a friend."
+        },
+        {
+          "topic": "The Window That Waved",
+          "pillar": "cozyHome",
+          "hook": "Pip sees a reflection wave back and shares a good night."
+        },
+        {
+          "topic": "The Goodnight List",
+          "pillar": "cozyHome",
+          "hook": "Bella nearly forgets to say good night to her own busy paws."
+        },
+        {
+          "topic": "A Blanket for the Book",
+          "pillar": "cozyHome",
+          "hook": "Dot makes a cozy resting place for the story after reading."
+        },
+        {
+          "topic": "The Little Red Shoe",
+          "pillar": "cozyHome",
+          "hook": "Pip pairs two shoes so they can dream of the same walk."
+        },
+        {
+          "topic": "The Sleepy Umbrella",
+          "pillar": "cozyHome",
+          "hook": "Bella closes an umbrella and remembers the patter of rain."
+        },
+        {
+          "topic": "The Secret Sound of Home",
+          "pillar": "cozyHome",
+          "hook": "Dot recognizes the soft creak of a familiar chair."
+        },
+        {
+          "topic": "Two Tales and One Ending",
+          "pillar": "cozyHome",
+          "hook": "Pip and Bella tell different stories that lead home."
+        },
+        {
+          "topic": "The Tiny Library",
+          "pillar": "cozyHome",
+          "hook": "Dot loans a treasured book and finds a new reading companion."
+        },
+        {
+          "topic": "The Paper Heart",
+          "pillar": "cozyHome",
+          "hook": "Bella folds a heart and passes it quietly around the room."
+        },
+        {
+          "topic": "A Yawn for Everyone",
+          "pillar": "cozyHome",
+          "hook": "One little yawn moves from Pip to Dot to Bella."
+        },
+        {
+          "topic": "The Night of the Soft Steps",
+          "pillar": "cozyHome",
+          "hook": "Bella invents a quiet walk for the last trip to bed."
+        },
+        {
+          "topic": "The Button Moon",
+          "pillar": "cozyHome",
+          "hook": "Pip thinks a moonlit button belongs to the sky."
+        },
+        {
+          "topic": "The Smallest Goodnight",
+          "pillar": "kindFriends",
+          "hook": "Dot gives Bella a tiny wave when she is too sleepy for words."
+        },
+        {
+          "topic": "A Place for the Duck",
+          "pillar": "kindFriends",
+          "hook": "Bella makes a little bed for a toy duck."
+        },
+        {
+          "topic": "Pip Shares the Last Story",
+          "pillar": "kindFriends",
+          "hook": "Pip lets Dot choose the last page to read together."
+        },
+        {
+          "topic": "The Ball That Learned to Rest",
+          "pillar": "kindFriends",
+          "hook": "Friends find a cozy corner for a tired ball."
+        },
+        {
+          "topic": "Two Little Wishes",
+          "pillar": "kindFriends",
+          "hook": "Bella and Pip quietly make the same wish for each other."
+        },
+        {
+          "topic": "The Carrot Surprise",
+          "pillar": "kindFriends",
+          "hook": "Bella saves a special carrot for tomorrow’s picnic with Dot."
+        },
+        {
+          "topic": "The Almost Finished Tower",
+          "pillar": "kindFriends",
+          "hook": "Pip and Dot learn that building can wait until morning."
+        },
+        {
+          "topic": "The Thank You Star",
+          "pillar": "kindFriends",
+          "hook": "A yellow paper star passes between friends after each small kindness."
+        },
+        {
+          "topic": "A Boat Made of Dreams",
+          "pillar": "kindFriends",
+          "hook": "Bella and Pip imagine sailing a book across a sleepy sea."
+        },
+        {
+          "topic": "A Little More Room",
+          "pillar": "kindFriends",
+          "hook": "Dot shifts his toys to make a space for Bella."
+        },
+        {
+          "topic": "The Gift of a Quiet Minute",
+          "pillar": "kindFriends",
+          "hook": "Pip sits beside a friend who wants company without talking."
+        },
+        {
+          "topic": "The Last Apple",
+          "pillar": "kindFriends",
+          "hook": "Friends turn an apple into a plan for breakfast."
+        },
+        {
+          "topic": "The Matching Footprints",
+          "pillar": "kindFriends",
+          "hook": "Bella and Dot follow their snowy tracks home."
+        },
+        {
+          "topic": "A Bedtime Secret for Pip",
+          "pillar": "kindFriends",
+          "hook": "Dot tells Pip why he likes their quiet evenings together."
+        },
+        {
+          "topic": "The Little Listening Club",
+          "pillar": "kindFriends",
+          "hook": "Friends take turns noticing the soft sounds of evening."
+        },
+        {
+          "topic": "The Kindness Collection",
+          "pillar": "kindFriends",
+          "hook": "Bella remembers the tiny favors that made her day feel warm."
+        },
+        {
+          "topic": "The Heart in the Window",
+          "pillar": "kindFriends",
+          "hook": "Pip puts up a paper heart to say good night across the garden."
+        },
+        {
+          "topic": "A Pillow for Two Stories",
+          "pillar": "kindFriends",
+          "hook": "Dot learns a friend can love a different ending."
+        },
+        {
+          "topic": "The Sleepy Toy Shop",
+          "pillar": "kindFriends",
+          "hook": "Bella and Pip close their pretend shop by finding every toy a home."
+        },
+        {
+          "topic": "The Goodnight Bridge",
+          "pillar": "kindFriends",
+          "hook": "Pip builds a block bridge so a toy duck can visit Bella."
+        }
+      ],
+      "pillars": [
+        {
+          "id": "bigDays",
+          "label": "The Night Before",
+          "share": 0.6
+        },
+        {
+          "id": "kindFriends",
+          "label": "Pip and Bella Talk It Over",
+          "share": 0.25
+        },
+        {
+          "id": "cozyHome",
+          "label": "One Last Little Thing",
+          "share": 0.15
+        }
+      ],
+      "formats": {
+        "long": {
+          "publish": true
+        }
+      },
+      "visualStyle": "cartoon"
+    }
+  ]
+}

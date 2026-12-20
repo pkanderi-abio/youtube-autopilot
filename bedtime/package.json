@@ -1,0 +1,29 @@
+{
+  "name": "youtube-autopilot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original illustrated bedtime stories for ages 3\u20136",
+  "type": "module",
+  "scripts": {
+    "run": "node src/run-pipeline.js",
+    "dry-run": "node src/run-pipeline.js --dry-run",
+    "mock": "MOCK_AI=1 node src/run-pipeline.js --dry-run",
+    "test": "node --test",
+    "get-token": "node scripts/get-refresh-token.js",
+    "fetch-analytics": "node scripts/fetch-analytics.js",
+    "refresh-pool": "node scripts/refresh-pool.js",
+    "growth": "node scripts/growth.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
+    "googleapis": "^140.0.1",
+    "msedge-tts": "^2.1.0",
+    "open": "^10.1.0",
+    "sharp": "^0.34.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

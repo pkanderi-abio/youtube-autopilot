@@ -1,0 +1,76 @@
+name: Bedtime stories
+on:
+  schedule:
+    - cron: '0 13 * * *'
+    - cron: '0 14 * * 3,6,0'
+  workflow_dispatch:
+    inputs:
+      format:
+        type: choice
+        options: [long, short]
+        default: long
+      topic:
+        description: Optional original story premise
+        type: string
+        required: false
+      publish:
+        description: Generate and upload publicly
+        type: boolean
+        default: false
+concurrency:
+  group: bedtime
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  produce:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.BEDTIME_AUTO_PUBLISH == 'true')
+    defaults:
+      run:
+        working-directory: bedtime
+    timeout-minutes: 120
+    runs-on: ubuntu-latest
+    env:
+      FORMAT: ${{ inputs.format || (github.event.schedule == '0 13 * * *' && 'short' || 'long') }}
+      LIVE: ${{ inputs.publish || github.event_name == 'schedule' }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: bedtime/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install kokoro-onnx==0.6.1 soundfile==0.14.0
+      - run: bash scripts/voices.sh
+      - run: npm ci
+      - run: npm test
+      - name: Make story
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TOPIC: ${{ inputs.topic }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_BEDTIME: ${{ secrets.YT_REFRESH_TOKEN_BEDTIME }}
+          BEDTIME_CHANNEL_ID: UChwBSuPx-Bw-1oTJz5pT4VA
+        run: |
+          if [ "$LIVE" = true ]; then
+            npm run run -- bedtime "$FORMAT"
+          else
+            npm run dry-run -- bedtime "$FORMAT"
+          fi
+      - name: Record upload
+        if: env.LIVE == 'true'
+        run: |
+          git config user.name "autopilot-bot"
+          git config user.email "actions@users.noreply.github.com"
+          node scripts/merge-and-push-history.js bedtime
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bedtime-${{ github.run_id }}
+          path: bedtime/out/bedtime/
+          retention-days: 7
