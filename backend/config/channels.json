@@ -10,7 +10,7 @@
           "publish": true
         }
       },
-      "voice": "en-GB-SoniaNeural",
+      "voice": "en-GB-OliverNeural",
       "voiceRate": "+4%",
       "audioBed": "tech",
       "madeForKids": false,
@@ -339,7 +339,7 @@
       "name": "Storytime Fables",
       "niche": "spoken nursery rhymes, bedtime stories, and playful toddler learning (ages 1-4) set over gentle classic nursery tunes. Each video pairs a warm spoken rhyme or mini-story with colorful picture-book illustrations and classic subjects like stars, farm animals, lambs, spiders, kittens, and boats.",
       "format": "long",
-      "voice": "en-US-AvaMultilingualNeural",
+      "voice": "en-US-BrianMultilingualNeural",
       "voiceRate": "+3%",
       "audioBed": "gentle",
       "madeForKids": true,
@@ -655,7 +655,7 @@
         "sectionScenes": "5-7"
       },
       "shortsTrailLong": true,
-      "voice": "en-US-AndrewMultilingualNeural",
+      "voice": "en-US-ChristopherNeural",
       "voiceRate": "+2%",
       "audioBed": "tech",
       "madeForKids": false,

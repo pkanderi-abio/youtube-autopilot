@@ -7,7 +7,7 @@ import { ffmpeg } from './ffmpeg.js';
 import { MOCK } from './llm.js';
 import { withRetry } from './retry.js';
 
-const DEFAULT_VOICE = 'en-US-AndrewMultilingualNeural';
+const DEFAULT_VOICE = 'en-US-BrianMultilingualNeural';
 const DEFAULT_RATE = '+2%';
 
 async function edgeOnce(text, voice, rate) {

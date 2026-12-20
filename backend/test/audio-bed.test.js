@@ -9,15 +9,18 @@ import { bedKind, cutTimes, mixVoiceWithBed, pickBed } from '../src/lib/audioBed
 import { resolveNurseryAudio } from '../src/lib/nurseryAudio.js';
 
 describe('explainer audio bed', () => {
-  it('gives TeslaTravel a British voice and Storytime its existing voice', () => {
+  it('gives TeslaTravel, Storytime, and History Unearthed distinct natural male voices', () => {
     const { channels } = JSON.parse(readFileSync(new URL('../config/channels.json', import.meta.url), 'utf8'));
     const facts = channels.find((channel) => channel.id === 'channel1');
     const kids = channels.find((channel) => channel.id === 'channel2');
-    assert.equal(facts.voice, 'en-GB-SoniaNeural');
+    const history = channels.find((channel) => channel.id === 'channel3');
+    assert.equal(facts.voice, 'en-GB-OliverNeural');
     assert.equal(facts.voiceRate, '+4%');
     assert.equal(facts.audioBed, 'tech');
-    assert.equal(kids.voice, 'en-US-AvaMultilingualNeural');
+    assert.equal(kids.voice, 'en-US-BrianMultilingualNeural');
     assert.equal(kids.audioBed, 'gentle');
+    assert.equal(history.voice, 'en-US-ChristopherNeural');
+    assert.equal(history.audioBed, 'tech');
   });
 
   it('rotates tech beds and keeps kids on a gentle bed with no requirement for sfx', () => {
