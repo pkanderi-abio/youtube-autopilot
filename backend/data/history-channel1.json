@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "What the Recent NFL Top 100 List Says About the State of Quarterback Play in the League",
     "How social media influencers are cashing in on NFL teams' summer league hype",
     "The Most Bizarre Animal Encounters at Zoos Around the World",
     "Ca Lottery winners reveal hilarious reactions to life-changing wins",
@@ -199,16 +198,10 @@
     "What Would Happen to a Person at the Bottom of the Mariana Trench",
     "Saudi Arabia Is the Largest Country With No Permanent River",
     "The Animal That Survived the Vacuum of Space",
-    "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them"
+    "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
+    "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level"
   ],
   "videos": [
-    {
-      "title": "Death Valley's Secret Abandoned Underground Town",
-      "url": "https://youtu.be/9PMh9bbq3p8",
-      "format": "short",
-      "publishedAt": "2026-08-25T14:50:35.874Z",
-      "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago"
-    },
     {
       "title": "122 Degrees Above Ground: The Hidden Underground City",
       "url": "https://youtu.be/1KuNelZOMOE",
@@ -8388,6 +8381,162 @@
         },
         {
           "title": "Why Pilots Slam Full Throttle Right When Landing on Carriers",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Tuvalu's 15-foot elevation puts the nation at risk",
+      "url": "https://youtu.be/cuL3t4Vf4Js",
+      "format": "short",
+      "publishedAt": "2026-12-20T18:06:36.187Z",
+      "sourcePoolItem": "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
+      "pillar": "tinyPlaces",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 41292860,
+          "kind": "video",
+          "user": "Constantino  Filmes",
+          "pageUrl": "https://www.pexels.com/video/stunning-aerial-view-of-vibrant-coral-reefs-41292860/",
+          "query": "Tuvalu coral atoll aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 139077,
+          "kind": "video",
+          "user": "olexlia",
+          "pageUrl": "https://pixabay.com/videos/id-139077/",
+          "query": "Tuvalu island chain Pacific Ocean",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 24216,
+          "kind": "video",
+          "user": "javlemus",
+          "pageUrl": "https://pixabay.com/videos/id-24216/",
+          "query": "Tuvalu island chain Pacific Ocean",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41596088,
+          "kind": "video",
+          "user": "Nothing Ahead",
+          "pageUrl": "https://www.pexels.com/video/tranquil-beach-shoreline-with-coral-and-rocks-41596088/",
+          "query": "Tuvalu low coral platform beach",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 201766,
+          "kind": "video",
+          "user": "JoshuaWoroniecki",
+          "pageUrl": "https://pixabay.com/videos/id-201766/",
+          "query": "Tuvalu coastline storm surge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 228091,
+          "kind": "video",
+          "user": "Mario_Krimer",
+          "pageUrl": "https://pixabay.com/videos/id-228091/",
+          "query": "Tuvalu coastline storm surge",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 23362464,
+          "kind": "image",
+          "user": "INABA Tomoaki",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Inaba-11.jpg",
+          "query": "Tuvalu",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 32164524,
+          "kind": "image",
+          "user": "Department of Foreign Affairs and Trade",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_public_water_collection_point_set_up_in_response_to_the_drought,_Tuvalu,_2011._Photo-_DFAT_(12779967324).jpg",
+          "query": "Tuvalu",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 31860411,
+          "kind": "video",
+          "user": "Mir Rajjak",
+          "pageUrl": "https://www.pexels.com/video/rainwater-flowing-from-tiled-roof-after-shower-31860411/",
+          "query": "Tuvalu rainwater harvesting system",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31860411,
+          "kind": "video",
+          "user": "Mir Rajjak",
+          "pageUrl": "https://www.pexels.com/video/rainwater-flowing-from-tiled-roof-after-shower-31860411/",
+          "query": "Tuvalu rainwater harvesting system",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 112431070,
+          "kind": "video",
+          "user": "Anu TV",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Climate_Impacts_on_Tuvalu_and_Hopes_for_Climate_Change_Negotiations.webm",
+          "query": "Tuvalu",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 32164525,
+          "kind": "image",
+          "user": "Department of Foreign Affairs and Trade",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_water_tank_for_Nuitau_Primary_School_in_Tuvalu_being_delivered,_October_2011._Photo-_DFAT_(12779671793).jpg",
+          "query": "Tuvalu",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 41292860,
+          "kind": "video",
+          "user": "Constantino  Filmes",
+          "pageUrl": "https://www.pexels.com/video/stunning-aerial-view-of-vibrant-coral-reefs-41292860/",
+          "query": "Tuvalu coral atoll aerial view",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Tuvalu's 15-foot elevation puts the nation at risk",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Tuvalu sits just 15 feet above the ocean",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How rising tides threaten the islands of Tuvalu",
           "score": 4,
           "notes": [
             "over-30",
