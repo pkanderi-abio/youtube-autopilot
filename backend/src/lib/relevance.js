@@ -328,7 +328,7 @@ export function tokenHitRate(text, hit) {
 export function usableWikidataHit(entity, hit) {
   const desc = String(hit?.description || '').trim().toLowerCase();
   if (!desc || desc === 'none') return false;
-  if (/disambiguation|family name|surname|given name|video game|genus\b|species\b|taxon|fictional/.test(desc)) return false;
+  if (/disambiguation|family name|surname|given name|video game|genus\b|species\b|taxon|fictional|\b(?:rock|pop|metal|punk|music|musical)?\s*band\b|\bmusical group\b|\balbum\b|\bsong\b|\bsingle\b|\bfilm\b|\btelevision\b|\btv series\b|\bnovel\b|\bmusician\b|\bsinger\b|\bactor\b/.test(desc)) return false;
   const label = String(hit?.label || '').toLowerCase();
   const tokens = distinctiveTokens(entity);
   if (!tokens.length || !label) return false;
@@ -376,7 +376,7 @@ export function rejectionReason(hit, { query = '', kids = false, mediaOnly = fal
   return '';
 }
 
-const KIDS_OFF_TOPIC = /\b(usb|barbecue|bbq|hockey|lacrosse|ice-?cream|chocolate|selfie|gun|rifle|pistol|beer|wine|cigarette|nude|gore|horror|logo|wordmark|screenshot|lease|restaurant|county)\b/i;
+const KIDS_OFF_TOPIC = /\b(usb|barbecue|bbq|hockey|lacrosse|ice-?cream|chocolate|selfie|gun|rifle|pistol|beer|wine|cigarette|nude|gore|horror|logo|wordmark|screenshot|lease|restaurant|county|icon|symbol|outline|line\s?art|coloring\s?page|monochrome|pirate|pirates|anchor|odd|strange)\b/i;
 
 function kidsOffTopic(entity, hit) {
   const blob = `${hit?.title || ''} ${hit?.categories || ''} ${hit?.description || ''}`.toLowerCase();

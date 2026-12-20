@@ -398,6 +398,16 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
   async function loadHit(hit, base) {
     const buffer = await download(hit.url, fetchImpl);
     if (hit.kind !== 'video') {
+      try {
+        const img = sharp(buffer);
+        const meta = await img.metadata();
+        if (meta.hasAlpha) {
+          await img.flatten({ background: kids ? '#dff3ff' : '#f4f1ea' }).jpeg({ quality: 92 }).toFile(`${base}.jpg`);
+          return { image: `${base}.jpg` };
+        }
+      } catch {
+        // Keep raw bytes in unit tests with placeholder payloads.
+      }
       await writeFile(`${base}.jpg`, buffer);
       return { image: `${base}.jpg` };
     }
