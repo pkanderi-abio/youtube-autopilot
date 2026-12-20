@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "209 Decibels: Saturn V Rocket Launch Captures Loudest Sound Ever Recorded",
-      "url": "https://youtu.be/XyYe_cKHBPA",
-      "format": "short",
-      "publishedAt": "2026-08-23T14:27:14.155Z",
-      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away"
-    },
-    {
       "title": "Mauritius' Hidden 650-Foot Underwater Waterfall",
       "url": "https://youtu.be/_WtghY58HqQ",
       "format": "short",
@@ -6289,6 +6282,137 @@
           "score": 4,
           "notes": [
             "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inside the 660-Ton Ball Saving Taipei 101 - Part 2",
+      "url": "https://youtu.be/EaciXeJwhcM",
+      "format": "short",
+      "publishedAt": "2026-12-20T01:30:32.714Z",
+      "sourcePoolItem": "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
+      "pillar": "howItWorks",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 10383216,
+          "kind": "video",
+          "user": "Timo Volz",
+          "pageUrl": "https://www.pexels.com/video/time-lapse-of-day-cycle-in-taipei-10383216/",
+          "query": "Taipei 101 tuned mass damper steel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29150651,
+          "kind": "video",
+          "user": "Khan ishaan",
+          "pageUrl": "https://www.pexels.com/video/taipei-101-tower-at-dusk-iconic-skyline-29150651/",
+          "query": "Taipei 101 tuned mass damper steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 182237,
+          "kind": "video",
+          "user": "MagicTV",
+          "pageUrl": "https://pixabay.com/videos/id-182237/",
+          "query": "Taipei 101 mass damper pendulum mechanism",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 928933,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:101_Tower_(Taipei),_2005.jpg",
+          "query": "Taipei 101",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 20267649,
+          "kind": "video",
+          "user": "Timo Volz",
+          "pageUrl": "https://www.pexels.com/video/taipei-101-and-the-moon-20267649/",
+          "query": "Taipei 101 tuned mass damper hydraulic",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20267649,
+          "kind": "video",
+          "user": "Timo Volz",
+          "pageUrl": "https://www.pexels.com/video/taipei-101-and-the-moon-20267649/",
+          "query": "Taipei 101 tuned mass damper hydraulic",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89162,
+          "kind": "video",
+          "user": "sohel2639",
+          "pageUrl": "https://pixabay.com/videos/id-89162/",
+          "query": "Taipei 101 mass damper moving inside",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89162,
+          "kind": "video",
+          "user": "sohel2639",
+          "pageUrl": "https://pixabay.com/videos/id-89162/",
+          "query": "Taipei 101 mass damper moving inside",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 231280,
+          "kind": "video",
+          "user": "MagicTV",
+          "pageUrl": "https://pixabay.com/videos/id-231280/",
+          "query": "Taipei 101 tuned mass damper tourist",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 231280,
+          "kind": "video",
+          "user": "MagicTV",
+          "pageUrl": "https://pixabay.com/videos/id-231280/",
+          "query": "Taipei 101 tuned mass damper tourist",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Inside the 660-Ton Ball Saving Taipei 101 - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why a Giant Golden Ball Hangs Inside Taipei 101",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside the 660-Ton Ball Saving Taipei 101",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
             "noun"
           ]
         }
