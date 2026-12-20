@@ -5070,6 +5070,153 @@
           ]
         }
       ]
+    },
+    {
+      "title": "How wet sand moved Great Pyramid blocks without wheels",
+      "url": "https://youtu.be/BQMX_sm5m7Y",
+      "format": "short",
+      "publishedAt": "2026-12-20T14:18:41.292Z",
+      "sourcePoolItem": "How the Great Pyramid Was Built Without Wheels or Iron Tools",
+      "pillar": "ancientEngineering",
+      "trailerFor": "https://youtu.be/b1fVeEF6J_M",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 181641386,
+          "kind": "image",
+          "user": "Holger Uwe Schmitt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%2B146,6_Meter_hoch_war_urspr%C3%BCnglich_die_Cheopspyramide._01.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 19502488,
+          "kind": "video",
+          "user": "Sutha Hasan",
+          "pageUrl": "https://www.pexels.com/video/the-great-pyramid-of-giza-19502488/",
+          "query": "Great Pyramid limestone block surface ancient",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36169637,
+          "kind": "video",
+          "user": "Süheyla  Saraç Aydın",
+          "pageUrl": "https://www.pexels.com/video/majestic-view-of-the-great-sphinx-and-pyramids-36169637/",
+          "query": "Great Pyramid wooden sledge runner desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4205789,
+          "kind": "video",
+          "user": "Brian Banford",
+          "pageUrl": "https://www.pexels.com/video/the-great-pyramid-and-sphinx-in-giza-egypt-4205789/",
+          "query": "Great Pyramid wooden sledge runner desert",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 165925955,
+          "kind": "video",
+          "user": "BLM Oregon & Washington",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Valley_Sand_Dunes_(33857894546).webm",
+          "query": "wet sand",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 165926022,
+          "kind": "video",
+          "user": "BLM Oregon & Washington",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Christmas_Valley_Sand_Dunes_(33857899766).webm",
+          "query": "wet sand",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1145525,
+          "kind": "image",
+          "user": "Pezibear",
+          "pageUrl": "https://pixabay.com/photos/person-human-child-girl-toboggan-1145525/",
+          "query": "wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6613145,
+          "kind": "video",
+          "user": "Pavel Danilyuk",
+          "pageUrl": "https://www.pexels.com/video/a-wooden-sled-6613145/",
+          "query": "wooden sledge",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 19026572,
+          "kind": "image",
+          "user": "H. Grobe",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aegypten1959-090_hg.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 38345929,
+          "kind": "image",
+          "user": "Photography.EGYPT.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Badr_photography.jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 113292456,
+          "kind": "image",
+          "user": "Nina R from Africa",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egypt_(39932569813).jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 113292456,
+          "kind": "image",
+          "user": "Nina R from Africa",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egypt_(39932569813).jpg",
+          "query": "Great Pyramid",
+          "license": "CC BY 2.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why 2.3 million pyramid blocks needed zero iron tools",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How wet sand moved Great Pyramid blocks without wheels",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "The physics trick behind Great Pyramid stone transport",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
