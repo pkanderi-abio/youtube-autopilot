@@ -8261,6 +8261,155 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Laying 10 Miles of Track in a Day: The Railroad Race",
+      "url": "https://youtu.be/QSKbtWVH01s",
+      "format": "short",
+      "publishedAt": "2026-12-20T22:06:03.105Z",
+      "sourcePoolItem": "The Race to Build the Transcontinental Railroad",
+      "pillar": "modernMarvels",
+      "trailerFor": "https://youtu.be/-HUKguBukWI",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 1110391,
+          "kind": "image",
+          "user": "elljay",
+          "pageUrl": "https://pixabay.com/photos/railroad-stakes-railroad-spike-1110391/",
+          "query": "transcontinental railroad iron spikes wooden tie",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 191870,
+          "kind": "video",
+          "user": "MAURICIO_BR",
+          "pageUrl": "https://pixabay.com/videos/id-191870/",
+          "query": "transcontinental railroad iron spikes wooden tie",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2423974,
+          "kind": "image",
+          "user": "Cheerfully_lost",
+          "pageUrl": "https://pixabay.com/photos/train-locomotive-engine-diesel-2423974/",
+          "query": "Pacific transcontinental railroad",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 27660451,
+          "kind": "video",
+          "user": "TIM3LAB C",
+          "pageUrl": "https://www.pexels.com/video/a-train-tracks-with-a-volcano-in-the-background-27660451/",
+          "query": "Pacific transcontinental railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6702676,
+          "kind": "image",
+          "user": "makabera",
+          "pageUrl": "https://pixabay.com/photos/train-steam-locomotive-locomotive-6702676/",
+          "query": "transcontinental railroad iron rail workers",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3642403,
+          "kind": "image",
+          "user": "hhach",
+          "pageUrl": "https://pixabay.com/photos/railroad-track-iron-rust-rails-3642403/",
+          "query": "transcontinental railroad iron rail workers",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 11409,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/rails-track-wooden-sleepers-train-11409/",
+          "query": "transcontinental railroad parallel grade paths",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 11408,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/rails-track-wooden-sleepers-train-11408/",
+          "query": "transcontinental railroad parallel grade paths",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2797209,
+          "kind": "image",
+          "user": "RenoBeranger",
+          "pageUrl": "https://pixabay.com/photos/rails-rust-railway-railroad-steel-2797209/",
+          "query": "transcontinental railroad rusted iron rail sagebrush",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1602996,
+          "kind": "image",
+          "user": "pixel2013",
+          "pageUrl": "https://pixabay.com/photos/trains-train-cemetery-stockpile-old-1602996/",
+          "query": "transcontinental railroad rusted iron rail sagebrush",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 57046,
+          "kind": "video",
+          "user": "jeffjacobs1990",
+          "pageUrl": "https://pixabay.com/videos/id-57046/",
+          "query": "transcontinental railroad steam locomotive silhouette",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 78875,
+          "kind": "video",
+          "user": "zaryabkhanmiczon",
+          "pageUrl": "https://pixabay.com/videos/id-78875/",
+          "query": "transcontinental railroad steam locomotive silhouette",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Laying 10 Miles of Track in a Day: The Railroad Race",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 400-Pound Rails Built the Transcontinental Line",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 1869 Nevada Desert Railroad Construction Record",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
