@@ -57,8 +57,8 @@ export function buildPerformanceHint({ videos = [], pool = [], now = new Date() 
     .filter(([, views]) => views.length >= 2)
     .map(([item, views]) => ({ item, median: median(views), uses: views.length }))
     .sort((a, b) => b.median - a.median);
-  const top = ranked.slice(0, 5);
-  const bottom = ranked.slice(-5).reverse();
+  const top = ranked.slice(0, Math.min(5, Math.ceil(ranked.length / 2)));
+  const bottom = ranked.slice(top.length).slice(-5).reverse();
   const fmt = (row) => `${row.item} (${Math.round(row.median)} views at 7d, ${row.uses} uses)`;
 
   const longMed = median(longTitles);
@@ -69,14 +69,14 @@ Pillars: ${pillarLine || '(none)'}
 Title length: over 30 characters median ${longMed == null ? 'n/a' : Math.round(longMed)} (${longTitles.length} videos); 30 or fewer median ${shortMed == null ? 'n/a' : Math.round(shortMed)} (${shortTitles.length}).
 Top items with at least 2 uses: ${top.length ? top.map(fmt).join('; ') : '(not enough repeats)'}
 Bottom items with at least 2 uses: ${bottom.length ? bottom.map(fmt).join('; ') : '(not enough repeats)'}
-Stop doing: titles of 30 characters or fewer; pinning a fact on the wrong place or country; repeating a pool item that is already in the bottom list.`;
+Stop doing: reusing the same hook; pinning a fact on the wrong place or country; repeating a pool item that is already in the bottom list.`;
 }
 
-export async function poolPerformanceHint(channelId, history, isTrending, { pool = [] } = {}) {
+export async function poolPerformanceHint(channelId, history, isTrending, { pool = [], format } = {}) {
   if (isTrending) return '';
   const analytics = await loadAnalytics(channelId);
   if (!analytics?.videos?.length) return '';
-  return buildPerformanceHint({ videos: analytics.videos, pool, now: new Date() });
+  return buildPerformanceHint({ videos: analytics.videos.filter(v => !format || v.format === format), pool, now: new Date() });
 }
 
 export { normalizePool };

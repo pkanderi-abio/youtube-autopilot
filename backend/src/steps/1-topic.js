@@ -1,3 +1,4 @@
+import { growthHint } from '../lib/growth.js';
 // Step 1 - pick the topic from the pillar that is most under its target
 // share. The model returns sourceIndex, not a paraphrased pool string.
 // Pool items get no "invent something else" escape hatch.
@@ -31,7 +32,7 @@ function leastRecent(items, videos) {
 
 export async function discoverTopic(channel, history, now = new Date()) {
   const analytics = await loadAnalytics(channel.id);
-  const retired = retirementList(analytics?.videos || [], now);
+  const retired = retirementList((analytics?.videos || []).filter(v => v.format === channel.format), now);
   for (const item of retired) {
     console.warn(`[topic] retired "${item.topic}" — median ${Math.round(item.median)} views at 7 days over ${item.uses} uses`);
   }
@@ -52,7 +53,8 @@ export async function discoverTopic(channel, history, now = new Date()) {
   ];
   if (!candidates.length) throw new Error('[topic] no candidates (empty pool and no trends)');
 
-  const hint = await poolPerformanceHint(channel.id, history, false, { pool });
+  const hint = await poolPerformanceHint(channel.id, history, false, { pool, format: channel.format });
+  const growth = await growthHint(channel, history);
   const recentTitles = (history.videos || []).slice(-12).map((v) => v.title);
   const mix = (channel.pillars || []).map((p) => `${p.label} ${Math.round(p.share * 100)}%`).join(', ');
 
@@ -66,6 +68,7 @@ Pillar mix for the channel: ${mix || '(none)'}
 Candidates (P = from the pool, T = a recent highly viewed Short in this pillar):
 ${candidates.map((c, i) => `${i + 1}. [${c.kind === 'pool' ? 'P' : 'T'}] ${c.text}${c.hook ? ` — hook: ${c.hook}` : ''}`).join('\n')}
 ${hint}
+${growth}
 
 Recently published (do not repeat these subjects):
 ${recentTitles.map((t) => `- ${t}`).join('\n') || '(none)'}

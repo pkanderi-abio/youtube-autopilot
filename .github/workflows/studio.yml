@@ -1,0 +1,65 @@
+name: Illustrated Shorts
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: 'One illustrated episode per channel'
+        type: choice
+        required: true
+        options: [channel1, channel2, channel3]
+      publish:
+        description: 'Upload publicly and record history (unchecked generates a preview)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: studio-${{ inputs.channel }}
+      cancel-in-progress: false
+    defaults:
+      run:
+        working-directory: backend
+    env:
+      CHANNEL: ${{ inputs.channel }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+      - run: npm ci
+      - name: Render preview
+        if: ${{ !inputs.publish }}
+        run: npm run studio -- "$CHANNEL"
+      - name: Render and publish
+        if: inputs.publish
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN_CHANNEL1: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL1 }}
+          YT_REFRESH_TOKEN_CHANNEL2: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL2 }}
+          YT_REFRESH_TOKEN_CHANNEL3: ${{ secrets.YT_REFRESH_TOKEN_CHANNEL3 }}
+        run: npm run studio -- "$CHANNEL" --publish
+      - name: Record publication
+        if: inputs.publish
+        run: |
+          git config user.name "autopilot-bot"
+          git config user.email "actions@users.noreply.github.com"
+          node scripts/merge-and-push-history.js "$CHANNEL"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: studio-${{ inputs.channel }}-${{ github.run_id }}
+          path: backend/out/*/studio/
+          retention-days: 7
+          if-no-files-found: error

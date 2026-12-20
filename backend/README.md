@@ -57,10 +57,10 @@ mismatch fails the upload with `invalid_client`.
 
 A token without `youtube.force-ssl` still uploads, but cannot post the first
 comment. One without `yt-analytics.readonly` still gets view counts, but not
-watch time, subscribers gained, or traffic sources. Run `get-token` again to
+watch time, subscribers gained, or average percentage viewed. Run `get-token` again to
 fix either.
 
-The default YouTube quota of 10,000 units a day covers about 5 uploads.
+Check current API limits and consumption in the Google Cloud project before increasing upload frequency.
 
 ### 4. Deploy
 
@@ -169,8 +169,8 @@ those licenses need go in the video description.
 
 | Channel | Schedule (UTC) |
 |---|---|
-| `channel1` TeslaTravel, surprising facts | Short daily at 14:00 and 22:00. Long paused |
-| `channel2` Storytime Fables, toddlers | Short daily at 13:00. Long paused |
+| `channel1` TeslaTravel, surprising facts | Short daily at 14:00 and 22:00. Long Mon, Wed, Fri at 17:00 |
+| `channel2` Storytime Fables, toddlers | Short daily at 13:00. Long Wed, Sat, Sun at 14:00 |
 | `channel3` History Unearthed, documentaries | Long Tue/Thu/Sat at 16:00. Short daily at 19:00 |
 
 | Field | Meaning |

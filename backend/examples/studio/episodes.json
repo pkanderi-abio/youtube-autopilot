@@ -1,0 +1,21 @@
+{
+  "channel1": {
+    "title": "Why the Space Station Falls Around Earth",
+    "description": "Throw a ball faster and faster in this simplified thought experiment. See why the astronauts, their tools and the station fall together. Diagrams are illustrative and not to scale. Real orbits decay due to atmospheric drag.\nhttps://www1.grc.nasa.gov/beginners-guide-to-aeronautics/free-fall-without-air-resistance/",
+    "pillar": "animalsSpace",
+    "tags": ["orbit", "physics", "space station"],
+    "commentCta": "What would happen to the wrench if you gave it a gentle push?"
+  },
+  "channel2": {
+    "title": "Which Shape Can Fix the Little Train? A Wheel Puzzle for Toddlers",
+    "description": "Help a little red train find its missing wheel. Pause to point to a square, a triangle and a circle, then trace a circle in the air together.",
+    "tags": ["shapes for toddlers", "train", "circle"]
+  },
+  "channel3": {
+    "title": "How Eratosthenes Measured Earth With a Shadow",
+    "description": "A simplified reconstruction of the shadow experiment at Alexandria and Syene. The traditional estimate assumes parallel sunlight and roughly north-south separation. The length of an ancient stadion is uncertain. Diagrams are not to scale.\nhttps://www.astro.sunysb.edu/fwalter/AST101/ast101-historyastronomy.pdf#page=15",
+    "pillar": "inventionsTurningPoints",
+    "tags": ["Eratosthenes", "ancient Egypt", "geometry"],
+    "commentCta": "Which two cities would you choose to repeat this experiment?"
+  }
+}
