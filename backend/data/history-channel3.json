@@ -6642,6 +6642,172 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Inside Cahokia: The 12th Century Mississippi Metropolis",
+      "url": "https://youtu.be/_n-z595QXUw",
+      "format": "short",
+      "publishedAt": "2026-12-20T15:25:18.343Z",
+      "sourcePoolItem": "Cahokia: The Forgotten City on the Mississippi",
+      "pillar": "lostCities",
+      "trailerFor": "https://youtu.be/KnMBNEgFApE",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 61823856,
+          "kind": "image",
+          "user": "Thomas Hutchins",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Plan_of_the_several_Villages_in_the_Illinois_Country_with_Part_of_the_River_Mississippi_and_c._by_Tho._Hutchins.jpg",
+          "query": "Cahokia",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 56488208,
+          "kind": "image",
+          "user": "hakkun",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Between_the_Twin_Mounds_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 80295412,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Historic_National_Road_-_Cahokia_Mounds_Historical_Site_-_NARA_-_7719382.jpg",
+          "query": "Monk s Mound",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 130888682,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds,_top_of_Monk%27s_Mound_(3392562252).jpg",
+          "query": "Monk s Mound",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53838000,
+          "kind": "image",
+          "user": "Christian Mandel",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53838000,
+          "kind": "image",
+          "user": "Christian Mandel",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 56488242,
+          "kind": "image",
+          "user": "hakkun",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Atop_Monk%27s_Mound_-_panoramio.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 84841578,
+          "kind": "image",
+          "user": "Paul Sableman from St. Louis, MO",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Birdman_Tablet.jpg",
+          "query": "Cahokia",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 84841594,
+          "kind": "image",
+          "user": "Flyover Hangover",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Birdman_tablet_Cahokia.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 84841594,
+          "kind": "image",
+          "user": "Flyover Hangover",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Birdman_tablet_Cahokia.jpg",
+          "query": "Cahokia",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 130888681,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_(3391751641).jpg",
+          "query": "Cahokia",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 130888686,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_(3392561438).jpg",
+          "query": "Cahokia",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 130888687,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_(3392560608).jpg",
+          "query": "Cahokia",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 130888687,
+          "kind": "image",
+          "user": "Wisconsin Denizen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_(3392560608).jpg",
+          "query": "Cahokia",
+          "license": "CC BY 2.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Inside Cahokia: The 12th Century Mississippi Metropolis",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Monk's Mound Was Abandoned by the 12th Century",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Millions of Baskets Built This Lost Mississippi City",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
