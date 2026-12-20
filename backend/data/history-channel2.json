@@ -151,7 +151,8 @@
     "Old MacDonald Had a Farm: Count the Farm Animals",
     "Old MacDonald Had a Farm: Meet the Friendly Animals",
     "Hot Cross Buns: Fresh Warm Bakery Treats",
-    "Row Row Row Your Boat: Sunny River Adventure"
+    "Row Row Row Your Boat: Sunny River Adventure",
+    "Row Row Row Your Boat: Bath Time Rubber Ducks"
   ],
   "videos": [
     {
@@ -4030,6 +4031,104 @@
           "notes": [
             "over-30",
             "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Row Row Row Your Boat: 3 Yellow Rubber Ducks Splashing! | Nursery Rhymes #shorts",
+      "url": "https://youtu.be/I0WTSvNgv_k",
+      "format": "short",
+      "publishedAt": "2026-12-20T01:27:26.759Z",
+      "sourcePoolItem": "Row Row Row Your Boat: Bath Time Rubber Ducks",
+      "pillar": "bedtimeLullabies",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 312099,
+          "kind": "image",
+          "user": "Clker-Free-Vector-Images",
+          "pageUrl": "https://pixabay.com/vectors/duck-face-standing-odd-strange-312099/",
+          "query": "yellow duck",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8510271,
+          "kind": "image",
+          "user": "cutie_pie",
+          "pageUrl": "https://pixabay.com/vectors/rubber-duck-yellow-duck-duckling-8510271/",
+          "query": "duck clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8656589,
+          "kind": "image",
+          "user": "tanrıca",
+          "pageUrl": "https://pixabay.com/vectors/created-by-ai-duckling-duck-yellow-8656589/",
+          "query": "duck clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4525218,
+          "kind": "image",
+          "user": "2567670",
+          "pageUrl": "https://pixabay.com/vectors/duck-bird-duckling-yellow-cute-4525218/",
+          "query": "duck clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8576745,
+          "kind": "image",
+          "user": "BiancaVanDijk",
+          "pageUrl": "https://pixabay.com/illustrations/duck-drawing-cartoon-background-8576745/",
+          "query": "duck",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1136999,
+          "kind": "image",
+          "user": "JulieBlueberry",
+          "pageUrl": "https://pixabay.com/vectors/foam-duck-bath-cute-patterns-1136999/",
+          "query": "duck",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Row Row Row Your Boat: 3 Yellow Rubber Ducks Splashing!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Row Row Row Your Boat: Find 4 Bouncing Soap Bubbles!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Row Row Row Your Boat: Which Rubber Duck Floats Best?",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "noun",
+            "quiz"
           ]
         }
       ]
