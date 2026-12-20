@@ -154,7 +154,8 @@
     "Row Row Row Your Boat: Sunny River Adventure",
     "Row Row Row Your Boat: Bath Time Rubber Ducks",
     "Which Shape Can Fix the Little Train? A Wheel Puzzle for Toddlers",
-    "The Alphabet Song: Colorful Letters with Animal Friends"
+    "The Alphabet Song: Colorful Letters with Animal Friends",
+    "London Bridge Is Falling Down: Building a Toy Bridge"
   ],
   "videos": [
     {
@@ -4227,6 +4228,399 @@
             "over-30",
             "noun",
             "quiz"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "London Bridge Is Falling Down: Watch 3 Blocks Tumble!",
+      "url": "https://youtu.be/w5X5M5D9-Fg",
+      "format": "long",
+      "publishedAt": "2026-12-20T13:52:18.458Z",
+      "sourcePoolItem": "London Bridge Is Falling Down: Building a Toy Bridge",
+      "pillar": "classicRhymes",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 10556833,
+          "kind": "video",
+          "user": "Alexandr",
+          "pageUrl": "https://www.pexels.com/video/cargo-train-on-bridge-10556833/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28638162,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/aerial-shot-of-dual-bridges-at-daytime-28638162/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31024953,
+          "kind": "video",
+          "user": "Manon Thvnd",
+          "pageUrl": "https://www.pexels.com/video/serene-sunset-over-a-bridge-crossing-tranquil-water-31024953/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2605469,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/bridges-built-across-a-river-2605469/",
+          "query": "blue bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3567878,
+          "kind": "video",
+          "user": "Ambient_Nature_ Atmosphere",
+          "pageUrl": "https://www.pexels.com/video/a-train-crossing-a-railroad-bridge-with-sound-barrier-in-fast-speed-3567878/",
+          "query": "blue bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2605472,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/aerial-footage-of-bridges-across-a-river-in-a-city-with-the-view-of-the-mountains-2605472/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31206382,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-city-with-bridges-and-river-31206382/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28638174,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-long-bridge-over-serene-water-28638174/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7260,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-7260/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 197564,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-197564/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 18392,
+          "kind": "video",
+          "user": "Nature-Stock-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-18392/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 336603,
+          "kind": "video",
+          "user": "Motionwell",
+          "pageUrl": "https://pixabay.com/videos/id-336603/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 272517,
+          "kind": "video",
+          "user": "TungArt7",
+          "pageUrl": "https://pixabay.com/videos/id-272517/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 19513,
+          "kind": "image",
+          "user": "Larisa-K",
+          "pageUrl": "https://pixabay.com/illustrations/bridge-forest-fantasy-trees-light-19513/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 367164,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-367164/",
+          "query": "bridge clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 329674,
+          "kind": "video",
+          "user": "32215527",
+          "pageUrl": "https://pixabay.com/videos/id-329674/",
+          "query": "bridge clipart",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39731545,
+          "kind": "video",
+          "user": "LayG Traveller",
+          "pageUrl": "https://www.pexels.com/video/exploring-chongqing-s-iconic-red-bridge-39731545/",
+          "query": "red bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29783938,
+          "kind": "video",
+          "user": "Adolph Haben",
+          "pageUrl": "https://www.pexels.com/video/scenic-view-of-modern-bridge-over-calm-river-29783938/",
+          "query": "blue bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10556833,
+          "kind": "video",
+          "user": "Alexandr",
+          "pageUrl": "https://www.pexels.com/video/cargo-train-on-bridge-10556833/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 146870,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/suspension-bridge-brooklyn-bridge-146870/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10556833,
+          "kind": "video",
+          "user": "Alexandr",
+          "pageUrl": "https://www.pexels.com/video/cargo-train-on-bridge-10556833/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10556833,
+          "kind": "video",
+          "user": "Alexandr",
+          "pageUrl": "https://www.pexels.com/video/cargo-train-on-bridge-10556833/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4381041,
+          "kind": "image",
+          "user": "fauzan291",
+          "pageUrl": "https://pixabay.com/illustrations/mountain-lake-sunset-boat-sea-4381041/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30316891,
+          "kind": "video",
+          "user": "Toàn BDS",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-ba-r-a-city-bridge-and-surroundings-30316891/",
+          "query": "red bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8487906,
+          "kind": "image",
+          "user": "ELG21",
+          "pageUrl": "https://pixabay.com/photos/landscape-roman-bridge-river-8487906/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 199205,
+          "kind": "video",
+          "user": "NickyPe",
+          "pageUrl": "https://pixabay.com/videos/id-199205/",
+          "query": "duck",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5313115,
+          "kind": "image",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/photos/landscape-evening-5313115/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1868265,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/architecture-golden-gate-bridge-1868265/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 53769,
+          "kind": "image",
+          "user": "JamesDeMers",
+          "pageUrl": "https://pixabay.com/photos/bridge-park-garden-japanese-garden-53769/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1791001,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/brooklyn-bridge-river-illuminated-1791001/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7703146,
+          "kind": "image",
+          "user": "32673519",
+          "pageUrl": "https://pixabay.com/photos/bridge-fog-river-night-mist-7703146/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 192982,
+          "kind": "image",
+          "user": "FrankyFromGermany",
+          "pageUrl": "https://pixabay.com/photos/bridge-river-rocks-stones-stream-192982/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1758196,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/szechenyi-chain-bridge-1758196/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 185209,
+          "kind": "video",
+          "user": "Joe_hackney",
+          "pageUrl": "https://pixabay.com/videos/id-185209/",
+          "query": "star",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10556833,
+          "kind": "video",
+          "user": "Alexandr",
+          "pageUrl": "https://www.pexels.com/video/cargo-train-on-bridge-10556833/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40983580,
+          "kind": "image",
+          "user": "Suarez Media",
+          "pageUrl": "https://www.pexels.com/photo/aerial-view-of-bridge-over-a-meandering-river-40983580/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 16309117,
+          "kind": "image",
+          "user": "Jarod Barton",
+          "pageUrl": "https://www.pexels.com/photo/bridges-above-river-in-cityscape-16309117/",
+          "query": "bridge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30583218,
+          "kind": "video",
+          "user": "Dr Photographer",
+          "pageUrl": "https://www.pexels.com/video/waxing-crescent-moon-in-night-sky-30583218/",
+          "query": "moon",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 21273650,
+          "kind": "image",
+          "user": "Ozan Tabakoğlu",
+          "pageUrl": "https://www.pexels.com/photo/photo-of-the-liberty-bridge-in-budapest-hungary-21273650/",
+          "query": "bridge",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "London Bridge Is Falling Down: Watch 3 Blocks Tumble!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "London Bridge Nursery Rhyme: Build with Red and Blue Blocks!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
+          ]
+        },
+        {
+          "title": "London Bridge Is Falling Down: Tap Your Knees to the Song!",
+          "score": 5,
+          "notes": [
+            "over-30",
+            "noun",
+            "bang"
           ]
         }
       ]
