@@ -141,6 +141,7 @@ export function pickPillar(channel, history, pool) {
 
 export function chooseShortVariant(channel, history, env = process.env) {
   if (channel.format !== 'short') return { id: 'standard' };
+  if (channel.contentStyle === 'bedtime') return { id: 'bedtime' };
   const baby = channel.contentStyle === 'babyLearning';
   if (env.SHORT_TARGET_SECONDS) {
     return {

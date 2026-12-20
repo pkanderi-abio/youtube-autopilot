@@ -167,6 +167,14 @@ Return JSON with energy and scenes, in playback order.`;
 export async function planEdit(channel, script) {
   const ctx = contextFor(channel, script);
   const defaults = fallbackEditPlan(ctx);
+  if (channel.contentStyle === 'bedtime') {
+    defaults.energy = 'calm';
+    defaults.scenes.forEach((scene, i) => {
+      scene.pauseSeconds = i === defaults.scenes.length - 1 ? 2 : i >= defaults.scenes.length - 3 ? 1.15 : 0.65;
+      scene.pace = 0.8;
+    });
+    return defaults;
+  }
   if (MOCK) return defaults;
   try {
     const raw = await completeJSON(editPrompt(channel, script, ctx), {

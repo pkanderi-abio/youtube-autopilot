@@ -10,6 +10,7 @@
 //
 // Batches are large because the free tier caps requests per day.
 import { limitsFor } from './2-script.js';
+import { reviewStory } from '../lib/bedtime.js';
 import { completeJSON } from '../lib/llm.js';
 
 export const BATCH_SCENES = 28;
@@ -175,6 +176,7 @@ function cutScenes(channel, script, disputed) {
 }
 
 export async function factCheckPackage(channel, script, seo, { knownFact = '', complete = completeJSON } = {}) {
+  if (channel.contentStyle === 'bedtime') return reviewStory(script, seo, complete);
   let open = script.scenes.map((_, i) => i);
   let metaOpen = true;
   let problems = [];

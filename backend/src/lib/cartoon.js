@@ -418,6 +418,11 @@ function layout(spec, w, h) {
 function propsLayer(spec, w, h, floor, scale, slots) {
   if (spec.prop === 'none') return '';
   const vertical = h > w;
+  if (spec.bedtime) {
+    const z = Math.min(w, h) * 0.21;
+    const cx = spec.cast.length > 1 ? w * 0.5 : w * 0.78;
+    return prop(spec.prop, cx, floor - 145 * scale, z, spec.color);
+  }
   if (spec.count > 0) {
     const n = spec.count;
     const perRow = n <= 3 ? n : n <= 6 ? 3 : n <= 8 ? 4 : 5;
@@ -446,6 +451,7 @@ export function cartoonSvg(spec, { width, height }, layer = 'all') {
   const bits = [];
   if (layer !== 'cast') {
     bits.push(place(spec.place, width, height, floor));
+    if (spec.bedtime) bits.push(`<rect width="${width}" height="${height}" fill="#18204b" opacity="${spec.place === 'night' ? 0.1 : 0.46}"/>`);
     bits.push(propsLayer(spec, width, height, floor, scale, slots));
     const text = spec.caption || (spec.count ? String(spec.count) : '');
     bits.push(caption(text, width, height));
@@ -470,8 +476,8 @@ export async function renderCartoonShot(spec, size, seconds, base, seed = 0) {
   await sharp(Buffer.from(cartoonSvg(spec, size, 'scene'))).png().toFile(scene);
   await sharp(Buffer.from(cartoonSvg(spec, size, 'cast'))).png().toFile(cast);
   const mood = spec.cast[0]?.mood || 'happy';
-  const speed = mood === 'excited' ? 2.6 : mood === 'sleepy' || mood === 'sad' ? 0.9 : 1.7;
-  const hop = Math.round((mood === 'sleepy' || mood === 'sad' ? 10 : 26) * Math.min(size.width, size.height) / 1080);
+  const speed = spec.bedtime ? 0.45 : mood === 'excited' ? 2.6 : mood === 'sleepy' || mood === 'sad' ? 0.9 : 1.7;
+  const hop = Math.round((spec.bedtime ? 6 : mood === 'sleepy' || mood === 'sad' ? 10 : 26) * Math.min(size.width, size.height) / 1080);
   const phase = (seed % 7) * 0.4;
   const clip = `${base}.mp4`;
   const duration = Math.max(0.5, seconds);
@@ -498,12 +504,13 @@ export async function generateCartoonVisuals(channel, script, workDir, plan) {
   for (const item of plan.scenes) {
     const scene = script.scenes[item.index];
     const spec = normalizeCartoon(scene.cartoon, previous);
+    if (channel.contentStyle === 'bedtime') spec.bedtime = true;
     previous = spec;
     scene.cartoon = spec;
     const seconds = scene.speechDuration
       ? scene.speechDuration + (item.pauseSeconds ?? 0.3)
       : (scene.duration || 4);
-    const planned = planShots(scene.narration || '', seconds);
+    const planned = spec.bedtime ? [{ duration: seconds }] : planShots(scene.narration || '', seconds);
     const entry = { item, scene, spec, shots: [] };
     sceneEntries.push(entry);
     for (const [shot, { duration }] of planned.entries()) {

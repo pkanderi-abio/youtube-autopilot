@@ -2,7 +2,6 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { cartoonSvg, normalizeCartoon, CAST, PLACES, PROPS, MOODS } from '../src/lib/cartoon.js';
-import { resolveNurseryAudio } from '../src/lib/nurseryAudio.js';
 
 test('cartoon spec: made-up values fall back instead of failing', () => {
   const spec = normalizeCartoon({ place: 'castle', cast: [{ who: 'wizard' }, { who: 'Dot', mood: 'giggly' }], prop: 'sword', count: 42, caption: 'Oh no! 🦷 <b>' });
@@ -36,13 +35,15 @@ test('cartoon svg: every place, character, mood and prop draws', () => {
   }
 });
 
-test('channel2 uses freeVisuals illustrations and topicPool items resolve to nursery audio', async () => {
+test('channel2 uses bedtime story style with cartoon visuals and a rich topicPool', () => {
   const { channels } = JSON.parse(readFileSync(new URL('../config/channels.json', import.meta.url), 'utf8'));
   const kids = channels.find((c) => c.id === 'channel2');
-  assert.notEqual(kids.visualStyle, 'cartoon');
+  assert.equal(kids.contentStyle, 'bedtime');
+  assert.equal(kids.visualStyle, 'cartoon');
   assert.ok(kids.topicPool.length >= 20);
+  const pillars = new Set(kids.pillars.map((p) => p.id));
   for (const item of kids.topicPool) {
-    const resolved = await resolveNurseryAudio(item.audio || item.topic);
-    assert.ok(resolved, `missing nursery audio for "${item.topic}" (${item.audio})`);
+    assert.ok(item.topic && item.hook);
+    assert.ok(pillars.has(item.pillar), `unknown pillar "${item.pillar}" for "${item.topic}"`);
   }
 });
