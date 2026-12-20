@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Kerkennah's Secret: The World's First Eco-Friendly City",
-      "url": "https://youtu.be/h0_nquMlFWQ",
-      "format": "short",
-      "publishedAt": "2026-08-24T22:31:23.376Z",
-      "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't"
-    },
-    {
       "title": "Death Valley's Secret Abandoned Underground Town",
       "url": "https://youtu.be/9PMh9bbq3p8",
       "format": "short",
@@ -7509,6 +7502,892 @@
         },
         {
           "title": "Why pilots slam full throttle the second they touch the deck",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Aircraft Carriers Stop a 24-Ton Jet in 2 Seconds - Part 2",
+      "url": "https://youtu.be/o3yYKzPUOuw",
+      "format": "long",
+      "publishedAt": "2026-12-20T15:52:39.358Z",
+      "sourcePoolItem": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
+      "pillar": "howItWorks",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 70499,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/f-18-super-hornet-aircraft-carrier-70499/",
+          "query": "fighter jet landing gear carrier deck",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 60519,
+          "kind": "image",
+          "user": "WikiImages",
+          "pageUrl": "https://pixabay.com/photos/hornet-f-a-18-aircraft-carrier-60519/",
+          "query": "fighter jet landing gear carrier deck",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 15109774,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist 1st Class David Mercil",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Arresting_Gear_mechanics.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 15109774,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist 1st Class David Mercil",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Arresting_Gear_mechanics.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8202123,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist Seaman Apprentice Joshua Mann",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_070327-N-2908M-001_Aviation_Structural_Mechanic_Johnny_Henson_from_Calhoun,_Ga.,_grinds_steel_tubing_for_corrosion_aboard_USS_Theodore_Roosevelt_(CVN_71).jpg",
+          "query": "aircraft carrier structural steel",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8225644,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer's Mate Airman Christine Singh",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_051214-N-7711S-122_Aviation_Structural_Mechanic_2nd_Class_West_Lowry_constructs_a_steel_box_in_the_Airframe_Work_Center_aboard_the_Nimitz-class_aircraft_carrier_USS_Ronald_Reagan_(CVN_76).jpg",
+          "query": "aircraft carrier structural steel",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 10906679,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist Seaman Apprentice Jared M. King",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_100715-N-0569K-026_Aviation_Structural_Mechanic_2nd_Class_Timothy_J._Workman_grinds_steel_used_for_aircraft_support_equipment_repairs_in_the_jet_shop_aboard_the_aircraft_carrier_USS_Enterprise_(CVN_65).jpg",
+          "query": "aircraft carrier structural steel",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 9585880,
+          "kind": "image",
+          "user": "self",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_carrier_HMS_Ark_Royal_(R07)_pic_32.jpg",
+          "query": "flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 9585880,
+          "kind": "image",
+          "user": "self",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_carrier_HMS_Ark_Royal_(R07)_pic_32.jpg",
+          "query": "flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 1317667,
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:J58_AfterburnerT.jpeg",
+          "query": "afterburner",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 1317667,
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:J58_AfterburnerT.jpeg",
+          "query": "afterburner",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 200141134,
+          "kind": "video",
+          "user": "United States Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Midway_Flight_Ops_1950.webm",
+          "query": "angled flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2778528,
+          "kind": "image",
+          "user": "Military_Material",
+          "pageUrl": "https://pixabay.com/photos/uss-harry-s-truman-cvn-75-aerial-2778528/",
+          "query": "angled flight deck",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 8219107,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer’s Mate 3rd Class Jeremy M. Starr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_051021-N-3570S-183_An_F-A-18C_Hornet_launches_from_the_flight_deck_of_the_nuclear-powered_aircraft_carrier_USS_Nimitz_(CVN_68).jpg",
+          "query": "nuclear powered aircraft carrier flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8219107,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer’s Mate 3rd Class Jeremy M. Starr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_051021-N-3570S-183_An_F-A-18C_Hornet_launches_from_the_flight_deck_of_the_nuclear-powered_aircraft_carrier_USS_Nimitz_(CVN_68).jpg",
+          "query": "nuclear powered aircraft carrier flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8219107,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer’s Mate 3rd Class Jeremy M. Starr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_051021-N-3570S-183_An_F-A-18C_Hornet_launches_from_the_flight_deck_of_the_nuclear-powered_aircraft_carrier_USS_Nimitz_(CVN_68).jpg",
+          "query": "nuclear powered aircraft carrier flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8219107,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer’s Mate 3rd Class Jeremy M. Starr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_051021-N-3570S-183_An_F-A-18C_Hornet_launches_from_the_flight_deck_of_the_nuclear-powered_aircraft_carrier_USS_Nimitz_(CVN_68).jpg",
+          "query": "nuclear powered aircraft carrier flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 194270929,
+          "kind": "video",
+          "user": "Tanishq pandey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Narmada_Bridge_and_historic_1884_masonry_piers_between_Narmadapuram_and_Budhni.webm",
+          "query": "steel bridge",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 223076,
+          "kind": "video",
+          "user": "santorihan",
+          "pageUrl": "https://pixabay.com/videos/id-223076/",
+          "query": "steel bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 215255,
+          "kind": "video",
+          "user": "JamesBarley1985",
+          "pageUrl": "https://pixabay.com/videos/id-215255/",
+          "query": "steel bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 143740,
+          "kind": "video",
+          "user": "traindroner",
+          "pageUrl": "https://pixabay.com/videos/id-143740/",
+          "query": "steel bridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 60520,
+          "kind": "image",
+          "user": "WikiImages",
+          "pageUrl": "https://pixabay.com/photos/hornet-f-a-18c-aircraft-carrier-60520/",
+          "query": "aircraft carrier deck plating heavy steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2778526,
+          "kind": "image",
+          "user": "Military_Material",
+          "pageUrl": "https://pixabay.com/photos/uss-harry-s-truman-cvn-75-aerial-2778526/",
+          "query": "aircraft carrier deck plating heavy steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1986420,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/uss-america-aircraft-carrier-ship-1986420/",
+          "query": "aircraft carrier deck plating heavy steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 60520,
+          "kind": "image",
+          "user": "WikiImages",
+          "pageUrl": "https://pixabay.com/photos/hornet-f-a-18c-aircraft-carrier-60520/",
+          "query": "aircraft carrier deck plating heavy steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 108706,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/uss-ronald-reagan-aircraft-carrier-108706/",
+          "query": "aircraft carrier hull pitching ocean waves",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 81729,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/uss-harry-s-truman-ship-81729/",
+          "query": "aircraft carrier hull",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4611719,
+          "kind": "image",
+          "user": "PilotBrent",
+          "pageUrl": "https://pixabay.com/photos/intrepid-aircraft-carrier-ship-4611719/",
+          "query": "aircraft carrier hull",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 108706,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/uss-ronald-reagan-aircraft-carrier-108706/",
+          "query": "aircraft carrier hull pitching ocean waves",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 679016,
+          "kind": "image",
+          "user": "Brosen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Brosen_hull_section.jpg",
+          "query": "ship hull",
+          "license": "CC BY 2.5"
+        },
+        {
+          "provider": "commons",
+          "id": 679016,
+          "kind": "image",
+          "user": "Brosen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Brosen_hull_section.jpg",
+          "query": "ship hull",
+          "license": "CC BY 2.5"
+        },
+        {
+          "provider": "commons",
+          "id": 679016,
+          "kind": "image",
+          "user": "Brosen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Brosen_hull_section.jpg",
+          "query": "ship hull",
+          "license": "CC BY 2.5"
+        },
+        {
+          "provider": "commons",
+          "id": 1529817,
+          "kind": "image",
+          "user": "Service Depicted: Navy Camera Operator: LTJG SCOTT TIMMESTER, USN",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:F-14D_Tomcat_VF-213_with_LANTIRN.jpg",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 20790781,
+          "kind": "image",
+          "user": "Airman Charlie Whetstine, U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_040926-N-7732W-065.jpg",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 20009693,
+          "kind": "image",
+          "user": "Andy Brown, USN",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A-6E_VA-34_landing_on_USS_America_(CV-66)_1983.JPEG",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 20018694,
+          "kind": "image",
+          "user": "PH2 David B. Loveall, USN",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A-7E_VA-93_landing_aboard_USS_Midway_(CV-41)_in_1983.JPEG",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 31990383,
+          "kind": "image",
+          "user": "MC3 Karl Anderson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_U.S._Navy_F-A-18C_Hornet_aircraft_assigned_to_Strike_Fighter_Squadron_(VFA)_37_catches_an_arresting_gear_wire_on_the_flight_deck_of_the_aircraft_carrier_USS_Harry_S._Truman_(CVN_75)_in_the_Gulf_of_Oman_140217-N-ZG705-076.jpg",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 2543084,
+          "kind": "image",
+          "user": "PH3 Christopher Mobley, USN",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:VFA-147_FA-18C_Hornet_catching_arresting_wire_on_USS_Nimitz_(CVN-68)_971106-N-6939M-269.jpg",
+          "query": "arresting wire",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 2543084,
+          "kind": "image",
+          "user": "PH3 Christopher Mobley, USN",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:VFA-147_FA-18C_Hornet_catching_arresting_wire_on_USS_Nimitz_(CVN-68)_971106-N-6939M-269.jpg",
+          "query": "arresting wire",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 2543084,
+          "kind": "image",
+          "user": "PH3 Christopher Mobley, USN",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:VFA-147_FA-18C_Hornet_catching_arresting_wire_on_USS_Nimitz_(CVN-68)_971106-N-6939M-269.jpg",
+          "query": "arresting wire",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 2543084,
+          "kind": "image",
+          "user": "PH3 Christopher Mobley, USN",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:VFA-147_FA-18C_Hornet_catching_arresting_wire_on_USS_Nimitz_(CVN-68)_971106-N-6939M-269.jpg",
+          "query": "arresting wire",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 2543084,
+          "kind": "image",
+          "user": "PH3 Christopher Mobley, USN",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:VFA-147_FA-18C_Hornet_catching_arresting_wire_on_USS_Nimitz_(CVN-68)_971106-N-6939M-269.jpg",
+          "query": "arresting wire",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8174959,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer's Mate Airman Dustin Howell.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_030409-N-3241H-069_Aviation_Boatswain%27s_Mates_switch_out_a_pendant_wire_from_one_of_the_four_arresting_cables.jpg",
+          "query": "aircraft carrier wire support pendant arresting",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 38979543,
+          "kind": "image",
+          "user": "Petty Officer 2nd Class john wagner",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Carl_Vinson_supports_Operation_Inherent_Resolve_141119-N-TP834-471.jpg",
+          "query": "aircraft carrier wire support pendant arresting",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 72103820,
+          "kind": "image",
+          "user": "U.S. Naval Forces Central Command/U.S. Fifth Fleet",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Carl_Vinson_(CVN_70)_141119-N-TP834-471_(15843180955).jpg",
+          "query": "aircraft carrier wire support pendant arresting",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8174959,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer's Mate Airman Dustin Howell.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_030409-N-3241H-069_Aviation_Boatswain%27s_Mates_switch_out_a_pendant_wire_from_one_of_the_four_arresting_cables.jpg",
+          "query": "aircraft carrier wire support pendant arresting",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 20760490,
+          "kind": "image",
+          "user": "Petty Officer 2nd Class Milosz Reterski, U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_060926-N-9742R-044.jpg",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 200262115,
+          "kind": "image",
+          "user": "Cpl. Aaron Henson, U.S. Marine Corps",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cope_West_17_DVIDS2981288.jpg",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 20760490,
+          "kind": "image",
+          "user": "Petty Officer 2nd Class Milosz Reterski, U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_060926-N-9742R-044.jpg",
+          "query": "tailhook",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 5388786,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:FA-18_Trap.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8096573,
+          "kind": "image",
+          "user": "U.S. Navy Photo by Photographer’s Mate 3rd Class Michelle L. McCandless.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:011219-N-0382M-013_Prowler_recovery.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 77382967,
+          "kind": "image",
+          "user": "Royal Navy official photographer",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Douglas_AD_Skyraider_of_Second_VA-85_touch-and-go_on_HMS_Eagle_Maltex_56_IWM_A_33559.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 5388786,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:FA-18_Trap.jpg",
+          "query": "arresting cable",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 55704,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-55704/",
+          "query": "hydraulic piston",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2840362,
+          "kind": "image",
+          "user": "tomaszpro",
+          "pageUrl": "https://pixabay.com/photos/machine-construction-machine-2840362/",
+          "query": "hydraulic piston",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 55704,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-55704/",
+          "query": "hydraulic piston",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 55704,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-55704/",
+          "query": "hydraulic piston",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10580860,
+          "kind": "image",
+          "user": "Maharanibegum",
+          "pageUrl": "https://pixabay.com/photos/pressure-regulator-hydraulic-valve-10580860/",
+          "query": "aircraft carrier hydraulic control valve high",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10580860,
+          "kind": "image",
+          "user": "Maharanibegum",
+          "pageUrl": "https://pixabay.com/photos/pressure-regulator-hydraulic-valve-10580860/",
+          "query": "aircraft carrier hydraulic control valve high",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10580860,
+          "kind": "image",
+          "user": "Maharanibegum",
+          "pageUrl": "https://pixabay.com/photos/pressure-regulator-hydraulic-valve-10580860/",
+          "query": "aircraft carrier hydraulic control valve high",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10580860,
+          "kind": "image",
+          "user": "Maharanibegum",
+          "pageUrl": "https://pixabay.com/photos/pressure-regulator-hydraulic-valve-10580860/",
+          "query": "aircraft carrier hydraulic control valve high",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 12934322,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist 3rd Class Ryan McLearnon",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_110202-N-6427M-067_Aviation_Boatswain%27s_Mate_(Equipment)_Airman_Anton_Limantara_charges_an_accumulator_on_an_arresting_gear_engine_while_st.jpg",
+          "query": "arresting gear engine",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 16820055,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist 3rd Class Leonard Adams",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_110927-N-VA840-029_Aviation_Boatswain%27s_Mate_(Equipment)_Airman_Megan_E._Walker_monitors_the_status_of_an_arresting_gear_engine_aboard_the.jpg",
+          "query": "arresting gear engine",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8204100,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist Seaman Travis Alston",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_070413-N-8446A-001_Aviation_Boatswain%27s_Mate_Airman_Sena_Nicholas_relays_weight_readings_while_manning_an_arresting_gear_engine_aboard_Nimitz-class_aircraft_carrier_USS_Dwight_D._Eisenhower_(CVN_69).jpg",
+          "query": "aircraft carrier arresting gear engine",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8204101,
+          "kind": "image",
+          "user": "U.S. Navy photo by Mass Communication Specialist Seaman Travis Alston",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_070413-N-8446A-003_Aviation_Boatswain%27s_Mate_Airman_Leonid_Peets_sets_the_arresting_aircraft_weight_while_manning_an_arresting_gear_engine_aboard_the_Nimitz-class_aircraft_carrier_USS_Dwight_D._Eisenhower_(CVN_69).jpg",
+          "query": "aircraft carrier arresting gear engine",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 17400846,
+          "kind": "image",
+          "user": "Jerod00",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Brazed_Core.jpg",
+          "query": "heat exchanger",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 35489873,
+          "kind": "image",
+          "user": "Frank Filippi, CSIRO",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_8184_Heat_exchangers.jpg",
+          "query": "heat exchanger",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 17400846,
+          "kind": "image",
+          "user": "Jerod00",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Brazed_Core.jpg",
+          "query": "heat exchanger",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 17400846,
+          "kind": "image",
+          "user": "Jerod00",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Brazed_Core.jpg",
+          "query": "heat exchanger",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 17728782,
+          "kind": "image",
+          "user": "Sonny Vermeer",
+          "pageUrl": "https://www.pexels.com/photo/old-abandoned-factory-somewhere-in-belgium-17728782/",
+          "query": "arresting gear machinery room",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35069284,
+          "kind": "video",
+          "user": "Diego Castro Calderon",
+          "pageUrl": "https://www.pexels.com/video/heavy-industrial-machinery-gears-and-components-35069284/",
+          "query": "arresting gear machinery room",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35451865,
+          "kind": "video",
+          "user": "Diego Castro Calderon",
+          "pageUrl": "https://www.pexels.com/video/close-up-industrial-machine-components-in-operation-35451865/",
+          "query": "arresting gear machinery room",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 69112258,
+          "kind": "image",
+          "user": "Mass Communication Specialist 3rd Class A. A. Cruz",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sailors_pull_an_arresting-gear_wire._(20660758519).jpg",
+          "query": "arresting wire",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 69112258,
+          "kind": "image",
+          "user": "Mass Communication Specialist 3rd Class A. A. Cruz",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sailors_pull_an_arresting-gear_wire._(20660758519).jpg",
+          "query": "arresting wire",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2347374,
+          "kind": "image",
+          "user": "jackmac34",
+          "pageUrl": "https://pixabay.com/photos/cable-rope-winch-rust-2347374/",
+          "query": "arresting gear purchase cable drum",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 178866,
+          "kind": "video",
+          "user": "blackmarketmusic",
+          "pageUrl": "https://pixabay.com/videos/id-178866/",
+          "query": "metal spool",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 134697089,
+          "kind": "image",
+          "user": "Petty Officer 3rd Class Hailey Servedio",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:230518-N-PT973-1808_-_USS_Porter_Participates_in_Formidable_Shield_2023.jpg",
+          "query": "flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 134697089,
+          "kind": "image",
+          "user": "Petty Officer 3rd Class Hailey Servedio",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:230518-N-PT973-1808_-_USS_Porter_Participates_in_Formidable_Shield_2023.jpg",
+          "query": "flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 17139357,
+          "kind": "image",
+          "user": "Peter Southwood",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Diving_safety_harness_with_weight_pocketsPA268045.jpg",
+          "query": "safety harness",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 6740444,
+          "kind": "image",
+          "user": "The original uploader was Brocc at Italian Wikipedia .",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kong_-_ferrata_full.jpg",
+          "query": "safety harness",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 38971475,
+          "kind": "image",
+          "user": "VFA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Operation_Inherent_Resolve_141205-N-VK790-015.jpg",
+          "query": "aircraft carrier flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 38971475,
+          "kind": "image",
+          "user": "VFA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Operation_Inherent_Resolve_141205-N-VK790-015.jpg",
+          "query": "aircraft carrier flight deck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3985532,
+          "kind": "image",
+          "user": "Jeremie M. Yoder for U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:GE_F404_engine.jpg",
+          "query": "afterburner",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3985532,
+          "kind": "image",
+          "user": "Jeremie M. Yoder for U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:GE_F404_engine.jpg",
+          "query": "afterburner",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 255955,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/us-navy-aircraft-carrier-sea-ocean-255955/",
+          "query": "fighter landing gear carrier deck touchdown",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 255955,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/us-navy-aircraft-carrier-sea-ocean-255955/",
+          "query": "fighter landing gear carrier deck touchdown",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 8200300,
+          "kind": "image",
+          "user": "U.S. Navy photo by Photographer’s Mate 3rd Class Kitt Amaritnant",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:US_Navy_050419-N-8148A-140_Arresting_gear_crew_members,_assigned_to_V-2_Division,_replace_a_new_cross_deck_pendant_wire_number_3-A_during_a_flight_deck_drill_aboard_the_Nimitz-class_aircraft_carrier_USS_Ronald_Reagan_(CVN_76).jpg",
+          "query": "cross deck pendant arresting wire carrier",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 7712549,
+          "kind": "image",
+          "user": "e2a2j",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_3-wire.jpg",
+          "query": "cross deck pendant arresting wire carrier",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1367286,
+          "kind": "image",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/photos/aircraft-fighter-cockpit-instrument-1367286/",
+          "query": "fighter cockpit throttle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5139201,
+          "kind": "video",
+          "user": "Philippe WEICKMANN",
+          "pageUrl": "https://www.pexels.com/video/a-flight-simulator-setup-5139201/",
+          "query": "fighter cockpit throttle",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 59883600,
+          "kind": "video",
+          "user": "USAF",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Russian_Navy_Su-27_Flanker_fighter_jet_intercept_USAF_B1_bomber_over_Baltic_sea.webm",
+          "query": "fighter jet",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2479021,
+          "kind": "image",
+          "user": "Military_Material",
+          "pageUrl": "https://pixabay.com/photos/u-s-navy-f-a-18f-super-hornet-2479021/",
+          "query": "carrier-based fighter",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 8403675,
+          "kind": "image",
+          "user": "Causa83 . Original uploader was Causa83 at it.wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cavour_flight_deck.jpg",
+          "query": "aircraft carrier flight deck",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8403675,
+          "kind": "image",
+          "user": "Causa83 . Original uploader was Causa83 at it.wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cavour_flight_deck.jpg",
+          "query": "aircraft carrier flight deck",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Aircraft Carriers Stop a 24-Ton Jet in 2 Seconds - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Aircraft Carriers Stop a 24-Ton Jet in 2 Seconds",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Pilots Slam Full Throttle Right When Landing on Carriers",
           "score": 4,
           "notes": [
             "over-30",
