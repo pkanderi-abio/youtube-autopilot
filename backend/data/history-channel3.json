@@ -6,7 +6,8 @@
     "The Lost Franklin Expedition and the Ships Found 170 Years Later",
     "The Clock That Solved the Longitude Problem",
     "How the Great Pyramid Was Built Without Wheels or Iron Tools",
-    "Cahokia: The Forgotten City on the Mississippi"
+    "Cahokia: The Forgotten City on the Mississippi",
+    "The Race to Build the Transcontinental Railroad"
   ],
   "videos": [
     {
@@ -6801,6 +6802,1458 @@
         },
         {
           "title": "Millions of Baskets Built This Lost Mississippi City",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spanning 2,000 Miles: The Race to Build the Transcontinental Railroad",
+      "url": "https://youtu.be/-HUKguBukWI",
+      "format": "long",
+      "publishedAt": "2026-12-20T16:09:37.424Z",
+      "sourcePoolItem": "The Race to Build the Transcontinental Railroad",
+      "pillar": "modernMarvels",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 17057736,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22The_Rosebud,_historic_old_Missouri_River_boat_that_went_up_the_River_from_Bismark,_N.D._to_Coalbanks_in_Montana,_head_o_-_NARA_-_530883.jpg",
+          "query": "Missouri River",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 29091462,
+          "kind": "image",
+          "user": "Brian Greenblatt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:American_Prairie_Reserve.JPG",
+          "query": "Missouri River",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5542142,
+          "kind": "image",
+          "user": "Karl Bodmer (d. 1893)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bodmer5455.jpg",
+          "query": "Missouri River",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 16912106,
+          "kind": "image",
+          "user": "Patricia DuBose Duncan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AN_AREA_ALONG_THE_MISSOURI_RIVER_NEAR_WHITE_CLOUD,_KANSAS_AND_TROY_IN_DONIPHAN_COUNTY_IN_THE_NORTHEAST_CORNER_OF_THE..._-_NARA_-_557159.jpg",
+          "query": "Missouri River",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 50458,
+          "kind": "video",
+          "user": "svetjekolem",
+          "pageUrl": "https://pixabay.com/videos/id-50458/",
+          "query": "train tracks railroad tracks",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 130187,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-130187/",
+          "query": "train tracks railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10442256,
+          "kind": "image",
+          "user": "thilina_alagiyawanna",
+          "pageUrl": "https://pixabay.com/photos/railway-track-sun-sunset-landscape-10442256/",
+          "query": "train tracks",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8484518,
+          "kind": "image",
+          "user": "Trek_Jason",
+          "pageUrl": "https://pixabay.com/photos/train-tracks-railway-railroad-8484518/",
+          "query": "train tracks",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 201779,
+          "kind": "video",
+          "user": "MountainDweller",
+          "pageUrl": "https://pixabay.com/videos/id-201779/",
+          "query": "Sierra Nevada granite peaks rugged mountain",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28954601,
+          "kind": "video",
+          "user": "EJ Merl",
+          "pageUrl": "https://www.pexels.com/video/scenic-aerial-view-of-sierra-nevada-mountains-28954601/",
+          "query": "Sierra Nevada granite peaks rugged mountain",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29143415,
+          "kind": "video",
+          "user": "Dubang chang",
+          "pageUrl": "https://www.pexels.com/video/scenic-desert-road-through-sierra-nevada-mountains-29143415/",
+          "query": "Sierra Nevada granite peaks rugged mountain",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 203712,
+          "kind": "video",
+          "user": "alexcio_",
+          "pageUrl": "https://pixabay.com/videos/id-203712/",
+          "query": "Sierra Nevada granite peaks rugged mountain",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 52209899,
+          "kind": "image",
+          "user": "Don Graham from Redlands, CA, USA - God bless it!",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Alabama_Hills_and_Mt_Whitney_Range,_Sierra_Nevada_6-16_(27943280305).jpg",
+          "query": "Sierra Nevada",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3221496,
+          "kind": "image",
+          "user": "Phantom25",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:H%C5%BD_mainteaince_vehicle_2.JPG",
+          "query": "railroad tie",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 47256993,
+          "kind": "image",
+          "user": "Geof Sheppard",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2016_at_Yeovil_Pen_Mill_-_old_track,_new_sleepers.JPG",
+          "query": "railroad tie",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3221496,
+          "kind": "image",
+          "user": "Phantom25",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:H%C5%BD_mainteaince_vehicle_2.JPG",
+          "query": "railroad tie",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3221496,
+          "kind": "image",
+          "user": "Phantom25",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:H%C5%BD_mainteaince_vehicle_2.JPG",
+          "query": "railroad tie",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3379420,
+          "kind": "image",
+          "user": "Albert Bierstadt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bierstadt_Albert_Western_Kansas.jpg",
+          "query": "Great Plains",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 15230837,
+          "kind": "image",
+          "user": "National Park Service",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bison_at_Niobrara_Valley_Preserve.jpg",
+          "query": "Great Plains",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 38455140,
+          "kind": "video",
+          "user": "David Solce",
+          "pageUrl": "https://www.pexels.com/video/rugged-american-westscape-with-bison-herd-38455140/",
+          "query": "Pacific Great Plains",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38455153,
+          "kind": "video",
+          "user": "David Solce",
+          "pageUrl": "https://www.pexels.com/video/bison-herd-grazing-on-antelope-island-38455153/",
+          "query": "Pacific Great Plains",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29491771,
+          "kind": "video",
+          "user": "EJ Merl",
+          "pageUrl": "https://www.pexels.com/video/scenic-river-view-in-nebraska-plains-29491771/",
+          "query": "Platte River valley Nebraska flat prairie",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29491771,
+          "kind": "video",
+          "user": "EJ Merl",
+          "pageUrl": "https://www.pexels.com/video/scenic-river-view-in-nebraska-plains-29491771/",
+          "query": "Platte River valley Nebraska flat prairie",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 17057738,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Mormon_emigrants.%22_-_NARA_-_533790.jpg",
+          "query": "covered wagon",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 60452401,
+          "kind": "image",
+          "user": "NARA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:00473_2003_001_AC.jpg",
+          "query": "covered wagon",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 17057738,
+          "kind": "image",
+          "user": "Unknown author Unknown author or not provided",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Mormon_emigrants.%22_-_NARA_-_533790.jpg",
+          "query": "covered wagon",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1110431,
+          "kind": "image",
+          "user": "elljay",
+          "pageUrl": "https://pixabay.com/photos/railroad-stakes-railroad-spike-1110431/",
+          "query": "railroad spike being driven into wooden",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2371944,
+          "kind": "image",
+          "user": "Athena Sandrini",
+          "pageUrl": "https://www.pexels.com/photo/railroad-2371944/",
+          "query": "railroad spike being driven into wooden",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 981282,
+          "kind": "image",
+          "user": "Brett Sayles",
+          "pageUrl": "https://www.pexels.com/photo/railway-981282/",
+          "query": "railroad spike being driven into wooden",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18010269,
+          "kind": "video",
+          "user": "wowi allinsky",
+          "pageUrl": "https://www.pexels.com/video/a-steam-boat-on-the-river-thames-18010269/",
+          "query": "19th century river steamboat supply cargo",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 64552275,
+          "kind": "image",
+          "user": "W. Bulach",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:00_27_1765_Dampfschiff_-_Waitangi_River_(NZ).jpg",
+          "query": "steamboat",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91299217,
+          "kind": "image",
+          "user": "W. Bulach",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:00_1768_Steam_boat_in_the_Kerikeri_River.jpg",
+          "query": "steamboat",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 209270,
+          "kind": "video",
+          "user": "书生李尔基",
+          "pageUrl": "https://pixabay.com/videos/id-209270/",
+          "query": "Nebraska prairie rolling grassland wilderness railway",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 209268,
+          "kind": "video",
+          "user": "书生李尔基",
+          "pageUrl": "https://pixabay.com/videos/id-209268/",
+          "query": "Nebraska prairie rolling grassland wilderness railway",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 209270,
+          "kind": "video",
+          "user": "书生李尔基",
+          "pageUrl": "https://pixabay.com/videos/id-209270/",
+          "query": "Nebraska prairie rolling grassland wilderness railway",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 46889746,
+          "kind": "video",
+          "user": "Sergey Aslanyan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:VL80T-2001_with_freight_train,_Rostov.webm",
+          "query": "freight train",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 63059793,
+          "kind": "video",
+          "user": "rustam79",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2ES10-003_with_freight_train_from_above.webm",
+          "query": "freight train",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 46889746,
+          "kind": "video",
+          "user": "Sergey Aslanyan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:VL80T-2001_with_freight_train,_Rostov.webm",
+          "query": "freight train",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5795531,
+          "kind": "image",
+          "user": "T. H. O'Sullivan of the U.S. Geological Exploration of the Fortieth Parallel (Ki",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Donner_Pass_kingp053.jpg",
+          "query": "Donner Pass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 10533134,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Donner_Pass_kingp052.jpg",
+          "query": "Donner Pass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 5795531,
+          "kind": "image",
+          "user": "T. H. O'Sullivan of the U.S. Geological Exploration of the Fortieth Parallel (Ki",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Donner_Pass_kingp053.jpg",
+          "query": "Donner Pass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 5795531,
+          "kind": "image",
+          "user": "T. H. O'Sullivan of the U.S. Geological Exploration of the Fortieth Parallel (Ki",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Donner_Pass_kingp053.jpg",
+          "query": "Donner Pass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 6266920,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-woman-sitting-while-carrying-a-bag-of-money-6266920/",
+          "query": "money bag",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11494046,
+          "kind": "video",
+          "user": "Towfiqu barbhuiya",
+          "pageUrl": "https://www.pexels.com/video/hand-ejecting-coins-from-bag-11494046/",
+          "query": "money bag",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8369970,
+          "kind": "video",
+          "user": "RDNE Stock project",
+          "pageUrl": "https://www.pexels.com/video/paper-bills-in-a-cloth-bag-8369970/",
+          "query": "money bag",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6266292,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/woman-holding-bag-lot-of-money-6266292/",
+          "query": "money bag",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33056907,
+          "kind": "image",
+          "user": "Mazin Omron",
+          "pageUrl": "https://www.pexels.com/photo/dramatic-california-coastline-with-railroad-trestle-33056907/",
+          "query": "Cape Horn California railroad cliff ledge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33057408,
+          "kind": "video",
+          "user": "Mazin Omron",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-coastal-railway-and-beach-cliff-33057408/",
+          "query": "Cape Horn California railroad cliff ledge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33056907,
+          "kind": "image",
+          "user": "Mazin Omron",
+          "pageUrl": "https://www.pexels.com/photo/dramatic-california-coastline-with-railroad-trestle-33056907/",
+          "query": "Cape Horn California railroad cliff ledge",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 94107476,
+          "kind": "image",
+          "user": "W. Bulach",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:00_2477_Cape_Horn_-_Chile.jpg",
+          "query": "Cape Horn",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 133093927,
+          "kind": "image",
+          "user": "Boris Kasimov from Toronto, Canada",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cape_horn_(47369261772).jpg",
+          "query": "Cape Horn",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5596057,
+          "kind": "image",
+          "user": "Buron444 at English Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cabo_de_Hornos.JPG",
+          "query": "Cape Horn",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3006956,
+          "kind": "image",
+          "user": "Jerzy Strzelecki",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cape_Horn_(js)_1.jpg",
+          "query": "Cape Horn",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 47384895,
+          "kind": "video",
+          "user": "AvAst Dazmen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:L_steam_locomotive_-_driver%27s_cabin.webm",
+          "query": "steam locomotive",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61310090,
+          "kind": "video",
+          "user": "Eldon Martin",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Steam_Locomotive_Turns_on_the_Turntable_-_Western_Maryland_Scenic_Railroad.webm",
+          "query": "steam locomotive",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 151581713,
+          "kind": "video",
+          "user": "Nostrifikator",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mala_Morava_Steam_locomotive_2024-07-27.webm",
+          "query": "steam locomotive",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 5492748,
+          "kind": "image",
+          "user": "Kühlungsborner",
+          "pageUrl": "https://pixabay.com/photos/gleise-work-construction-workers-5492748/",
+          "query": "railroad worker",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9099783,
+          "kind": "image",
+          "user": "Tho-Ge",
+          "pageUrl": "https://pixabay.com/photos/workers-rail-tracks-repair-9099783/",
+          "query": "railroad worker",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 4808082,
+          "kind": "image",
+          "user": "Dorothea Lange",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dynamiting_stump.jpg",
+          "query": "dynamite",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 8435846,
+          "kind": "image",
+          "user": "Halen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fordyn_dynamite.jpg",
+          "query": "dynamite",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 14834340,
+          "kind": "image",
+          "user": "Andrew J. Russell",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Castle_Rock_Green_River_by_Andrew_J_Russell.jpg",
+          "query": "Union Pacific Railroad",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 16910854,
+          "kind": "image",
+          "user": "William Henry Jackson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Castle_Rocks,_at_the_head_of_Echo_Canyon._Summit_County,_Utah._-_NARA_-_516632.jpg",
+          "query": "Union Pacific Railroad",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 14834340,
+          "kind": "image",
+          "user": "Andrew J. Russell",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Castle_Rock_Green_River_by_Andrew_J_Russell.jpg",
+          "query": "Union Pacific Railroad",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3379379,
+          "kind": "image",
+          "user": "Albert Bierstadt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bierstadt_Albert_The_Buffalo_Trail.jpg",
+          "query": "Great Plains",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3379379,
+          "kind": "image",
+          "user": "Albert Bierstadt",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bierstadt_Albert_The_Buffalo_Trail.jpg",
+          "query": "Great Plains",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1110431,
+          "kind": "image",
+          "user": "elljay",
+          "pageUrl": "https://pixabay.com/photos/railroad-stakes-railroad-spike-1110431/",
+          "query": "railroad spike being driven into wooden",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1110431,
+          "kind": "image",
+          "user": "elljay",
+          "pageUrl": "https://pixabay.com/photos/railroad-stakes-railroad-spike-1110431/",
+          "query": "railroad spike being driven into wooden",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35834327,
+          "kind": "video",
+          "user": "Oskar Gross",
+          "pageUrl": "https://www.pexels.com/video/steam-train-passing-through-snowy-mountains-35834327/",
+          "query": "Summit Tunnel Donner Pass Chinese laborers",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35834327,
+          "kind": "video",
+          "user": "Oskar Gross",
+          "pageUrl": "https://www.pexels.com/video/steam-train-passing-through-snowy-mountains-35834327/",
+          "query": "Summit Tunnel Donner Pass Chinese laborers",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35834327,
+          "kind": "video",
+          "user": "Oskar Gross",
+          "pageUrl": "https://www.pexels.com/video/steam-train-passing-through-snowy-mountains-35834327/",
+          "query": "Summit Tunnel Donner Pass Chinese laborers",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35834327,
+          "kind": "video",
+          "user": "Oskar Gross",
+          "pageUrl": "https://www.pexels.com/video/steam-train-passing-through-snowy-mountains-35834327/",
+          "query": "Summit Tunnel Donner Pass Chinese laborers",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5840091,
+          "kind": "image",
+          "user": "KIMDAEJEUNG",
+          "pageUrl": "https://pixabay.com/photos/tunnel-railroad-dark-rail-railway-5840091/",
+          "query": "nitroglycerin blasting Donner Pass railroad tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4427609,
+          "kind": "image",
+          "user": "Tama66",
+          "pageUrl": "https://pixabay.com/photos/tunnel-railway-underground-railroad-4427609/",
+          "query": "nitroglycerin blasting Donner Pass railroad tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5840091,
+          "kind": "image",
+          "user": "KIMDAEJEUNG",
+          "pageUrl": "https://pixabay.com/photos/tunnel-railroad-dark-rail-railway-5840091/",
+          "query": "nitroglycerin blasting Donner Pass railroad tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5840091,
+          "kind": "image",
+          "user": "KIMDAEJEUNG",
+          "pageUrl": "https://pixabay.com/photos/tunnel-railroad-dark-rail-railway-5840091/",
+          "query": "nitroglycerin blasting Donner Pass railroad tunnel",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 109219675,
+          "kind": "image",
+          "user": "Marty Bernard from U.S.A.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Southern_Pacific_Freight_Well_Above_Donner_Lake,_Roger_Puta_Style,_August_1980_--_5_Photos_(32304744153).jpg",
+          "query": "Donner Pass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 109219693,
+          "kind": "image",
+          "user": "Marty Bernard from U.S.A.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Southern_Pacific_Freight_Well_Above_Donner_Lake,_Roger_Puta_Style,_August_1980_--_5_Photos_(32738029350).jpg",
+          "query": "Donner Pass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 109219680,
+          "kind": "image",
+          "user": "Marty Bernard from U.S.A.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Southern_Pacific_Freight_Well_Above_Donner_Lake,_Roger_Puta_Style,_August_1980_--_5_Photos_(32738027550).jpg",
+          "query": "Donner Pass",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 117665925,
+          "kind": "image",
+          "user": "Don Graham",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Almost_Spring,_Twin_Lakes,_CA_2017.jpg",
+          "query": "Sierra Nevada",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 104922893,
+          "kind": "image",
+          "user": "Jim Morefield",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Basin_Mountain,_daybreak_on_the_eastern_Sierra.jpg",
+          "query": "Sierra Nevada",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 27919167,
+          "kind": "video",
+          "user": "Logan Voss",
+          "pageUrl": "https://www.pexels.com/video/road-to-mammoth-lakes-inyo-county-california-snow-mountains-27919167/",
+          "query": "Sierra Nevada mountains deep winter snow",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 117665925,
+          "kind": "image",
+          "user": "Don Graham",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Almost_Spring,_Twin_Lakes,_CA_2017.jpg",
+          "query": "Sierra Nevada",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 51339873,
+          "kind": "image",
+          "user": "Vvvbbb767",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Donner_Summit_California.jpg",
+          "query": "Donner Summit",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3323090,
+          "kind": "image",
+          "user": "Davemeistermoab",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:I80Donnersummit.JPG",
+          "query": "Donner Summit",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 18931526,
+          "kind": "image",
+          "user": "Rick Cooper",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Donner_Summit,_2011_and_1930s.jpg",
+          "query": "Donner Summit",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 41614270,
+          "kind": "video",
+          "user": "Brice Loubeau — Monde Ouvert Vidéo",
+          "pageUrl": "https://www.pexels.com/video/scenic-aerial-view-of-granite-formations-41614270/",
+          "query": "Donner Summit granite railroad cutting historic",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4993190,
+          "kind": "video",
+          "user": "Anastasia  Shuraeva",
+          "pageUrl": "https://www.pexels.com/video/fancy-tent-on-the-woods-4993190/",
+          "query": "canvas tent",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 265551,
+          "kind": "video",
+          "user": "SYG_Anime",
+          "pageUrl": "https://pixabay.com/videos/id-265551/",
+          "query": "canvas tent",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4993190,
+          "kind": "video",
+          "user": "Anastasia  Shuraeva",
+          "pageUrl": "https://www.pexels.com/video/fancy-tent-on-the-woods-4993190/",
+          "query": "canvas tent",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4993190,
+          "kind": "video",
+          "user": "Anastasia  Shuraeva",
+          "pageUrl": "https://www.pexels.com/video/fancy-tent-on-the-woods-4993190/",
+          "query": "canvas tent",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2648629,
+          "kind": "image",
+          "user": "Pashi",
+          "pageUrl": "https://pixabay.com/photos/west-wild-cow-cowboy-western-2648629/",
+          "query": "frontier saloon tent makeshift bar railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4632664,
+          "kind": "image",
+          "user": "Glavo",
+          "pageUrl": "https://pixabay.com/photos/western-town-old-historical-4632664/",
+          "query": "frontier saloon tent makeshift bar railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2910864,
+          "kind": "image",
+          "user": "aperez1121",
+          "pageUrl": "https://pixabay.com/photos/almeria-west-peliculas-wild-west-2910864/",
+          "query": "frontier saloon tent makeshift bar railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3874,
+          "kind": "image",
+          "user": "nightowl",
+          "pageUrl": "https://pixabay.com/photos/ghost-town-california-mojave-desert-3874/",
+          "query": "frontier saloon tent makeshift bar railroad",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5535062,
+          "kind": "video",
+          "user": "WeStarMoney  Rec",
+          "pageUrl": "https://www.pexels.com/video/old-west-5535062/",
+          "query": "frontier saloon tent makeshift bar railroad",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34602677,
+          "kind": "video",
+          "user": "Caleb Oquendo",
+          "pageUrl": "https://www.pexels.com/video/elegant-display-of-premium-liquor-bottles-34602677/",
+          "query": "whiskey bottle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7255074,
+          "kind": "video",
+          "user": "Eva Bronzini",
+          "pageUrl": "https://www.pexels.com/video/macro-video-of-the-tip-of-a-liquor-bottle-7255074/",
+          "query": "whiskey bottle",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6878013,
+          "kind": "image",
+          "user": "tianya1223",
+          "pageUrl": "https://pixabay.com/photos/wine-alcohol-drink-bar-bottle-6878013/",
+          "query": "whiskey bottle",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1845295,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/alcoholic-beverages-bar-beer-1845295/",
+          "query": "whiskey bottle",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4835558,
+          "kind": "image",
+          "user": "ds_30",
+          "pageUrl": "https://pixabay.com/photos/wagon-railway-transport-delivery-4835558/",
+          "query": "railroad flatcar loaded building materials 1860s",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4835558,
+          "kind": "image",
+          "user": "ds_30",
+          "pageUrl": "https://pixabay.com/photos/wagon-railway-transport-delivery-4835558/",
+          "query": "railroad flatcar loaded building materials 1860s",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4835558,
+          "kind": "image",
+          "user": "ds_30",
+          "pageUrl": "https://pixabay.com/photos/wagon-railway-transport-delivery-4835558/",
+          "query": "railroad flatcar loaded building materials 1860s",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4835558,
+          "kind": "image",
+          "user": "ds_30",
+          "pageUrl": "https://pixabay.com/photos/wagon-railway-transport-delivery-4835558/",
+          "query": "railroad flatcar loaded building materials 1860s",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4835558,
+          "kind": "image",
+          "user": "ds_30",
+          "pageUrl": "https://pixabay.com/photos/wagon-railway-transport-delivery-4835558/",
+          "query": "railroad flatcar loaded building materials 1860s",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2433207,
+          "kind": "image",
+          "user": "Teresalunt",
+          "pageUrl": "https://pixabay.com/photos/bodie-ghost-town-old-ghost-town-2433207/",
+          "query": "Benton Wyoming abandoned railroad boomtown ghost",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33603982,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/abandoned-train-depot-in-desert-at-sunrise-33603982/",
+          "query": "Benton Wyoming abandoned railroad boomtown ghost",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2433207,
+          "kind": "image",
+          "user": "Teresalunt",
+          "pageUrl": "https://pixabay.com/photos/bodie-ghost-town-old-ghost-town-2433207/",
+          "query": "Benton Wyoming abandoned railroad boomtown ghost",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2433207,
+          "kind": "image",
+          "user": "Teresalunt",
+          "pageUrl": "https://pixabay.com/photos/bodie-ghost-town-old-ghost-town-2433207/",
+          "query": "Benton Wyoming abandoned railroad boomtown ghost",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36446023,
+          "kind": "video",
+          "user": "Alex Moliski",
+          "pageUrl": "https://www.pexels.com/video/scenic-desert-road-in-utah-wilderness-36446023/",
+          "query": "Promontory Utah parallel railroad grades desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29624582,
+          "kind": "video",
+          "user": "Larry Landreth",
+          "pageUrl": "https://www.pexels.com/video/scenic-aerial-view-of-desert-railroad-and-highway-29624582/",
+          "query": "Promontory Utah parallel railroad grades desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5302853,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/measuring-distance-on-a-map-5302853/",
+          "query": "survey map",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5302853,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/measuring-distance-on-a-map-5302853/",
+          "query": "survey map",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5302853,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/measuring-distance-on-a-map-5302853/",
+          "query": "survey map",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5302853,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/measuring-distance-on-a-map-5302853/",
+          "query": "survey map",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5302853,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/measuring-distance-on-a-map-5302853/",
+          "query": "survey map",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 204667,
+          "kind": "video",
+          "user": "alexandergomes2309",
+          "pageUrl": "https://pixabay.com/videos/id-204667/",
+          "query": "railroad grade excavation workers pickaxes Utah",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 204667,
+          "kind": "video",
+          "user": "alexandergomes2309",
+          "pageUrl": "https://pixabay.com/videos/id-204667/",
+          "query": "railroad grade excavation workers pickaxes Utah",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 204667,
+          "kind": "video",
+          "user": "alexandergomes2309",
+          "pageUrl": "https://pixabay.com/videos/id-204667/",
+          "query": "railroad grade excavation workers pickaxes Utah",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 71051814,
+          "kind": "image",
+          "user": "Chris Light",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bicentennial_2016-10-14_2484.jpg",
+          "query": "Promontory Summit",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 87769394,
+          "kind": "image",
+          "user": "James St. John",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Replicas_of_Central_Pacific_Railroad_-_60_and_Union_Pacific_Railroad_-_119_steam_locomotives_(4-4-0)_(Golden_Spike_National_Historic_Site,_Utah,_USA)_(22852991529).jpg",
+          "query": "Promontory Summit",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 17055566,
+          "kind": "image",
+          "user": "William Henry Jackson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Promontory_Point,_the_spot_where_the_track_layers_met_and_laid_the_last_rail._Elevation_4,905_feet._Box_Elder_County..._-_NARA_-_517296.jpg",
+          "query": "Promontory Summit",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 17055569,
+          "kind": "image",
+          "user": "William Henry Jackson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Promontory_Point,_the_spot_where_the_track_layers_met_and_laid_the_last_rail._Elevation_4,905_feet._Box_Elder_County..._-_NARA_-_517298.jpg",
+          "query": "Promontory Summit",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 67403003,
+          "kind": "image",
+          "user": "Russell, Andrew J., photographer",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Trestle_work_-_Promontory_Point,_Salt_Lake_Valley_LCCN2003668258.jpg",
+          "query": "Promontory Summit",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 71051815,
+          "kind": "image",
+          "user": "Chris Light",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Golden_Spike_site_2016-10-14_2479.jpg",
+          "query": "Promontory Summit",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 71051816,
+          "kind": "image",
+          "user": "Chris Light",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Competition_2016-10-14_2519.jpg",
+          "query": "Promontory Summit",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 71051832,
+          "kind": "image",
+          "user": "Chris Light",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Meeting_of_the_rails_2016-10-14_2495.jpg",
+          "query": "Promontory Summit",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 106500093,
+          "kind": "image",
+          "user": "Farragutful",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Central_Pacific_Jupiter_01.jpg",
+          "query": "Pacific Jupiter locomotive",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 155222853,
+          "kind": "image",
+          "user": "NPS Photo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Central_Pacific_locomotive_the_Jupiter_(38a58924-7624-4b55-b50a-656dcd740652).JPG",
+          "query": "Pacific Jupiter locomotive",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 94159858,
+          "kind": "image",
+          "user": "Ken Lund from Reno, Nevada, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Golden_Spike_National_Historical_Park,_Promontory,_Utah_(31449209858).jpg",
+          "query": "Golden spike",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 94159858,
+          "kind": "image",
+          "user": "Ken Lund from Reno, Nevada, USA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Golden_Spike_National_Historical_Park,_Promontory,_Utah_(31449209858).jpg",
+          "query": "Golden spike",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 25788586,
+          "kind": "image",
+          "user": "Saloca",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:MaquinaDeEscribirYTelegrafo.jpg",
+          "query": "telegraph key",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 29934197,
+          "kind": "image",
+          "user": "Daderot",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Lafayette_99-25603_Code_Oscillator_with_Morse_Code_key_-_Fort_Devens_Museum_-_DSC07180.JPG",
+          "query": "telegraph key",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 10809648,
+          "kind": "image",
+          "user": "unattributed",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Leland_Stanford_c1870s.jpg",
+          "query": "Leland Stanford",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 10809648,
+          "kind": "image",
+          "user": "unattributed",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Leland_Stanford_c1870s.jpg",
+          "query": "Leland Stanford",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 33635477,
+          "kind": "image",
+          "user": "Yinan Chen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Gfp-michigan-fort-wilkens-state-park-old-chair.jpg",
+          "query": "telegraph key",
+          "license": "Public Domain"
+        },
+        {
+          "provider": "commons",
+          "id": 34628853,
+          "kind": "image",
+          "user": "NW7US",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NW7US_at_the_Morse-code_Key.jpg",
+          "query": "telegraph key",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 41243910,
+          "kind": "image",
+          "user": "Andrew J. Russell / Adam Cuerden",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
+          "query": "Pacific transcontinental railroad",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 106643449,
+          "kind": "image",
+          "user": "An Errant Knight",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Northwest_along_Transcontinental_Railroad_Grade,_Box_Elder_County,_UT,_Feb_17.jpg",
+          "query": "transcontinental railroad",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 9658516,
+          "kind": "video",
+          "user": "Stephen Pierce",
+          "pageUrl": "https://www.pexels.com/video/drone-shot-of-train-on-railroad-tracks-9658516/",
+          "query": "Pacific transcontinental railroad",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8118599,
+          "kind": "video",
+          "user": "Stephen Pierce",
+          "pageUrl": "https://www.pexels.com/video/railroad-tracks-surrounded-by-trees-8118599/",
+          "query": "transcontinental railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 33237,
+          "kind": "video",
+          "user": "tarlamu",
+          "pageUrl": "https://pixabay.com/videos/id-33237/",
+          "query": "historic 1869 transcontinental railroad map Pacific",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 33237,
+          "kind": "video",
+          "user": "tarlamu",
+          "pageUrl": "https://pixabay.com/videos/id-33237/",
+          "query": "historic 1869 transcontinental railroad map Pacific",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 33237,
+          "kind": "video",
+          "user": "tarlamu",
+          "pageUrl": "https://pixabay.com/videos/id-33237/",
+          "query": "historic 1869 transcontinental railroad map Pacific",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1581895,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/bison-buffalo-herd-wildlife-1581895/",
+          "query": "American bison herd crossing transcontinental railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1760527,
+          "kind": "image",
+          "user": "kasabubu",
+          "pageUrl": "https://pixabay.com/photos/yellowstone-national-park-wyoming-1760527/",
+          "query": "American bison herd crossing transcontinental railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1436182,
+          "kind": "image",
+          "user": "antje89",
+          "pageUrl": "https://pixabay.com/photos/buffalo-oklahoma-bison-american-1436182/",
+          "query": "American bison herd crossing transcontinental railroad",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1436170,
+          "kind": "image",
+          "user": "antje89",
+          "pageUrl": "https://pixabay.com/photos/buffalo-calf-wildlife-nature-bison-1436170/",
+          "query": "American bison herd crossing transcontinental railroad",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 16910685,
+          "kind": "image",
+          "user": "William Henry Jackson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:North_Platte_River,_at_Fort_Steele._Carbon_County,_Wyoming_-_NARA_-_516615.jpg",
+          "query": "Fort Fred Steele",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 72854774,
+          "kind": "image",
+          "user": "Wyatt Perry",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fort_Steele.jpg",
+          "query": "Fort Fred Steele",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 125200634,
+          "kind": "image",
+          "user": "War Department. Office of the Chief of Engineers. 1818-9/18/1947",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Plan_of_Magazine,_Fort_Fred_Steele,_Wyoming_-_DPLA_-_a8104a4336891d2c88b3ccbcdd837b84.jpg",
+          "query": "Fort Fred Steele",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2806841,
+          "kind": "image",
+          "user": "JVMcannon",
+          "pageUrl": "https://pixabay.com/photos/spike-railroad-concrete-closeup-2806841/",
+          "query": "railroad spike",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2806841,
+          "kind": "image",
+          "user": "JVMcannon",
+          "pageUrl": "https://pixabay.com/photos/spike-railroad-concrete-closeup-2806841/",
+          "query": "railroad spike",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2806841,
+          "kind": "image",
+          "user": "JVMcannon",
+          "pageUrl": "https://pixabay.com/photos/spike-railroad-concrete-closeup-2806841/",
+          "query": "railroad spike",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2806841,
+          "kind": "image",
+          "user": "JVMcannon",
+          "pageUrl": "https://pixabay.com/photos/spike-railroad-concrete-closeup-2806841/",
+          "query": "railroad spike",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 16910658,
+          "kind": "image",
+          "user": "William Henry Jackson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Granite_cut,_near_Dale_Creek_bridge,_West_Cheyenne._Albany_County,_Wyoming._-_NARA_-_516612.jpg",
+          "query": "First transcontinental railroad",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 786148,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:First_Transcontinental_Rail.jpg",
+          "query": "First transcontinental railroad",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 16910658,
+          "kind": "image",
+          "user": "William Henry Jackson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Granite_cut,_near_Dale_Creek_bridge,_West_Cheyenne._Albany_County,_Wyoming._-_NARA_-_516612.jpg",
+          "query": "First transcontinental railroad",
+          "license": "Public domain"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Spanning 2,000 Miles: The Race to Build the Transcontinental Railroad",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 1862 Act That Launched America's Transcontinental Railroad Race",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Two Rival Companies Raced to Build the Transcontinental Railroad",
           "score": 4,
           "notes": [
             "over-30",
