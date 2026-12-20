@@ -6,7 +6,7 @@ import { readFile, rm, writeFile } from 'fs/promises';
 import sharp from 'sharp';
 import { completeJSON, MOCK } from './llm.js';
 import { cleanQuery, commonsCategoryFor, searchForShot, STOCK_USER_AGENT } from './stock.js';
-import { anchorQueries, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, judgeLooks, judgeRelevance, keywordOverlap, kidsRetrySubject, kidsSearchQueries, rejectionReason } from './relevance.js';
+import { anchorQueries, CANDIDATES_PER_SHOT, chooseRelevant, cleanEntity, distinctiveTokens, judgeLooks, judgeRelevance, keywordOverlap, kidsRetrySubject, kidsSearchQueries, kidsSubject, rejectionReason } from './relevance.js';
 import { setUsageStage } from './gemini.js';
 import { ffmpeg, probeDuration } from './ffmpeg.js';
 import { mapLimit, withRetry } from './retry.js';
@@ -229,6 +229,40 @@ export function simplerPictureSubject({ entity = '', queries = [], topic = '', s
   ];
   const chosen = words.slice(0, 2).join(' ') || words[0] || 'landscape';
   return { entity: chosen, queries: [chosen, words[0] || chosen, chosen] };
+}
+
+// A retry that drops the place ("golden sphere" instead of "Taipei 101") finds
+// ornaments the picture check then refuses. Keep the earlier subject in the
+// search so a real photo of the topic can still land.
+export function anchoredRetrySearch({ entity = '', queries = [], previous = '', topic = '', subject = '' } = {}) {
+  const cleaned = cleanEntity(entity) || cleanEntity(previous) || 'landscape';
+  const place = cleanEntity(previous);
+  const topicPlace = cleanEntity(subject);
+  const list = [];
+  const push = (value) => {
+    const text = cleanQuery(value);
+    if (text && !list.includes(text)) list.push(text);
+  };
+  if (place && place.toLowerCase() !== cleaned.toLowerCase()) push(place);
+  if (topicPlace && !cleaned.toLowerCase().includes(topicPlace.toLowerCase())) {
+    push(`${topicPlace} ${cleaned}`);
+    push(topicPlace);
+  }
+  for (const query of queries || []) push(query);
+  push(cleaned);
+  const topicWords = subjectWords(topic).slice(0, 2).join(' ');
+  if (topicWords) push(`${topicWords} ${cleaned}`);
+  return { entity: cleaned, queries: list.slice(0, 4), categoryHint: place || topicPlace };
+}
+
+export function kidsRetrySearch(entity, previous = '') {
+  const noun = kidsSubject(entity) || kidsSubject(previous) || cleanEntity(entity) || 'animal';
+  const queries = kidsSearchQueries(noun, [noun, previous, entity]);
+  const extra = [`${noun} photo`, noun].filter(Boolean);
+  return {
+    entity: noun,
+    queries: [...new Set([...queries, ...extra])].slice(0, 4)
+  };
 }
 
 // For scenes where nothing found was good enough. The first subject was often
@@ -458,14 +492,20 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
   const reserved = new Set();
   const taken = new Set();
 
-  async function findPictures(list) {
+  const judged = new Set();
+
+  async function findPictures(list, { deep = false } = {}) {
     const rows = [];
+    const skip = deep ? new Set([...reserved, ...judged]) : reserved;
     for (const block of list) {
       const { item, scene, meta, groups } = block;
-      const category = await categoryFor(meta.entity);
+      const category = (meta.categoryHint ? await categoryFor(meta.categoryHint) : '') || await categoryFor(meta.entity);
       // Multi-shot scenes search once first; extra shots share those candidates
       // unless too few were returned, avoiding 2-3x redundant API bursts.
       const rowFor = new Map();
+      const shotLimit = deep
+        ? Math.max(8, groups.length * 4)
+        : Math.max(CANDIDATES_PER_SHOT, groups.length * 3);
       const shared = await searchForShot({
         queries: meta.queries,
         entity: meta.entity,
@@ -473,8 +513,9 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
         kids,
         vertical,
         fetchImpl,
-        used: reserved,
-        limit: Math.max(CANDIDATES_PER_SHOT, groups.length * 3)
+        used: skip,
+        limit: shotLimit,
+        deep
       });
       for (const group of groups) {
         const extra = group.shot ? [`${meta.entity} ${suffixes[group.shot % suffixes.length]}`.trim()] : [];
@@ -487,13 +528,15 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
             kids,
             vertical,
             fetchImpl,
-            used: reserved,
-            limit: CANDIDATES_PER_SHOT
+            used: skip,
+            limit: deep ? 8 : CANDIDATES_PER_SHOT,
+            deep
           });
         const unused = group.candidates.find((candidate) => !reserved.has(`${candidate.provider}:${candidate.id}`));
         if (unused) reserved.add(`${unused.provider}:${unused.id}`);
         for (const candidate of group.candidates) {
           const key = `${candidate.provider}:${candidate.id}`;
+          judged.add(key);
           if (!rowFor.has(key)) {
             rowFor.set(key, rows.length);
             rows.push({ id: rows.length, scene: item.index, line: scene.narration || scene.caption || scene.visual || '', entity: meta.entity, candidate });
@@ -537,15 +580,18 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
       const retry = [];
       for (const block of empty) {
         const row = found.get(block.item.index);
+        const previous = block.meta.entity;
+        block.previous = previous;
         if (kids) {
           const proposed = row ? cleanEntity(row.entity) : '';
-          const entity = kidsRetrySubject(proposed || block.meta.entity, topic, block.meta.entity);
-          if (!entity || entity.toLowerCase() === String(block.meta.entity || '').toLowerCase()) continue;
-          block.meta = { entity, queries: kidsSearchQueries(entity, row?.queries || []) };
+          const entity = kidsRetrySubject(proposed || previous, topic, `${block.scene.visual || ''} ${block.scene.narration || ''} ${previous}`);
+          const retrySearch = kidsRetrySearch(entity || previous, previous);
+          // A concrete subject such as "flower" can fail on the first four
+          // clips and still have a real photo further down the results.
+          block.meta = { ...retrySearch, categoryHint: previous };
           retry.push(block);
           continue;
         }
-        const previous = block.meta.entity;
         const picked = simplerPictureSubject({
           entity: row?.entity || '',
           queries: row?.queries || [],
@@ -556,10 +602,45 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
         if (!row || picked.entity !== cleanEntity(row.entity)) {
           console.log(`[stock] retry subject "${row?.entity || previous}" is not a picture - searching "${picked.entity}" instead`);
         }
-        block.meta = { entity: picked.entity, queries: anchorQueries(picked.entity, picked.queries.map((query) => cleanQuery(query)), false) };
+        const simplerTokens = distinctiveTokens(picked.entity);
+        const previousText = String(previous || '').toLowerCase();
+        const pickedText = String(picked.entity || '').toLowerCase();
+        const topicNames = [...String(topic || '').matchAll(/\b[A-Z][a-z]{3,}/g)].map((match) => match[0].toLowerCase());
+        const narrower = simplerTokens.length > 0 && simplerTokens.every((token) => previousText.includes(token));
+        const droppedPlace = topicNames.some((name) => previousText.includes(name) && !pickedText.includes(name));
+        const anchored = anchoredRetrySearch({
+          // A narrower retry such as "golden sphere" still has to match the
+          // original place, or Taipei 101 damper photos never reach the model.
+          // A genuinely different subject, such as Pantheon, replaces it.
+          entity: narrower || droppedPlace ? previous : picked.entity,
+          queries: [picked.entity, ...anchorQueries(picked.entity, picked.queries.map((query) => cleanQuery(query)), false)],
+          previous,
+          topic,
+          subject: mainSubject(script) || topicNames.find((name) => previousText.includes(name)) || ''
+        });
+        block.meta = anchored;
         retry.push(block);
       }
-      if (retry.length) await findPictures(retry);
+      if (retry.length) await findPictures(retry, { deep: true });
+      const stillEmpty = blocks.filter((block) => block.groups.every((group) => !group.hit));
+      if (stillEmpty.length) {
+        console.log(`[stock] no approved picture for ${stillEmpty.length} scenes after the simpler subject - searching the original subject again`);
+        for (const block of stillEmpty) {
+          const previous = block.previous || block.meta.entity;
+          if (kids) {
+            block.meta = { ...kidsRetrySearch(previous, previous), categoryHint: previous };
+          } else {
+            block.meta = anchoredRetrySearch({
+              entity: previous,
+              queries: [previous, mainSubject(script), topic].filter(Boolean),
+              previous,
+              topic,
+              subject: mainSubject(script)
+            });
+          }
+        }
+        await findPictures(stillEmpty, { deep: true });
+      }
     }
   }
   for (const block of blocks) {

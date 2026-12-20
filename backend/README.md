@@ -149,13 +149,15 @@ video is already live.
 1. The model names each scene's subject and writes search terms for it.
 2. TeslaTravel and History Uncovered search for video first, then photos, on
    Wikimedia Commons, Openverse, Pexels, Pixabay, and NASA.
-3. Storytime uses illustrations only, and never NASA or stock video.
+3. Storytime searches safe stock clips first, then illustrations, and never NASA.
 4. Scans, PDFs, locator maps, AI-generated files, and pictures that are too
    small or the wrong shape are dropped.
 5. The model checks every remaining picture against the line being spoken, and
    only approved ones are used. It first reads the title, description, and
    categories, then looks at the picture as viewers will see it, cropped.
-6. A scene with nothing approved gets one more search for a simpler subject.
+6. A scene with nothing approved gets another search: a simpler subject, then
+   the original subject with more stills. Kids scenes retry even when the
+   simpler subject is the same ordinary noun, such as flower or grass.
 7. Every shot gets a different picture. If there are not enough, a shot repeats
    one approved for the same scene or subject. A scene with nothing at all
    repeats another scene's picture, or gets a blank card if it comes first. Both

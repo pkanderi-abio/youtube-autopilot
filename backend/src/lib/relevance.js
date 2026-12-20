@@ -276,7 +276,11 @@ export function spacedCompounds(text) {
 }
 
 export function shotSearchQueries(queries, entity, { kids = false } = {}) {
-  if (kids) return kidsSearchQueries(entity, queries);
+  if (kids) {
+    const base = kidsSearchQueries(entity, queries);
+    const extra = (queries || []).map((query) => kidsConcreteWords(query).join(' ')).filter(Boolean);
+    return [...new Set([...base, ...extra])].slice(0, 6);
+  }
   const out = [];
   const push = (value) => {
     const text = String(value || '').replace(/\s+/g, ' ').trim();

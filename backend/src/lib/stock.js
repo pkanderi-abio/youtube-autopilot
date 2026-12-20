@@ -634,9 +634,10 @@ function rankPool(pool, limit, sceneQuery, kids = false) {
     || b.score - a.score
     || Number(b.origin === 'category') - Number(a.origin === 'category');
   const ranked = [...pool].sort(byRank);
-  if (kids || limit < 2) return ranked.slice(0, limit);
+  if (limit < 2) return ranked.slice(0, limit);
   // Videos win ties, so a full video list would otherwise hide every still.
-  // Historic wrecks and other named subjects often exist only as photographs.
+  // Kids clips of "flower" can all fail the look check while a garden photo
+  // still matches, and historic wrecks often exist only as photographs.
   const stills = ranked.filter((hit) => hit.kind !== 'video');
   const videos = ranked.filter((hit) => hit.kind === 'video');
   if (!stills.length || !videos.length) return ranked.slice(0, limit);
@@ -666,16 +667,18 @@ export async function searchForShot({
   vertical = true,
   fetchImpl = fetch,
   used = new Set(),
-  limit = 4
+  limit = 4,
+  deep = false
 } = {}) {
   const pool = [];
   const seen = new Set(used);
   const list = shotSearchQueries(queries, entity, { kids });
   const sceneQuery = queries[0] || entity;
   const context = { entity, sceneQuery, seen, kids };
-  const filled = () => pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsJudge).length >= Math.min(3, limit);
+  const filled = () => !deep && pool.filter((hit) => hit.sceneScore >= 0.75 && !hit.needsJudge).length >= Math.min(3, limit);
   const stillCount = () => pool.filter((hit) => hit.kind !== 'video').length;
-  const enoughStills = () => pool.filter((hit) => hit.kind !== 'video' && !hit.needsJudge).length >= limit;
+  const enoughStills = () => !deep && pool.filter((hit) => hit.kind !== 'video' && !hit.needsJudge).length >= limit;
+  const want = deep ? Math.max(limit, 8) : limit;
   // Each source stands alone: one that refuses must not skip the next.
   const addFrom = async (steps, query, label) => {
     for (const step of steps) {
@@ -698,22 +701,22 @@ export async function searchForShot({
     // Toddlers respond far better to real moving clips (rubber ducks, bubbles,
     // animals, boats) than static clipart alone. Use curated Pexels/Pixabay safe search.
     for (const [qi, query] of list.slice(0, 2).entries()) {
-      if (filled() || pool.length >= limit) break;
+      if (filled() || pool.length >= want) break;
       await addFrom([
-        () => searchVideos(query, { vertical, pexels: qi === 0 && pool.length < limit, fetchImpl })
+        () => searchVideos(query, { vertical, pexels: qi === 0 && pool.length < want, fetchImpl })
       ], query, 'video search');
     }
   } else {
     for (const [qi, query] of list.entries()) {
-      if (filled() || pool.length >= limit) break;
+      if (filled() || pool.length >= want) break;
       await addFrom([
         ...(qi < 2 ? [() => searchCommons(query, { video: true, fetchImpl })] : []),
-        ...(qi === 0 ? [() => (pool.length < limit ? searchOpenverseVideos(query, fetchImpl) : [])] : []),
-        () => searchVideos(query, { vertical, pexels: qi < 2 && pool.length < limit, fetchImpl })
+        ...(qi === 0 ? [() => (pool.length < want ? searchOpenverseVideos(query, fetchImpl) : [])] : []),
+        () => searchVideos(query, { vertical, pexels: qi < 2 && pool.length < want, fetchImpl })
       ], query, 'video search');
     }
   }
-  if (!kids && category && stillCount() < limit) {
+  if (!kids && category && stillCount() < want) {
     try {
       addHits(pool, await searchCommonsCategory(category, { video: false, fetchImpl }), entity, context);
     } catch (error) {
@@ -721,31 +724,31 @@ export async function searchForShot({
     }
   }
   for (const [qi, query] of list.entries()) {
-    if (kids ? (filled() && clipartTried) : (stillCount() >= limit || (qi > 0 && enoughStills()))) break;
+    if (kids ? (!deep && filled() && clipartTried) : (stillCount() >= want || (qi > 0 && enoughStills()))) break;
     try {
       if (kids) {
         if (/\bclipart\b/i.test(query)) clipartTried = true;
         const steps = [
           () => searchIllustrations(query, { vertical, kids: true, pexels: false, fetchImpl }),
-          ...(/\bclipart\b/i.test(query) ? [() => (stillCount() < limit ? searchCommonsClipArt(query, fetchImpl) : [])] : []),
-          ...(qi < 2 || /\bclipart\b/i.test(query) ? [() => (stillCount() < limit ? searchOpenverse(query, fetchImpl, { category: 'illustration' }) : [])] : []),
-          ...(qi < 2 ? [() => (stillCount() < limit ? searchIllustrations(query, { vertical, kids: true, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
+          ...(/\bclipart\b/i.test(query) ? [() => (stillCount() < want ? searchCommonsClipArt(query, fetchImpl) : [])] : []),
+          ...(qi < 2 || /\bclipart\b/i.test(query) ? [() => (stillCount() < want ? searchOpenverse(query, fetchImpl, { category: 'illustration' }) : [])] : []),
+          ...(qi < 2 ? [() => (stillCount() < want ? searchIllustrations(query, { vertical, kids: true, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
         ];
         await addFrom(steps, query, 'still search');
       } else {
         await addFrom([
           () => searchIllustrations(query, { vertical, kids: false, pexels: false, fetchImpl }),
           () => searchCommons(query, { video: false, fetchImpl }),
-          ...(qi < 2 ? [() => (stillCount() < limit ? searchNasa(query, fetchImpl) : [])] : []),
-          ...(qi === 0 ? [() => (stillCount() < limit ? searchOpenverse(query, fetchImpl) : [])] : []),
-          ...(qi < 2 ? [() => (stillCount() < limit ? searchIllustrations(query, { vertical, kids: false, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
+          ...(qi < 2 ? [() => (stillCount() < want ? searchNasa(query, fetchImpl) : [])] : []),
+          ...(qi === 0 ? [() => (stillCount() < want ? searchOpenverse(query, fetchImpl) : [])] : []),
+          ...(qi < 2 ? [() => (stillCount() < want ? searchIllustrations(query, { vertical, kids: false, pixabay: false, pexels: true, fetchImpl }) : [])] : [])
         ], query, 'still search');
       }
     } catch (error) {
       warnSearch(`still search`, error);
     }
   }
-  const ranked = rankPool(pool, limit, sceneQuery, kids);
+  const ranked = rankPool(pool, want, sceneQuery, kids);
   const videos = ranked.filter((hit) => hit.kind === 'video').length;
   console.log(`[stock] kept ${ranked.length} candidates (${videos} video, ${ranked.length - videos} stills) for "${sceneQuery}"`);
   return ranked;
