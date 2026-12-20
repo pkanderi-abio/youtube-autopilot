@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "The Viral Fallout of GTA Online's Newest Heist: How It Reflects the Gaming Community's Love for High-Stakes Entertainment",
     "What the Recent NFL Top 100 List Says About the State of Quarterback Play in the League",
     "How social media influencers are cashing in on NFL teams' summer league hype",
     "The Most Bizarre Animal Encounters at Zoos Around the World",
@@ -199,16 +198,10 @@
     "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface",
     "What Would Happen to a Person at the Bottom of the Mariana Trench",
     "Saudi Arabia Is the Largest Country With No Permanent River",
-    "The Animal That Survived the Vacuum of Space"
+    "The Animal That Survived the Vacuum of Space",
+    "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them"
   ],
   "videos": [
-    {
-      "title": "Mauritius' Hidden 650-Foot Underwater Waterfall",
-      "url": "https://youtu.be/_WtghY58HqQ",
-      "format": "short",
-      "publishedAt": "2026-08-23T22:26:17.454Z",
-      "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius"
-    },
     {
       "title": "Beringia's 2,500-Year-Old Land Bridge",
       "url": "https://youtu.be/Up9XAnbAiYk",
@@ -6413,6 +6406,145 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How the Falkirk Wheel Lifts Boats 79 Feet Using One Kettle of Power - Part 2",
+      "url": "https://youtu.be/u94vR9nNGBM",
+      "format": "short",
+      "publishedAt": "2026-12-20T14:17:49.498Z",
+      "sourcePoolItem": "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
+      "pillar": "howItWorks",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 59145649,
+          "kind": "image",
+          "user": "Henk Monster",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_genious_construction_to_lift_boats_in_Scotland,_in_rest_-_panoramio.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 59145965,
+          "kind": "image",
+          "user": "Henk Monster",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_genious_construction_to_lift_boats_in_Scotland,_in_action._An_image_from_my_son_Bas_-_panoramio.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1037184,
+          "kind": "image",
+          "user": "DEZALB",
+          "pageUrl": "https://pixabay.com/photos/quebec-ottawa-channel-1037184/",
+          "query": "historic canal lock gates Falkirk",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30076202,
+          "kind": "video",
+          "user": "David Pickup |  Advertising & Marketing  🇬🇧",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-historic-canal-locks-in-scenic-setting-30076202/",
+          "query": "historic canal lock gates Falkirk",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1610395,
+          "kind": "image",
+          "user": "Michelle-Maria",
+          "pageUrl": "https://pixabay.com/photos/bridge-gondola-venice-italy-sky-1610395/",
+          "query": "historic canal valley stone walls",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 15935837,
+          "kind": "image",
+          "user": "KENNETH BARKER",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:ALMOST_BLUE.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 2840049,
+          "kind": "image",
+          "user": "Lowattboy at English Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Approaching_top_with_Highlands2.jpg",
+          "query": "Falkirk Wheel",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 14665164,
+          "kind": "image",
+          "user": "Auledas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:3_motors_de_corrent_continu.JPG",
+          "query": "electric motor",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 14665164,
+          "kind": "image",
+          "user": "Auledas",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:3_motors_de_corrent_continu.JPG",
+          "query": "electric motor",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 102472363,
+          "kind": "image",
+          "user": "Alan Findlay",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boat_exiting_the_Falkirk_Wheel_-_geograph.org.uk_-_1838380.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 109977074,
+          "kind": "image",
+          "user": "Peter Barr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Boat_going_up_-_geograph.org.uk_-_2612594.jpg",
+          "query": "Falkirk Wheel",
+          "license": "CC BY-SA 2.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How the Falkirk Wheel Lifts Boats 79 Feet Using One Kettle of Power - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How the Falkirk Wheel Lifts Boats 79 Feet Using One Kettle of Power",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why This Giant Rotating Boat Lift Uses Less Power Than a Kettle",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
