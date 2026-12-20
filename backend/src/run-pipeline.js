@@ -8,6 +8,7 @@
 // Log markers "[N/8] ...", "-> ..." and "published:" are parsed by
 // frontend/build-data.js - keep their shape.
 import 'dotenv/config';
+import { checkPublisher } from './lib/publishAuth.js';
 import { mkdtemp, rm, mkdir, copyFile, readFile, writeFile, appendFile } from 'fs/promises';
 import { tmpdir } from 'os';
 import path from 'path';
@@ -188,10 +189,9 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
   }
   if ((MOCK || process.env.STOCK_FIXTURE === '1') && !dryRun) throw new Error('Mock content is preview-only. Use --dry-run.');
   if (!MOCK) assertGeminiConfigured();
-  // A new channel without its YouTube token would burn free-tier quota on a
-  // video it can never upload. Stop first.
-  if (!dryRun && channel.refreshTokenEnv && !process.env[channel.refreshTokenEnv]) {
-    throw new Error(`Missing ${channel.refreshTokenEnv} for ${channel.id} - run \`npm run get-token\` for that YouTube channel and add it as a repo secret`);
+  if (!dryRun) {
+    const id = await checkPublisher(channel);
+    console.log('[preflight] verified', channel.id, id);
   }
   console.log(`[pipeline] ${channel.name} (${channel.id}, ${channel.format})${dryRun ? ' DRY RUN' : ''}${MOCK ? ' MOCK AI' : ''}`);
   const history = await loadHistory(channel.id);
@@ -296,7 +296,25 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
       await saveDryRunOutputs(outDir, stamp, channel, { videoPath, thumbnail, topicInfo, seo, plan, script });
     } else {
       console.log('[8/8] uploading to YouTube...');
-      publishedUrl = await publishToYoutube(channel, history, topicInfo, seo, script, shortVariant, { videoPath, thumbnail, outDir });
+      try {
+        publishedUrl = await publishToYoutube(channel, history, topicInfo, seo, script, shortVariant, { videoPath, thumbnail, outDir });
+      } catch (error) {
+        // An interrupted response can follow a successful insert. Never auto-replay.
+        console.warn('[recovery] Check YouTube Studio for duplicates before uploading again.');
+        try {
+          const prefix = path.join(outDir, stamp + '-' + channel.format + '-recovery');
+          await copyFile(videoPath, prefix + '.mp4');
+          await writeFile(prefix + '.json', JSON.stringify({
+            channel: channel.id, title: seo.title, description: seo.description,
+            tags: seo.tags, hashtags: seo.hashtags
+          }, null, 2));
+          await copyFile(thumbnail.primary, prefix + '.jpg');
+          console.warn('[recovery] Saved in out/ under the thumbnails workflow artifact.');
+        } catch {
+          console.warn('[recovery] Could not save all recovery files.');
+        }
+        throw error;
+      }
     }
 
     const { hits } = closeCache();
