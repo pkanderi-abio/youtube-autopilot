@@ -157,7 +157,8 @@
     "The Alphabet Song: Colorful Letters with Animal Friends",
     "London Bridge Is Falling Down: Building a Toy Bridge",
     "Mary Had a Little Lamb: Sunny Walk to School",
-    "The Empty Side of the Bed"
+    "The Empty Side of the Bed",
+    "The Quietest Birthday Wish"
   ],
   "videos": [
     {
@@ -5332,6 +5333,81 @@
           "kind": "video",
           "license": "original",
           "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "The Quietest Birthday Wish | Bedtime Story for Kids",
+      "url": "https://youtu.be/BQ5NI06G4cg",
+      "format": "short",
+      "publishedAt": "2026-12-20T17:37:00.171Z",
+      "sourcePoolItem": "The Quietest Birthday Wish",
+      "pillar": "bigDays",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
         }
       ],
       "titleCandidates": []
