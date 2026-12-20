@@ -400,7 +400,7 @@ export async function searchIllustrations(query, {
   const { pexels, pixabay } = stockKeys();
   const hits = [];
   const orientation = vertical ? 'vertical' : 'horizontal';
-  const imageTypes = kids ? ['vector', 'illustration'] : ['photo'];
+  const imageTypes = kids ? ['illustration', 'vector'] : ['photo'];
   if (pixabay && allowPixabay) {
     for (const imageType of imageTypes) {
       try {
@@ -613,9 +613,11 @@ function rankPool(pool, limit, sceneQuery, kids = false) {
     const base = (Number(hit.sceneScore) || 0) + actionBias(sceneQuery || hit.query, hit);
     if (!kids) return base;
     const title = `${hit.title || ''} ${hit.categories || ''}`.toLowerCase();
-    const clip = /clip\s?art|clipart/.test(title) ? 0.6 : 0;
+    const illustration = /\billustration\b/.test(title) ? 0.35 : 0;
+    const clip = /clip\s?art|clipart/.test(title) ? 0.2 : 0;
     const cartoon = /\bcartoon\b/.test(title) ? 0.2 : 0;
-    return base + clip + cartoon;
+    const iconUser = /openclipart|clker-free-vector/.test(String(hit.user || '').toLowerCase()) ? -0.25 : 0;
+    return base + illustration + clip + cartoon + iconUser;
   };
   const byRank = (a, b) => rank(b) - rank(a)
     || Number(b.kind === 'video') - Number(a.kind === 'video')

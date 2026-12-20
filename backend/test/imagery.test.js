@@ -709,4 +709,11 @@ describe('kids illustrations', () => {
     assert.doesNotMatch(picked.entity, /abyss|dark/);
     assert.match(picked.entity, /endurance|shipwreck|hull|weddell/i);
   });
+
+  it('rejects Wikidata music bands and off-topic icons/pirates on kids searches', () => {
+    assert.equal(usableWikidataHit('pendulum', { label: 'Pendulum', description: 'Australian drum and bass band' }), false);
+    assert.equal(usableWikidataHit('pendulum', { label: 'Pendulum', description: 'weight suspended from a pivot' }), true);
+    assert.equal(rejectionReason({ provider: 'pixabay', title: 'anchor symbol design icon', width: 1200, height: 1200 }, { kids: true, entity: 'boat' }), 'off topic');
+    assert.equal(rejectionReason({ provider: 'pixabay', title: 'pirate sailing ship', width: 1200, height: 1200 }, { kids: true, entity: 'boat' }), 'off topic');
+  });
 });
