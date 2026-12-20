@@ -1,0 +1,11 @@
+How would you measure the entire Earth with just a shadow?
+Over two thousand years ago, Eratosthenes found a way.
+At noon on the summer solstice, the sun was almost directly overhead in Syene, Egypt.
+But farther north, in Alexandria, an upright stick still cast a shadow.
+That shadow gave him an angle of about seven point two degrees.
+Sunlight arrives nearly parallel. So why the difference?
+The ground itself curves. The two sticks point in different directions.
+Seven point two degrees is one fiftieth of a full circle.
+So take the distance between the cities, roughly five thousand ancient units called stadia.
+Multiply by fifty. That's two hundred and fifty thousand stadia around the Earth.
+His real trick? He measured a tiny piece of a circle to find the whole thing.

@@ -11,7 +11,9 @@
     "test": "node --test",
     "get-token": "node scripts/get-refresh-token.js",
     "fetch-analytics": "node scripts/fetch-analytics.js",
-    "refresh-pool": "node scripts/refresh-pool.js"
+    "refresh-pool": "node scripts/refresh-pool.js",
+    "growth": "node scripts/growth.js",
+    "studio": "node scripts/studio.js"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

@@ -47,7 +47,7 @@ export function isUnknownZeroWindow(publishedAt) {
 
 // A zero inside 4 Sep–3 Oct 2026 was a missing stat written as 0.
 export function normalizeStatCount(publishedAt, value, { present = true } = {}) {
-  if (!present) return null;
+  if (!present || value == null || value === '') return null;
   const n = Number(value);
   if (!Number.isFinite(n)) return null;
   if (n === 0 && isUnknownZeroWindow(publishedAt)) return null;
@@ -61,14 +61,24 @@ export function median(values) {
   return nums.length % 2 ? nums[mid] : (nums[mid - 1] + nums[mid]) / 2;
 }
 
-// Age-normalized views: the frozen 7-day count when we have it. Lifetime
-// zeros from the bad window are unknown. Rows younger than 7 days are skipped.
+// A daily pull can observe a video between its seventh and eighth birthdays in days.
+// Late imports and historical null-to-zero conversions are not observations.
 export function viewsAt7Days(video, now = new Date()) {
-  if (video?.viewsAt7d != null && Number.isFinite(Number(video.viewsAt7d))) return Number(video.viewsAt7d);
-  const ageDays = (now.getTime() - Date.parse(video?.publishedAt)) / 86400000;
-  if (!Number.isFinite(ageDays) || ageDays < RETIRE_MIN_AGE_DAYS) return null;
-  const views = normalizeStatCount(video.publishedAt, video.viewCount, { present: video.viewCount != null });
-  return views;
+  const published = Date.parse(video?.publishedAt);
+  if (!(now.getTime() - published >= 7 * 86400000)) return null;
+  if ('viewsAt7dFetchedAt' in video) {
+    const days = (Date.parse(video.viewsAt7dFetchedAt) - published) / 86400000;
+    if (!(days >= 7 && days < 8)) return null;
+  }
+  return normalizeStatCount(video.publishedAt, video.viewsAt7d);
+}
+
+export function firstWeekSnapshot(previous, publishedAt, viewCount, fetchedAt) {
+  const now = new Date(fetchedAt);
+  const old = previous?.viewsAt7dFetchedAt ? viewsAt7Days(previous, now) : null;
+  if (old != null) return { viewsAt7d: old, viewsAt7dFetchedAt: previous.viewsAt7dFetchedAt };
+  const viewsAt7d = viewsAt7Days({ publishedAt, viewsAt7d: viewCount, viewsAt7dFetchedAt: fetchedAt }, now);
+  return { viewsAt7d, viewsAt7dFetchedAt: viewsAt7d == null ? null : fetchedAt };
 }
 
 export function retirementList(analyticsVideos, now = new Date()) {

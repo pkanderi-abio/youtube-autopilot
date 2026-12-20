@@ -16,39 +16,9 @@ import 'dotenv/config';
 import { readFile, writeFile, mkdir } from 'fs/promises';
 import { existsSync } from 'fs';
 import path from 'path';
-import { getYoutubeClient, getYoutubeAnalytics } from '../src/lib/youtube.js';
-import { normalizeStatCount, isUnknownZeroWindow } from '../src/lib/poolPolicy.js';
+import { getYoutubeClient } from '../src/lib/youtube.js';
+import { normalizeStatCount, firstWeekSnapshot } from '../src/lib/poolPolicy.js';
 import { toCommentRows, MAX_COMMENTS_PER_VIDEO } from '../src/lib/comments.js';
-
-let analyticsScopeWarned = false;
-
-async function fetchAudienceReport(channel) {
-  try {
-    const ya = getYoutubeAnalytics(channel);
-    const end = new Date().toISOString().slice(0, 10);
-    const start = new Date(Date.now() - 28 * 86400000).toISOString().slice(0, 10);
-    const res = await ya.reports.query({
-      ids: 'channel==MINE',
-      startDate: start,
-      endDate: end,
-      metrics: 'views,subscribersGained,averageViewPercentage',
-      dimensions: 'insightTrafficSourceType',
-      sort: '-views'
-    });
-    return { startDate: start, endDate: end, columnHeaders: res.data.columnHeaders || [], rows: res.data.rows || [] };
-  } catch (error) {
-    const message = String(error.message || error);
-    if (/403|forbidden|insufficient|scope/i.test(message)) {
-      if (!analyticsScopeWarned) {
-        analyticsScopeWarned = true;
-        console.warn('[analytics] YouTube Analytics API skipped: the refresh token lacks yt-analytics.readonly. Re-run `npm run get-token` (it requests youtube.force-ssl and yt-analytics.readonly together), enable the YouTube Analytics API on the Google Cloud project, and replace that channel\'s YT_REFRESH_TOKEN secret.');
-      }
-      return null;
-    }
-    console.warn(`[analytics] audience report failed for ${channel.id}: ${message}`);
-    return null;
-  }
-}
 
 // Comment text for review-reputation style reads. Only fetched for videos
 // whose statistics report comments (made-for-kids videos have them
@@ -125,14 +95,7 @@ async function fetchStatsForChannel(channel) {
     const likeCount = normalizeStatCount(v.publishedAt, stats?.likeCount, { present });
     const commentCount = normalizeStatCount(v.publishedAt, stats?.commentCount, { present });
     const prev = previousByUrl.get(v.url);
-    let viewsAt7d = Number.isFinite(Number(prev?.viewsAt7d)) ? Number(prev.viewsAt7d) : null;
-    let viewsAt7dFetchedAt = prev?.viewsAt7dFetchedAt || null;
-    if (viewsAt7d === 0 && isUnknownZeroWindow(v.publishedAt)) viewsAt7d = null;
-    const ageDays = (Date.now() - Date.parse(v.publishedAt)) / 86400000;
-    if (viewsAt7d == null && ageDays >= 7 && viewCount != null) {
-      viewsAt7d = viewCount;
-      viewsAt7dFetchedAt = fetchedAt;
-    }
+    const { viewsAt7d, viewsAt7dFetchedAt } = firstWeekSnapshot(prev, v.publishedAt, viewCount, fetchedAt);
     const comments = commentsById.get(id) ?? prev?.comments ?? null;
     return {
       url: v.url,
@@ -147,8 +110,9 @@ async function fetchStatsForChannel(channel) {
     };
   });
 
-  const audience = await fetchAudienceReport(channel);
-  return { fetchedAt, videos, ...(audience ? { audience } : {}) };
+  // Private audience metrics are queried in memory during selection or via npm run growth.
+  return { fetchedAt, videos };
+
 }
 
 async function main() {

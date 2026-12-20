@@ -1,3 +1,5 @@
+See [START-HERE.md](START-HERE.md) for illustrated Shorts, preview commands, channel metrics and rollout.
+
 [![Autopilot pipeline (AI-generated videos)](https://github.com/pkanderi-abio/youtube-autopilot/actions/workflows/pipeline.yml/badge.svg)](https://github.com/pkanderi-abio/youtube-autopilot/actions/workflows/pipeline.yml)
 
 # YouTube Autopilot

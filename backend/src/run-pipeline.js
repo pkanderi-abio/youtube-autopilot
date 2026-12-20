@@ -142,8 +142,15 @@ async function saveDryRunOutputs(outDir, stamp, channel, { videoPath, thumbnail,
   console.log(`   -> saved to out/${channel.id}/${stamp}-${channel.format}.mp4`);
 }
 
+export function assertFreshTitle(title, history) {
+  const key = t => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+  if (!key(title) || history.videos.some(v => key(v.title) === key(title))) {
+    throw new Error('Missing or duplicate title. Select a different story before publishing.');
+  }
+}
+
 // Step 8 (live): upload, then record the published video in history.
-async function publishToYoutube(channel, history, topicInfo, seo, script, shortVariant, { videoPath, thumbnail, outDir }) {
+export async function publishToYoutube(channel, history, topicInfo, seo, script, shortVariant, { videoPath, thumbnail, outDir }) {
   const pillarPlaylist = (channel.pillars || []).find((p) => p.id === topicInfo.pillar)?.playlistId;
   const upload = await uploadToYoutube({ ...channel, playlistId: pillarPlaylist || channel.playlistId }, {
     videoPath, thumbnailPath: thumbnail.primary,
@@ -151,10 +158,6 @@ async function publishToYoutube(channel, history, topicInfo, seo, script, shortV
     hashtags: seo.hashtags || [], commentCta: seo.commentCta || ''
   });
   console.log('   -> published:', upload.url);
-  // thumbnail variants are uploaded as a CI artifact (never committed)
-  await copyFile(thumbnail.primary, path.join(outDir, `${upload.videoId}-A.jpg`));
-  await copyFile(thumbnail.variantB, path.join(outDir, `${upload.videoId}-B.jpg`));
-
   history.usedTopics.push(topicInfo.trend || topicInfo.topic);
   history.videos.push({
     title: seo.title, url: upload.url, format: channel.format, publishedAt: new Date().toISOString(),
@@ -167,6 +170,11 @@ async function publishToYoutube(channel, history, topicInfo, seo, script, shortV
     titleCandidates: seo.titleCandidates || []
   });
   await saveHistory(channel.id, history);
+  // A local thumbnail copy failure must not orphan a successful upload.
+  try {
+    await copyFile(thumbnail.primary, path.join(outDir, `${upload.videoId}-A.jpg`));
+    await copyFile(thumbnail.variantB, path.join(outDir, `${upload.videoId}-B.jpg`));
+  } catch (err) { console.warn('[thumbnail] archive failed:', err.message); }
   return upload.url;
 }
 
@@ -178,6 +186,7 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     console.log(`[pipeline] ${channel.id} ${channel.format} is paused (formats.${channel.format}.publish is false). Set publish to true, or FORCE_FORMAT=1 for a one-off run.`);
     return;
   }
+  if ((MOCK || process.env.STOCK_FIXTURE === '1') && !dryRun) throw new Error('Mock content is preview-only. Use --dry-run.');
   if (!MOCK) assertGeminiConfigured();
   // A new channel without its YouTube token would burn free-tier quota on a
   // video it can never upload. Stop first.
@@ -224,6 +233,7 @@ async function run(channelId, formatOverride, dryRun, topicArg, fresh = false) {
     const checked = await factCheckPackage(channel, script, seo, { knownFact: topicInfo.hook });
     Object.assign(script, checked.script);
     Object.assign(seo, checked.seo);
+    if (!dryRun) assertFreshTitle(seo.title, history);
     const usedNursery = nursery && (sungSceneCount > 0 || !nursery.vocals);
     if (usedNursery && nursery.license && /by/i.test(nursery.license) && nursery.sourceUrl) {
       seo.description = `${seo.description || ''}\n\nAudio attribution (${nursery.license}): ${nursery.sourceUrl}`.trim();

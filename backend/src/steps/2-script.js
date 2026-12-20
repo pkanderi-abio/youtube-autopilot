@@ -64,7 +64,7 @@ function voiceRules(channel) {
     return `Audience: babies and toddlers (ages 1-4), watched with a parent.
 - The first sentence names this video's song or object. No "welcome to the video".
 - Very short sentences (4-8 words), simple words, lots of gentle repetition.
-- Interactive prompts built from THIS topic's own characters and objects
+- Allow a quiet beat for the child to answer before a clear visual reveal. Use interactive prompts built from THIS topic's own characters and objects
   (ask the child to copy an action, name something, or sing a line).
 - This video is ONE mini-lesson or mini-story, not a generic counting loop.
   Count only when the topic itself is a counting song.
@@ -81,8 +81,8 @@ function voiceRules(channel) {
     ? `\n- Spoken length about ${channel.shortVariant.seconds || '25-35'} seconds. Do not pad.`
     : '';
   return `- Shape, in this order:
-  1. The first sentence is a big concrete number or measurable claim, spoken in the first 3 seconds. No intro, no "did you know", no hype.
-  2. Explain how or why it works, one step at a time, with one simple metaphor.
+  1. Open on an observable puzzle, a concrete result or a supported measurement in the first three seconds. Vary the opening. A number is optional. No intro, no "did you know", no hype.
+  2. Explain how or why it works, one step at a time, with a demonstration or a specific comparison that viewers can follow visually. Give the viewer a chance to predict the outcome before revealing why.
   3. Add the surprising caveat or the context that complicates the headline.
   4. End on a crisp factual conclusion. A short question is allowed only when it follows from the fact. Do not ask viewers to subscribe, like, or follow.
 - Objective documentary tone. Present tense, clear, no exclamation marks.
