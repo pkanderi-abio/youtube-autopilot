@@ -6,6 +6,7 @@ import path from 'path';
 import sharp from 'sharp';
 import { generateFreeVisuals, reusablePicture, simplerPictureSubject, pictureSubjectOk } from '../src/lib/freeVisuals.js';
 import { judgeRelevance } from '../src/lib/relevance.js';
+import { assessGate } from '../src/lib/quality.js';
 
 const rowsFor = (n) => Array.from({ length: n }, (_, id) => ({
   id, scene: id, line: 'A line.', entity: 'ship', candidate: { title: `Ship ${id}` }
@@ -208,5 +209,263 @@ describe('generateFreeVisuals', () => {
     assert.equal(out.sceneLog[0].real, true);
     assert.equal(out.sources[0].id, 4);
     assert.equal(out.sceneLog[0].query.includes('abyss'), false);
+  });
+});
+
+const jpegStill = () => sharp({ create: { width: 900, height: 1400, channels: 3, background: '#3a7' } }).jpeg().toBuffer();
+
+function pixabayPhoto(id, tags) {
+  return {
+    id,
+    tags,
+    largeImageURL: `https://pixabay.example/${id}.jpg`,
+    pageURL: `https://pixabay.com/photos/${id}`,
+    user: 'Cam',
+    imageWidth: 1200,
+    imageHeight: 1800
+  };
+}
+
+function commonsStill(id, title, categories) {
+  return {
+    pageid: id,
+    title: `File:${title}.jpg`,
+    imageinfo: [{
+      url: `https://upload.wikimedia.org/${id}.jpg`,
+      mime: 'image/jpeg',
+      width: 1600,
+      height: 1400,
+      extmetadata: { LicenseShortName: { value: 'CC0' }, Categories: { value: categories }, ImageDescription: { value: title } }
+    }]
+  };
+}
+
+function approveFromPrompt(prompt, images, accept) {
+  if (images) {
+    return {
+      answers: images.map(({ label }) => ({
+        id: Number(label.match(/id (\d+)/)[1]),
+        ok: accept(label)
+      }))
+    };
+  }
+      if (prompt.startsWith('You approve pictures')) {
+        return {
+          answers: prompt.split('\n').filter((line) => /^\d+ \|/.test(line)).map((line) => ({
+            id: Number(line.split(' ')[0]),
+            ok: accept(line)
+          }))
+        };
+      }
+  return null;
+}
+
+describe('rejected stock retry', () => {
+  const saved = {
+    pexels: process.env.PEXELS_API_KEY,
+    pixabay: process.env.PIXABAY_API_KEY
+  };
+
+  it('Mary Had a Little Lamb still finds real flower and grass pictures after the first candidates are refused', async () => {
+    process.env.PEXELS_API_KEY = 'pex';
+    process.env.PIXABAY_API_KEY = 'pix';
+    const jpeg = await jpegStill();
+    let retrying = false;
+    const fetchImpl = async (url) => {
+      const text = decodeURIComponent(String(url)).replace(/\+/g, ' ').replace(/_/g, ' ');
+      const photoHits = [];
+      if (text.includes('pixabay.com/api/') && !text.includes('/videos')) {
+        if (/\bflower\b/i.test(text)) {
+          photoHits.push(pixabayPhoto(retrying ? 501 : 101, retrying ? 'garden flower petals' : 'flower market stall'));
+        } else if (/\bgrass\b/i.test(text)) {
+          photoHits.push(pixabayPhoto(retrying ? 502 : 102, retrying ? 'green grass lawn' : 'grass seed packets on a table'));
+        } else if (/\blamb\b|\bsheep\b/i.test(text)) {
+          photoHits.push(pixabayPhoto(201, 'white lamb in a meadow'));
+        } else if (/\bmoon\b/i.test(text)) {
+          photoHits.push(pixabayPhoto(202, 'moon in the night sky'));
+        }
+      }
+      return {
+        ok: true,
+        status: 200,
+        headers: { get: () => null },
+        json: async () => ({
+          hits: photoHits,
+          videos: [],
+          results: [],
+          collection: { items: [] },
+          search: [],
+          entities: {},
+          query: { pages: {} }
+        }),
+        arrayBuffer: async () => new Uint8Array(await jpeg).buffer
+      };
+    };
+    const scenes = [
+      { narration: 'Mary had a little lamb.', visual: 'white lamb', speechDuration: 3 },
+      { narration: 'A flower grows beside the path.', visual: 'flower', speechDuration: 3 },
+      { narration: 'The lamb follows Mary.', visual: 'lamb', speechDuration: 3 },
+      { narration: 'Green grass covers the garden.', visual: 'green grass', speechDuration: 3 },
+      { narration: 'The lamb waits by the gate.', visual: 'lamb', speechDuration: 3 },
+      { narration: 'Soft wool shines in the sun.', visual: 'lamb', speechDuration: 3 },
+      { narration: 'Mary smiles at the lamb.', visual: 'lamb', speechDuration: 3 },
+      { narration: 'They walk on together.', visual: 'lamb', speechDuration: 3 },
+      { narration: 'The moon comes out at bedtime.', visual: 'moon', speechDuration: 3 }
+    ];
+    const complete = async (prompt, { images } = {}) => {
+      if (prompt.startsWith('No usable picture')) retrying = true;
+      const judged = approveFromPrompt(prompt, images, (text) => {
+        if (/flower market|grass seed/i.test(text)) return false;
+        return /flower|grass|lamb|moon|garden|lawn|meadow/i.test(text);
+      });
+      if (judged) return judged;
+      const retry = prompt.startsWith('No usable picture');
+      return {
+        scenes: scenes.map((scene, index) => {
+          const entity = retry
+            ? (index === 1 ? 'flower' : index === 3 ? 'grass' : scene.visual)
+            : scene.visual;
+          return { index, entity, queries: [entity, entity, `${entity} clipart`] };
+        }).filter((row) => prompt.includes(`${row.index}.`))
+      };
+    };
+    try {
+      const out = await generateFreeVisuals(
+        { format: 'short', madeForKids: true, contentStyle: 'babyLearning' },
+        { scenes },
+        mkdtempSync(path.join(tmpdir(), 'mary-')),
+        { scenes: scenes.map((_, index) => ({ index })) },
+        { fetchImpl, complete, topic: 'Mary Had a Little Lamb: Sunny Walk to School' }
+      );
+      assert.equal(out.sceneLog[1].real, true, 'flower scene should keep a real picture');
+      assert.equal(out.sceneLog[3].real, true, 'grass scene should keep a real picture');
+      assert.equal(out.sceneLog.filter((row) => row.real).length >= 8, true);
+      const gate = assessGate({
+        scenes: out.sceneLog.map((row) => ({ imagery: row.real ? 'real' : 'card', relevant: row.real })),
+        audioSeconds: 32,
+        videoSeconds: 32,
+        maxVolumeDb: -12
+      });
+      assert.equal(gate.ok, true);
+      assert.equal(gate.ratio >= 0.8, true);
+    } finally {
+      if (saved.pexels === undefined) delete process.env.PEXELS_API_KEY;
+      else process.env.PEXELS_API_KEY = saved.pexels;
+      if (saved.pixabay === undefined) delete process.env.PIXABAY_API_KEY;
+      else process.env.PIXABAY_API_KEY = saved.pixabay;
+    }
+  });
+
+  it('Taipei 101 still finds real damper pictures after generic retry subjects are refused', async () => {
+    process.env.PEXELS_API_KEY = 'pex';
+    process.env.PIXABAY_API_KEY = 'pix';
+    const jpeg = await jpegStill();
+    let retrying = false;
+    const fetchImpl = async (url) => {
+      const text = decodeURIComponent(String(url)).replace(/\+/g, ' ').replace(/_/g, ' ');
+      const pages = {};
+      const photoHits = [];
+      const stamp = Math.abs([...text].reduce((sum, ch) => sum + ch.charCodeAt(0), 0)) % 50;
+      if (text.includes('filetype:bitmap') || text.includes('categorymembers')) {
+        if (/Taipei 101 skyscraper/i.test(text)) {
+          pages[11] = commonsStill(11, 'Taipei 101 tower', 'Taipei 101');
+        } else if (!retrying && /Taipei 101/i.test(text)) {
+          pages[31] = commonsStill(31, 'Taipei 101 lobby interior', 'Taipei 101');
+        } else if (retrying && /Taipei|damper/i.test(text)) {
+          pages[40 + stamp] = commonsStill(40 + stamp, 'Taipei 101 tuned mass damper', 'Taipei 101');
+        }
+        if (retrying && /golden sphere|hydraulic piston|steel cable|pendulum/i.test(text) && !/Taipei|damper/i.test(text)) {
+          pages[21] = commonsStill(21, 'Golden sphere Christmas ornament', 'Christmas decorations');
+          pages[22] = commonsStill(22, 'Hydraulic piston on a forklift', 'Forklifts');
+          pages[23] = commonsStill(23, 'Steel cable on a cargo ship', 'Ships');
+        }
+      }
+      if (text.includes('pixabay.com/api/') && !text.includes('/videos')) {
+        if (/Taipei 101 skyscraper/i.test(text)) photoHits.push(pixabayPhoto(11, 'Taipei 101 tower'));
+        else if (!retrying && /Taipei 101/i.test(text)) photoHits.push(pixabayPhoto(31, 'Taipei 101 lobby interior'));
+        if (retrying && /Taipei|tuned mass damper/i.test(text)) {
+          photoHits.push(pixabayPhoto(80 + stamp, 'Taipei 101 tuned mass damper gold sphere hydraulic cable'));
+        }
+        if (retrying && /golden sphere|hydraulic piston|steel cable|pendulum/i.test(text) && !/Taipei/i.test(text)) {
+          photoHits.push(pixabayPhoto(21, 'Golden sphere Christmas ornament'));
+          photoHits.push(pixabayPhoto(22, 'Hydraulic piston on a forklift'));
+          photoHits.push(pixabayPhoto(23, 'Steel cable on a cargo ship'));
+        }
+      }
+      return {
+        ok: true,
+        status: 200,
+        headers: { get: () => null },
+        json: async () => ({
+          hits: photoHits,
+          videos: [],
+          results: [],
+          collection: { items: [] },
+          search: text.includes('wbsearchentities') ? [{ id: 'Q1', label: 'Taipei 101', description: 'skyscraper in Taipei' }] : [],
+          entities: { Q1: { claims: { P373: [{ mainsnak: { datavalue: { value: 'Taipei 101' } } }] } } },
+          query: { pages }
+        }),
+        arrayBuffer: async () => new Uint8Array(await jpeg).buffer
+      };
+    };
+    const scenes = [
+      { narration: 'Taipei 101 rises over the city.', visual: 'Taipei 101 skyscraper', speechDuration: 4 },
+      { narration: 'A golden sphere hangs inside Taipei 101.', visual: 'Taipei 101 massive golden sphere hanging', speechDuration: 4 },
+      { narration: 'The damper swings against the wind.', visual: 'Taipei 101 giant golden pendulum moving', speechDuration: 4 },
+      { narration: 'Hydraulic cylinders steady the mass.', visual: 'Taipei 101 heavy duty hydraulic cylinders', speechDuration: 4 },
+      { narration: 'Steel cables hold the sphere in place.', visual: 'Taipei 101 massive golden sphere glowing', speechDuration: 4 }
+    ];
+    const first = [
+      'Taipei 101 skyscraper',
+      'Taipei 101 massive golden sphere hanging',
+      'Taipei 101 giant golden pendulum moving',
+      'Taipei 101 heavy duty hydraulic cylinders',
+      'Taipei 101 massive golden sphere glowing'
+    ];
+    const simpler = ['Taipei 101', 'golden sphere', 'pendulum', 'hydraulic piston', 'steel cable'];
+    const complete = async (prompt, { images } = {}) => {
+      if (prompt.startsWith('No usable picture')) retrying = true;
+      const judged = approveFromPrompt(prompt, images, (text) => {
+        if (images) return true;
+        if (/Christmas|forklift|cargo ship|ornament|lobby interior/i.test(text)) return false;
+        if (/Taipei 101 tower/.test(text)) return true;
+        return /Taipei 101|tuned mass damper/i.test(text);
+      });
+      if (judged) return judged;
+      const retry = prompt.startsWith('No usable picture');
+      return {
+        scenes: scenes.map((_, index) => {
+          const entity = retry ? simpler[index] : first[index];
+          return { index, entity, queries: [entity, entity, entity] };
+        }).filter((row) => prompt.includes(`${row.index}.`) || prompt.includes(`already tried:`))
+      };
+    };
+    try {
+      const out = await generateFreeVisuals(
+        { format: 'short' },
+        { scenes },
+        mkdtempSync(path.join(tmpdir(), 'taipei-')),
+        { scenes: scenes.map((_, index) => ({ index })) },
+        { fetchImpl, complete, topic: 'The 660-Ton Ball That Steadies Taipei 101 in the Wind' }
+      );
+      const real = out.sceneLog.filter((row) => row.real).length;
+      assert.equal(real >= 4, true, `expected at least 4 real scenes, got ${real}`);
+      const gate = assessGate({
+        scenes: scenes.map((_, index) => {
+          const rows = out.sceneLog.filter((row) => row.scene === index);
+          const ok = rows.some((row) => row.real);
+          return { imagery: ok ? 'real' : 'card', relevant: ok };
+        }),
+        audioSeconds: 35,
+        videoSeconds: 35,
+        maxVolumeDb: -12
+      });
+      assert.equal(gate.ok, true);
+    } finally {
+      if (saved.pexels === undefined) delete process.env.PEXELS_API_KEY;
+      else process.env.PEXELS_API_KEY = saved.pexels;
+      if (saved.pixabay === undefined) delete process.env.PIXABAY_API_KEY;
+      else process.env.PIXABAY_API_KEY = saved.pixabay;
+    }
   });
 });
