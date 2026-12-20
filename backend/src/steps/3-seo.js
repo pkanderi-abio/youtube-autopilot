@@ -7,6 +7,7 @@
 // the single-call approach used to do) produces metadata that actually
 // matches what the video says.
 import { completeJSON } from '../lib/llm.js';
+import { storySeo } from '../lib/bedtime.js';
 import { fixAllCapsTitle, pickTitle, titleLooksVague, titleTooSimilar } from '../lib/titles.js';
 import { countTitleShare } from '../lib/poolPolicy.js';
 
@@ -32,6 +33,7 @@ export function withSuffix(title, suffix) {
 }
 
 export async function optimizeSeo(channel, topicInfo, script, history) {
+  if (channel.contentStyle === 'bedtime') return storySeo(channel, script);
   const suffix = titleSuffixFor(channel);
   const recentTitles = (history.videos || []).slice(-RECENT_TITLES_WINDOW).map(v => stripSuffix(v.title, suffix));
   const narrationExcerpt = script.narration

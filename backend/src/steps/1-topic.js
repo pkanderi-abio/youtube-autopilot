@@ -41,6 +41,12 @@ export async function discoverTopic(channel, history, now = new Date()) {
   const pillar = pickPillar(channel, history, pool);
   let inPillar = pillar ? eligible.filter((item) => item.pillar === pillar.id) : eligible;
   if (inPillar.length < 4) inPillar = eligible;
+  if (channel.contentStyle === 'bedtime') {
+    const recent = new Set((history.videos || []).slice(-45).map((v) => v.sourcePoolItem));
+    const fresh = inPillar.filter((item) => !recent.has(item.topic));
+    inPillar = fresh.length ? fresh : eligible.filter((item) => !recent.has(item.topic));
+    if (!inPillar.length) inPillar = eligible;
+  }
   const ordered = leastRecent(inPillar, history.videos).slice(0, MAX_CANDIDATES);
 
   let trends = [];
@@ -55,6 +61,16 @@ export async function discoverTopic(channel, history, now = new Date()) {
 
   const hint = await poolPerformanceHint(channel.id, history, false, { pool, format: channel.format });
   const growth = await growthHint(channel, history);
+  if (channel.contentStyle === 'bedtime') {
+    const list = ordered.map((item, i) => `${i + 1}. ${item.topic} — ${item.hook}`);
+    const choice = await completeJSON(`Choose an unused or least recently used original bedtime story for children aged 3–6. Prefer a gentle discovery with a distinct ending. Pick by index only. Return JSON {"sourceIndex":1}. Recent titles: ${JSON.stringify((history.videos || []).slice(-14).map((v) => v.title))}
+${list.join('\n')}
+${hint}
+${growth}`, { maxTokens: 150, mock: () => ({ sourceIndex: 1 }) });
+    const item = ordered[Number(choice.sourceIndex) - 1];
+    if (!item) throw Error('[topic] no valid story selected');
+    return { ...item, sourcePoolItem: item.topic, angle: item.hook, part: partNumber(history.videos, item.topic) };
+  }
   const recentTitles = (history.videos || []).slice(-12).map((v) => v.title);
   const mix = (channel.pillars || []).map((p) => `${p.label} ${Math.round(p.share * 100)}%`).join(', ');
 

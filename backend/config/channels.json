@@ -337,302 +337,367 @@
     {
       "id": "channel2",
       "name": "Goodnight Tomorrow",
-      "niche": "spoken nursery rhymes, bedtime stories, and playful toddler learning (ages 1-4) set over gentle classic nursery tunes. Each video pairs a warm spoken rhyme or mini-story with colorful picture-book illustrations and classic subjects like stars, farm animals, lambs, spiders, kittens, and boats.",
+      "niche": "Original bedtime stories for children aged 3–6 about the night before a big day. Each friend has one small worry, finds a gentle way to prepare and settles down for the night.",
       "format": "long",
       "voice": "en-US-BrianMultilingualNeural",
-      "voiceRate": "+3%",
+      "voiceRate": "-14%",
       "audioBed": "gentle",
       "madeForKids": true,
-      "contentStyle": "babyLearning",
-      "shortTitleSuffix": " | Nursery Rhymes #shorts",
-      "brandColorB": "#3ec6ff",
+      "contentStyle": "bedtime",
+      "visualStyle": "cartoon",
+      "shortTitleSuffix": " | Bedtime Story for Kids",
+      "brandColorB": "#b7afff",
       "refreshTokenEnv": "YT_REFRESH_TOKEN_CHANNEL2",
       "categoryId": "1",
       "tags": [
-        "nursery rhymes",
-        "kids stories",
         "bedtime stories for kids",
-        "toddler learning",
-        "learn to count 1-10",
-        "colors for kids",
-        "kids songs",
-        "stories for toddlers"
+        "gentle bedtime story",
+        "original children’s stories",
+        "sleepy stories",
+        "Goodnight Tomorrow"
       ],
       "topicPool": [
         {
-          "topic": "Twinkle Twinkle Little Star: Counting Bright Stars at Bedtime",
-          "pillar": "bedtimeLullabies",
-          "audio": "the-alphabet-song.ogg",
-          "hook": "Classic bedtime rhyme with glowing stars and a crescent moon over a quiet night sky."
+          "topic": "The Empty Side of the Bed",
+          "hook": "On the first night in a new bedroom, Dot finds a familiar shadow in a different place.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Twinkle Twinkle Little Star: Night Sky Colors for Toddlers",
-          "pillar": "bedtimeLullabies",
-          "audio": "the-alphabet-song.ogg",
-          "hook": "Gentle bedtime story spotting yellow stars, blue clouds, and silver moonlight."
+          "topic": "The Quietest Birthday Wish",
+          "hook": "On the eve of his birthday Pip thinks he has to wake up different.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Old MacDonald Had a Farm: Meet the Friendly Animals",
-          "pillar": "animalCountingRhymes",
-          "audio": "old-macdonald-had-a-farm.ogg",
-          "hook": "Traditional farm animal rhyme with a red barn, cow, pig, duck, and fluffy sheep."
+          "topic": "The Night Before the Dentist",
+          "hook": "Dot rehearses saying ah with his toy duck, then puts the duck to bed.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Old MacDonald Had a Farm: Count the Farm Animals",
-          "pillar": "animalCountingRhymes",
-          "audio": "old-macdonald-had-a-farm.ogg",
-          "hook": "Classic farm story counting cows, ducks, horses, and chicks around the meadow."
+          "topic": "The First Library Card",
+          "hook": "Bella wonders how to choose one book tomorrow when she likes them all.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Mary Had a Little Lamb: Sunny Walk to School",
-          "pillar": "animalCountingRhymes",
-          "audio": "mary-had-a-little-lamb.ogg",
-          "hook": "Classic nursery rhyme following a fluffy white lamb walking along a sunny garden path."
+          "topic": "The Night Before the Trip",
+          "hook": "Pip tries to fit the whole bedroom in his suitcase before choosing one special book.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Mary Had a Little Lamb: Soft White Wool and Kindness",
-          "pillar": "animalCountingRhymes",
-          "audio": "mary-had-a-little-lamb.ogg",
-          "hook": "Playful spoken story about kindness, sharing, and gentle farm lambs."
+          "topic": "The New Friend Next Door",
+          "hook": "Bella practices a tiny hello before meeting a neighbor.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "The Alphabet Song: Colorful Letters with Animal Friends",
-          "pillar": "classicRhymes",
-          "audio": "the-alphabet-song.ogg",
-          "hook": "Classic ABC rhyme with wooden alphabet blocks, storybooks, and friendly animals."
+          "topic": "Two Goodnight Windows",
+          "hook": "Before a parent travels, Pip makes a plan to say good night under the same sky.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "ABC Rhyme: Learn Letters and Bright Colors",
-          "pillar": "classicRhymes",
-          "audio": "the-alphabet-song.ogg",
-          "hook": "Alphabet rhyme paired with bright rainbow blocks, apples, and crayons."
+          "topic": "The Night Before the Class Picture",
+          "hook": "Dot practices fancy smiles and finds a real smile by sharing a memory.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Hot Cross Buns: Fresh Warm Bakery Treats",
-          "pillar": "classicRhymes",
-          "audio": "hot-cross-buns.ogg",
-          "hook": "Classic baking rhyme with warm golden buns cooling in a cozy kitchen."
+          "topic": "The Very First Show and Tell",
+          "hook": "Pip finds a small object that tells a big story.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Hot Cross Buns: Count 1, 2, 3 Tasty Buns",
-          "pillar": "classicRhymes",
-          "audio": "hot-cross-buns.ogg",
-          "hook": "Traditional kitchen counting rhyme sharing warm buns in bowls."
+          "topic": "The Night Before a New Teacher",
+          "hook": "Bella saves a question to ask the new teacher tomorrow.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "London Bridge Is Falling Down: Building a Toy Bridge",
-          "pillar": "classicRhymes",
-          "audio": "london-bridge-is-falling-down.ogg",
-          "hook": "Classic nursery rhyme showing a stone bridge over sparkling water and wooden block towers."
+          "topic": "The Sleepy Suitcase",
+          "hook": "Dot makes a picture to remember the way back home.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "London Bridge Is Falling Down: Colors of the Rainbow Bridge",
-          "pillar": "classicRhymes",
-          "audio": "london-bridge-is-falling-down.ogg",
-          "hook": "Playful spoken rhyme building red, blue, and yellow wooden block bridges."
+          "topic": "The Big Bed",
+          "hook": "Pip helps his toy duck feel at home on a bigger pillow.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Itsy Bitsy Spider: Climbing Up on a Rainy Day",
-          "pillar": "animalCountingRhymes",
-          "audio": "itsy-bitsy-spider.ogg",
-          "hook": "Classic spider rhyme with raindrops falling, a garden spout, and warm sunshine."
+          "topic": "The Last Night in Our Old House",
+          "hook": "Bella thanks the rooms for the memories she can take with her.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Itsy Bitsy Spider: Sunshine After the Rain",
-          "pillar": "animalCountingRhymes",
-          "audio": "itsy-bitsy-spider.ogg",
-          "hook": "Traditional spider rhyme celebrating clouds clearing into a bright sunny morning."
+          "topic": "The Night Before a Rainy Picnic",
+          "hook": "Dot imagines a cozy picnic at home if it rains.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Pop Goes the Weasel: Colorful Balloon Pop Story",
-          "pillar": "classicRhymes",
-          "audio": "pop-goes-the-weasel.ogg",
-          "hook": "Bouncy nursery rhyme with floating party balloons and a playful garden picnic."
+          "topic": "The Morning Bus",
+          "hook": "Pip and Bella imagine where to sit on the school bus.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Pop Goes the Weasel: Playroom Toy Surprise",
-          "pillar": "classicRhymes",
-          "audio": "pop-goes-the-weasel.ogg",
-          "hook": "Cheerful playroom rhyme with stacked wooden blocks, balls, and teddy bears."
+          "topic": "The Night Before a New Game",
+          "hook": "Dot discovers he can watch a turn before joining.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Little Bo Peep: Find the Fluffy Sheep on the Hill",
-          "pillar": "animalCountingRhymes",
-          "audio": "little-bo-peep.ogg",
-          "hook": "Classic rhyme looking across sunny green hills and meadows for fluffy sheep."
+          "topic": "The Night Before the Family Visit",
+          "hook": "Bella thinks of one quiet way to welcome lots of cousins.",
+          "pillar": "bigDays"
         },
         {
-          "topic": "Little Bo Peep: Count Fluffy Sheep Before Bedtime",
-          "pillar": "bedtimeLullabies",
-          "audio": "little-bo-peep.ogg",
-          "hook": "Gentle bedtime rhyme counting sleepy white sheep under a starry sky."
+          "topic": "Bella and the Last Page",
+          "pillar": "cozyHome",
+          "hook": "A paper star marks the first page so a favorite story can begin again tomorrow."
         },
         {
-          "topic": "Three Blind Mice: Count 1, 2, 3 Little Mice",
-          "pillar": "animalCountingRhymes",
-          "audio": "three-blind-mice.ogg",
-          "hook": "Classic counting rhyme following three tiny mice scurrying past kitchen bowls."
+          "topic": "The Pocket of Quiet",
+          "pillar": "cozyHome",
+          "hook": "Pip collects the softest sounds of the house and gives one to Bella."
         },
         {
-          "topic": "Three Blind Mice: Playful Kitchen Adventure",
-          "pillar": "animalCountingRhymes",
-          "audio": "three-blind-mice.ogg",
-          "hook": "Traditional rhyme turned into a cheerful kitchen story with cheese and wooden spoons."
+          "topic": "Dot Saves a Seat",
+          "pillar": "cozyHome",
+          "hook": "Dot keeps a place beside a book for a friend who reads slowly."
         },
         {
-          "topic": "Row Row Row Your Boat: Sunny River Adventure",
-          "pillar": "classicRhymes",
-          "audio": "row-row-row-your-boat.ogg",
-          "hook": "Classic rowing rhyme gliding in a wooden boat along a calm river."
+          "topic": "The Upside Down Book",
+          "pillar": "cozyHome",
+          "hook": "Bella tells a new story by looking at the pictures from the other side."
         },
         {
-          "topic": "Row Row Row Your Boat: Bath Time Rubber Ducks",
-          "pillar": "bedtimeLullabies",
-          "audio": "row-row-row-your-boat.ogg",
-          "hook": "Gentle bath-time rhyme with yellow rubber ducks and floating soap bubbles."
+          "topic": "The Best Part of the Day",
+          "pillar": "cozyHome",
+          "hook": "Pip discovers that two friends remember the same small moment."
         },
         {
-          "topic": "Baa Baa Black Sheep: Count 3 Bags of Wool",
-          "pillar": "animalCountingRhymes",
-          "audio": "baa-baa-black-sheep.ogg",
-          "hook": "Classic counting rhyme teaching 1, 2, 3 with a fluffy sheep and wool baskets."
+          "topic": "The Pillow Post Office",
+          "pillar": "cozyHome",
+          "hook": "Dot delivers a whispered good night to each toy."
         },
         {
-          "topic": "Baa Baa Black Sheep: Cozy Sweaters for a Snowy Day",
-          "pillar": "animalCountingRhymes",
-          "audio": "baa-baa-black-sheep.ogg",
-          "hook": "Traditional wool rhyme paired with knitted scarves and snowy hills."
+          "topic": "The Book of Little Things",
+          "pillar": "cozyHome",
+          "hook": "Bella draws a book of small kindnesses Pip missed."
         },
         {
-          "topic": "Frere Jacques: Morning Bells Wake-Up Story",
-          "pillar": "bedtimeLullabies",
-          "audio": "frere-jacques.ogg",
-          "hook": "Classic bell rhyme with sunlight peeking through bedroom curtains and morning chimes."
+          "topic": "A Present for Tomorrow",
+          "pillar": "cozyHome",
+          "hook": "Pip leaves a picture by the window for his morning self."
         },
         {
-          "topic": "Frere Jacques: Gentle Evening Bells at Bedtime",
-          "pillar": "bedtimeLullabies",
-          "audio": "frere-jacques.ogg",
-          "hook": "Soft bedtime rhyme with golden bells and cozy pillows for sleep."
+          "topic": "The Warm Side of the Quilt",
+          "pillar": "cozyHome",
+          "hook": "Bella and Dot find a way to share a small patch of warmth."
         },
         {
-          "topic": "Pease Porridge Hot: Cozy Kitchen Mealtime Rhyme",
-          "pillar": "classicRhymes",
-          "audio": "pease-porridge-hot.ogg",
-          "hook": "Classic clapping rhyme with steaming porridge bowls and wooden spoons on the table."
+          "topic": "The Sleepy Blue Cup",
+          "pillar": "cozyHome",
+          "hook": "Pip notices the cup looks like a bell and invents a silent chime."
         },
         {
-          "topic": "Pease Porridge Hot: Count 9 Days in the Pot",
-          "pillar": "classicRhymes",
-          "audio": "pease-porridge-hot.ogg",
-          "hook": "Traditional kitchen counting rhyme with colorful pots, apples, and healthy veggies."
+          "topic": "A Name for the Moon",
+          "pillar": "cozyHome",
+          "hook": "Dot and Bella let the moon keep both their nicknames."
         },
         {
-          "topic": "Three Little Kittens Lost Their Mittens",
-          "pillar": "animalCountingRhymes",
-          "audio": "three-little-kittens.ogg",
-          "hook": "Classic rhyme about three playful kittens hunting for their colorful warm mittens."
+          "topic": "The Quietest Parade",
+          "pillar": "cozyHome",
+          "hook": "Toys cross the playroom on tiptoe to their shelves."
         },
         {
-          "topic": "Three Little Kittens: Warm Mittens on a Snowy Morning",
-          "pillar": "animalCountingRhymes",
-          "audio": "three-little-kittens.ogg",
-          "hook": "Winter nursery rhyme following fuzzy kittens playing in fresh white snow."
+          "topic": "A Story in One Picture",
+          "pillar": "cozyHome",
+          "hook": "Pip remembers a whole afternoon from a single drawing."
         },
         {
-          "topic": "Tom Tom the Piper's Son: Happy Music in the Meadow",
-          "pillar": "classicRhymes",
-          "audio": "tom-tom-the-pipers-son.ogg",
-          "hook": "Traditional upbeat rhyme with musical flutes, green meadows, and dancing animals."
+          "topic": "The Empty Gift Box",
+          "pillar": "cozyHome",
+          "hook": "Bella fills a box with memories of her friends."
         },
         {
-          "topic": "Tom Tom the Piper's Son: Sharing Fresh Treats Together",
-          "pillar": "classicRhymes",
-          "audio": "tom-tom-the-pipers-son.ogg",
-          "hook": "Playful spoken rhyme about sharing bakery treats and happy picnics."
+          "topic": "The Star Between Two Beds",
+          "pillar": "cozyHome",
+          "hook": "A paper star shares its light from the middle of the room."
         },
         {
-          "topic": "Doctor Foster Went to Gloucester in the Rain",
-          "pillar": "classicRhymes",
-          "audio": "doctor-foster.ogg",
-          "hook": "Classic rainy-day rhyme with a bright umbrella, raindrops, and garden puddles."
+          "topic": "The Last Little Block",
+          "pillar": "cozyHome",
+          "hook": "Dot uses one leftover block to make a doorstep for a friend."
         },
         {
-          "topic": "Doctor Foster: Splashing in Rain Puddles",
-          "pillar": "classicRhymes",
-          "audio": "doctor-foster.ogg",
-          "hook": "Playful puddle rhyme with yellow rain boots, umbrellas, and sunny rainbows."
+          "topic": "The Window That Waved",
+          "pillar": "cozyHome",
+          "hook": "Pip sees a reflection wave back and shares a good night."
         },
         {
-          "topic": "Ding Dong Bell: Helping a Little Kitty",
-          "pillar": "classicRhymes",
-          "audio": "ding-dong-bell.ogg",
-          "hook": "Traditional rhyme about kindness, a garden stone well, and a rescued fluffy kitten."
+          "topic": "The Goodnight List",
+          "pillar": "cozyHome",
+          "hook": "Bella nearly forgets to say good night to her own busy paws."
         },
         {
-          "topic": "Ding Dong Bell: Golden Bell Story in the Garden",
-          "pillar": "classicRhymes",
-          "audio": "ding-dong-bell.ogg",
-          "hook": "Cheerful bell rhyme with ringing garden chimes and blooming flowers."
+          "topic": "A Blanket for the Book",
+          "pillar": "cozyHome",
+          "hook": "Dot makes a cozy resting place for the story after reading."
         },
         {
-          "topic": "Wee Willie Winkie: Cozy Bedtime Lantern Walk",
-          "pillar": "bedtimeLullabies",
-          "audio": "wee-willie-winkie.ogg",
-          "hook": "Classic bedtime rhyme with glowing warm windows and sleepy moonlit rooftops."
+          "topic": "The Little Red Shoe",
+          "pillar": "cozyHome",
+          "hook": "Pip pairs two shoes so they can dream of the same walk."
         },
         {
-          "topic": "Wee Willie Winkie: Time for Pajamas and Sleep",
-          "pillar": "bedtimeLullabies",
-          "audio": "wee-willie-winkie.ogg",
-          "hook": "Gentle nighttime rhyme under twinkling stars with a teddy bear and soft blanket."
+          "topic": "The Sleepy Umbrella",
+          "pillar": "cozyHome",
+          "hook": "Bella closes an umbrella and remembers the patter of rain."
         },
         {
-          "topic": "Aiken Drum: The Whimsical Man in the Moon",
-          "pillar": "bedtimeLullabies",
-          "audio": "aiken-drum.ogg",
-          "hook": "Traditional moon rhyme with glowing night skies, stars, and cheerful kitchen spoons."
+          "topic": "The Secret Sound of Home",
+          "pillar": "cozyHome",
+          "hook": "Dot recognizes the soft creak of a familiar chair."
         },
         {
-          "topic": "Aiken Drum: Fun Fruit and Veggie Shapes Rhyme",
-          "pillar": "classicRhymes",
-          "audio": "aiken-drum.ogg",
-          "hook": "Playful nursery rhyme pairing apples, carrots, bread, and bright round moons."
+          "topic": "Two Tales and One Ending",
+          "pillar": "cozyHome",
+          "hook": "Pip and Bella tell different stories that lead home."
         },
         {
-          "topic": "Sur le pont d'Avignon: Dancing on the Stone Bridge",
-          "pillar": "classicRhymes",
-          "audio": "sur-le-pont-davignon.ogg",
-          "hook": "Classic round-dance nursery rhyme over an old stone arch bridge above calm water."
+          "topic": "The Tiny Library",
+          "pillar": "cozyHome",
+          "hook": "Dot loans a treasured book and finds a new reading companion."
         },
         {
-          "topic": "Sur le pont d'Avignon: Sunny Bridge Parade",
-          "pillar": "classicRhymes",
-          "audio": "sur-le-pont-davignon.ogg",
-          "hook": "Cheerful musical parade with butterflies, ribbons, and sunshine over a bridge."
+          "topic": "The Paper Heart",
+          "pillar": "cozyHome",
+          "hook": "Bella folds a heart and passes it quietly around the room."
+        },
+        {
+          "topic": "A Yawn for Everyone",
+          "pillar": "cozyHome",
+          "hook": "One little yawn moves from Pip to Dot to Bella."
+        },
+        {
+          "topic": "The Night of the Soft Steps",
+          "pillar": "cozyHome",
+          "hook": "Bella invents a quiet walk for the last trip to bed."
+        },
+        {
+          "topic": "The Button Moon",
+          "pillar": "cozyHome",
+          "hook": "Pip thinks a moonlit button belongs to the sky."
+        },
+        {
+          "topic": "The Smallest Goodnight",
+          "pillar": "kindFriends",
+          "hook": "Dot gives Bella a tiny wave when she is too sleepy for words."
+        },
+        {
+          "topic": "A Place for the Duck",
+          "pillar": "kindFriends",
+          "hook": "Bella makes a little bed for a toy duck."
+        },
+        {
+          "topic": "Pip Shares the Last Story",
+          "pillar": "kindFriends",
+          "hook": "Pip lets Dot choose the last page to read together."
+        },
+        {
+          "topic": "The Ball That Learned to Rest",
+          "pillar": "kindFriends",
+          "hook": "Friends find a cozy corner for a tired ball."
+        },
+        {
+          "topic": "Two Little Wishes",
+          "pillar": "kindFriends",
+          "hook": "Bella and Pip quietly make the same wish for each other."
+        },
+        {
+          "topic": "The Carrot Surprise",
+          "pillar": "kindFriends",
+          "hook": "Bella saves a special carrot for tomorrow’s picnic with Dot."
+        },
+        {
+          "topic": "The Almost Finished Tower",
+          "pillar": "kindFriends",
+          "hook": "Pip and Dot learn that building can wait until morning."
+        },
+        {
+          "topic": "The Thank You Star",
+          "pillar": "kindFriends",
+          "hook": "A yellow paper star passes between friends after each small kindness."
+        },
+        {
+          "topic": "A Boat Made of Dreams",
+          "pillar": "kindFriends",
+          "hook": "Bella and Pip imagine sailing a book across a sleepy sea."
+        },
+        {
+          "topic": "A Little More Room",
+          "pillar": "kindFriends",
+          "hook": "Dot shifts his toys to make a space for Bella."
+        },
+        {
+          "topic": "The Gift of a Quiet Minute",
+          "pillar": "kindFriends",
+          "hook": "Pip sits beside a friend who wants company without talking."
+        },
+        {
+          "topic": "The Last Apple",
+          "pillar": "kindFriends",
+          "hook": "Friends turn an apple into a plan for breakfast."
+        },
+        {
+          "topic": "The Matching Footprints",
+          "pillar": "kindFriends",
+          "hook": "Bella and Dot follow their snowy tracks home."
+        },
+        {
+          "topic": "A Bedtime Secret for Pip",
+          "pillar": "kindFriends",
+          "hook": "Dot tells Pip why he likes their quiet evenings together."
+        },
+        {
+          "topic": "The Little Listening Club",
+          "pillar": "kindFriends",
+          "hook": "Friends take turns noticing the soft sounds of evening."
+        },
+        {
+          "topic": "The Kindness Collection",
+          "pillar": "kindFriends",
+          "hook": "Bella remembers the tiny favors that made her day feel warm."
+        },
+        {
+          "topic": "The Heart in the Window",
+          "pillar": "kindFriends",
+          "hook": "Pip puts up a paper heart to say good night across the garden."
+        },
+        {
+          "topic": "A Pillow for Two Stories",
+          "pillar": "kindFriends",
+          "hook": "Dot learns a friend can love a different ending."
+        },
+        {
+          "topic": "The Sleepy Toy Shop",
+          "pillar": "kindFriends",
+          "hook": "Bella and Pip close their pretend shop by finding every toy a home."
+        },
+        {
+          "topic": "The Goodnight Bridge",
+          "pillar": "kindFriends",
+          "hook": "Pip builds a block bridge so a toy duck can visit Bella."
         }
       ],
       "pillars": [
         {
-          "id": "classicRhymes",
-          "label": "Classic nursery rhymes",
-          "share": 0.45,
-          "search": "nursery rhyme sing along for toddlers",
-          "playlistId": ""
+          "id": "bigDays",
+          "label": "The Night Before",
+          "share": 0.6
         },
         {
-          "id": "animalCountingRhymes",
-          "label": "Animal and counting rhymes",
-          "share": 0.35,
-          "search": "animal counting nursery rhyme song for kids",
-          "playlistId": ""
+          "id": "kindFriends",
+          "label": "Pip and Bella Talk It Over",
+          "share": 0.25
         },
         {
-          "id": "bedtimeLullabies",
-          "label": "Bedtime and playful rhymes",
-          "share": 0.2,
-          "search": "bedtime lullaby kids song nursery rhyme",
-          "playlistId": ""
+          "id": "cozyHome",
+          "label": "One Last Little Thing",
+          "share": 0.15
         }
       ],
       "formats": {

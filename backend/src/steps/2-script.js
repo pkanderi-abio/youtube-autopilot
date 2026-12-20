@@ -8,6 +8,7 @@
 // gets the previous section's tail for continuity (a single 1,000-word ask
 // reliably undershoots). Fail loud if the total is too short.
 import { completeJSON, MOCK } from '../lib/llm.js';
+import { writeStory } from '../lib/bedtime.js';
 import { CAST, COLORS, MOODS, PLACES, PROPS } from '../lib/cartoon.js';
 
 const isCartoon = (channel) => channel.visualStyle === 'cartoon';
@@ -323,6 +324,7 @@ Return JSON: {"visualBible": "...", "scenes": [${isCartoon(channel) ? sceneShape
 }
 
 export async function generateScript(channel, topicInfo, { sungSceneCount } = {}) {
+  if (channel.contentStyle === 'bedtime') return writeStory(channel, topicInfo);
   if (sungSceneCount) return visualsOnly(channel, topicInfo, sungSceneCount);
   const script = channel.format === 'long' ? await longScript(channel, topicInfo) : await shortScript(channel, topicInfo);
   script.narration = script.scenes.map((s) => s.narration).join(' ');
