@@ -155,7 +155,8 @@
     "Row Row Row Your Boat: Bath Time Rubber Ducks",
     "Which Shape Can Fix the Little Train? A Wheel Puzzle for Toddlers",
     "The Alphabet Song: Colorful Letters with Animal Friends",
-    "London Bridge Is Falling Down: Building a Toy Bridge"
+    "London Bridge Is Falling Down: Building a Toy Bridge",
+    "Mary Had a Little Lamb: Sunny Walk to School"
   ],
   "videos": [
     {
@@ -4621,6 +4622,411 @@
             "over-30",
             "noun",
             "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mary Had a Little Lamb: 2 Busy Bees Buzz by the Schoolhouse!",
+      "url": "https://youtu.be/YpiFWNGUduo",
+      "format": "long",
+      "publishedAt": "2026-12-20T14:24:06.206Z",
+      "sourcePoolItem": "Mary Had a Little Lamb: Sunny Walk to School",
+      "pillar": "animalCountingRhymes",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 121744,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-121744/",
+          "query": "white lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 120739,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-120739/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2676,
+          "kind": "video",
+          "user": "jLasWilson",
+          "pageUrl": "https://pixabay.com/videos/id-2676/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 114766,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-114766/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 156962,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-156962/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 156967,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-156967/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 854926,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/sheep-running-854926/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37395108,
+          "kind": "video",
+          "user": "Wolfgang Weiser",
+          "pageUrl": "https://www.pexels.com/video/tranquil-lambs-grazing-in-bucolic-germany-37395108/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2960,
+          "kind": "video",
+          "user": "jLasWilson",
+          "pageUrl": "https://pixabay.com/videos/id-2960/",
+          "query": "yellow lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31486027,
+          "kind": "video",
+          "user": "David C Murray",
+          "pageUrl": "https://www.pexels.com/video/cute-lambs-grazing-in-sunny-pasture-31486027/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6520475,
+          "kind": "video",
+          "user": "ROMAN ODINTSOV",
+          "pageUrl": "https://www.pexels.com/video/lambs-eating-grass-6520475/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38430028,
+          "kind": "video",
+          "user": "Wolfgang Weiser",
+          "pageUrl": "https://www.pexels.com/video/grazing-sheep-in-tranquil-pasture-38430028/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5305470,
+          "kind": "video",
+          "user": "Annemarie Horne",
+          "pageUrl": "https://www.pexels.com/video/lambs-at-a-farm-5305470/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37666544,
+          "kind": "video",
+          "user": "Wolfgang Weiser",
+          "pageUrl": "https://www.pexels.com/video/grazing-horned-sheep-by-river-in-hamburg-37666544/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31486078,
+          "kind": "video",
+          "user": "David C Murray",
+          "pageUrl": "https://www.pexels.com/video/playful-lambs-grazing-in-sunlit-pasture-31486078/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 205369,
+          "kind": "video",
+          "user": "19168820",
+          "pageUrl": "https://pixabay.com/videos/id-205369/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41644070,
+          "kind": "video",
+          "user": "Burak Bahadır  Büyükkılınç",
+          "pageUrl": "https://www.pexels.com/video/man-opening-blue-door-to-enter-indoors-41644070/",
+          "query": "door",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10377721,
+          "kind": "image",
+          "user": "CreativeCanvasDesign",
+          "pageUrl": "https://pixabay.com/vectors/lamb-cartoon-cute-farm-spring-10377721/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2957,
+          "kind": "video",
+          "user": "jLasWilson",
+          "pageUrl": "https://pixabay.com/videos/id-2957/",
+          "query": "white lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2678,
+          "kind": "video",
+          "user": "jLasWilson",
+          "pageUrl": "https://pixabay.com/videos/id-2678/",
+          "query": "white lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 110683,
+          "kind": "video",
+          "user": "NickyPe",
+          "pageUrl": "https://pixabay.com/videos/id-110683/",
+          "query": "white lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 160041,
+          "kind": "image",
+          "user": "OpenClipart-Vectors",
+          "pageUrl": "https://pixabay.com/vectors/sheep-animal-lamb-happy-smile-160041/",
+          "query": "lamb clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10074422,
+          "kind": "image",
+          "user": "Drosera74",
+          "pageUrl": "https://pixabay.com/photos/sheep-animals-pasture-mammal-lamb-10074422/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10194539,
+          "kind": "image",
+          "user": "neelam279",
+          "pageUrl": "https://pixabay.com/photos/lambs-animals-young-sheep-mammals-10194539/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 121744,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-121744/",
+          "query": "white lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3437467,
+          "kind": "image",
+          "user": "analogicus",
+          "pageUrl": "https://pixabay.com/photos/sheeps-lambs-flock-animals-graze-3437467/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7943526,
+          "kind": "image",
+          "user": "TheOtherKev",
+          "pageUrl": "https://pixabay.com/photos/sheep-lamb-animals-livestock-farm-7943526/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8293568,
+          "kind": "video",
+          "user": "David Roberts",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-grasses-8293568/",
+          "query": "green grass",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7089786,
+          "kind": "image",
+          "user": "Gruendercoach",
+          "pageUrl": "https://pixabay.com/photos/the-sheep-court-cattle-nature-7089786/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5215213,
+          "kind": "image",
+          "user": "Majaranda",
+          "pageUrl": "https://pixabay.com/photos/sheep-lamb-water-mountains-sea-5215213/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 23630494,
+          "kind": "image",
+          "user": "Japanese girl  in europe",
+          "pageUrl": "https://www.pexels.com/photo/sheep-at-farm-23630494/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7792708,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/grey-wool-fabric-7792708/",
+          "query": "wool",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40026275,
+          "kind": "image",
+          "user": "Jean-Paul Wettstein",
+          "pageUrl": "https://www.pexels.com/photo/sheep-and-lambs-in-a-barn-setting-40026275/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 310,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-310/",
+          "query": "sun",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3539678,
+          "kind": "image",
+          "user": "2567670",
+          "pageUrl": "https://pixabay.com/vectors/sheep-lamb-young-animal-sheeps-3539678/",
+          "query": "lamb clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3539619,
+          "kind": "image",
+          "user": "2567670",
+          "pageUrl": "https://pixabay.com/vectors/lamb-sheep-pretty-animal-funny-3539619/",
+          "query": "lamb clipart",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 156928,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-156928/",
+          "query": "white lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39863688,
+          "kind": "image",
+          "user": "Erwin Bosman",
+          "pageUrl": "https://www.pexels.com/photo/playful-lambs-frolicking-in-green-meadow-39863688/",
+          "query": "lamb",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8249128,
+          "kind": "video",
+          "user": "K",
+          "pageUrl": "https://www.pexels.com/video/a-view-of-blades-of-grass-with-moisture-8249128/",
+          "query": "green grass",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7751862,
+          "kind": "image",
+          "user": "Peter Steele",
+          "pageUrl": "https://www.pexels.com/photo/sheep-lying-on-grass-7751862/",
+          "query": "lamb",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Mary Had a Little Lamb: 2 Busy Bees Buzz by the Schoolhouse!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Mary Had a Little Lamb: 1 Fluffy Lamb Walks to School!",
+          "score": 9,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz",
+            "bang"
+          ]
+        },
+        {
+          "title": "Mary Had a Little Lamb: Can You Wave at the 3 Yellow Daisies?",
+          "score": 8,
+          "notes": [
+            "over-30",
+            "number",
+            "noun",
+            "quiz"
           ]
         }
       ]
