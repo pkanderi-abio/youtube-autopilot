@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Walk 40 Kilometers in 20 Minutes, Discover This Tiny Nation's 1000-Year-Old History",
-      "url": "https://youtu.be/lJamhjgwxUQ",
-      "format": "short",
-      "publishedAt": "2026-08-26T14:49:03.703Z",
-      "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth"
-    },
-    {
       "title": "Antarctica's 0.05-Inch Annual Rainfall",
       "url": "https://youtu.be/-erCx_8wQYE",
       "format": "long",
@@ -8711,6 +8704,145 @@
         },
         {
           "title": "How mature heart cells revert to heal an axolotl",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Walking 2.4 Miles in Alaska Puts You in Tomorrow - Part 4",
+      "url": "https://youtu.be/YLy5R6XhiQk",
+      "format": "short",
+      "publishedAt": "2026-12-21T21:56:57.337Z",
+      "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
+      "pillar": "tinyPlaces",
+      "part": 4,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 135395779,
+          "kind": "video",
+          "user": "Voice of America",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_Changed_Little_on_a_Tiny_Island_Between_Alaska_and_Russia.webm",
+          "query": "Diomede Islands",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 135395779,
+          "kind": "video",
+          "user": "Voice of America",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Life_Changed_Little_on_a_Tiny_Island_Between_Alaska_and_Russia.webm",
+          "query": "Diomede Islands",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 883539,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wfm_diomede_islands.jpg",
+          "query": "Diomede Islands",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 47332427,
+          "kind": "image",
+          "user": "Ansgar Walk",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Big_Diomede_1_2014-08-17.jpg",
+          "query": "Big Diomede",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "nasa",
+          "id": "PIA10631",
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://images-assets.nasa.gov/image/PIA10631/PIA10631~small.jpg",
+          "query": "Diomede Islands",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 66658,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:BeringStrait-JPL-PIA02638.png",
+          "query": "Bering Strait",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 36274229,
+          "kind": "video",
+          "user": "Nidas Kiuberis",
+          "pageUrl": "https://www.pexels.com/video/frozen-lake-surface-with-circular-ice-patterns-36274229/",
+          "query": "Diomede Islands frozen sea ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 21,
+          "kind": "video",
+          "user": "DistillVideos",
+          "pageUrl": "https://pixabay.com/videos/id-21/",
+          "query": "Diomede Islands frozen sea ice",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 16069181,
+          "kind": "image",
+          "user": "User:Vmenkov",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bering_Strait_-_looking_north_-_P1040613.JPG",
+          "query": "Diomede Islands",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 348904,
+          "kind": "video",
+          "user": "Mario_Krimer",
+          "pageUrl": "https://pixabay.com/videos/id-348904/",
+          "query": "Diomede Islands",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 275633,
+          "kind": "video",
+          "user": "Mario_Krimer",
+          "pageUrl": "https://pixabay.com/videos/id-275633/",
+          "query": "Diomede Islands",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Walking 2.4 Miles in Alaska Puts You in Tomorrow - Part 4",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How the Diomede Islands Let You Walk 21 Hours Into the Future",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Standing in Alaska Lets You Look Directly Into Russia",
           "score": 4,
           "notes": [
             "over-30",
