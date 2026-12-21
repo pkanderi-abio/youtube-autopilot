@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "How social media influencers are cashing in on NFL teams' summer league hype",
     "The Most Bizarre Animal Encounters at Zoos Around the World",
     "Ca Lottery winners reveal hilarious reactions to life-changing wins",
     "The Impact of Mainstreaming Athletes' Activism on Influencer Marketing and Brand Partnerships",
@@ -199,16 +198,10 @@
     "Saudi Arabia Is the Largest Country With No Permanent River",
     "The Animal That Survived the Vacuum of Space",
     "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
-    "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level"
+    "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
+    "Axolotls Can Regrow Heart Tissue After an Injury"
   ],
   "videos": [
-    {
-      "title": "122 Degrees Above Ground: The Hidden Underground City",
-      "url": "https://youtu.be/1KuNelZOMOE",
-      "format": "short",
-      "publishedAt": "2026-08-25T22:31:43.358Z",
-      "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood"
-    },
     {
       "title": "Walk 40 Kilometers in 20 Minutes, Discover This Tiny Nation's 1000-Year-Old History",
       "url": "https://youtu.be/lJamhjgwxUQ",
@@ -8537,6 +8530,187 @@
         },
         {
           "title": "How rising tides threaten the islands of Tuvalu",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why axolotls repair heart tissue instead of scarring",
+      "url": "https://youtu.be/xsLx4vn557c",
+      "format": "short",
+      "publishedAt": "2026-12-21T01:03:27.120Z",
+      "sourcePoolItem": "Axolotls Can Regrow Heart Tissue After an Injury",
+      "pillar": "animalsSpace",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 40470286,
+          "kind": "video",
+          "user": "Olga Kobylko",
+          "pageUrl": "https://www.pexels.com/video/white-axolotl-in-aquarium-setting-40470286/",
+          "query": "axolotl resting underwater dark sand",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40470286,
+          "kind": "video",
+          "user": "Olga Kobylko",
+          "pageUrl": "https://www.pexels.com/video/white-axolotl-in-aquarium-setting-40470286/",
+          "query": "axolotl resting underwater dark sand",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8838030,
+          "kind": "video",
+          "user": "Los Muertos Crew",
+          "pageUrl": "https://www.pexels.com/video/an-axolotl-swimming-in-an-aquarium-8838030/",
+          "query": "pink axolotl swimming aquatic plants",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8838030,
+          "kind": "video",
+          "user": "Los Muertos Crew",
+          "pageUrl": "https://www.pexels.com/video/an-axolotl-swimming-in-an-aquarium-8838030/",
+          "query": "pink axolotl swimming aquatic plants",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 98762381,
+          "kind": "video",
+          "user": "TheDIMONDK",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aeolosoma_under_the_microscope_video.webm",
+          "query": "microscope",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1582259,
+          "kind": "image",
+          "user": "Vierschilling",
+          "pageUrl": "https://pixabay.com/photos/waterweed-plant-cell-microscope-1582259/",
+          "query": "microscope",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34914562,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/abstract-purple-cells-background-animation-34914562/",
+          "query": "cells",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34914562,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/abstract-purple-cells-background-animation-34914562/",
+          "query": "cells",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8392769,
+          "kind": "video",
+          "user": "Anna Tarazevich",
+          "pageUrl": "https://www.pexels.com/video/spraying-colored-liquid-into-a-petri-dish-8392769/",
+          "query": "petri dish",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 220005,
+          "kind": "image",
+          "user": "PublicDomainPictures",
+          "pageUrl": "https://pixabay.com/photos/biology-research-laboratory-science-220005/",
+          "query": "petri dish",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1761037,
+          "kind": "image",
+          "user": "- E.Faccio P.Saccheri -",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Basecuore.jpg",
+          "query": "heart",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 1761037,
+          "kind": "image",
+          "user": "- E.Faccio P.Saccheri -",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Basecuore.jpg",
+          "query": "heart",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 108365,
+          "kind": "video",
+          "user": "RoyBuri",
+          "pageUrl": "https://pixabay.com/videos/id-108365/",
+          "query": "axolotl freshwater tank green aquatic plant",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 133870,
+          "kind": "video",
+          "user": "30037275",
+          "pageUrl": "https://pixabay.com/videos/id-133870/",
+          "query": "axolotl freshwater tank green aquatic plant",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 284279,
+          "kind": "video",
+          "user": "Josefrarios",
+          "pageUrl": "https://pixabay.com/videos/id-284279/",
+          "query": "axolotl",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 284275,
+          "kind": "video",
+          "user": "Josefrarios",
+          "pageUrl": "https://pixabay.com/videos/id-284275/",
+          "query": "axolotl",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why axolotls repair heart tissue instead of scarring",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "How axolotls completely regrow damaged heart muscle",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "How mature heart cells revert to heal an axolotl",
           "score": 4,
           "notes": [
             "over-30",
