@@ -159,7 +159,8 @@
     "Mary Had a Little Lamb: Sunny Walk to School",
     "The Empty Side of the Bed",
     "The Quietest Birthday Wish",
-    "Two Goodnight Windows"
+    "Two Goodnight Windows",
+    "The Night Before the Dentist"
   ],
   "videos": [
     {
@@ -5628,6 +5629,81 @@
         {
           "provider": "cartoon",
           "id": "29-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "Dot Says Ah | Bedtime Story for Kids",
+      "url": "https://youtu.be/izrIejTolvY",
+      "format": "short",
+      "publishedAt": "2026-12-21T21:26:56.127Z",
+      "sourcePoolItem": "The Night Before the Dentist",
+      "pillar": "bigDays",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
           "kind": "video",
           "license": "original",
           "query": "bedroom"
