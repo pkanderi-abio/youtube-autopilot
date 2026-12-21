@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "The Most Bizarre Animal Encounters at Zoos Around the World",
     "Ca Lottery winners reveal hilarious reactions to life-changing wins",
     "The Impact of Mainstreaming Athletes' Activism on Influencer Marketing and Brand Partnerships",
     "The surprising ways Bubba Wallace's Echopark Speedway penalty is influencing NASCAR culture",
@@ -199,16 +198,10 @@
     "The Animal That Survived the Vacuum of Space",
     "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
     "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
-    "Axolotls Can Regrow Heart Tissue After an Injury"
+    "Axolotls Can Regrow Heart Tissue After an Injury",
+    "What Would Happen If Earth Suddenly Stopped Spinning"
   ],
   "videos": [
-    {
-      "title": "Antarctica's 0.05-Inch Annual Rainfall",
-      "url": "https://youtu.be/-erCx_8wQYE",
-      "format": "long",
-      "publishedAt": "2026-08-26T19:19:38.488Z",
-      "sourcePoolItem": "Antarctica Is Technically Classified as a Desert"
-    },
     {
       "title": "the marshall islands are the world's smallest country you can walk across",
       "url": "https://youtu.be/O1RtiTbpPYk",
@@ -8843,6 +8836,972 @@
         },
         {
           "title": "Why Standing in Alaska Lets You Look Directly Into Russia",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What Happens If Earth Suddenly Stops Spinning at 1,040 MPH",
+      "url": "https://youtu.be/G_UdHU5FMtY",
+      "format": "long",
+      "publishedAt": "2026-12-21T23:44:31.594Z",
+      "sourcePoolItem": "What Would Happen If Earth Suddenly Stopped Spinning",
+      "pillar": "whatIfBody",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 46766471,
+          "kind": "video",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Animation_of_Rotating_Earth_at_Night.webm",
+          "query": "Earth rotating space",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 95318960,
+          "kind": "video",
+          "user": "NASA's Goddard Space Flight Center Miguel Román (NASA/GSFC) Scientist Joshua Ste",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:BlackMarble_2016_rotating_globe_at_night.webm",
+          "query": "Earth rotating space",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1992,
+          "kind": "video",
+          "user": "bellergy",
+          "pageUrl": "https://pixabay.com/videos/id-1992/",
+          "query": "Earth rotating space",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 10156698,
+          "kind": "image",
+          "user": "Occitandu34",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:C-16_Km95_Berga_Sud_(4).JPG",
+          "query": "highway",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 10156698,
+          "kind": "image",
+          "user": "Occitandu34",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:C-16_Km95_Berga_Sud_(4).JPG",
+          "query": "highway",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 109698810,
+          "kind": "image",
+          "user": "Eden, Janine and Jim from New York City",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:30th_Street_Skyscrapers_(51422825498).jpg",
+          "query": "skyscraper",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 110322996,
+          "kind": "image",
+          "user": "Eden, Janine and Jim from New York City",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:330_Seventh_Avenue_(51501960300).jpg",
+          "query": "skyscraper",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 7127,
+          "kind": "video",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/videos/id-7127/",
+          "query": "landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 347325,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-347325/",
+          "query": "landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2928480,
+          "kind": "image",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/photos/texture-marble-abstract-pattern-2928480/",
+          "query": "geological strata and stone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 186198,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/rock-formations-folded-fold-186198/",
+          "query": "geological strata and stone",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 185928670,
+          "kind": "video",
+          "user": "Raúl Villa Vázquez Obra derivada de / Derivative work: [ MaxwellFury 2020 ]",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Estructura_interna_(o_capas)_de_la_Tierra.webm",
+          "query": "Earth",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 10409075,
+          "kind": "video",
+          "user": "Colin Jones",
+          "pageUrl": "https://www.pexels.com/video/view-from-satellite-on-earth-10409075/",
+          "query": "Earth atmospheric shockwave",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 97553680,
+          "kind": "image",
+          "user": "pingnews.com",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Released_to_Public_%22Big_Blue_Marble%22_(NASA)_(2866267319).jpg",
+          "query": "Earth",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 97553788,
+          "kind": "image",
+          "user": "pingnews.com",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Released_to_Public_Africa_and_Middle_East_(NASA)_(446808930).jpg",
+          "query": "Earth",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 99684,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/breaking-the-sound-barrier-jet-99684/",
+          "query": "supersonic vapor cone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2430221,
+          "kind": "image",
+          "user": "Military_Material",
+          "pageUrl": "https://pixabay.com/photos/f-22-raptor-us-air-force-stealth-2430221/",
+          "query": "supersonic vapor cone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2103102,
+          "kind": "image",
+          "user": "semeyas",
+          "pageUrl": "https://pixabay.com/photos/hunting-aircraft-reaction-darling-2103102/",
+          "query": "supersonic vapor cone",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 80670036,
+          "kind": "video",
+          "user": "Xavier de Diego",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Northern_Kenya-_from_the_forest_to_the_desert.webm",
+          "query": "mountain forest landscape",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182075904,
+          "kind": "video",
+          "user": "Rajani Gairshail",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Roadside_view_near_Sundarnagar,_Himachal_Pradesh,_India.webm",
+          "query": "mountain forest landscape",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182118768,
+          "kind": "video",
+          "user": "Rajani Gairshail",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Natural_landscape_(Himachal_Pradesh).webm",
+          "query": "mountain forest landscape",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 351028,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-351028/",
+          "query": "vast plains landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 37232,
+          "kind": "video",
+          "user": "anujchaurasiya123",
+          "pageUrl": "https://pixabay.com/videos/id-37232/",
+          "query": "vast plains landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1846708,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/arid-barren-desert-dry-landscape-1846708/",
+          "query": "vast plains landscape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35691459,
+          "kind": "video",
+          "user": "Jorge Pantaleon",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-approaching-storm-over-rural-landscape-35691459/",
+          "query": "friction driven storm system",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 22070,
+          "kind": "video",
+          "user": "eyesonjason",
+          "pageUrl": "https://pixabay.com/videos/id-22070/",
+          "query": "friction driven storm system",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3625405,
+          "kind": "image",
+          "user": "Felix-Mittermeier",
+          "pageUrl": "https://pixabay.com/photos/new-year-background-thunderstorm-3625405/",
+          "query": "friction driven storm system",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 70796,
+          "kind": "video",
+          "user": "daniloriba",
+          "pageUrl": "https://pixabay.com/videos/id-70796/",
+          "query": "coastline",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 338904,
+          "kind": "video",
+          "user": "TonyDias7",
+          "pageUrl": "https://pixabay.com/videos/id-338904/",
+          "query": "coastline",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3134,
+          "kind": "video",
+          "user": "Life-Of-Vids",
+          "pageUrl": "https://pixabay.com/videos/id-3134/",
+          "query": "metropolitan ruins and skyscrapers",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 91744,
+          "kind": "video",
+          "user": "KM007_",
+          "pageUrl": "https://pixabay.com/videos/id-91744/",
+          "query": "metropolitan ruins and skyscrapers",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 232050,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-232050/",
+          "query": "Earth oceans from space",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 204738,
+          "kind": "video",
+          "user": "Vlad_Aivazovsky",
+          "pageUrl": "https://pixabay.com/videos/id-204738/",
+          "query": "Earth oceans from space",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 51560,
+          "kind": "video",
+          "user": "11514282",
+          "pageUrl": "https://pixabay.com/videos/id-51560/",
+          "query": "Earth oceans from space",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 58037672,
+          "kind": "image",
+          "user": "NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:BlackMarble20161km.jpg",
+          "query": "Earth",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 213351,
+          "kind": "video",
+          "user": "Afzaal0001",
+          "pageUrl": "https://pixabay.com/videos/id-213351/",
+          "query": "frigid polar coastline",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 236893,
+          "kind": "video",
+          "user": "Cristian-Manieri",
+          "pageUrl": "https://pixabay.com/videos/id-236893/",
+          "query": "frigid polar coastline",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33474466,
+          "kind": "video",
+          "user": "Adis Resic",
+          "pageUrl": "https://www.pexels.com/video/rotating-earth-from-space-in-natural-lighting-33474466/",
+          "query": "dry equatorial supercontinent",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33453191,
+          "kind": "video",
+          "user": "Adis Resic",
+          "pageUrl": "https://www.pexels.com/video/stunning-view-of-earth-from-space-33453191/",
+          "query": "dry equatorial supercontinent",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 16497612,
+          "kind": "video",
+          "user": "Colin Jones",
+          "pageUrl": "https://www.pexels.com/video/a-close-up-view-of-the-earth-in-space-16497612/",
+          "query": "dry equatorial supercontinent",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20481076,
+          "kind": "video",
+          "user": "Robert Grant",
+          "pageUrl": "https://www.pexels.com/video/background-with-rotating-earth-20481076/",
+          "query": "dry equatorial supercontinent",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 149662499,
+          "kind": "video",
+          "user": "NOAA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:GOES_East_Observes_the_Vernal_Equinox_As_the_Seasons_Shift_(NESDIS_2024-03-20).webm",
+          "query": "Earth terminator line from space",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 180378488,
+          "kind": "video",
+          "user": "NOAA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NOAA_Satellites_Watch_the_Winter_Solstice_Approach_(NESDIS_2025-12-19).webm",
+          "query": "Earth terminator line from space",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 48364,
+          "kind": "video",
+          "user": "NikoJimsheleishvili",
+          "pageUrl": "https://pixabay.com/videos/id-48364/",
+          "query": "Earth terminator line from space",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33430410,
+          "kind": "video",
+          "user": "Adis Resic",
+          "pageUrl": "https://www.pexels.com/video/stunning-earth-rotation-from-space-view-33430410/",
+          "query": "Earth terminator line from space",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5358448,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/video-of-dry-terrain-5358448/",
+          "query": "dry supercontinent terrain",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 70875,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-70875/",
+          "query": "dry supercontinent terrain",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 304330,
+          "kind": "video",
+          "user": "ertugrulgazikul",
+          "pageUrl": "https://pixabay.com/videos/id-304330/",
+          "query": "dry supercontinent terrain",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5342049,
+          "kind": "image",
+          "user": "oleg_mit",
+          "pageUrl": "https://pixabay.com/photos/soil-cracks-clay-earth-dry-desert-5342049/",
+          "query": "dry supercontinent terrain",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10463843,
+          "kind": "image",
+          "user": "Wolfgang_Hasselmann",
+          "pageUrl": "https://pixabay.com/photos/desert-sand-dunes-sahara-10463843/",
+          "query": "dry supercontinent terrain",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 201404,
+          "kind": "video",
+          "user": "Nerd_Nonsense",
+          "pageUrl": "https://pixabay.com/videos/id-201404/",
+          "query": "Earth liquid outer core cross section",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2118,
+          "kind": "video",
+          "user": "Osckar",
+          "pageUrl": "https://pixabay.com/videos/id-2118/",
+          "query": "Earth liquid outer core cross section",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 733,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-733/",
+          "query": "Earth liquid outer core cross section",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34333825,
+          "kind": "video",
+          "user": "Adis Resic",
+          "pageUrl": "https://www.pexels.com/video/orbiting-satellite-over-earth-at-sunrise-34333825/",
+          "query": "Earth from low orbit magnetic field",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33497216,
+          "kind": "video",
+          "user": "Adis Resic",
+          "pageUrl": "https://www.pexels.com/video/majestic-spaceship-orbiting-earth-at-sunrise-33497216/",
+          "query": "Earth from low orbit magnetic field",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35225203,
+          "kind": "video",
+          "user": "Adis Resic",
+          "pageUrl": "https://www.pexels.com/video/futuristic-spaceship-orbiting-twilight-earth-35225203/",
+          "query": "Earth from low orbit magnetic field",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28889010,
+          "kind": "video",
+          "user": "Frank Cone",
+          "pageUrl": "https://www.pexels.com/video/stunning-aurora-borealis-in-night-sky-timelapse-28889010/",
+          "query": "Earth surface night aurora borealis cosmic",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 315602,
+          "kind": "video",
+          "user": "BlenderTimer",
+          "pageUrl": "https://pixabay.com/videos/id-315602/",
+          "query": "Earth surface night aurora borealis cosmic",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 354924,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-354924/",
+          "query": "Earth surface night aurora borealis cosmic",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 141616933,
+          "kind": "video",
+          "user": "NASA Earth Observatory image and animation by Robert Simmon, using Suomi NPP VII",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Night_Lights_2012_-_The_Black_Marble.webm",
+          "query": "Earth from low orbit day side",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 145367,
+          "kind": "video",
+          "user": "Gucellos",
+          "pageUrl": "https://pixabay.com/videos/id-145367/",
+          "query": "Earth from low orbit day side",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 216981,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-216981/",
+          "query": "Earth from low orbit day side",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 215598,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-215598/",
+          "query": "Earth from low orbit day side",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36061451,
+          "kind": "video",
+          "user": "Adis Resic",
+          "pageUrl": "https://www.pexels.com/video/spaceship-orbiting-earth-at-dawn-36061451/",
+          "query": "Earth from low orbit day side",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8947,
+          "kind": "video",
+          "user": "RPXStudio",
+          "pageUrl": "https://pixabay.com/videos/id-8947/",
+          "query": "Earth from low orbit day side",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37533724,
+          "kind": "video",
+          "user": "Philipp Kappler",
+          "pageUrl": "https://www.pexels.com/video/drone-view-of-dry-cracked-earth-and-empty-reservoir-37533724/",
+          "query": "Earth cracked dry topsoil baking under",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36249169,
+          "kind": "video",
+          "user": "SweeMing YOUNG",
+          "pageUrl": "https://www.pexels.com/video/scenic-drought-landscape-with-cracked-earth-36249169/",
+          "query": "Earth cracked dry topsoil baking under",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36093771,
+          "kind": "video",
+          "user": "John Benedict Malong",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-cracked-dry-earth-pattern-36093771/",
+          "query": "Earth cracked dry topsoil baking under",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 89769,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-89769/",
+          "query": "Earth cracked dry topsoil baking under",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 128689,
+          "kind": "video",
+          "user": "antonlukin",
+          "pageUrl": "https://pixabay.com/videos/id-128689/",
+          "query": "Earth cracked dry topsoil baking under",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 732,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-732/",
+          "query": "Earth from low orbit terminator line",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 135988,
+          "kind": "video",
+          "user": "AiVreaSaStii",
+          "pageUrl": "https://pixabay.com/videos/id-135988/",
+          "query": "Earth from low orbit terminator line",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4788,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-4788/",
+          "query": "Earth from low orbit terminator line",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 732,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-732/",
+          "query": "Earth from low orbit terminator line",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1175,
+          "kind": "video",
+          "user": "TBIT",
+          "pageUrl": "https://pixabay.com/videos/id-1175/",
+          "query": "Earth night side surface frost crystalline",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2,
+          "kind": "video",
+          "user": "NASA-Imagery",
+          "pageUrl": "https://pixabay.com/videos/id-2/",
+          "query": "Earth night side surface frost crystalline",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2611,
+          "kind": "video",
+          "user": "993199",
+          "pageUrl": "https://pixabay.com/videos/id-2611/",
+          "query": "Earth night side surface frost crystalline",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 202134717,
+          "kind": "image",
+          "user": "NASA's Scientific Visualization Studio - Science and Technology Corporation/Kel",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Solar_System-_EIC_Display_(SVS5674_-_1).jpg",
+          "query": "Earth",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 77825,
+          "kind": "video",
+          "user": "11514282",
+          "pageUrl": "https://pixabay.com/videos/id-77825/",
+          "query": "Earth dividing line between day side",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30683869,
+          "kind": "video",
+          "user": "Zelch Csaba",
+          "pageUrl": "https://www.pexels.com/video/stunning-4k-aerial-view-of-earth-at-sunrise-30683869/",
+          "query": "Earth dividing line between day side",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 26070,
+          "kind": "video",
+          "user": "motionstock",
+          "pageUrl": "https://pixabay.com/videos/id-26070/",
+          "query": "Earth dividing line between day side",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 77825,
+          "kind": "video",
+          "user": "11514282",
+          "pageUrl": "https://pixabay.com/videos/id-77825/",
+          "query": "Earth dividing line between day side",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 105242172,
+          "kind": "image",
+          "user": "Raziel Abulafia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Earth_from_Apollo_10_(51092678830).png",
+          "query": "Earth",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 105242172,
+          "kind": "image",
+          "user": "Raziel Abulafia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Earth_from_Apollo_10_(51092678830).png",
+          "query": "Earth",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 105242172,
+          "kind": "image",
+          "user": "Raziel Abulafia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Earth_from_Apollo_10_(51092678830).png",
+          "query": "Earth",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 105242172,
+          "kind": "image",
+          "user": "Raziel Abulafia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Earth_from_Apollo_10_(51092678830).png",
+          "query": "Earth",
+          "license": "CC0"
+        },
+        {
+          "provider": "pexels",
+          "id": 7670919,
+          "kind": "video",
+          "user": "Abdullah Alnasser",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-a-deserted-place-7670919/",
+          "query": "desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2055056,
+          "kind": "video",
+          "user": "Phillip Chan",
+          "pageUrl": "https://www.pexels.com/video/a-desert-with-view-of-sunset-2055056/",
+          "query": "desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11660399,
+          "kind": "video",
+          "user": "Sergei Skrynnik",
+          "pageUrl": "https://www.pexels.com/video/drone-footage-of-a-desert-11660399/",
+          "query": "desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8865221,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-vehicle-on-a-desert-road-8865221/",
+          "query": "desert",
+          "license": ""
+        },
+        {
+          "provider": "nasa",
+          "id": "GSFC_20171208_Archive_e001945",
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001945/GSFC_20171208_Archive_e001945~medium.jpg",
+          "query": "desert",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 36030226,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/stunning-earth-from-space-view-36030226/",
+          "query": "Earth",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38594546,
+          "kind": "video",
+          "user": "Adis Resic",
+          "pageUrl": "https://www.pexels.com/video/spectacular-view-of-earth-from-space-in-orbit-38594546/",
+          "query": "Earth",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36030226,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/stunning-earth-from-space-view-36030226/",
+          "query": "Earth",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36030226,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/stunning-earth-from-space-view-36030226/",
+          "query": "Earth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1393,
+          "kind": "video",
+          "user": "eikira",
+          "pageUrl": "https://pixabay.com/videos/id-1393/",
+          "query": "Earth dual faced wasteland frozen oceans",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 11258,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-11258/",
+          "query": "Earth dual faced wasteland frozen oceans",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1393,
+          "kind": "video",
+          "user": "eikira",
+          "pageUrl": "https://pixabay.com/videos/id-1393/",
+          "query": "Earth dual faced wasteland frozen oceans",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1393,
+          "kind": "video",
+          "user": "eikira",
+          "pageUrl": "https://pixabay.com/videos/id-1393/",
+          "query": "Earth dual faced wasteland frozen oceans",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4077,
+          "kind": "video",
+          "user": "World-fly",
+          "pageUrl": "https://pixabay.com/videos/id-4077/",
+          "query": "Earth motionless sphere hanging rigidly space",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 24368,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-24368/",
+          "query": "Earth motionless sphere hanging rigidly space",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 24081,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-24081/",
+          "query": "Earth motionless sphere hanging rigidly space",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 186809280,
+          "kind": "image",
+          "user": "Oleg Kuznetsov - 3depix - http://3depix.com/",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Earth_in_the_early_Archean.png",
+          "query": "Earth",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "What Happens If Earth Suddenly Stops Spinning at 1,040 MPH",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 1,000 MPH Winds Tear Through Earth If Rotation Stops",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Earth Stopping Its Spin Instantly Launches the Oceans",
           "score": 4,
           "notes": [
             "over-30",
