@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T11:16:15.862Z",
+  "fetchedAt": "2026-12-21T13:53:19.063Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -11,7 +11,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -24,7 +24,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -37,7 +37,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -50,7 +50,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -63,7 +63,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -76,7 +76,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -89,7 +89,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -102,7 +102,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -115,7 +115,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -128,7 +128,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -138,11 +138,11 @@
       "publishedAt": "2026-07-08T09:19:57.245Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/SI-F6AlXYL8",
@@ -154,7 +154,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -164,11 +164,11 @@
       "publishedAt": "2026-07-08T23:55:57.741Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 4,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": 4,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/cKNEKoZWpQU",
@@ -177,11 +177,11 @@
       "publishedAt": "2026-07-09T18:14:48.738Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/aV6PUaFD3u8",
@@ -190,11 +190,11 @@
       "publishedAt": "2026-07-09T18:21:29.000Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/LpkdsbivphE",
@@ -203,11 +203,11 @@
       "publishedAt": "2026-07-09T19:11:58.180Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RgC4KKVXjRc",
@@ -216,11 +216,11 @@
       "publishedAt": "2026-07-09T19:24:56.331Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 6,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 6,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/8cbA9HW263M",
@@ -229,11 +229,11 @@
       "publishedAt": "2026-07-09T21:32:36.875Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/GVidCWKh7Uc",
@@ -242,11 +242,11 @@
       "publishedAt": "2026-07-11T11:25:20.968Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/059aazJoGdk",
@@ -255,11 +255,11 @@
       "publishedAt": "2026-07-12T21:02:51.916Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/TfnfXVkIbk4",
@@ -268,11 +268,11 @@
       "publishedAt": "2026-07-13T21:09:45.716Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/oz8myQhMjCc",
@@ -281,11 +281,11 @@
       "publishedAt": "2026-07-14T11:54:09.221Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/IEBz5BtZBdk",
@@ -294,11 +294,11 @@
       "publishedAt": "2026-07-14T21:10:08.919Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/ZEUzShzmXkY",
@@ -307,11 +307,11 @@
       "publishedAt": "2026-07-15T21:12:53.973Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/7er7ge4T8vw",
@@ -320,11 +320,11 @@
       "publishedAt": "2026-07-16T12:00:00.370Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/X82YU2eSxdI",
@@ -333,11 +333,11 @@
       "publishedAt": "2026-07-16T21:18:05.223Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Asep-28JSNA",
@@ -346,11 +346,11 @@
       "publishedAt": "2026-07-17T21:09:14.116Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/o64lE9Bfxfw",
@@ -359,11 +359,11 @@
       "publishedAt": "2026-07-18T11:24:53.596Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Mwg1b9W9K8M",
@@ -372,11 +372,11 @@
       "publishedAt": "2026-07-18T21:01:46.571Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/HxvPdQMaakg",
@@ -385,11 +385,11 @@
       "publishedAt": "2026-07-19T21:04:08.224Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Je5PF8g4pyQ",
@@ -398,11 +398,11 @@
       "publishedAt": "2026-07-21T21:23:18.616Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/REcd0PC9H38",
@@ -411,11 +411,11 @@
       "publishedAt": "2026-07-23T12:09:30.973Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/UJSIlhT2tC8",
@@ -424,11 +424,11 @@
       "publishedAt": "2026-07-25T11:33:15.884Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/OHI1jQ0yLiQ",
@@ -437,11 +437,11 @@
       "publishedAt": "2026-07-25T21:05:40.731Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/xrzUKfwRr9g",
@@ -450,11 +450,11 @@
       "publishedAt": "2026-07-26T16:17:19.917Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 5,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 5,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Jiaumm11jRU",
@@ -463,11 +463,11 @@
       "publishedAt": "2026-07-26T16:25:50.997Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/jXfoMxfJntc",
@@ -479,7 +479,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -489,11 +489,11 @@
       "publishedAt": "2026-07-26T17:17:50.329Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 4,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 4,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/ek8doTcMy-o",
@@ -505,7 +505,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -518,7 +518,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -531,7 +531,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -544,7 +544,7 @@
       "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 0,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -554,11 +554,11 @@
       "publishedAt": "2026-07-27T01:52:57.629Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/7h-odZ9aZjg",
@@ -567,11 +567,11 @@
       "publishedAt": "2026-07-28T15:22:22.583Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 16,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 16,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/KJzQQOv_etc",
@@ -580,11 +580,11 @@
       "publishedAt": "2026-07-30T15:16:21.940Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 16,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 16,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/P1EG_oL5U-k",
@@ -593,11 +593,11 @@
       "publishedAt": "2026-08-01T14:32:01.816Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/HZtu65FkoFM",
@@ -606,11 +606,11 @@
       "publishedAt": "2026-08-01T15:14:07.932Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RA_nw5pKWVQ",
@@ -619,11 +619,11 @@
       "publishedAt": "2026-08-02T14:34:04.372Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/fg4-SWLZImo",
@@ -632,11 +632,11 @@
       "publishedAt": "2026-08-05T15:16:34.492Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 10,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 10,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/tdAjgOajnJY",
@@ -645,11 +645,11 @@
       "publishedAt": "2026-08-06T15:17:15.067Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/eWerjcgHSkg",
@@ -658,11 +658,11 @@
       "publishedAt": "2026-08-07T14:14:55.804Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 12,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 12,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Nekt_HeC5Rc",
@@ -671,11 +671,11 @@
       "publishedAt": "2026-08-08T13:46:22.499Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 7,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 7,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/pDIS1a8QXjQ",
@@ -684,11 +684,11 @@
       "publishedAt": "2026-08-08T14:46:28.079Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/qgoFiLW24qs",
@@ -697,11 +697,11 @@
       "publishedAt": "2026-08-09T13:51:44.270Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 6,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 6,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/J_FWWyA-5CE",
@@ -710,11 +710,11 @@
       "publishedAt": "2026-08-09T14:45:08.611Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/59jy_9QPs2M",
@@ -723,11 +723,11 @@
       "publishedAt": "2026-08-10T14:25:59.132Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/0xY7f0xrvNc",
@@ -736,11 +736,11 @@
       "publishedAt": "2026-08-11T14:24:05.274Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 24,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 24,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/gAQYruZCdsw",
@@ -749,11 +749,11 @@
       "publishedAt": "2026-08-12T14:25:48.255Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Xm6ZBdDqjmM",
@@ -762,11 +762,11 @@
       "publishedAt": "2026-08-13T14:27:49.027Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/E8tQdq-81j0",
@@ -775,11 +775,11 @@
       "publishedAt": "2026-08-14T14:18:33.646Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/O_PqYRBRfJU",
@@ -788,11 +788,11 @@
       "publishedAt": "2026-08-14T16:47:57.818Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 28,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 28,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/WXkZnEdXBpg",
@@ -801,11 +801,11 @@
       "publishedAt": "2026-08-14T17:08:37.630Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/pa_D3LmTOec",
@@ -814,11 +814,11 @@
       "publishedAt": "2026-08-18T00:06:54.808Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 69,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 69,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/GerZLrDWmfc",
@@ -827,11 +827,11 @@
       "publishedAt": "2026-08-19T13:48:17.763Z",
       "sourcePoolItem": "Hot Cross Buns",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/1L-l5qDXV0c",
@@ -840,11 +840,11 @@
       "publishedAt": "2026-08-19T15:00:45.580Z",
       "sourcePoolItem": "Five Little Ducks",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/bQYGVRf2XUs",
@@ -853,11 +853,11 @@
       "publishedAt": "2026-08-20T13:50:28.166Z",
       "sourcePoolItem": "The Colors of the Rainbow",
       "pillar": null,
-      "viewCount": 306,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 306,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/nYl77XlSmv0",
@@ -866,11 +866,11 @@
       "publishedAt": "2026-08-22T13:32:52.589Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/QMXuVsvFb0w",
@@ -879,11 +879,11 @@
       "publishedAt": "2026-08-23T13:33:53.344Z",
       "sourcePoolItem": "If You're Happy and You Know It",
       "pillar": null,
-      "viewCount": 25,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 25,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/-TGHjknMQTU",
@@ -892,11 +892,11 @@
       "publishedAt": "2026-08-23T14:50:18.779Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/WHN20XrA_CQ",
@@ -905,11 +905,11 @@
       "publishedAt": "2026-08-24T13:53:21.901Z",
       "sourcePoolItem": "London Bridge Is Falling Down",
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/UjrHijoHIjA",
@@ -918,11 +918,11 @@
       "publishedAt": "2026-08-25T13:50:38.024Z",
       "sourcePoolItem": "Twinkle Twinkle Little Star",
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/d9qq4Brj6WA",
@@ -931,11 +931,11 @@
       "publishedAt": "2026-08-26T13:58:38.572Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
       "pillar": null,
-      "viewCount": 7,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": 7,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/9HtHchWY8pg",
@@ -944,11 +944,11 @@
       "publishedAt": "2026-08-26T15:11:07.259Z",
       "sourcePoolItem": "Mary Had a Little Lamb",
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Oz-O2_YE_HI",
@@ -957,11 +957,11 @@
       "publishedAt": "2026-08-27T22:55:08.692Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
       "pillar": null,
-      "viewCount": 49,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 48,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/8Ul3gLnfw1g",
@@ -970,11 +970,11 @@
       "publishedAt": "2026-08-28T23:01:00.438Z",
       "sourcePoolItem": "The Colors of the Rainbow",
       "pillar": null,
-      "viewCount": 93,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 93,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/3D9xbjSRN60",
@@ -983,11 +983,11 @@
       "publishedAt": "2026-08-29T18:00:02.957Z",
       "sourcePoolItem": "Learning Shapes All Around Us",
       "pillar": null,
-      "viewCount": 20,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 20,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/jXdpUWZsnS4",
@@ -996,11 +996,11 @@
       "publishedAt": "2026-08-30T17:13:28.801Z",
       "sourcePoolItem": "This Little Piggy",
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/us3-RVki4NQ",
@@ -1009,11 +1009,11 @@
       "publishedAt": "2026-08-30T18:15:36.961Z",
       "sourcePoolItem": "Five Little Ducks",
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/din9ktuIDwA",
@@ -1022,11 +1022,11 @@
       "publishedAt": "2026-08-31T19:30:44.359Z",
       "sourcePoolItem": "Learning the ABCs",
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/u5VufXmE1bQ",
@@ -1035,11 +1035,11 @@
       "publishedAt": "2026-09-01T17:16:20.130Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/DeAMSzphFlM",
@@ -1048,11 +1048,11 @@
       "publishedAt": "2026-09-02T17:07:54.893Z",
       "sourcePoolItem": "Twinkle Twinkle Little Star",
       "pillar": null,
-      "viewCount": 66,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 66,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/P8GP41HOxPc",
@@ -1061,11 +1061,11 @@
       "publishedAt": "2026-09-02T18:06:39.514Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
       "pillar": null,
-      "viewCount": 33,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 33,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/muzEtkX40vA",
@@ -1074,11 +1074,11 @@
       "publishedAt": "2026-09-03T16:58:36.429Z",
       "sourcePoolItem": "If You're Happy and You Know It",
       "pillar": null,
-      "viewCount": 120,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 120,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/9BCltU60PPQ",
@@ -1087,11 +1087,11 @@
       "publishedAt": "2026-09-04T16:52:35.377Z",
       "sourcePoolItem": "Hot Cross Buns",
       "pillar": null,
-      "viewCount": 3,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/BeOD-fOqfaI",
@@ -1100,11 +1100,11 @@
       "publishedAt": "2026-09-05T15:51:28.178Z",
       "sourcePoolItem": "Mary Had a Little Lamb",
       "pillar": null,
-      "viewCount": 2,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/yc7svFJfEgw",
@@ -1113,11 +1113,11 @@
       "publishedAt": "2026-09-05T16:47:32.162Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
       "pillar": null,
-      "viewCount": 19,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 19,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/wRiEk3dWl-c",
@@ -1126,11 +1126,11 @@
       "publishedAt": "2026-09-06T16:05:23.477Z",
       "sourcePoolItem": "London Bridge Is Falling Down",
       "pillar": null,
-      "viewCount": 4,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 4,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/boe0VIJ18Bs",
@@ -1139,11 +1139,11 @@
       "publishedAt": "2026-09-06T17:05:12.533Z",
       "sourcePoolItem": "The Wheels on the Bus",
       "pillar": null,
-      "viewCount": 1,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/maP1hnsz1c8",
@@ -1152,11 +1152,11 @@
       "publishedAt": "2026-09-10T16:56:19.325Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 207,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 207,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/3lkowNWD1ys",
@@ -1165,11 +1165,11 @@
       "publishedAt": "2026-09-11T17:01:34.055Z",
       "sourcePoolItem": "Five Little Ducks",
       "pillar": null,
-      "viewCount": 61,
-      "likeCount": 1,
+      "viewCount": null,
+      "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 61,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/OftO-y7Nclg",
@@ -1178,11 +1178,11 @@
       "publishedAt": "2026-09-12T16:02:10.365Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
       "pillar": null,
-      "viewCount": 5,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 5,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/EvI0DtS7DWY",
@@ -1191,11 +1191,11 @@
       "publishedAt": "2026-09-13T16:52:17.529Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
       "pillar": null,
-      "viewCount": 533,
-      "likeCount": 4,
+      "viewCount": null,
+      "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 533,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/aH8EQYNy73A",
@@ -1204,11 +1204,11 @@
       "publishedAt": "2026-09-14T18:28:29.737Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
       "pillar": null,
-      "viewCount": 70,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 70,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/AOEbWHv6X2s",
@@ -1217,11 +1217,11 @@
       "publishedAt": "2026-09-15T17:36:41.439Z",
       "sourcePoolItem": "Five Little Monkeys Jumping on the Bed",
       "pillar": null,
-      "viewCount": 37,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 37,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/zZ1hbQ28GhA",
@@ -1230,11 +1230,11 @@
       "publishedAt": "2026-09-16T17:35:34.348Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
       "pillar": null,
-      "viewCount": 110,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 110,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/L9-CI6Yj-Ko",
@@ -1243,11 +1243,11 @@
       "publishedAt": "2026-09-17T17:30:57.827Z",
       "sourcePoolItem": "Learning Shapes All Around Us",
       "pillar": null,
-      "viewCount": 37,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 37,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/XFIW080F14k",
@@ -1256,11 +1256,11 @@
       "publishedAt": "2026-09-18T17:02:40.527Z",
       "sourcePoolItem": "The Colors of the Rainbow",
       "pillar": null,
-      "viewCount": 17,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 17,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/_bVwFODomkA",
@@ -1269,11 +1269,11 @@
       "publishedAt": "2026-09-21T18:38:07.060Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
       "pillar": null,
-      "viewCount": 73,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 73,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RkfjwFVSAKU",
@@ -1282,11 +1282,11 @@
       "publishedAt": "2026-09-23T17:49:37.693Z",
       "sourcePoolItem": "If You're Happy and You Know It",
       "pillar": null,
-      "viewCount": 2255,
-      "likeCount": 7,
+      "viewCount": null,
+      "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 2255,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/1LS7wj4Q4Cc",
@@ -1295,11 +1295,11 @@
       "publishedAt": "2026-09-24T17:53:09.951Z",
       "sourcePoolItem": "Ring Around the Rosie",
       "pillar": null,
-      "viewCount": 8,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/wvt-TLWh4dw",
@@ -1308,11 +1308,11 @@
       "publishedAt": "2026-09-25T17:53:42.572Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 60,
-      "likeCount": 1,
+      "viewCount": null,
+      "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 60,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/YMRogyJfj4k",
@@ -1321,11 +1321,11 @@
       "publishedAt": "2026-09-26T17:01:11.876Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
       "pillar": null,
-      "viewCount": 9,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 9,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/JyQIr5bA6-w",
@@ -1334,11 +1334,11 @@
       "publishedAt": "2026-09-28T20:07:00.317Z",
       "sourcePoolItem": "Five Little Ducks",
       "pillar": null,
-      "viewCount": 8,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 8,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Gm2ch8KgrEE",
@@ -1347,11 +1347,11 @@
       "publishedAt": "2026-09-29T18:44:50.823Z",
       "sourcePoolItem": "Rain Rain Go Away",
       "pillar": null,
-      "viewCount": 21,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 21,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/fRS5RFADoSo",
@@ -1360,11 +1360,11 @@
       "publishedAt": "2026-09-30T18:24:19.720Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
       "pillar": null,
-      "viewCount": 36,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 36,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/R-P4UWhe9QA",
@@ -1373,11 +1373,11 @@
       "publishedAt": "2026-10-01T18:50:25.921Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
       "pillar": null,
-      "viewCount": 23,
-      "likeCount": 1,
+      "viewCount": null,
+      "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 23,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/_-9veyownUk",
@@ -1386,11 +1386,11 @@
       "publishedAt": "2026-10-02T18:19:00.206Z",
       "sourcePoolItem": "Five Little Monkeys Jumping on the Bed",
       "pillar": null,
-      "viewCount": 4,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 4,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/jxid93-e6Vk",
@@ -1399,11 +1399,11 @@
       "publishedAt": "2026-10-03T17:03:31.426Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 14,
+      "viewCount": null,
       "likeCount": null,
       "commentCount": null,
-      "viewsAt7d": 14,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/BwNYZZhAbiw",
@@ -1412,11 +1412,11 @@
       "publishedAt": "2026-10-04T17:21:17.394Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
       "pillar": null,
-      "viewCount": 283,
-      "likeCount": 2,
-      "commentCount": 0,
-      "viewsAt7d": 283,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/I_mx-cj6oQs",
@@ -1425,11 +1425,11 @@
       "publishedAt": "2026-10-06T18:55:37.795Z",
       "sourcePoolItem": "London Bridge Is Falling Down",
       "pillar": null,
-      "viewCount": 28,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 28,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/CDEroWKsXus",
@@ -1438,11 +1438,11 @@
       "publishedAt": "2026-10-07T19:22:17.949Z",
       "sourcePoolItem": "Five Little Ducks",
       "pillar": null,
-      "viewCount": 322,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": 322,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/CBUa3Ue4Bgc",
@@ -1451,11 +1451,11 @@
       "publishedAt": "2026-10-08T19:19:04.650Z",
       "sourcePoolItem": "The Colors of the Rainbow",
       "pillar": null,
-      "viewCount": 47,
-      "likeCount": 3,
-      "commentCount": 0,
-      "viewsAt7d": 47,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Wz31KnFZHPU",
@@ -1464,11 +1464,11 @@
       "publishedAt": "2026-10-09T18:48:16.113Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
       "pillar": null,
-      "viewCount": 161,
-      "likeCount": 2,
-      "commentCount": 0,
-      "viewsAt7d": 161,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/rhf-JtB42h4",
@@ -1477,11 +1477,11 @@
       "publishedAt": "2026-10-10T17:40:05.928Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
       "pillar": null,
-      "viewCount": 54,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 54,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/euUIwFzLuew",
@@ -1490,11 +1490,11 @@
       "publishedAt": "2026-10-11T17:57:33.538Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
       "pillar": null,
-      "viewCount": 19,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": 19,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/KmPZAbN1ha4",
@@ -1503,11 +1503,11 @@
       "publishedAt": "2026-10-19T14:53:36.576Z",
       "sourcePoolItem": "Five Little Monkeys Jumping on the Bed",
       "pillar": null,
-      "viewCount": 7,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 7,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/xdVdSQKcTUY",
@@ -1516,11 +1516,11 @@
       "publishedAt": "2026-10-19T15:04:56.369Z",
       "sourcePoolItem": "Hickory Dickory Dock",
       "pillar": null,
-      "viewCount": 4,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 4,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/5epOo8E_p6c",
@@ -1529,11 +1529,11 @@
       "publishedAt": "2026-10-20T17:45:04.469Z",
       "sourcePoolItem": "If You're Happy and You Know It",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/iB33ZfDg3J0",
@@ -1542,11 +1542,11 @@
       "publishedAt": "2026-10-21T18:25:09.359Z",
       "sourcePoolItem": "Counting from 1 to 10",
       "pillar": null,
-      "viewCount": 45,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 45,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/2mbE9f0PhSM",
@@ -1555,11 +1555,11 @@
       "publishedAt": "2026-10-21T18:26:35.734Z",
       "sourcePoolItem": "The Colors of the Rainbow",
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 3,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Rqm5rQGqskY",
@@ -1568,11 +1568,11 @@
       "publishedAt": "2026-10-23T18:15:09.057Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RV0dYN02Bi8",
@@ -1581,11 +1581,11 @@
       "publishedAt": "2026-10-25T16:58:13.239Z",
       "sourcePoolItem": "Mary Had a Little Lamb",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/wRMJW-tNyRQ",
@@ -1594,11 +1594,11 @@
       "publishedAt": "2026-10-25T17:25:48.870Z",
       "sourcePoolItem": "Learning Shapes All Around Us",
       "pillar": null,
-      "viewCount": 50,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 49,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/kVNIBBaekwY",
@@ -1607,11 +1607,11 @@
       "publishedAt": "2026-10-26T19:00:12.436Z",
       "sourcePoolItem": "Itsy Bitsy Spider",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/0HppO_H1Km8",
@@ -1620,11 +1620,11 @@
       "publishedAt": "2026-10-28T18:37:48.907Z",
       "sourcePoolItem": "If You're Happy and You Know It",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/UQcL4uhNigw",
@@ -1633,11 +1633,11 @@
       "publishedAt": "2026-10-28T19:18:46.583Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
       "pillar": null,
-      "viewCount": 11,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 11,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/meVD8N6UhAk",
@@ -1646,11 +1646,11 @@
       "publishedAt": "2026-10-30T18:23:11.170Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 1,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/rHZllahVT50",
@@ -1659,11 +1659,11 @@
       "publishedAt": "2026-11-01T18:15:04.540Z",
       "sourcePoolItem": "Counting from 1 to 10",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/1XjW3gV1ysg",
@@ -1672,11 +1672,11 @@
       "publishedAt": "2026-11-01T18:48:01.388Z",
       "sourcePoolItem": "The Colors of the Rainbow",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/q4rU5oDGT4c",
@@ -1685,11 +1685,11 @@
       "publishedAt": "2026-11-02T22:05:17.842Z",
       "sourcePoolItem": "Five Little Monkeys Jumping on the Bed",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/j7XQ68Zavdo",
@@ -1698,11 +1698,11 @@
       "publishedAt": "2026-11-03T19:56:40.245Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/znrxMBDe5Co",
@@ -1711,11 +1711,11 @@
       "publishedAt": "2026-11-04T20:14:11.399Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/CD2Ha5vhml8",
@@ -1724,11 +1724,11 @@
       "publishedAt": "2026-11-04T20:41:21.508Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
       "pillar": null,
-      "viewCount": 45,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": 45,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/5i8XDna2IxY",
@@ -1737,11 +1737,11 @@
       "publishedAt": "2026-11-06T19:49:29.081Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/ByTCKmgJEQ4",
@@ -1750,11 +1750,11 @@
       "publishedAt": "2026-11-08T18:13:01.390Z",
       "sourcePoolItem": "If You're Happy and You Know It",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/XHOfRazNnRQ",
@@ -1763,11 +1763,11 @@
       "publishedAt": "2026-11-08T18:42:10.062Z",
       "sourcePoolItem": "Counting from 1 to 10",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/c0UJRP32f64",
@@ -1776,11 +1776,11 @@
       "publishedAt": "2026-11-09T22:51:03.380Z",
       "sourcePoolItem": "One Two Buckle My Shoe",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/Bm4YgEi6ZzI",
@@ -1789,11 +1789,11 @@
       "publishedAt": "2026-11-10T20:12:01.334Z",
       "sourcePoolItem": "Five Little Ducks",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/eS9KhqORPz8",
@@ -1802,11 +1802,11 @@
       "publishedAt": "2026-11-11T20:00:01.145Z",
       "sourcePoolItem": "Learning Shapes All Around Us",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/OrHmcrrzMt8",
@@ -1815,11 +1815,11 @@
       "publishedAt": "2026-11-11T21:06:23.957Z",
       "sourcePoolItem": "The Colors of the Rainbow",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/M0dEfCPz08o",
@@ -1828,11 +1828,11 @@
       "publishedAt": "2026-11-12T20:38:51.981Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/DFbgjMGiGaM",
@@ -1841,11 +1841,11 @@
       "publishedAt": "2026-11-13T20:14:44.495Z",
       "sourcePoolItem": "Twinkle Twinkle Little Star",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/z7o4ULo_P4M",
@@ -1854,11 +1854,11 @@
       "publishedAt": "2026-11-15T19:14:58.662Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/vgYrDsBFSA8",
@@ -1867,11 +1867,11 @@
       "publishedAt": "2026-11-15T19:34:22.701Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/BRiqRPS1G6g",
@@ -1880,11 +1880,11 @@
       "publishedAt": "2026-11-16T22:43:27.102Z",
       "sourcePoolItem": "If You're Happy and You Know It",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/SNC_c3rUrn0",
@@ -1893,11 +1893,11 @@
       "publishedAt": "2026-11-18T21:06:11.784Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/bp1M52kQOq0",
@@ -1906,11 +1906,11 @@
       "publishedAt": "2026-11-18T21:48:24.784Z",
       "sourcePoolItem": "Days of the Week Song",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/-PFAUeL6tDQ",
@@ -1919,11 +1919,11 @@
       "publishedAt": "2026-11-20T20:55:05.776Z",
       "sourcePoolItem": "Counting from 1 to 10",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/H2gWpPLvCm0",
@@ -1932,11 +1932,11 @@
       "publishedAt": "2026-11-22T20:08:03.538Z",
       "sourcePoolItem": "Old MacDonald Had a Farm",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/b9BmW4Xzf74",
@@ -1945,11 +1945,11 @@
       "publishedAt": "2026-11-22T20:40:38.109Z",
       "sourcePoolItem": "Animal Sounds for Toddlers",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/arohznWpsiE",
@@ -1958,11 +1958,11 @@
       "publishedAt": "2026-11-24T00:33:34.551Z",
       "sourcePoolItem": "The Colors of the Rainbow",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/xasLeExTX_0",
@@ -1971,11 +1971,11 @@
       "publishedAt": "2026-11-25T22:06:47.640Z",
       "sourcePoolItem": "If You're Happy and You Know It",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/oq-jXkOisPc",
@@ -1984,11 +1984,11 @@
       "publishedAt": "2026-11-25T22:56:04.471Z",
       "sourcePoolItem": "Counting Farm Animals",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/6rpq2CpQLAE",
@@ -1997,11 +1997,11 @@
       "publishedAt": "2026-11-27T21:48:21.713Z",
       "sourcePoolItem": "Baa Baa Black Sheep",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/yqt0VCxPjKI",
@@ -2010,11 +2010,11 @@
       "publishedAt": "2026-11-28T20:43:23.005Z",
       "sourcePoolItem": "Head, Shoulders, Knees and Toes",
       "pillar": null,
-      "viewCount": 4,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 4,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/wTkn8QVsf5k",
@@ -2023,11 +2023,11 @@
       "publishedAt": "2026-11-29T21:07:53.280Z",
       "sourcePoolItem": "Humpty Dumpty",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/UeuKSWrCuVg",
@@ -2036,11 +2036,11 @@
       "publishedAt": "2026-12-01T03:28:42.750Z",
       "sourcePoolItem": "This Little Piggy",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/dkoFEcbwIdU",
@@ -2049,11 +2049,11 @@
       "publishedAt": "2026-12-02T11:32:40.148Z",
       "sourcePoolItem": "Rain Rain Go Away",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/18uA0y1q7Bk",
@@ -2062,11 +2062,11 @@
       "publishedAt": "2026-12-03T15:33:16.744Z",
       "sourcePoolItem": "Learning the ABCs",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/HDC4ieVJZio",
@@ -2075,11 +2075,11 @@
       "publishedAt": "2026-12-03T16:14:13.084Z",
       "sourcePoolItem": "Pop Goes the Weasel",
       "pillar": null,
-      "viewCount": 2,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 2,
-      "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
     },
     {
       "url": "https://youtu.be/RCJ7mllcGd4",
@@ -2088,9 +2088,9 @@
       "publishedAt": "2026-12-04T21:19:48.822Z",
       "sourcePoolItem": "Hickory Dickory Dock",
       "pillar": null,
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
       "viewsAt7d": 2,
       "viewsAt7dFetchedAt": "2026-12-11T22:42:14.601Z"
     },
@@ -2101,10 +2101,10 @@
       "publishedAt": "2026-12-05T21:05:09.021Z",
       "sourcePoolItem": "Hot Cross Buns",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2114,10 +2114,10 @@
       "publishedAt": "2026-12-06T21:03:36.596Z",
       "sourcePoolItem": "Five Little Monkeys Jumping on the Bed",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2127,10 +2127,10 @@
       "publishedAt": "2026-12-06T21:38:30.096Z",
       "sourcePoolItem": "Row Row Row Your Boat",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2140,10 +2140,10 @@
       "publishedAt": "2026-12-08T02:45:14.975Z",
       "sourcePoolItem": "Five Little Ducks",
       "pillar": null,
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2153,10 +2153,10 @@
       "publishedAt": "2026-12-10T03:52:59.126Z",
       "sourcePoolItem": "London Bridge Is Falling Down",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2166,10 +2166,10 @@
       "publishedAt": "2026-12-10T04:52:09.951Z",
       "sourcePoolItem": "Mary Had a Little Lamb",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2179,10 +2179,10 @@
       "publishedAt": "2026-12-11T06:21:10.508Z",
       "sourcePoolItem": "The Alphabet Song with Animal Friends",
       "pillar": null,
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2192,10 +2192,10 @@
       "publishedAt": "2026-12-15T22:29:34.003Z",
       "sourcePoolItem": "Five Little Speckled Frogs: Jump and Count",
       "pillar": "countQuiz",
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2205,10 +2205,10 @@
       "publishedAt": "2026-12-16T21:31:42.525Z",
       "sourcePoolItem": "Jingle Bells: Count the Reindeer",
       "pillar": "seasonalRoutine",
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2218,10 +2218,10 @@
       "publishedAt": "2026-12-18T04:44:26.579Z",
       "sourcePoolItem": "Count to 10 While Brushing Teeth with Toothy",
       "pillar": "habitCount",
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2231,10 +2231,10 @@
       "publishedAt": "2026-12-18T04:58:41.858Z",
       "sourcePoolItem": "Ouch! Pip Falls Down and Gets a Bandage",
       "pillar": "habitStory",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2244,10 +2244,10 @@
       "publishedAt": "2026-12-18T05:58:44.717Z",
       "sourcePoolItem": "Count the Soap Bubbles While Washing Hands",
       "pillar": "habitCount",
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2257,10 +2257,10 @@
       "publishedAt": "2026-12-18T06:00:59.584Z",
       "sourcePoolItem": "Count the Soap Bubbles While Washing Hands",
       "pillar": "habitCount",
-      "viewCount": 3,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2270,10 +2270,10 @@
       "publishedAt": "2026-12-18T06:17:23.757Z",
       "sourcePoolItem": "London Bridge Is Falling Down: Block Tower Song",
       "pillar": "classicRhymes",
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2283,10 +2283,10 @@
       "publishedAt": "2026-12-18T06:20:38.327Z",
       "sourcePoolItem": "London Bridge Is Falling Down: Block Tower Song",
       "pillar": "classicRhymes",
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
-      "viewsAt7d": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
     {
@@ -2296,9 +2296,9 @@
       "publishedAt": "2026-12-18T13:15:48.371Z",
       "sourcePoolItem": "Three Blind Mice: Count 1, 2, 3 Little Mice",
       "pillar": "animalCountingRhymes",
-      "viewCount": 6,
-      "likeCount": 0,
-      "commentCount": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
@@ -2309,9 +2309,9 @@
       "publishedAt": "2026-12-18T17:14:23.314Z",
       "sourcePoolItem": "Old MacDonald Had a Farm: Count the Farm Animals",
       "pillar": "animalCountingRhymes",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 0,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
     },
@@ -2322,7 +2322,150 @@
       "publishedAt": "2026-12-18T17:24:42.600Z",
       "sourcePoolItem": "Old MacDonald Had a Farm: Meet the Friendly Animals",
       "pillar": "animalCountingRhymes",
-      "viewCount": 1,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/mCJ8Hu1DU7M",
+      "title": "Hot Cross Buns: Tap the Table 3 Times!",
+      "format": "long",
+      "publishedAt": "2026-12-19T18:06:16.911Z",
+      "sourcePoolItem": "Hot Cross Buns: Fresh Warm Bakery Treats",
+      "pillar": "classicRhymes",
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/YkjQD5kXIQc",
+      "title": "Row Row Row Your Boat: 2 Friendly Animal Friends! | Nursery Rhymes #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-20T01:16:36.219Z",
+      "sourcePoolItem": "Row Row Row Your Boat: Sunny River Adventure",
+      "pillar": "classicRhymes",
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/I0WTSvNgv_k",
+      "title": "Row Row Row Your Boat: 3 Yellow Rubber Ducks Splashing! | Nursery Rhymes #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-20T01:27:26.759Z",
+      "sourcePoolItem": "Row Row Row Your Boat: Bath Time Rubber Ducks",
+      "pillar": "bedtimeLullabies",
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/821bfTgwR8c",
+      "title": "Which Shape Can Fix the Little Train? A Wheel Puzzle for Toddlers",
+      "format": "short",
+      "publishedAt": "2026-12-20T02:30:19.919Z",
+      "sourcePoolItem": null,
+      "pillar": null,
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/M2SF40_Pous",
+      "title": "Learn the ABCs: 4 Animal Friends and Blocks! | Nursery Rhymes #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-20T13:43:35.675Z",
+      "sourcePoolItem": "The Alphabet Song: Colorful Letters with Animal Friends",
+      "pillar": "classicRhymes",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/w5X5M5D9-Fg",
+      "title": "London Bridge Is Falling Down: Watch 3 Blocks Tumble!",
+      "format": "long",
+      "publishedAt": "2026-12-20T13:52:18.458Z",
+      "sourcePoolItem": "London Bridge Is Falling Down: Building a Toy Bridge",
+      "pillar": "classicRhymes",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/YpiFWNGUduo",
+      "title": "Mary Had a Little Lamb: 2 Busy Bees Buzz by the Schoolhouse!",
+      "format": "long",
+      "publishedAt": "2026-12-20T14:24:06.206Z",
+      "sourcePoolItem": "Mary Had a Little Lamb: Sunny Walk to School",
+      "pillar": "animalCountingRhymes",
+      "viewCount": 5,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/K4J_rLhX7bo",
+      "title": "Dot and the New Room | Bedtime Story for Kids",
+      "format": "short",
+      "publishedAt": "2026-12-20T15:23:24.068Z",
+      "sourcePoolItem": "The Empty Side of the Bed",
+      "pillar": "bigDays",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/CwBQriWGtsk",
+      "title": "Dot and the New Room Shadow | Bedtime Story for Kids",
+      "format": "long",
+      "publishedAt": "2026-12-20T15:24:57.934Z",
+      "sourcePoolItem": "The Empty Side of the Bed",
+      "pillar": "bigDays",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/BQ5NI06G4cg",
+      "title": "The Quietest Birthday Wish | Bedtime Story for Kids",
+      "format": "short",
+      "publishedAt": "2026-12-20T17:37:00.171Z",
+      "sourcePoolItem": "The Quietest Birthday Wish",
+      "pillar": "bigDays",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/2SXjcXu8yyg",
+      "title": "The Two Goodnight Windows | Bedtime Story for Kids",
+      "format": "long",
+      "publishedAt": "2026-12-20T18:13:43.487Z",
+      "sourcePoolItem": "Two Goodnight Windows",
+      "pillar": "bigDays",
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,

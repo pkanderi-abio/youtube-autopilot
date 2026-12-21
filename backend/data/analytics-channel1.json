@@ -1,84 +1,6 @@
 {
-  "fetchedAt": "2026-12-20T11:25:34.823Z",
+  "fetchedAt": "2026-12-21T13:53:14.336Z",
   "videos": [
-    {
-      "url": "https://youtu.be/_WtghY58HqQ",
-      "title": "Mauritius' Hidden 650-Foot Underwater Waterfall",
-      "format": "short",
-      "publishedAt": "2026-08-23T22:26:17.454Z",
-      "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
-      "pillar": null,
-      "viewCount": 14,
-      "likeCount": 2,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/Up9XAnbAiYk",
-      "title": "Beringia's 2,500-Year-Old Land Bridge",
-      "format": "short",
-      "publishedAt": "2026-08-24T14:49:40.869Z",
-      "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
-      "pillar": null,
-      "viewCount": 178,
-      "likeCount": 3,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/4TS1-Xtw4cQ",
-      "title": "Death Valley's Abandoned Underground Town",
-      "format": "long",
-      "publishedAt": "2026-08-24T17:48:16.596Z",
-      "sourcePoolItem": "A Day on Venus Is Longer Than Its Year",
-      "pillar": null,
-      "viewCount": 12,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/h0_nquMlFWQ",
-      "title": "Kerkennah's Secret: The World's First Eco-Friendly City",
-      "format": "short",
-      "publishedAt": "2026-08-24T22:31:23.376Z",
-      "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
-      "pillar": null,
-      "viewCount": 135,
-      "likeCount": 4,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/9PMh9bbq3p8",
-      "title": "Death Valley's Secret Abandoned Underground Town",
-      "format": "short",
-      "publishedAt": "2026-08-25T14:50:35.874Z",
-      "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
-      "pillar": null,
-      "viewCount": 80,
-      "likeCount": 6,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/1KuNelZOMOE",
-      "title": "122 Degrees Above Ground: The Hidden Underground City",
-      "format": "short",
-      "publishedAt": "2026-08-25T22:31:43.358Z",
-      "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
-      "pillar": null,
-      "viewCount": 1195,
-      "likeCount": 28,
-      "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/lJamhjgwxUQ",
       "title": "Walk 40 Kilometers in 20 Minutes, Discover This Tiny Nation's 1000-Year-Old History",
@@ -168,7 +90,17 @@
       "likeCount": 24,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugw1OJDKDCv4y0Bs-hN4AaABAg",
+          "text": "What the hell?  There’s not a single accurate statement or image in the AI generated crap.",
+          "publishedAt": "2026-08-30T22:22:40Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/V2fmIigZe-4",
@@ -246,7 +178,25 @@
       "likeCount": 24,
       "commentCount": 2,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugy01TFZcSJPTtSQf5l4AaABAg",
+          "text": "What kind of a fucking retard makes a video this stupid",
+          "publishedAt": "2026-09-02T07:18:14Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        },
+        {
+          "id": "UgxH7T9obCkN5aXXN8R4AaABAg",
+          "text": "You need to check your facts.  Humans do not have blue blood.",
+          "publishedAt": "2026-09-02T03:06:43Z",
+          "likeCount": 1,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/EuxpGx6uJfk",
@@ -259,7 +209,17 @@
       "likeCount": 51,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgxzWn1bj5SXw6vysWR4AaABAg",
+          "text": "Hungry?",
+          "publishedAt": "2026-09-03T00:43:11Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/fySNyH4NcAI",
@@ -285,7 +245,17 @@
       "likeCount": 28,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyHRWI3dPa7OjmfYUB4AaABAg",
+          "text": "I didn't see nothing which means there is nothing.",
+          "publishedAt": "2026-09-03T01:37:59Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/eUCL-30cy-c",
@@ -298,7 +268,17 @@
       "likeCount": 16,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzzcmSuaqHiooN5iht4AaABAg",
+          "text": "Fantastic idea- I would love to learn more about the wildlife in your back yard- excited!!! blessings to you all from Australia.",
+          "publishedAt": "2026-09-04T01:16:26Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/RKguOc0_69g",
@@ -311,7 +291,17 @@
       "likeCount": 14,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugy7xR8maWFKwXioO5t4AaABAg",
+          "text": "Cool video bro",
+          "publishedAt": "2026-09-04T00:31:24Z",
+          "likeCount": 2,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/JXDtcyN_2zc",
@@ -363,7 +353,17 @@
       "likeCount": 5,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgxHnHAZkGtVlk88TLV4AaABAg",
+          "text": "AI slop is slipping. There’s no actual image here lol",
+          "publishedAt": "2026-09-06T05:45:46Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/Zbzl_2-CQOM",
@@ -441,7 +441,25 @@
       "likeCount": 19,
       "commentCount": 2,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugz5K7o4P0eudN6ManN4AaABAg",
+          "text": "None of images have anything to do w narrative",
+          "publishedAt": "2026-09-09T03:19:48Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        },
+        {
+          "id": "UgzSTZPGIOOOlCsmEup4AaABAg",
+          "text": "I’m army infantry guy and they couldn’t give me enough money to be on a submarine! I got one hundred dollars extra each month to jump out of a perfectly good airplane but that’s the most dangerous thing I would do! 🤡🙀🤑",
+          "publishedAt": "2026-09-09T01:44:50Z",
+          "likeCount": 1,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/L8ERN8-ar54",
@@ -454,7 +472,17 @@
       "likeCount": 27,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyIYd2RtgqdP_eLleN4AaABAg",
+          "text": "Thrust teversers  \nNot reverse thrusters",
+          "publishedAt": "2026-09-10T20:28:47Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/UwA8vG9Z1Xw",
@@ -1230,7 +1258,7 @@
       "publishedAt": "2026-10-19T12:39:15.078Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 134,
+      "viewCount": 135,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -1299,7 +1327,17 @@
       "likeCount": 4,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugz302_3D3BTs_4xm8Z4AaABAg",
+          "text": "Phoenix definitely needs to do this.",
+          "publishedAt": "2026-10-21T20:21:08Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/Q3phYgHdnfw",
@@ -1559,7 +1597,17 @@
       "likeCount": 22,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyJFLO11foJbSQqbep4AaABAg",
+          "text": "I guess the AI had a little brain-fart at the 0:45 mark... you know, where the \"scientist\" is looking into a microscope that doesn't exist. It's just lenses, apparently glued to his face.\nGood catch, guys.",
+          "publishedAt": "2026-11-02T23:01:03Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/AIgMb6kuenc",
@@ -1685,7 +1733,7 @@
       "publishedAt": "2026-11-09T23:17:46.084Z",
       "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
       "pillar": null,
-      "viewCount": 54,
+      "viewCount": 57,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -1715,7 +1763,17 @@
       "likeCount": 7,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgycCYcdrXPS2aaCUGZ4AaABAg",
+          "text": "AI",
+          "publishedAt": "2026-11-11T01:53:40Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/_mL-O3_CRYY",
@@ -1988,7 +2046,25 @@
       "likeCount": 33,
       "commentCount": 2,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwZeDRgFPTi9Wg5Wyh4AaABAg",
+          "text": "Show inside the hotel rooms",
+          "publishedAt": "2026-11-28T02:00:52Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        },
+        {
+          "id": "Ugxsls-bh2YDgU-6y5x4AaABAg",
+          "text": "Does it raise your blood pressure by raising your sodium levels?",
+          "publishedAt": "2026-11-28T01:38:27Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/boP6cQW_ifY",
@@ -2036,11 +2112,21 @@
       "publishedAt": "2026-11-29T02:50:12.159Z",
       "sourcePoolItem": "The Village Where Every House Is Painted the Same Color",
       "pillar": null,
-      "viewCount": 1054,
+      "viewCount": 1056,
       "likeCount": 40,
       "commentCount": 1,
       "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwTimC7nz7WjUfQV2x4AaABAg",
+          "text": "I wouldn't want to try to find my house if I was drunk",
+          "publishedAt": "2026-11-29T06:49:24Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     },
     {
       "url": "https://youtu.be/oFSmXRYqse8",
@@ -2049,7 +2135,7 @@
       "publishedAt": "2026-11-29T21:36:31.129Z",
       "sourcePoolItem": "The Bridge That Disappears Underwater Twice a Day",
       "pillar": null,
-      "viewCount": 104,
+      "viewCount": 106,
       "likeCount": 5,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2192,7 +2278,7 @@
       "publishedAt": "2026-12-05T21:44:48.445Z",
       "sourcePoolItem": "The Town Built Entirely Underground to Escape the Desert Heat",
       "pillar": null,
-      "viewCount": 40,
+      "viewCount": 41,
       "likeCount": 5,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2309,7 +2395,7 @@
       "publishedAt": "2026-12-11T14:43:35.287Z",
       "sourcePoolItem": "The Volcano That Glows Blue at Night",
       "pillar": null,
-      "viewCount": 11,
+      "viewCount": 12,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2491,8 +2577,8 @@
       "publishedAt": "2026-12-18T06:02:52.319Z",
       "sourcePoolItem": "Monaco Is Smaller Than Central Park",
       "pillar": "tinyPlaces",
-      "viewCount": 20,
-      "likeCount": 1,
+      "viewCount": 19,
+      "likeCount": 2,
       "commentCount": 0,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
@@ -2517,7 +2603,7 @@
       "publishedAt": "2026-12-18T13:26:19.483Z",
       "sourcePoolItem": "What Would Happen to a Person at the Bottom of the Mariana Trench",
       "pillar": "whatIfBody",
-      "viewCount": 64,
+      "viewCount": 67,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2530,7 +2616,7 @@
       "publishedAt": "2026-12-18T17:17:09.564Z",
       "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
       "pillar": "tinyPlaces",
-      "viewCount": 14,
+      "viewCount": 15,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2543,7 +2629,7 @@
       "publishedAt": "2026-12-18T18:01:16.242Z",
       "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
       "pillar": "tinyPlaces",
-      "viewCount": 7,
+      "viewCount": 9,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2582,7 +2668,7 @@
       "publishedAt": "2026-12-20T00:19:22.707Z",
       "sourcePoolItem": "The Abandoned Amusement Park Reclaimed by Nature",
       "pillar": "extremeNature",
-      "viewCount": 2,
+      "viewCount": 4,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2595,11 +2681,149 @@
       "publishedAt": "2026-12-20T01:30:32.714Z",
       "sourcePoolItem": "The 660-Ton Ball That Steadies Taipei 101 in the Wind",
       "pillar": "howItWorks",
-      "viewCount": 6,
+      "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/u94vR9nNGBM",
+      "title": "How the Falkirk Wheel Lifts Boats 79 Feet Using One Kettle of Power - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-20T14:17:49.498Z",
+      "sourcePoolItem": "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
+      "pillar": "howItWorks",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzYCO2QwGYfbV6cD0F4AaABAg",
+          "text": "Would you trust a boat ride on a wheel powered by just a single kettle's worth of electricity?",
+          "publishedAt": "2026-12-20T14:17:49Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/teCexAr-QZc",
+      "title": "Why the Falkirk Wheel Needs the Power of Just One Kettle - Part 2",
+      "format": "long",
+      "publishedAt": "2026-12-20T14:30:34.916Z",
+      "sourcePoolItem": "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
+      "pillar": "howItWorks",
+      "viewCount": 18,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugy3fWuRtgAlq24UmJt4AaABAg",
+          "text": "Would you trust your boat on this massive rotating wheel?",
+          "publishedAt": "2026-12-20T14:30:34Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/-Tsl8imSylU",
+      "title": "How aircraft carriers stop a landing jet in 2 seconds - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-20T15:30:34.406Z",
+      "sourcePoolItem": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
+      "pillar": "howItWorks",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugx1rKvfQILy36qsAtZ4AaABAg",
+          "text": "Would you trust a tailhook to catch your plane at 300 km/h?",
+          "publishedAt": "2026-12-20T15:30:34Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/o3yYKzPUOuw",
+      "title": "How Aircraft Carriers Stop a 24-Ton Jet in 2 Seconds - Part 2",
+      "format": "long",
+      "publishedAt": "2026-12-20T15:52:39.358Z",
+      "sourcePoolItem": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
+      "pillar": "howItWorks",
+      "viewCount": 13,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugz9CO7CDM3LRmDZp7h4AaABAg",
+          "text": "Would you trust yourself to catch an arresting wire at 150 miles per hour?",
+          "publishedAt": "2026-12-20T15:52:39Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/cuL3t4Vf4Js",
+      "title": "Why Tuvalu's 15-foot elevation puts the nation at risk",
+      "format": "short",
+      "publishedAt": "2026-12-20T18:06:36.187Z",
+      "sourcePoolItem": "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
+      "pillar": "tinyPlaces",
+      "viewCount": 3,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugx0AYHV-9xKL8yuOYB4AaABAg",
+          "text": "Could engineering save an entire nation built on coral atolls?",
+          "publishedAt": "2026-12-20T18:06:36Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/xsLx4vn557c",
+      "title": "Why axolotls repair heart tissue instead of scarring",
+      "format": "short",
+      "publishedAt": "2026-12-21T01:03:27.120Z",
+      "sourcePoolItem": "Axolotls Can Regrow Heart Tissue After an Injury",
+      "pillar": "animalsSpace",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwVS82wyer8H5pfyYV4AaABAg",
+          "text": "Could human heart cells ever learn to do this?",
+          "publishedAt": "2026-12-21T01:03:27Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T11:25:35.459Z",
+  "fetchedAt": "2026-12-21T13:53:19.262Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -31,7 +31,7 @@
       "publishedAt": "2026-12-17T22:44:19.167Z",
       "sourcePoolItem": "Derinkuyu: The Underground City Carved Many Floors Deep",
       "pillar": "lostCities",
-      "viewCount": 933,
+      "viewCount": 934,
       "likeCount": 39,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -77,7 +77,7 @@
       "publishedAt": "2026-12-19T18:01:25.308Z",
       "sourcePoolItem": "The Lost Franklin Expedition and the Ships Found 170 Years Later",
       "pillar": "expeditionsWrecks",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -100,7 +100,7 @@
       "publishedAt": "2026-12-19T19:55:58.926Z",
       "sourcePoolItem": "The Clock That Solved the Longitude Problem",
       "pillar": "inventionsTurningPoints",
-      "viewCount": 0,
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -133,6 +133,147 @@
           "id": "UgypFblAkgKIl4QyIZh4AaABAg",
           "text": "Would you have trusted an experimental clock to guide your ship across the ocean in the 1700s?",
           "publishedAt": "2026-12-19T21:53:31Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/iNmuzPLRzDE",
+      "title": "The 1845 Franklin Expedition's Lost Silverware Found on Erebus",
+      "format": "short",
+      "publishedAt": "2026-12-20T13:41:24.970Z",
+      "sourcePoolItem": "The Lost Franklin Expedition and the Ships Found 170 Years Later",
+      "pillar": "expeditionsWrecks",
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/b1fVeEF6J_M",
+      "title": "How 2.3 Million Stone Blocks Were Raised Without Iron Tools",
+      "format": "long",
+      "publishedAt": "2026-12-20T14:00:37.204Z",
+      "sourcePoolItem": "How the Great Pyramid Was Built Without Wheels or Iron Tools",
+      "pillar": "ancientEngineering",
+      "viewCount": null,
+      "likeCount": null,
+      "commentCount": null,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/BQMX_sm5m7Y",
+      "title": "How wet sand moved Great Pyramid blocks without wheels",
+      "format": "short",
+      "publishedAt": "2026-12-20T14:18:41.292Z",
+      "sourcePoolItem": "How the Great Pyramid Was Built Without Wheels or Iron Tools",
+      "pillar": "ancientEngineering",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyreoeOsi2vqsmVW7B4AaABAg",
+          "text": "Would you have guessed wet sand was the secret to moving multi-ton blocks?",
+          "publishedAt": "2026-12-20T14:18:41Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/KnMBNEgFApE",
+      "title": "The 12th Century Mississippi City That Vanished Before Europe Arrived",
+      "format": "long",
+      "publishedAt": "2026-12-20T14:52:31.443Z",
+      "sourcePoolItem": "Cahokia: The Forgotten City on the Mississippi",
+      "pillar": "lostCities",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyeBpT8pL2ZkVl1myB4AaABAg",
+          "text": "What do you think caused thousands of people to completely abandon North America's largest ancient metropolis?",
+          "publishedAt": "2026-12-20T14:52:31Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/_n-z595QXUw",
+      "title": "Inside Cahokia: The 12th Century Mississippi Metropolis",
+      "format": "short",
+      "publishedAt": "2026-12-20T15:25:18.343Z",
+      "sourcePoolItem": "Cahokia: The Forgotten City on the Mississippi",
+      "pillar": "lostCities",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwisiFZw8E4zWQARl94AaABAg",
+          "text": "What do you think caused the mass exodus from Cahokia?",
+          "publishedAt": "2026-12-20T15:25:18Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/-HUKguBukWI",
+      "title": "Spanning 2,000 Miles: The Race to Build the Transcontinental Railroad",
+      "format": "long",
+      "publishedAt": "2026-12-20T16:09:37.424Z",
+      "sourcePoolItem": "The Race to Build the Transcontinental Railroad",
+      "pillar": "modernMarvels",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugy8c-0o23vJh8itwFB4AaABAg",
+          "text": "Which engineering obstacle do you think was harder to overcome: the Sierra Nevada mountains or the scorching western deserts?",
+          "publishedAt": "2026-12-20T16:09:37Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/QSKbtWVH01s",
+      "title": "Laying 10 Miles of Track in a Day: The Railroad Race",
+      "format": "short",
+      "publishedAt": "2026-12-20T22:06:03.105Z",
+      "sourcePoolItem": "The Race to Build the Transcontinental Railroad",
+      "pillar": "modernMarvels",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzcObHGhH59o6NSb3t4AaABAg",
+          "text": "Would you have trusted the frantic pace of laying three heavy iron rails every single minute?",
+          "publishedAt": "2026-12-20T22:06:03Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
