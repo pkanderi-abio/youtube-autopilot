@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "the marshall islands are the world's smallest country you can walk across",
-      "url": "https://youtu.be/O1RtiTbpPYk",
-      "format": "short",
-      "publishedAt": "2026-08-27T23:43:15.547Z",
-      "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year"
-    },
-    {
       "title": "5 Countries Without a Passport Stamp",
       "url": "https://youtu.be/CXbrsXZRjpQ",
       "format": "short",
@@ -9802,6 +9795,153 @@
         },
         {
           "title": "Why Earth Stopping Its Spin Instantly Launches the Oceans",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Point Nemo became a spacecraft cemetery in the ocean - Part 2",
+      "url": "https://youtu.be/SNOG5mvPBzE",
+      "format": "short",
+      "publishedAt": "2026-12-22T02:59:40.694Z",
+      "sourcePoolItem": "At Point Nemo the Nearest People Are Often Astronauts Overhead",
+      "pillar": "extremeNature",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 207755,
+          "kind": "video",
+          "user": "SkyScapeDrone",
+          "pageUrl": "https://pixabay.com/videos/id-207755/",
+          "query": "South Pacific open ocean vast water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 71122,
+          "kind": "video",
+          "user": "RostislavUzunov",
+          "pageUrl": "https://pixabay.com/videos/id-71122/",
+          "query": "South Pacific open ocean vast water",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "50f4fdad-3a00-467d-85fa-3d92748cc0ba",
+          "kind": "image",
+          "user": "Chris Brown",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=151450034",
+          "query": "Point Nemo",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "50f4fdad-3a00-467d-85fa-3d92748cc0ba",
+          "kind": "image",
+          "user": "Chris Brown",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=151450034",
+          "query": "Point Nemo",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 286278,
+          "kind": "video",
+          "user": "Mario_Krimer",
+          "pageUrl": "https://pixabay.com/videos/id-286278/",
+          "query": "South Pacific calm water rippling horizon",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 83628,
+          "kind": "video",
+          "user": "11514282",
+          "pageUrl": "https://pixabay.com/videos/id-83628/",
+          "query": "International Space Station orbiting outer space",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154424,
+          "kind": "video",
+          "user": "CoolVid-Shows",
+          "pageUrl": "https://pixabay.com/videos/id-154424/",
+          "query": "International Space Station orbiting outer space",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 240,
+          "kind": "video",
+          "user": "NASA-Imagery",
+          "pageUrl": "https://pixabay.com/videos/id-240/",
+          "query": "International Space Station view looking down",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2,
+          "kind": "video",
+          "user": "NASA-Imagery",
+          "pageUrl": "https://pixabay.com/videos/id-2/",
+          "query": "International Space Station view looking down",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3255634,
+          "kind": "image",
+          "user": "TabbyCatXIII",
+          "pageUrl": "https://pixabay.com/photos/sea-ocean-underwater-sunbeams-3255634/",
+          "query": "South Pacific deep ocean floor underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 11015,
+          "kind": "image",
+          "user": "WikiImages",
+          "pageUrl": "https://pixabay.com/photos/earth-globe-planet-world-space-11015/",
+          "query": "South Pacific deep ocean floor underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 732,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-732/",
+          "query": "Earth curved horizon from space over",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Point Nemo became a spacecraft cemetery in the ocean - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why astronauts are closer to Point Nemo than anyone on Earth",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why the nearest people to Point Nemo live in space",
           "score": 4,
           "notes": [
             "over-30",
