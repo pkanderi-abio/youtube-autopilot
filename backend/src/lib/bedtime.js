@@ -102,14 +102,62 @@ function mockLong() {
   };
 }
 
-export function storySeo(channel, script) {
+function storyTags(channel, script, topicInfo) {
+  const base = Array.isArray(channel.tags) ? channel.tags : [];
+  const topic = String(topicInfo?.topic || '').trim();
+  const topicTag = topic && topic.length <= 45 ? `${topic} bedtime story` : '';
+  const extra = [
+    topicTag,
+    topic.toLowerCase(),
+    'bedtime story for toddlers',
+    'read aloud bedtime story',
+    'calming sleep story',
+    'bedtime stories ages 3 to 6'
+  ].filter(Boolean);
+  const seen = new Set();
+  const tags = [];
+  let total = 0;
+  for (const raw of [...base, ...extra]) {
+    const tag = String(raw || '').replace(/[<>]/g, '').trim();
+    const key = tag.toLowerCase();
+    if (!tag || seen.has(key) || total + tag.length + 1 > 450) continue;
+    seen.add(key);
+    tags.push(tag);
+    total += tag.length + 1;
+  }
+  return tags;
+}
+
+function storyTitle(channel, storyTitleText, topicInfo) {
+  const isShort = channel.format === 'short';
+  const suffix = isShort ? ' | Bedtime Story for Kids #shorts' : ' | Bedtime Story for Kids';
+  const shortFallback = ' | Bedtime Story #shorts';
+  const topic = String(topicInfo?.topic || '').trim();
+  const topicWords = new Set(topic.toLowerCase().split(/\W+/).filter((w) => w.length > 3));
+  const titleLower = storyTitleText.toLowerCase();
+  const shared = [...topicWords].some((w) => titleLower.includes(w));
+  if (topic && !shared && topic.length + storyTitleText.length <= (isShort ? 74 : 83)) {
+    return isShort
+      ? `${topic} Bedtime Story | ${storyTitleText} #shorts`
+      : `${topic} Bedtime Story | ${storyTitleText}`;
+  }
+  if ((storyTitleText + suffix).length <= 100) return storyTitleText + suffix;
+  if (isShort && (storyTitleText + shortFallback).length <= 100) return storyTitleText + shortFallback;
+  return `${storyTitleText} | Bedtime Story`.slice(0, 100);
+}
+
+export function storySeo(channel, script, topicInfo = null) {
   const { title, summary, thumbnail } = script.story;
+  const hashtags = channel.format === 'short'
+    ? ['#BedtimeStory', '#StoriesForKids', '#shorts']
+    : ['#BedtimeStory', '#StoriesForKids'];
+  const themeLine = topicInfo?.topic ? `Story theme: ${topicInfo.topic}. ` : '';
   return {
-    title: title + ' | Bedtime Story for Kids',
-    description: summary + '\n\nAn original bedtime story from ' + channel.name + '.',
+    title: storyTitle(channel, title, topicInfo),
+    description: `${summary}\n\n${themeLine}A calm, original read-aloud bedtime story for children ages 3–6 from ${channel.name}, with gentle pacing and moonlit picture-book scenes to help little ones settle down for sleep.\n\n${hashtags.join(' ')}`,
     thumbnailText: thumbnail,
-    tags: channel.tags,
-    hashtags: channel.format === 'short' ? ['#BedtimeStory', '#StoriesForKids', '#shorts'] : ['#BedtimeStory', '#StoriesForKids'],
+    tags: storyTags(channel, script, topicInfo),
+    hashtags,
     commentCta: ''
   };
 }

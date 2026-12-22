@@ -15,8 +15,12 @@ test('channel2 bedtime keeps story order, leaves a final pause, and rejects a fa
   assert.equal(plan.energy, 'calm');
   assert.deepEqual(plan.scenes.map((s) => s.index), script.scenes.map((_, i) => i));
   assert.equal(plan.scenes.at(-1).pauseSeconds, 2);
-  const seo = storySeo(channel, script);
+  const seo = storySeo(channel, script, { topic: 'The Night Before the Dentist' });
   assert.match(seo.title, /Bedtime Story/);
+  assert.match(seo.title, /Dentist/);
+  assert.match(seo.title, /#shorts$/);
+  assert.ok(seo.tags.some((t) => /dentist/i.test(t)));
+  assert.match(seo.description, /ages 3–6/);
   assert.ok(!seo.commentCta);
   await assert.rejects(factCheckPackage(channel, script, seo, { complete: async () => ({ ok: false }) }), /review failed/);
   assert.ok((await reviewStory(script, seo, async () => ({ ok: true }))).ok);

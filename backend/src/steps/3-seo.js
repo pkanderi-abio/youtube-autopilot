@@ -33,7 +33,7 @@ export function withSuffix(title, suffix) {
 }
 
 export async function optimizeSeo(channel, topicInfo, script, history) {
-  if (channel.contentStyle === 'bedtime') return storySeo(channel, script);
+  if (channel.contentStyle === 'bedtime') return storySeo(channel, script, topicInfo);
   const suffix = titleSuffixFor(channel);
   const recentTitles = (history.videos || []).slice(-RECENT_TITLES_WINDOW).map(v => stripSuffix(v.title, suffix));
   const narrationExcerpt = script.narration
