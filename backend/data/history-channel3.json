@@ -8,7 +8,8 @@
     "How the Great Pyramid Was Built Without Wheels or Iron Tools",
     "Cahokia: The Forgotten City on the Mississippi",
     "The Race to Build the Transcontinental Railroad",
-    "The Wreck of the Endurance Found 107 Years Later"
+    "The Wreck of the Endurance Found 107 Years Later",
+    "The Antikythera Mechanism: A 2,000-Year-Old Computer"
   ],
   "videos": [
     {
@@ -8569,6 +8570,1702 @@
         },
         {
           "title": "Finding the Wreck of the Endurance 107 Years Later",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inside the 45-Meter Deep Mediterranean Wreck That Hid an Ancient Computer",
+      "url": "https://youtu.be/mnKnpTinWRM",
+      "format": "long",
+      "publishedAt": "2026-12-22T21:34:27.010Z",
+      "sourcePoolItem": "The Antikythera Mechanism: A 2,000-Year-Old Computer",
+      "pillar": "ancientEngineering",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 32954571,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/scuba-divers-exploring-underwater-shipwreck-32954571/",
+          "query": "Antikythera shipwreck underwater Mediterranean Sea",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31841062,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/explore-a-stunning-underwater-shipwreck-31841062/",
+          "query": "Antikythera shipwreck underwater Mediterranean Sea",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38400416,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/underwater-shipwreck-with-colorful-fish-38400416/",
+          "query": "Antikythera shipwreck underwater Mediterranean Sea",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 750,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-750/",
+          "query": "Antikythera shipwreck underwater Mediterranean Sea",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 751,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-751/",
+          "query": "Antikythera shipwreck underwater Mediterranean Sea",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32954572,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/scuba-divers-exploring-underwater-shipwreck-32954572/",
+          "query": "Antikythera shipwreck",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8107,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8107/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 33478705,
+          "kind": "image",
+          "user": "Grb16",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_hologram_1.JPG",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 33478706,
+          "kind": "image",
+          "user": "Grb16",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_hologram_2.JPG",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 33478707,
+          "kind": "image",
+          "user": "Grb16",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_hologram_3.JPG",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 33478712,
+          "kind": "image",
+          "user": "Grb16",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_jedna_z_rekonstrukcji.JPG",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 64833370,
+          "kind": "image",
+          "user": "Gts-tg",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_mechanism_clockface,_1st-2nd_century_BC,_Greece_(model).jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 64833374,
+          "kind": "image",
+          "user": "Gts-tg",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_mechanism_frontview,_1st-2nd_century_BC,_Greece_(model).jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 64833376,
+          "kind": "image",
+          "user": "Gts-tg",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_mechanism_frontview,_1st-2nd_century_BC,_Greece_(transparent_model).jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 64833378,
+          "kind": "image",
+          "user": "Gts-tg",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_mechanism_back_view,_1st-2nd_century_BC,_Greece_(transparent_model).jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996467,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_rekonstruce.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182540607,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_C_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 164647291,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182540606,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_B_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546867,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_D_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 164647291,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 164647291,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 164647291,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996466,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_detail.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996466,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_detail.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996466,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_detail.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996466,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_detail.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996466,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_detail.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996466,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_detail.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 55066500,
+          "kind": "image",
+          "user": "Tomisti",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Mechanism_gearing_with_planets_-_Freeth_and_Jones_2012.svg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 164648451,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Back).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 55066497,
+          "kind": "image",
+          "user": "Tomisti",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Mechanism_front_panel_-_Freeth_and_Jones_2012.svg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 63595249,
+          "kind": "image",
+          "user": "Peulle",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Mechanism_(NAMA)_2017.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546866,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_E_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 63595249,
+          "kind": "image",
+          "user": "Peulle",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Mechanism_(NAMA)_2017.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 55580,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-55580/",
+          "query": "brass gear",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 55580,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-55580/",
+          "query": "brass gear",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 148039,
+          "kind": "video",
+          "user": "u_akpsxf1ri4",
+          "pageUrl": "https://pixabay.com/videos/id-148039/",
+          "query": "bronze wheels",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 148039,
+          "kind": "video",
+          "user": "u_akpsxf1ri4",
+          "pageUrl": "https://pixabay.com/videos/id-148039/",
+          "query": "bronze wheels",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 73180760,
+          "kind": "image",
+          "user": "Joyofmuseums",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Mechanism_-_National_Archaeological_Museum,_Athens_by_Joy_of_Museum.jpg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546868,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_G_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546870,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_19_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 55066499,
+          "kind": "image",
+          "user": "Tomisti",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Mechanism_back_panel_-_Freeth_and_Jones_2012.svg",
+          "query": "Antikythera mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546871,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_20_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546872,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_21_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546873,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_24_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546874,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_F_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 8322001,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-the-mechanical-parts-of-a-clock-8322001/",
+          "query": "Antikythera mechanism manual driving crown",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 182546874,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_F_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546874,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_F_(Front).webp",
+          "query": "Antikythera mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 146301,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-146301/",
+          "query": "Antikythera mechanism differential gear assembly",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 146301,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-146301/",
+          "query": "Antikythera mechanism differential gear assembly",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 146301,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-146301/",
+          "query": "Antikythera mechanism differential gear assembly",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 146301,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-146301/",
+          "query": "Antikythera mechanism differential gear assembly",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 147278,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-147278/",
+          "query": "Antikythera mechanism Metonic cycle gear train",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4824781,
+          "kind": "video",
+          "user": "emirkhan bal",
+          "pageUrl": "https://www.pexels.com/video/close-up-view-of-rotating-cogwheels-4824781/",
+          "query": "Antikythera mechanism Metonic cycle gear train",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 147278,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-147278/",
+          "query": "Antikythera mechanism Metonic cycle gear train",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 60064,
+          "kind": "image",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/photo/black-and-gold-machine-60064/",
+          "query": "Antikythera mechanism astronomical calculator casing text",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6493630,
+          "kind": "image",
+          "user": "ROMAN ODINTSOV",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-greek-writing-on-the-stone-6493630/",
+          "query": "Antikythera mechanism astronomical calculator casing text",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 60064,
+          "kind": "image",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/photo/black-and-gold-machine-60064/",
+          "query": "Antikythera mechanism astronomical calculator casing text",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 60064,
+          "kind": "image",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/photo/black-and-gold-machine-60064/",
+          "query": "Antikythera mechanism astronomical calculator casing text",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 60064,
+          "kind": "image",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/photo/black-and-gold-machine-60064/",
+          "query": "Antikythera mechanism astronomical calculator casing text",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 60064,
+          "kind": "image",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/photo/black-and-gold-machine-60064/",
+          "query": "Antikythera mechanism astronomical calculator casing text",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34332009,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/scuba-divers-exploring-underwater-monument-34332009/",
+          "query": "Antikythera Mechanism underwater Mediterranean discovery",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35480237,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/scuba-divers-explore-underwater-monument-35480237/",
+          "query": "Antikythera Mechanism underwater Mediterranean discovery",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32468978,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/scuba-divers-exploring-underwater-world-32468978/",
+          "query": "Antikythera Mechanism underwater Mediterranean discovery",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 248,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-248/",
+          "query": "Antikythera Mechanism underwater Mediterranean discovery",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31802320,
+          "kind": "video",
+          "user": "Dominik Zítka",
+          "pageUrl": "https://www.pexels.com/video/mesmerizing-close-up-of-industrial-gears-in-motion-31802320/",
+          "query": "Antikythera Mechanism thirty seven bronze gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10040029,
+          "kind": "video",
+          "user": "Los Muertos Crew",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-gears-on-a-machine-in-a-factory-10040029/",
+          "query": "Antikythera Mechanism thirty seven bronze gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31802320,
+          "kind": "video",
+          "user": "Dominik Zítka",
+          "pageUrl": "https://www.pexels.com/video/mesmerizing-close-up-of-industrial-gears-in-motion-31802320/",
+          "query": "Antikythera Mechanism thirty seven bronze gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31802320,
+          "kind": "video",
+          "user": "Dominik Zítka",
+          "pageUrl": "https://www.pexels.com/video/mesmerizing-close-up-of-industrial-gears-in-motion-31802320/",
+          "query": "Antikythera Mechanism thirty seven bronze gears",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 209140,
+          "kind": "video",
+          "user": "43413641",
+          "pageUrl": "https://pixabay.com/videos/id-209140/",
+          "query": "Antikythera Mechanism lunar phase indicator ball",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 188454,
+          "kind": "video",
+          "user": "BrunoMagic",
+          "pageUrl": "https://pixabay.com/videos/id-188454/",
+          "query": "Antikythera Mechanism lunar phase indicator ball",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 217245,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-217245/",
+          "query": "Antikythera Mechanism lunar phase indicator ball",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 44703,
+          "kind": "video",
+          "user": "adege",
+          "pageUrl": "https://pixabay.com/videos/id-44703/",
+          "query": "Antikythera Mechanism lunar phase indicator ball",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327684,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/gears-in-clock-mechanism-8327684/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327684,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/gears-in-clock-mechanism-8327684/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327684,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/gears-in-clock-mechanism-8327684/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327684,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/gears-in-clock-mechanism-8327684/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327878,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/copper-clock-mechanism-in-hand-8327878/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327878,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/copper-clock-mechanism-in-hand-8327878/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327878,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/copper-clock-mechanism-in-hand-8327878/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8327878,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/copper-clock-mechanism-in-hand-8327878/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9431249,
+          "kind": "video",
+          "user": "Mikhail Nilov",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-a-hand-cranking-a-lever-attached-to-gears-9431249/",
+          "query": "Antikythera Mechanism eccentric pins epicyclic gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9244504,
+          "kind": "video",
+          "user": "Mikhail Nilov",
+          "pageUrl": "https://www.pexels.com/video/close-up-of-a-hand-cranking-a-lever-attached-to-gears-9244504/",
+          "query": "Antikythera Mechanism eccentric pins epicyclic gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 159275,
+          "kind": "image",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/photo/gray-and-gold-steel-gears-159275/",
+          "query": "Antikythera Mechanism eccentric pins epicyclic gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322336,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/person-repairing-a-clock-8322336/",
+          "query": "Antikythera Mechanism eccentric pins epicyclic gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322042,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/man-repairing-a-clock-while-wearing-an-eyeglass-magnifier-8322042/",
+          "query": "Antikythera Mechanism calculation engine arithmetic ratios",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322338,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-person-repairing-a-clock-8322338/",
+          "query": "Antikythera Mechanism calculation engine arithmetic ratios",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322056,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/internal-parts-of-a-watch-8322056/",
+          "query": "Antikythera Mechanism calculation engine arithmetic ratios",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7417,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-7417/",
+          "query": "Antikythera Mechanism medieval European complexity gap",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7417,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-7417/",
+          "query": "Antikythera Mechanism medieval European complexity gap",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7417,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-7417/",
+          "query": "Antikythera Mechanism medieval European complexity gap",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322157,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/an-elderly-man-repairing-a-timepiece-8322157/",
+          "query": "Antikythera Mechanism miniature bronze teeth geometry",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322157,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/an-elderly-man-repairing-a-timepiece-8322157/",
+          "query": "Antikythera Mechanism miniature bronze teeth geometry",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322157,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/an-elderly-man-repairing-a-timepiece-8322157/",
+          "query": "Antikythera Mechanism miniature bronze teeth geometry",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322157,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/an-elderly-man-repairing-a-timepiece-8322157/",
+          "query": "Antikythera Mechanism miniature bronze teeth geometry",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 854415,
+          "kind": "video",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/video/video-of-mechanical-gears-854415/",
+          "query": "Antikythera Mechanism Archimedes mechanical spheres text",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 207982,
+          "kind": "video",
+          "user": "TungArt7",
+          "pageUrl": "https://pixabay.com/videos/id-207982/",
+          "query": "Antikythera Mechanism ancient parchment manuscript",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 16983887,
+          "kind": "image",
+          "user": "Sergey Korolev",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-mechanism-gears-16983887/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3785933,
+          "kind": "image",
+          "user": "Miguel Á. Padriñán",
+          "pageUrl": "https://www.pexels.com/photo/golden-round-gears-on-black-surface-3785933/",
+          "query": "Antikythera Mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321892,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-person-setting-an-an-antique-clock-8321892/",
+          "query": "Antikythera Mechanism Archimedes mechanical spheres text",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9242925,
+          "kind": "image",
+          "user": "Mikhail Nilov",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-gear-miniature-9242925/",
+          "query": "Antikythera Mechanism Hellenistic applied science workshop",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9242925,
+          "kind": "image",
+          "user": "Mikhail Nilov",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-gear-miniature-9242925/",
+          "query": "Antikythera Mechanism Hellenistic applied science workshop",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9242925,
+          "kind": "image",
+          "user": "Mikhail Nilov",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-gear-miniature-9242925/",
+          "query": "Antikythera Mechanism Hellenistic applied science workshop",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9242925,
+          "kind": "image",
+          "user": "Mikhail Nilov",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-gear-miniature-9242925/",
+          "query": "Antikythera Mechanism Hellenistic applied science workshop",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9242925,
+          "kind": "image",
+          "user": "Mikhail Nilov",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-gear-miniature-9242925/",
+          "query": "Antikythera Mechanism Hellenistic applied science workshop",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5215949,
+          "kind": "image",
+          "user": "Sweetaholic",
+          "pageUrl": "https://pixabay.com/photos/astronomical-clock-rostock-5215949/",
+          "query": "Antikythera Mechanism automated astronomical clocks evolution",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1948540,
+          "kind": "image",
+          "user": "yoalaina",
+          "pageUrl": "https://pixabay.com/photos/harry-potter-clock-time-tick-tock-1948540/",
+          "query": "Antikythera Mechanism automated astronomical clocks evolution",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7416,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-7416/",
+          "query": "Antikythera Mechanism automated astronomical clocks evolution",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7555,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-7555/",
+          "query": "Antikythera Mechanism automated astronomical clocks evolution",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6500,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-6500/",
+          "query": "Antikythera Mechanism automated astronomical clocks evolution",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34336877,
+          "kind": "video",
+          "user": "David Pickup |  Advertising & Marketing  🇬🇧",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-lindos-acropolis-rhodes-34336877/",
+          "query": "Antikythera Mechanism ancient Rhodes maritime trade",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37439017,
+          "kind": "video",
+          "user": "Brendon Spring",
+          "pageUrl": "https://www.pexels.com/video/tourists-exploring-ancient-lindos-acropolis-37439017/",
+          "query": "Antikythera Mechanism ancient Rhodes maritime trade",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34379310,
+          "kind": "video",
+          "user": "David Pickup |  Advertising & Marketing  🇬🇧",
+          "pageUrl": "https://www.pexels.com/video/scenic-bay-view-with-boats-and-ancient-ruins-34379310/",
+          "query": "Antikythera Mechanism ancient Rhodes maritime trade",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 91862,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/star-projector-planetarium-projector-91862/",
+          "query": "Archimedes planetarium Syracuse mechanical device",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 91866,
+          "kind": "image",
+          "user": "Hans",
+          "pageUrl": "https://pixabay.com/photos/star-projector-planetarium-projector-91866/",
+          "query": "Archimedes planetarium Syracuse mechanical device",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 23527,
+          "kind": "video",
+          "user": "matteoarrigo",
+          "pageUrl": "https://pixabay.com/videos/id-23527/",
+          "query": "Archimedes planetarium Syracuse mechanical device",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8276793,
+          "kind": "image",
+          "user": "InfiniteFantasy",
+          "pageUrl": "https://pixabay.com/photos/accuracy-background-clock-clockwork-8276793/",
+          "query": "Antikythera Mechanism Archimedes workshop gear trains",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8276793,
+          "kind": "image",
+          "user": "InfiniteFantasy",
+          "pageUrl": "https://pixabay.com/photos/accuracy-background-clock-clockwork-8276793/",
+          "query": "Antikythera Mechanism Archimedes workshop gear trains",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3319946,
+          "kind": "image",
+          "user": "Gam-Ol",
+          "pageUrl": "https://pixabay.com/photos/texture-sample-background-abstract-3319946/",
+          "query": "Antikythera Mechanism bronze gear wheel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3319946,
+          "kind": "image",
+          "user": "Gam-Ol",
+          "pageUrl": "https://pixabay.com/photos/texture-sample-background-abstract-3319946/",
+          "query": "Antikythera Mechanism bronze gear wheel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 199189,
+          "kind": "video",
+          "user": "Gam-Ol",
+          "pageUrl": "https://pixabay.com/videos/id-199189/",
+          "query": "bronze gears",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 199189,
+          "kind": "video",
+          "user": "Gam-Ol",
+          "pageUrl": "https://pixabay.com/videos/id-199189/",
+          "query": "bronze gears",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9242927,
+          "kind": "image",
+          "user": "Mikhail Nilov",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-gear-miniature-9242927/",
+          "query": "Antikythera Mechanism replica workbench",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322151,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/an-elderly-man-repairing-the-gold-thing-on-the-table-with-the-help-of-the-book-beside-him-8322151/",
+          "query": "Antikythera Mechanism replica workbench",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8322335,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/a-man-repairing-a-vintage-clock-8322335/",
+          "query": "Antikythera Mechanism replica workbench",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8321898,
+          "kind": "video",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/video/person-repairing-a-clock-8321898/",
+          "query": "Antikythera Mechanism replica workbench",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 469871,
+          "kind": "image",
+          "user": "No machine-readable author provided. Marsyas assumed (based on copyright claims)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_4.jpg",
+          "query": "moon dial astrolabe",
+          "license": "CC BY 2.5"
+        },
+        {
+          "provider": "commons",
+          "id": 469871,
+          "kind": "image",
+          "user": "No machine-readable author provided. Marsyas assumed (based on copyright claims)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_4.jpg",
+          "query": "moon dial astrolabe",
+          "license": "CC BY 2.5"
+        },
+        {
+          "provider": "commons",
+          "id": 469871,
+          "kind": "image",
+          "user": "No machine-readable author provided. Marsyas assumed (based on copyright claims)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:NAMA_Machine_d%27Anticyth%C3%A8re_4.jpg",
+          "query": "moon dial astrolabe",
+          "license": "CC BY 2.5"
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 101376792,
+          "kind": "image",
+          "user": "Freeth, T., Higgon, D., Dacanalis, A. et al.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig4_HTML.jpg",
+          "query": "Antikythera Mechanism ancient gear",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 101376792,
+          "kind": "image",
+          "user": "Freeth, T., Higgon, D., Dacanalis, A. et al.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig4_HTML.jpg",
+          "query": "Antikythera Mechanism ancient gear",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 101376792,
+          "kind": "image",
+          "user": "Freeth, T., Higgon, D., Dacanalis, A. et al.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig4_HTML.jpg",
+          "query": "Antikythera Mechanism ancient gear",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 101376792,
+          "kind": "image",
+          "user": "Freeth, T., Higgon, D., Dacanalis, A. et al.",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:41598_2021_84310_Fig4_HTML.jpg",
+          "query": "Antikythera Mechanism ancient gear",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8245,
+          "kind": "video",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/videos/id-8245/",
+          "query": "Antikythera mechanism",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Inside the 45-Meter Deep Mediterranean Wreck That Hid an Ancient Computer",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 1901 Shipwreck Discovery of the 2,000-Year-Old Antikythera Mechanism",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Greek Sponge Divers Found a 2,000-Year-Old Gear-Driven Computer",
           "score": 6,
           "notes": [
             "over-30",
