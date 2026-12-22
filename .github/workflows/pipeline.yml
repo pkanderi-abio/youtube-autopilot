@@ -23,18 +23,16 @@ on:
     #     shorts 14 UTC (10am ET) + 22 UTC (6pm ET) - lunch break and
     #       after-work scroll windows
     #     long   17 UTC Mon/Wed/Fri (1pm ET) - midday US
-    #   channel2 (baby content, driven by parents/caregivers):
-    #     short  13 UTC daily (9am ET) - morning routine when parents
-    #       put on a video for the toddler
-    #     long   14 UTC Sat/Sun + Wed (10am ET) - weekend morning
-    #       + midweek downtime, mostly weekend
+    #   channel2 (bedtime stories for kids ages 3-6, driven by parents):
+    #     short  23 UTC daily (6pm EST / 7pm EDT) - pre-bedtime evening feed
+    #     long   00 UTC Sun/Wed/Sat (7pm EST / 8pm EDT Sat/Tue/Fri) - bedtime window
     # GitHub Actions cron is 5-15 min drifty - factor that in when
     # comparing against actual observed publish times.
     - cron: '0 14,22 * * *'  # channel1 (TeslaTravel) short: 10am + 6pm ET
     # The channel config can pause a format without changing these times.
     - cron: '0 17 * * 1,3,5' # channel1 (TeslaTravel) long
-    - cron: '0 13 * * *'     # channel2 (Storytime Fables) short: 9am ET
-    - cron: '0 14 * * 3,6,0' # channel2 (Storytime Fables) long
+    - cron: '0 23 * * *'     # channel2 (Goodnight Tomorrow) short: 6-7pm ET
+    - cron: '0 0 * * 0,3,6'  # channel2 (Goodnight Tomorrow) long: 7-8pm ET
     # channel3 (History Unearthed) is long-first: ~11-minute documentaries
     # earn mid-roll ads and watch hours. The daily short is a teaser for the
     # newest documentary. Both skip until YT_REFRESH_TOKEN_CHANNEL3 exists.
@@ -96,8 +94,8 @@ jobs:
             case "${{ github.event.schedule }}" in
               '0 14,22 * * *')  jobs='[{"channel":"channel1","format":"short"}]' ;;
               '0 17 * * 1,3,5') jobs='[{"channel":"channel1","format":"long"}]' ;;
-              '0 13 * * *')     jobs='[{"channel":"channel2","format":"short"}]' ;;
-              '0 14 * * 3,6,0') jobs='[{"channel":"channel2","format":"long"}]' ;;
+              '0 23 * * *')     jobs='[{"channel":"channel2","format":"short"}]' ;;
+              '0 0 * * 0,3,6')  jobs='[{"channel":"channel2","format":"long"}]' ;;
               '0 16 * * 2,4,6') jobs='[{"channel":"channel3","format":"long"}]' ;;
               '0 19 * * *')     jobs='[{"channel":"channel3","format":"short"}]' ;;
               *) jobs='[]' ;;
