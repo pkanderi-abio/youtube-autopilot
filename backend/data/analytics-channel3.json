@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T13:53:19.262Z",
+  "fetchedAt": "2026-12-22T13:14:31.858Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -8,7 +8,7 @@
       "publishedAt": "2026-12-17T00:50:13.361Z",
       "sourcePoolItem": "How Roman Concrete Repairs Its Own Cracks",
       "pillar": "ancientEngineering",
-      "viewCount": 222,
+      "viewCount": 223,
       "likeCount": 10,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -31,7 +31,7 @@
       "publishedAt": "2026-12-17T22:44:19.167Z",
       "sourcePoolItem": "Derinkuyu: The Underground City Carved Many Floors Deep",
       "pillar": "lostCities",
-      "viewCount": 934,
+      "viewCount": 935,
       "likeCount": 39,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -54,7 +54,7 @@
       "publishedAt": "2026-12-18T05:01:22.084Z",
       "sourcePoolItem": "How the Hoover Dam's Concrete Was Cooled",
       "pillar": "modernMarvels",
-      "viewCount": 139,
+      "viewCount": 141,
       "likeCount": 4,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -123,7 +123,7 @@
       "publishedAt": "2026-12-19T21:53:31.156Z",
       "sourcePoolItem": "The Clock That Solved the Longitude Problem",
       "pillar": "inventionsTurningPoints",
-      "viewCount": 2,
+      "viewCount": 4,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -172,8 +172,8 @@
       "publishedAt": "2026-12-20T14:18:41.292Z",
       "sourcePoolItem": "How the Great Pyramid Was Built Without Wheels or Iron Tools",
       "pillar": "ancientEngineering",
-      "viewCount": 0,
-      "likeCount": 0,
+      "viewCount": 104,
+      "likeCount": 3,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -218,12 +218,20 @@
       "publishedAt": "2026-12-20T15:25:18.343Z",
       "sourcePoolItem": "Cahokia: The Forgotten City on the Mississippi",
       "pillar": "lostCities",
-      "viewCount": 0,
-      "likeCount": 0,
-      "commentCount": 1,
+      "viewCount": 111,
+      "likeCount": 3,
+      "commentCount": 2,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
       "comments": [
+        {
+          "id": "Ugyf7FdusMXpyoPjCP94AaABAg",
+          "text": "Pig's!",
+          "publishedAt": "2026-12-22T04:06:42Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        },
         {
           "id": "UgwisiFZw8E4zWQARl94AaABAg",
           "text": "What do you think caused the mass exodus from Cahokia?",
@@ -264,8 +272,8 @@
       "publishedAt": "2026-12-20T22:06:03.105Z",
       "sourcePoolItem": "The Race to Build the Transcontinental Railroad",
       "pillar": "modernMarvels",
-      "viewCount": 0,
-      "likeCount": 0,
+      "viewCount": 442,
+      "likeCount": 10,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -274,6 +282,29 @@
           "id": "UgzcObHGhH59o6NSb3t4AaABAg",
           "text": "Would you have trusted the frantic pace of laying three heavy iron rails every single minute?",
           "publishedAt": "2026-12-20T22:06:03Z",
+          "likeCount": 1,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/f84AEq79_o4",
+      "title": "How Shackleton's Endurance Was Found 3,000 Meters Down",
+      "format": "short",
+      "publishedAt": "2026-12-22T01:14:00.820Z",
+      "sourcePoolItem": "The Wreck of the Endurance Found 107 Years Later",
+      "pillar": "expeditionsWrecks",
+      "viewCount": 941,
+      "likeCount": 27,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzpIbxklaQPOHXnxnN4AaABAg",
+          "text": "Would you have trusted Captain Worsley's navigation across the ice floes?",
+          "publishedAt": "2026-12-22T01:14:00Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
