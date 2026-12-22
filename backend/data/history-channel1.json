@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "5 Countries Without a Passport Stamp",
-      "url": "https://youtu.be/CXbrsXZRjpQ",
-      "format": "short",
-      "publishedAt": "2026-08-28T23:29:38.698Z",
-      "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp"
-    },
-    {
       "title": "Loudest Sound Ever Recorded 3000 Miles Away",
       "url": "https://youtu.be/RiXVFgHuWbQ",
       "format": "short",
@@ -9942,6 +9935,190 @@
         },
         {
           "title": "Why the nearest people to Point Nemo live in space",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Tesla Casts a Car Rear Body in One Piece - Part 2",
+      "url": "https://youtu.be/NtFXWq3m6rw",
+      "format": "short",
+      "publishedAt": "2026-12-22T20:10:45.494Z",
+      "sourcePoolItem": "How Tesla Cast a Car's Rear Body in One Piece",
+      "pillar": "howItWorks",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 141417036,
+          "kind": "image",
+          "user": "Votpuske",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Part_of_the_Tesla_frame.jpg",
+          "query": "Giga press",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 141417036,
+          "kind": "image",
+          "user": "Votpuske",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Part_of_the_Tesla_frame.jpg",
+          "query": "Giga press",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 135851,
+          "kind": "video",
+          "user": "messden",
+          "pageUrl": "https://pixabay.com/videos/id-135851/",
+          "query": "industrial robot welding steel car parts",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3522,
+          "kind": "video",
+          "user": "Luiz-Jorge-Artista",
+          "pageUrl": "https://pixabay.com/videos/id-3522/",
+          "query": "industrial robot welding steel car parts",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 205172153,
+          "kind": "video",
+          "user": "Matt Carracino",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Example_of_Hi-Definition_Video_Surveillance_of_a_Factory_Floor.webm",
+          "query": "automated factory",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 41300847,
+          "kind": "video",
+          "user": "rescriptt  rescriptt",
+          "pageUrl": "https://www.pexels.com/video/automated-cheese-production-in-modern-factory-41300847/",
+          "query": "automated factory",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 119900280,
+          "kind": "image",
+          "user": "Paul Sladen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2022-06-29-idra-italy-open-house-giga-press-9000t-john-stokes-sandy-munro.jpg",
+          "query": "machine",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 119900280,
+          "kind": "image",
+          "user": "Paul Sladen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2022-06-29-idra-italy-open-house-giga-press-9000t-john-stokes-sandy-munro.jpg",
+          "query": "machine",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2109202,
+          "kind": "image",
+          "user": "MarPockStudios",
+          "pageUrl": "https://pixabay.com/photos/crucible-foundry-molten-bronze-2109202/",
+          "query": "die casting machine pouring molten aluminum",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6033520,
+          "kind": "video",
+          "user": "Bruno  Tzuc Tun",
+          "pageUrl": "https://www.pexels.com/video/pouring-molten-metal-on-mold-6033520/",
+          "query": "die casting machine pouring molten aluminum",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38842352,
+          "kind": "video",
+          "user": "Sathish Kumar",
+          "pageUrl": "https://www.pexels.com/video/steel-factory-molten-metal-pouring-process-38842352/",
+          "query": "metal casting cooling down factory",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 8393101,
+          "kind": "image",
+          "user": "H005",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Gussmetallschmelze.jpg",
+          "query": "metal casting",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 7264912,
+          "kind": "image",
+          "user": "JoshuaWoroniecki",
+          "pageUrl": "https://pixabay.com/photos/mechanic-garage-shop-repair-truck-7264912/",
+          "query": "automotive workshop engineer inspecting car frame",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18104090,
+          "kind": "video",
+          "user": "utopia 36",
+          "pageUrl": "https://www.pexels.com/video/a-man-working-on-a-car-under-the-hood-18104090/",
+          "query": "automotive workshop engineer inspecting car frame",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 185526422,
+          "kind": "video",
+          "user": "Automotive garage",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Assembly_line.webm",
+          "query": "assembly line",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 185526422,
+          "kind": "video",
+          "user": "Automotive garage",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Assembly_line.webm",
+          "query": "assembly line",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Tesla Casts a Car Rear Body in One Piece - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why 70 Car Parts Were Replaced by One Giant Mold",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Giga Casting Pours an Entire Car Underbody in Seconds",
           "score": 4,
           "notes": [
             "over-30",
