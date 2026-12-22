@@ -10274,6 +10274,155 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Decoding the 2nd-Century BCE Analog Computer from Antikythera",
+      "url": "https://youtu.be/DRWJxlKGPQE",
+      "format": "short",
+      "publishedAt": "2026-12-22T23:42:15.428Z",
+      "sourcePoolItem": "The Antikythera Mechanism: A 2,000-Year-Old Computer",
+      "pillar": "ancientEngineering",
+      "trailerFor": "https://youtu.be/mnKnpTinWRM",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 164647291,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_A_(Front).webp",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182540606,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_B_(Front).webp",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 908,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-908/",
+          "query": "Mediterranean shipwreck",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 908,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-908/",
+          "query": "Mediterranean shipwreck",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 33478705,
+          "kind": "image",
+          "user": "Grb16",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_hologram_1.JPG",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 33478706,
+          "kind": "image",
+          "user": "Grb16",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_hologram_2.JPG",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182540607,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_C_(Front).webp",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 182546867,
+          "kind": "image",
+          "user": "Logg Tandy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_Fragment_D_(Front).webp",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996466,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_detail.jpg",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48996467,
+          "kind": "image",
+          "user": "Moravec",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_-_rekonstruce.jpg",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 33478707,
+          "kind": "image",
+          "user": "Grb16",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_hologram_3.JPG",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 33478707,
+          "kind": "image",
+          "user": "Grb16",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antikythera_hologram_3.JPG",
+          "query": "Antikythera Mechanism",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Decoding the 2nd-Century BCE Analog Computer from Antikythera",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside the 2,000-Year-Old Bronze Computer Found in a Wreck",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 30 Bronze Gears Powered the Antikythera Mechanism",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
