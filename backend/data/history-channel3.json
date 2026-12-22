@@ -7,7 +7,8 @@
     "The Clock That Solved the Longitude Problem",
     "How the Great Pyramid Was Built Without Wheels or Iron Tools",
     "Cahokia: The Forgotten City on the Mississippi",
-    "The Race to Build the Transcontinental Railroad"
+    "The Race to Build the Transcontinental Railroad",
+    "The Wreck of the Endurance Found 107 Years Later"
   ],
   "videos": [
     {
@@ -8402,6 +8403,172 @@
         },
         {
           "title": "The 1869 Nevada Desert Railroad Construction Record",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Shackleton's Endurance Was Found 3,000 Meters Down",
+      "url": "https://youtu.be/f84AEq79_o4",
+      "format": "short",
+      "publishedAt": "2026-12-22T01:14:00.820Z",
+      "sourcePoolItem": "The Wreck of the Endurance Found 107 Years Later",
+      "pillar": "expeditionsWrecks",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 38861,
+          "kind": "video",
+          "user": "mdherren",
+          "pageUrl": "https://pixabay.com/videos/id-38861/",
+          "query": "Endurance shipwreck the ocean floor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 38861,
+          "kind": "video",
+          "user": "mdherren",
+          "pageUrl": "https://pixabay.com/videos/id-38861/",
+          "query": "Endurance shipwreck the ocean floor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 53906,
+          "kind": "video",
+          "user": "spalla67",
+          "pageUrl": "https://pixabay.com/videos/id-53906/",
+          "query": "Endurance ship trapped Antarctic ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 53906,
+          "kind": "video",
+          "user": "spalla67",
+          "pageUrl": "https://pixabay.com/videos/id-53906/",
+          "query": "Endurance ship trapped Antarctic ice",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 71429938,
+          "kind": "video",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:GreenlandReel_Icebergs_2160APR.webm",
+          "query": "iceberg",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 10611649,
+          "kind": "image",
+          "user": "gulopes",
+          "pageUrl": "https://pixabay.com/photos/nature-landscape-water-snow-10611649/",
+          "query": "iceberg",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 482690,
+          "kind": "image",
+          "user": "girlart39",
+          "pageUrl": "https://pixabay.com/photos/mountains-antarctica-ice-ice-bergs-482690/",
+          "query": "Antarctic landscape vast snow and ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7758193,
+          "kind": "image",
+          "user": "Angelotti_Creative",
+          "pageUrl": "https://pixabay.com/photos/ice-winter-lake-erie-snow-sky-7758193/",
+          "query": "Antarctic landscape vast snow and ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 79358,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/antarctica-ship-coast-guard-cutter-79358/",
+          "query": "icebreaker vessel cutting through polar water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 79358,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/antarctica-ship-coast-guard-cutter-79358/",
+          "query": "icebreaker vessel cutting through polar water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 176024,
+          "kind": "video",
+          "user": "Mabelle-Elise",
+          "pageUrl": "https://pixabay.com/videos/id-176024/",
+          "query": "vintage magnetic compass chart table",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5812294,
+          "kind": "image",
+          "user": "nadild08",
+          "pageUrl": "https://pixabay.com/photos/compass-navigation-direction-5812294/",
+          "query": "vintage magnetic compass chart table",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 115956542,
+          "kind": "image",
+          "user": "Endurance22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:END_22_EPK_WRECK_STILL_IMAGES-4-Credit_Falklands_Maritime_Heritage_Trust_and_National_Geographic_Caption_-_The_stern_of_the_Endurance_with_the_name_and_emblematic_polestar.jpg",
+          "query": "Endurance stern",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 115956542,
+          "kind": "image",
+          "user": "Endurance22",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:END_22_EPK_WRECK_STILL_IMAGES-4-Credit_Falklands_Maritime_Heritage_Trust_and_National_Geographic_Caption_-_The_stern_of_the_Endurance_with_the_name_and_emblematic_polestar.jpg",
+          "query": "Endurance stern",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Shackleton's Endurance Was Found 3,000 Meters Down",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 2022 Discovery of Shackleton's Lost Ship Endurance",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Finding the Wreck of the Endurance 107 Years Later",
           "score": 6,
           "notes": [
             "over-30",
