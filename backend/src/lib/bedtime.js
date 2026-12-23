@@ -24,6 +24,124 @@ export const pilot = {
 const people = ['bella', 'pip', 'dot'];
 const places = ['bedroom', 'night', 'playroom', 'park', 'snow', 'beach', 'kitchen'];
 const props = ['none', 'book', 'star', 'heart', 'block', 'duck', 'ball', 'cup', 'umbrella', 'shoe', 'apple', 'carrot', 'present', 'balloon'];
+const moods = ['happy', 'sleepy', 'surprised'];
+const STORY_ATTEMPTS = 4;
+
+const placeSynonyms = {
+  'bed room': 'bedroom', 'bed-room': 'bedroom',
+  nighttime: 'night', 'night time': 'night', 'night-time': 'night', 'night sky': 'night',
+  'play room': 'playroom', 'play-room': 'playroom',
+  playground: 'park', snowy: 'snow'
+};
+const propSynonyms = {
+  nothing: 'none', empty: 'none', 'n/a': 'none',
+  storybook: 'book', 'story book': 'book', books: 'book',
+  stars: 'star', hearts: 'heart', blocks: 'block',
+  ducks: 'duck', 'rubber duck': 'duck', balls: 'ball', cups: 'cup',
+  umbrellas: 'umbrella', shoes: 'shoe', apples: 'apple', carrots: 'carrot',
+  gift: 'present', gifts: 'present', presents: 'present', balloons: 'balloon'
+};
+const moodSynonyms = {
+  cheerful: 'happy', glad: 'happy', calm: 'happy', content: 'happy',
+  tired: 'sleepy', drowsy: 'sleepy', asleep: 'sleepy',
+  surprise: 'surprised', amazed: 'surprised'
+};
+const castSynonyms = {
+  bunny: 'bella', rabbit: 'bella', 'bella the bunny': 'bella',
+  child: 'pip', 'pip the child': 'pip',
+  dinosaur: 'dot', dino: 'dot', 'dot the dinosaur': 'dot'
+};
+
+const token = (value) => (typeof value === 'string' ? value.replace(/\s+/g, ' ').trim().toLowerCase() : '');
+const escapeRe = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const shown = (value) => {
+  if (value === undefined) return 'undefined';
+  try {
+    const text = JSON.stringify(value);
+    return text === undefined ? String(value) : text;
+  } catch {
+    return String(value);
+  }
+};
+
+function illustrationError(index, field, value, allowed) {
+  return Error(`Invalid bedtime illustration in scene ${index + 1}: ${field} ${shown(value)} is not allowed (allowed: ${allowed})`);
+}
+
+function matchAllowed(raw, allowed, synonyms) {
+  if (!raw) return '';
+  if (allowed.includes(raw)) return raw;
+  if (synonyms[raw]) return synonyms[raw];
+  const hits = [];
+  for (const code of allowed) {
+    if (code !== 'none' && new RegExp(`\\b${escapeRe(code)}\\b`).test(raw) && !hits.includes(code)) hits.push(code);
+  }
+  for (const [alias, code] of Object.entries(synonyms)) {
+    if (alias.includes(' ') && raw.includes(alias) && !hits.includes(code)) hits.push(code);
+  }
+  return hits.length === 1 ? hits[0] : raw;
+}
+
+function normalizeWho(value) {
+  if (value && typeof value === 'object') return normalizeWho(value.who ?? value.name);
+  const raw = token(value);
+  if (!raw) return '';
+  if (people.includes(raw)) return raw;
+  if (castSynonyms[raw]) return castSynonyms[raw];
+  const found = [];
+  for (const who of people) {
+    if (new RegExp(`\\b${who}\\b`).test(raw) && !found.includes(who)) found.push(who);
+  }
+  for (const [alias, who] of Object.entries(castSynonyms)) {
+    if (new RegExp(`\\b${escapeRe(alias)}\\b`).test(raw) && !found.includes(who)) found.push(who);
+  }
+  return found.length === 1 ? found[0] : raw;
+}
+
+function extractPeople(raw) {
+  const found = [];
+  const names = [...people, ...Object.keys(castSynonyms)].sort((a, b) => b.length - a.length);
+  const re = new RegExp(`\\b(?:${names.map(escapeRe).join('|')})\\b`, 'g');
+  let match;
+  while ((match = re.exec(raw))) {
+    const who = people.includes(match[0]) ? match[0] : castSynonyms[match[0]];
+    if (who && !found.includes(who)) found.push(who);
+  }
+  return found;
+}
+
+function normalizeCast(cast) {
+  const unique = (names) => names.filter((who, i) => who && names.indexOf(who) === i);
+  if (Array.isArray(cast)) {
+    return unique(cast.flatMap((item) => {
+      if (typeof item === 'string') return normalizeCast(item);
+      const who = normalizeWho(item);
+      return who ? [who] : [];
+    }));
+  }
+  if (cast && typeof cast === 'object') return normalizeCast([cast]);
+  const raw = token(cast);
+  if (!raw) return [];
+  const parts = raw.split(/\s*(?:,|&|\/|\band\b)\s*/).filter(Boolean);
+  if (parts.length > 1) return unique(parts.map(normalizeWho).filter(Boolean));
+  const extracted = extractPeople(raw);
+  return extracted.length ? extracted : unique([normalizeWho(raw)].filter(Boolean));
+}
+
+function normalizePlace(place) {
+  return matchAllowed(token(place), places, placeSynonyms);
+}
+
+function normalizeProp(prop) {
+  if (prop == null || prop === '') return 'none';
+  const matched = matchAllowed(token(prop), props, propSynonyms);
+  return props.includes(matched) ? matched : 'none';
+}
+
+function normalizeMood(mood) {
+  if (mood == null || mood === '') return 'happy';
+  return matchAllowed(token(mood), moods, moodSynonyms);
+}
 
 export function readStory(draft, long) {
   const scenes = draft?.scenes;
@@ -38,17 +156,27 @@ export function readStory(draft, long) {
     throw Error('Incomplete bedtime storyboard');
   }
   const lines = new Set();
-  const normalized = scenes.map(({ narration, place, cast, prop, mood }, index) => {
+  const normalized = scenes.map((scene, index) => {
+    if (!scene || typeof scene !== 'object') {
+      throw illustrationError(index, 'scene', scene, 'object with narration, place, cast, prop, mood');
+    }
+    let { narration, place, cast, prop, mood } = scene;
     narration = clean(narration);
     if (!narration || lines.has(narration.toLowerCase())) throw Error('Empty or repeated scene');
     lines.add(narration.toLowerCase());
-    if (
-      !places.includes(place) || !props.includes(prop) || !Array.isArray(cast) ||
-      cast.length < 1 || cast.length > 2 || cast.some((who) => !people.includes(who)) ||
-      !['happy', 'sleepy', 'surprised'].includes(mood)
-    ) {
-      throw Error('Invalid bedtime illustration');
+    const rawPlace = place;
+    const rawCast = cast;
+    const rawMood = mood;
+    place = normalizePlace(place);
+    prop = normalizeProp(prop);
+    cast = normalizeCast(cast);
+    mood = normalizeMood(mood);
+    if (!places.includes(place)) throw illustrationError(index, 'place', rawPlace, places.join(', '));
+    if (!props.includes(prop)) throw illustrationError(index, 'prop', prop, props.join(', '));
+    if (cast.length < 1 || cast.length > 2 || cast.some((who) => !people.includes(who))) {
+      throw illustrationError(index, 'cast', rawCast, '1-2 of bella, pip, dot');
     }
+    if (!moods.includes(mood)) throw illustrationError(index, 'mood', rawMood, moods.join(', '));
     const ending = index === scenes.length - 1;
     return {
       narration,
@@ -80,12 +208,13 @@ Start in a quiet, concrete moment. Give one friend a small wish. Let the friend 
 Only use Bella the white bunny (bella), Pip the child (pip), and Dot the little green dinosaur (dot). Keep the lead consistent. Vary the pictures to follow the action. Use these exact codes. Places: ${places.join(', ')}. Props: ${props.join(', ')}. Moods: happy, surprised, sleepy. Use bedroom or night for the final scene.
 Return one JSON object with title (a distinctive story name under 65 characters, without a channel or series suffix), summary (one specific sentence about the plot), thumbnail (2–3 words), scenes (array). Each scene looks like {"narration":"spoken text only","place":"bedroom","cast":["bella"],"prop":"book","mood":"happy"}. Use one or two cast members per scene.`;
   let feedback = '';
-  for (let attempt = 0; attempt < 2; attempt++) {
+  for (let attempt = 0; attempt < STORY_ATTEMPTS; attempt++) {
     const draft = await complete(prompt + feedback, { maxTokens: long ? 8800 : 2800, mock: () => (long ? mockLong() : pilot) });
     try {
       return readStory(draft, long);
     } catch (error) {
-      if (attempt) throw error;
+      console.warn(`[bedtime] draft ${attempt + 1}/${STORY_ATTEMPTS} rejected: ${error.message}`);
+      if (attempt === STORY_ATTEMPTS - 1) throw error;
       feedback = '\nRewrite the full story. Correct this validation error: ' + error.message;
     }
   }
