@@ -1,32 +1,6 @@
 {
-  "fetchedAt": "2026-12-22T13:14:26.613Z",
+  "fetchedAt": "2026-12-23T12:55:01.394Z",
   "videos": [
-    {
-      "url": "https://youtu.be/CXbrsXZRjpQ",
-      "title": "5 Countries Without a Passport Stamp",
-      "format": "short",
-      "publishedAt": "2026-08-28T23:29:38.698Z",
-      "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
-      "pillar": null,
-      "viewCount": 78,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/RiXVFgHuWbQ",
-      "title": "Loudest Sound Ever Recorded 3000 Miles Away",
-      "format": "short",
-      "publishedAt": "2026-08-29T17:37:56.833Z",
-      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "pillar": null,
-      "viewCount": 1052,
-      "likeCount": 10,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/vfOlHOv6K1M",
       "title": "A 400-Foot Underwater Wonder That Can Be Seen from Space",
@@ -248,7 +222,7 @@
       "publishedAt": "2026-09-03T23:54:50.142Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
       "pillar": null,
-      "viewCount": 1191,
+      "viewCount": 1193,
       "likeCount": 14,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -1102,7 +1076,7 @@
       "publishedAt": "2026-10-08T01:41:01.415Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 42,
+      "viewCount": 43,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2047,7 +2021,7 @@
       "publishedAt": "2026-11-28T20:36:39.242Z",
       "sourcePoolItem": "The Train Route With No Roads for 1,700 Miles",
       "pillar": null,
-      "viewCount": 145,
+      "viewCount": 147,
       "likeCount": 5,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2317,7 +2291,7 @@
       "publishedAt": "2026-12-10T04:55:08.066Z",
       "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
       "pillar": null,
-      "viewCount": 27,
+      "viewCount": 28,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2424,8 +2398,8 @@
       "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 7,
+      "viewsAt7dFetchedAt": "2026-12-23T12:55:01.394Z"
     },
     {
       "url": "https://youtu.be/yCIPHCdjtE8",
@@ -2437,8 +2411,8 @@
       "viewCount": 6,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 6,
+      "viewsAt7dFetchedAt": "2026-12-23T12:55:01.394Z"
     },
     {
       "url": "https://youtu.be/aPQul25JDKc",
@@ -2450,8 +2424,8 @@
       "viewCount": 6,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 6,
+      "viewsAt7dFetchedAt": "2026-12-23T12:55:01.394Z"
     },
     {
       "url": "https://youtu.be/K5xFQ_NC1O4",
@@ -2551,7 +2525,7 @@
       "publishedAt": "2026-12-18T13:03:50.973Z",
       "sourcePoolItem": "What Would Happen to a Person at the Bottom of the Mariana Trench",
       "pillar": "whatIfBody",
-      "viewCount": 4,
+      "viewCount": 5,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2577,7 +2551,7 @@
       "publishedAt": "2026-12-18T17:17:09.564Z",
       "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
       "pillar": "tinyPlaces",
-      "viewCount": 15,
+      "viewCount": 17,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2616,7 +2590,7 @@
       "publishedAt": "2026-12-18T21:18:07.804Z",
       "sourcePoolItem": "The Animal That Survived the Vacuum of Space",
       "pillar": "animalsSpace",
-      "viewCount": 3,
+      "viewCount": 4,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2724,7 +2698,7 @@
       "publishedAt": "2026-12-20T15:52:39.358Z",
       "sourcePoolItem": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
       "pillar": "howItWorks",
-      "viewCount": 18,
+      "viewCount": 24,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2747,7 +2721,7 @@
       "publishedAt": "2026-12-20T18:06:36.187Z",
       "sourcePoolItem": "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
       "pillar": "tinyPlaces",
-      "viewCount": 14,
+      "viewCount": 15,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2793,7 +2767,7 @@
       "publishedAt": "2026-12-21T21:56:57.337Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
       "pillar": "tinyPlaces",
-      "viewCount": 0,
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2839,7 +2813,7 @@
       "publishedAt": "2026-12-22T02:59:40.694Z",
       "sourcePoolItem": "At Point Nemo the Nearest People Are Often Astronauts Overhead",
       "pillar": "extremeNature",
-      "viewCount": 0,
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2849,6 +2823,52 @@
           "id": "Ugx_xGCqD1fchcksJKN4AaABAg",
           "text": "Would you ever want to visit the most isolated spot on the planet?",
           "publishedAt": "2026-12-22T02:59:40Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/NtFXWq3m6rw",
+      "title": "How Tesla Casts a Car Rear Body in One Piece - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-22T20:10:45.494Z",
+      "sourcePoolItem": "How Tesla Cast a Car's Rear Body in One Piece",
+      "pillar": "howItWorks",
+      "viewCount": 10,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzrN8TnisZMEZJEfFx4AaABAg",
+          "text": "Would you buy a car with a one-piece frame if a fender bender meant replacing the whole cast?",
+          "publishedAt": "2026-12-22T20:10:45Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/vSF2dUJH824",
+      "title": "Why 400 Polish pine trees all bend north - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-23T01:54:07.906Z",
+      "sourcePoolItem": "The Forest Where Every Tree Grows Sideways",
+      "pillar": "extremeNature",
+      "viewCount": 1,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgxowddGDpWvYxJe4sh4AaABAg",
+          "text": "Would you use bent timber to build a ship?",
+          "publishedAt": "2026-12-23T01:54:07Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false

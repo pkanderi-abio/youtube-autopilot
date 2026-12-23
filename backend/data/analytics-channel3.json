@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T13:14:31.858Z",
+  "fetchedAt": "2026-12-23T12:55:06.116Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -8,7 +8,7 @@
       "publishedAt": "2026-12-17T00:50:13.361Z",
       "sourcePoolItem": "How Roman Concrete Repairs Its Own Cracks",
       "pillar": "ancientEngineering",
-      "viewCount": 223,
+      "viewCount": 224,
       "likeCount": 10,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -172,7 +172,7 @@
       "publishedAt": "2026-12-20T14:18:41.292Z",
       "sourcePoolItem": "How the Great Pyramid Was Built Without Wheels or Iron Tools",
       "pillar": "ancientEngineering",
-      "viewCount": 104,
+      "viewCount": 114,
       "likeCount": 3,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -218,7 +218,7 @@
       "publishedAt": "2026-12-20T15:25:18.343Z",
       "sourcePoolItem": "Cahokia: The Forgotten City on the Mississippi",
       "pillar": "lostCities",
-      "viewCount": 111,
+      "viewCount": 115,
       "likeCount": 3,
       "commentCount": 2,
       "viewsAt7d": null,
@@ -272,7 +272,7 @@
       "publishedAt": "2026-12-20T22:06:03.105Z",
       "sourcePoolItem": "The Race to Build the Transcontinental Railroad",
       "pillar": "modernMarvels",
-      "viewCount": 442,
+      "viewCount": 455,
       "likeCount": 10,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -295,8 +295,8 @@
       "publishedAt": "2026-12-22T01:14:00.820Z",
       "sourcePoolItem": "The Wreck of the Endurance Found 107 Years Later",
       "pillar": "expeditionsWrecks",
-      "viewCount": 941,
-      "likeCount": 27,
+      "viewCount": 1054,
+      "likeCount": 28,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -307,6 +307,52 @@
           "publishedAt": "2026-12-22T01:14:00Z",
           "likeCount": 0,
           "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/mnKnpTinWRM",
+      "title": "Inside the 45-Meter Deep Mediterranean Wreck That Hid an Ancient Computer",
+      "format": "long",
+      "publishedAt": "2026-12-22T21:34:27.010Z",
+      "sourcePoolItem": "The Antikythera Mechanism: A 2,000-Year-Old Computer",
+      "pillar": "ancientEngineering",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzZcqm5R8FEeoMCx6d4AaABAg",
+          "text": "What other advanced ancient technologies might still be lost at the bottom of the Mediterranean?",
+          "publishedAt": "2026-12-22T21:34:26Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/DRWJxlKGPQE",
+      "title": "Decoding the 2nd-Century BCE Analog Computer from Antikythera",
+      "format": "short",
+      "publishedAt": "2026-12-22T23:42:15.428Z",
+      "sourcePoolItem": "The Antikythera Mechanism: A 2,000-Year-Old Computer",
+      "pillar": "ancientEngineering",
+      "viewCount": 191,
+      "likeCount": 8,
+      "commentCount": 2,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugz6ehSmMNDxRhh_l3x4AaABAg",
+          "text": "Who do you think engineered a device this complex in the second century BCE?",
+          "publishedAt": "2026-12-22T23:42:15Z",
+          "likeCount": 0,
+          "replyCount": 1,
           "ownerReplied": false
         }
       ]
