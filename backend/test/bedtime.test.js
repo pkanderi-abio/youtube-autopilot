@@ -36,6 +36,21 @@ test('bedtime validator retries an invalid draft and blocks repeated scenes or p
   assert.throws(() => readStory(pilot, true), /storyboard/);
 });
 
+test('bedtime storyboard fixes a stray picture code but sends back one that ignores the codes', () => {
+  const scenes = pilot.scenes.map((s) => ({ ...s }));
+  // The Dec 22 premise "a tired ball" put the ball in the cast; names came capitalized.
+  scenes[3] = { ...scenes[3], cast: ['Bella', 'ball'], prop: 'none', mood: 'Sleepy' };
+  scenes[5] = { ...scenes[5], cast: 'Pip and Dot the dinosaur' };
+  const story = readStory({ ...pilot, scenes }, false);
+  assert.deepEqual(story.scenes[3].cartoon.cast.map((m) => m.who), ['bella']);
+  assert.equal(story.scenes[3].cartoon.cast[0].mood, 'sleepy');
+  assert.equal(story.scenes[3].cartoon.prop, 'ball');
+  assert.deepEqual(story.scenes[5].cartoon.cast.map((m) => m.who), ['pip', 'dot']);
+
+  const loose = scenes.map((s) => ({ ...s, place: 'forest', cast: ['moon'] }));
+  assert.throws(() => readStory({ ...pilot, scenes: loose }, false), /Invalid bedtime illustration in 10 of 10 scenes: scene 1 cast "moon", place "forest"/);
+});
+
 test('bedtime cartoonSvg adds moonlit wash', () => {
   const spec = normalizeCartoon(pilot.scenes[0].cartoon);
   spec.bedtime = true;

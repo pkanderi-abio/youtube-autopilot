@@ -25,6 +25,60 @@ const people = ['bella', 'pip', 'dot'];
 const places = ['bedroom', 'night', 'playroom', 'park', 'snow', 'beach', 'kitchen'];
 const props = ['none', 'book', 'star', 'heart', 'block', 'duck', 'ball', 'cup', 'umbrella', 'shoe', 'apple', 'carrot', 'present', 'balloon'];
 
+const moods = ['happy', 'sleepy', 'surprised'];
+const code = (value) => String(value ?? '').toLowerCase().replace(/\s+/g, ' ').trim();
+
+// "Bella", "Bella the bunny" or {"who":"bella"} all mean bella.
+function castCode(member) {
+  const text = code(member?.who ?? member);
+  return people.find((who) => text === who || new RegExp(`^${who}\\b`).test(text)) || '';
+}
+
+// Checks one scene's picture codes. The model sometimes casts an object from
+// the premise ("a tired ball"), capitalizes a name, or sends cast as a string.
+// Those are fixed here and listed in notes; nothing is guessed beyond the
+// previous scene or a plain default.
+function readPicture(scene, previous) {
+  const notes = [];
+  const raw = Array.isArray(scene?.cast) ? scene.cast
+    : typeof scene?.cast === 'string' ? scene.cast.split(/,|&|\band\b/i) : [];
+  const cast = [];
+  const objects = [];
+  for (const member of raw) {
+    const who = castCode(member);
+    if (who && !cast.includes(who)) cast.push(who);
+    else if (!who && code(member)) objects.push(code(member?.who ?? member));
+  }
+  if (objects.length) notes.push(`cast "${objects.join('", "')}"`);
+  if (cast.length > 2) {
+    notes.push('cast over two');
+    cast.length = 2;
+  }
+  if (!cast.length) {
+    if (!objects.length) notes.push('no cast');
+    cast.push(...(previous?.cast || ['bella']));
+  }
+  let prop = code(scene?.prop) || 'none';
+  if (!props.includes(prop)) {
+    notes.push(`prop "${prop}"`);
+    prop = 'none';
+  }
+  // A cast object that is a known prop is drawn as the prop.
+  const asProp = objects.find((name) => props.includes(name));
+  if (prop === 'none' && asProp) prop = asProp;
+  let place = code(scene?.place);
+  if (!places.includes(place)) {
+    notes.push(`place "${place}"`);
+    place = previous?.place || 'bedroom';
+  }
+  let mood = code(scene?.mood);
+  if (!moods.includes(mood)) {
+    notes.push(`mood "${mood}"`);
+    mood = previous?.mood || 'happy';
+  }
+  return { place, cast, prop, mood, notes };
+}
+
 export function readStory(draft, long) {
   const scenes = draft?.scenes;
   const clean = (s) => (typeof s === 'string' ? s.replace(/\s+/g, ' ').trim() : '');
@@ -38,17 +92,15 @@ export function readStory(draft, long) {
     throw Error('Incomplete bedtime storyboard');
   }
   const lines = new Set();
-  const normalized = scenes.map(({ narration, place, cast, prop, mood }, index) => {
-    narration = clean(narration);
+  const repairs = [];
+  let previous = null;
+  const normalized = scenes.map((scene, index) => {
+    let narration = clean(scene?.narration);
     if (!narration || lines.has(narration.toLowerCase())) throw Error('Empty or repeated scene');
     lines.add(narration.toLowerCase());
-    if (
-      !places.includes(place) || !props.includes(prop) || !Array.isArray(cast) ||
-      cast.length < 1 || cast.length > 2 || cast.some((who) => !people.includes(who)) ||
-      !['happy', 'sleepy', 'surprised'].includes(mood)
-    ) {
-      throw Error('Invalid bedtime illustration');
-    }
+    const { place, cast, prop, mood, notes } = readPicture(scene, previous);
+    if (notes.length) repairs.push(`scene ${index + 1} ${notes.join(', ')}`);
+    previous = { place, cast, mood };
     const ending = index === scenes.length - 1;
     return {
       narration,
@@ -63,6 +115,12 @@ export function readStory(draft, long) {
       }
     };
   });
+  // A stray code is drawn with a safe stand-in (cartoon.js does the same), but
+  // a storyboard that ignored the codes is sent back with the details.
+  if (repairs.length > Math.floor(scenes.length / 3)) {
+    throw Error(`Invalid bedtime illustration in ${repairs.length} of ${scenes.length} scenes: ${repairs.slice(0, 4).join('; ')}`);
+  }
+  if (repairs.length) console.warn(`[bedtime] fixed picture codes: ${repairs.join('; ')}`);
   const narration = normalized.map((s) => s.narration).join(' ');
   const words = narration.split(/\s+/).length;
   if (words < (long ? 300 : 55) || words > (long ? 920 : 135)) throw Error('Story length outside target');
