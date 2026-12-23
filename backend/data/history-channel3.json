@@ -9,7 +9,8 @@
     "Cahokia: The Forgotten City on the Mississippi",
     "The Race to Build the Transcontinental Railroad",
     "The Wreck of the Endurance Found 107 Years Later",
-    "The Antikythera Mechanism: A 2,000-Year-Old Computer"
+    "The Antikythera Mechanism: A 2,000-Year-Old Computer",
+    "The Great Stink: How London Got Its Sewers"
   ],
   "videos": [
     {
@@ -10415,6 +10416,181 @@
         },
         {
           "title": "How 30 Bronze Gears Powered the Antikythera Mechanism",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 1858's Great Stink Forced London to Build 80 Miles of Sewers",
+      "url": "https://youtu.be/IxkfLSVNAQ8",
+      "format": "short",
+      "publishedAt": "2026-12-23T23:41:26.608Z",
+      "sourcePoolItem": "The Great Stink: How London Got Its Sewers",
+      "pillar": "inventionsTurningPoints",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 143647470,
+          "kind": "image",
+          "user": "Peter Trimming",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Approaching_the_Endgame_-_geograph.org.uk_-_6086884.jpg",
+          "query": "Palace of Westminster",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 158690521,
+          "kind": "image",
+          "user": "Illustrated London News",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Big_Ben_(first_version)_1856.png",
+          "query": "Palace of Westminster",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 7705265,
+          "kind": "image",
+          "user": "Photowrld",
+          "pageUrl": "https://pixabay.com/photos/street-lights-bridge-london-7705265/",
+          "query": "River Thames thick gray brown waters",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28701344,
+          "kind": "video",
+          "user": "Sarah O'Shea",
+          "pageUrl": "https://www.pexels.com/video/big-ben-and-westminster-bridge-bustling-scene-28701344/",
+          "query": "Palace Westminster empty wooden benches Victorian",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28701344,
+          "kind": "video",
+          "user": "Sarah O'Shea",
+          "pageUrl": "https://www.pexels.com/video/big-ben-and-westminster-bridge-bustling-scene-28701344/",
+          "query": "Palace Westminster empty wooden benches Victorian",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 15345778,
+          "kind": "image",
+          "user": "Lock & Whitfield",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Bazalgette_by_Lock_%26_Whitfield_-_Original.jpg",
+          "query": "Joseph Bazalgette",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 15345778,
+          "kind": "image",
+          "user": "Lock & Whitfield",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Bazalgette_by_Lock_%26_Whitfield_-_Original.jpg",
+          "query": "Joseph Bazalgette",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 10149235,
+          "kind": "image",
+          "user": "currens",
+          "pageUrl": "https://pixabay.com/photos/architecture-perspective-the-shade-10149235/",
+          "query": "London sewer system enormous circular subterranean",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6789903,
+          "kind": "image",
+          "user": "fietzfotos",
+          "pageUrl": "https://pixabay.com/photos/sewer-cover-manhole-landsberg-6789903/",
+          "query": "London sewer system enormous circular subterranean",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10149235,
+          "kind": "image",
+          "user": "currens",
+          "pageUrl": "https://pixabay.com/photos/architecture-perspective-the-shade-10149235/",
+          "query": "London sewer system enormous circular subterranean",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10149235,
+          "kind": "image",
+          "user": "currens",
+          "pageUrl": "https://pixabay.com/photos/architecture-perspective-the-shade-10149235/",
+          "query": "London sewer system enormous circular subterranean",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9828211,
+          "kind": "image",
+          "user": "Sonya Livshits",
+          "pageUrl": "https://www.pexels.com/photo/view-of-a-street-at-dawn-9828211/",
+          "query": "London streets dawn covered thick yellow",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 29162,
+          "kind": "video",
+          "user": "NewMediaAtelier",
+          "pageUrl": "https://pixabay.com/videos/id-29162/",
+          "query": "London streets dawn covered thick yellow",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 156677604,
+          "kind": "image",
+          "user": "Winniepix",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Walkway_to_the_Thames_Clipper_with_the_Millennium_Dome_in_the_background_(49635834187).jpg",
+          "query": "River Thames",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 156677604,
+          "kind": "image",
+          "user": "Winniepix",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Walkway_to_the_Thames_Clipper_with_the_Millennium_Dome_in_the_background_(49635834187).jpg",
+          "query": "River Thames",
+          "license": "CC BY 2.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 1858's Great Stink Forced London to Build 80 Miles of Sewers",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why 2 Million Londoners Turned the Thames Into an Open Cesspool",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "When a 16-Day Stench Forced Parliament to Fund London's Sewers",
           "score": 6,
           "notes": [
             "over-30",
