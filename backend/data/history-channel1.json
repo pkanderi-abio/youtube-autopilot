@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "90-Mile Border: The World's Shortest International Boundary",
-      "url": "https://youtu.be/_g783tOKHEE",
-      "format": "short",
-      "publishedAt": "2026-08-30T18:03:03.666Z",
-      "sourcePoolItem": "You Can Almost Walk From Alaska to Russia"
-    },
-    {
       "title": "Sweden's 24,000 Islands",
       "url": "https://youtu.be/V2fmIigZe-4",
       "format": "short",
@@ -10404,6 +10397,875 @@
           "score": 4,
           "notes": [
             "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inside Tuvalu's 15-Foot Atoll Facing the Pacific Ocean",
+      "url": "https://youtu.be/M-QIgFbvG10",
+      "format": "long",
+      "publishedAt": "2026-12-23T22:08:59.904Z",
+      "sourcePoolItem": "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
+      "pillar": "tinyPlaces",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 3021072,
+          "kind": "image",
+          "user": "Julius_Silver",
+          "pageUrl": "https://pixabay.com/photos/polynesia-french-polynesia-tahiti-3021072/",
+          "query": "Tuvalu atoll highest point elevation marker",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2349401,
+          "kind": "image",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/photos/lagoon-dugout-canoe-paddling-canoe-2349401/",
+          "query": "Tuvalu atoll highest point elevation marker",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3021072,
+          "kind": "image",
+          "user": "Julius_Silver",
+          "pageUrl": "https://pixabay.com/photos/polynesia-french-polynesia-tahiti-3021072/",
+          "query": "Tuvalu atoll highest point elevation marker",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3021072,
+          "kind": "image",
+          "user": "Julius_Silver",
+          "pageUrl": "https://pixabay.com/photos/polynesia-french-polynesia-tahiti-3021072/",
+          "query": "Tuvalu atoll highest point elevation marker",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 348759,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-348759/",
+          "query": "Tuvalu atoll narrow tropical ridge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 348759,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-348759/",
+          "query": "Tuvalu atoll narrow tropical ridge",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 179628878,
+          "kind": "image",
+          "user": "NASA Earth Observatory image by Wanmei Liang, using Landsat data from the U.S. G",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Funafuti_Atoll,_Tuvalu_(153047_-_funafuti_oli_20230928_lrg).jpg",
+          "query": "Tuvalu atoll",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 179628878,
+          "kind": "image",
+          "user": "NASA Earth Observatory image by Wanmei Liang, using Landsat data from the U.S. G",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Funafuti_Atoll,_Tuvalu_(153047_-_funafuti_oli_20230928_lrg).jpg",
+          "query": "Tuvalu atoll",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 179628878,
+          "kind": "image",
+          "user": "NASA Earth Observatory image by Wanmei Liang, using Landsat data from the U.S. G",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Funafuti_Atoll,_Tuvalu_(153047_-_funafuti_oli_20230928_lrg).jpg",
+          "query": "Tuvalu atoll",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1696275,
+          "kind": "image",
+          "user": "tandocjared",
+          "pageUrl": "https://pixabay.com/photos/corals-sea-ecosystem-reef-1696275/",
+          "query": "Tuvalu atoll porous coral structure",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7882110,
+          "kind": "image",
+          "user": "xiSerge",
+          "pageUrl": "https://pixabay.com/photos/lagoon-ocean-sea-coastline-atoll-7882110/",
+          "query": "Tuvalu atoll porous coral structure",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1821307,
+          "kind": "image",
+          "user": "LeoNeoBoy",
+          "pageUrl": "https://pixabay.com/photos/coral-sea-ancient-branch-1821307/",
+          "query": "Tuvalu atoll porous coral structure",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 232594,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-232594/",
+          "query": "Tuvalu atoll shallow lagoon surface",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 210804,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-210804/",
+          "query": "Tuvalu atoll shallow lagoon surface",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 232594,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-232594/",
+          "query": "Tuvalu atoll shallow lagoon surface",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32192415,
+          "kind": "video",
+          "user": "Emrul Kausar Emon",
+          "pageUrl": "https://www.pexels.com/video/stunning-aerial-view-of-maldives-atolls-32192415/",
+          "query": "Tuvalu atoll populated narrow strip",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32192415,
+          "kind": "video",
+          "user": "Emrul Kausar Emon",
+          "pageUrl": "https://www.pexels.com/video/stunning-aerial-view-of-maldives-atolls-32192415/",
+          "query": "Tuvalu atoll populated narrow strip",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32192415,
+          "kind": "video",
+          "user": "Emrul Kausar Emon",
+          "pageUrl": "https://www.pexels.com/video/stunning-aerial-view-of-maldives-atolls-32192415/",
+          "query": "Tuvalu atoll populated narrow strip",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2058221,
+          "kind": "image",
+          "user": "Peggy_Marco",
+          "pageUrl": "https://pixabay.com/photos/maldives-island-blue-water-2058221/",
+          "query": "Tuvalu atoll coastline rising sea levels",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4354115,
+          "kind": "image",
+          "user": "JonnyBelvedere",
+          "pageUrl": "https://pixabay.com/photos/maldives-atoll-from-above-seascape-4354115/",
+          "query": "Tuvalu atoll coastline rising sea levels",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18885701,
+          "kind": "image",
+          "user": "志斌 陈",
+          "pageUrl": "https://www.pexels.com/photo/aerial-view-of-arrak-campus-on-majuro-atoll-marshall-islands-18885701/",
+          "query": "Tuvalu atoll coastline rising sea levels",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2058221,
+          "kind": "image",
+          "user": "Peggy_Marco",
+          "pageUrl": "https://pixabay.com/photos/maldives-island-blue-water-2058221/",
+          "query": "Tuvalu atoll coastline rising sea levels",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1514523,
+          "kind": "image",
+          "user": "Stefan Lins",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_atoll_beach.jpg",
+          "query": "Tuvalu atoll",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 58863435,
+          "kind": "image",
+          "user": "Michael Coghlan from Adelaide, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Atoll_(28350591903).jpg",
+          "query": "Tuvalu atoll",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 173349806,
+          "kind": "image",
+          "user": "Rosodo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Funafuti_Atoll_from_the_Airplane.jpg",
+          "query": "Tuvalu atoll",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 10620497,
+          "kind": "video",
+          "user": "Sébastien Vincon",
+          "pageUrl": "https://www.pexels.com/video/sea-against-tropical-island-10620497/",
+          "query": "Tuvalu atoll saltwater pushing into soil",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7154478,
+          "kind": "video",
+          "user": "Yan Krukau",
+          "pageUrl": "https://www.pexels.com/video/tilt-shot-of-a-shoreline-on-an-island-7154478/",
+          "query": "Tuvalu atoll saltwater pushing into soil",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10620497,
+          "kind": "video",
+          "user": "Sébastien Vincon",
+          "pageUrl": "https://www.pexels.com/video/sea-against-tropical-island-10620497/",
+          "query": "Tuvalu atoll saltwater pushing into soil",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1330923,
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Nanumea.jpg",
+          "query": "Tuvalu atoll",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 1330923,
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Nanumea.jpg",
+          "query": "Tuvalu atoll",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 1330923,
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Nanumea.jpg",
+          "query": "Tuvalu atoll",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 27865908,
+          "kind": "video",
+          "user": "Nothing Ahead",
+          "pageUrl": "https://www.pexels.com/video/a-puddle-of-water-on-the-ground-with-rocks-27865908/",
+          "query": "Tuvalu atoll water bubbling through ground",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 27865908,
+          "kind": "video",
+          "user": "Nothing Ahead",
+          "pageUrl": "https://www.pexels.com/video/a-puddle-of-water-on-the-ground-with-rocks-27865908/",
+          "query": "Tuvalu atoll water bubbling through ground",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32742688,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/scenic-mudflat-and-marsh-grass-aerial-view-32742688/",
+          "query": "Tuvalu atoll saltwater marsh conversion",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32192414,
+          "kind": "video",
+          "user": "Emrul Kausar Emon",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-maldives-islands-from-above-32192414/",
+          "query": "Tuvalu atoll saltwater marsh conversion",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32742688,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/scenic-mudflat-and-marsh-grass-aerial-view-32742688/",
+          "query": "Tuvalu atoll saltwater marsh conversion",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4503303,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-a-plant-with-roots-4503303/",
+          "query": "Tuvalu atoll rotting plant roots soil",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4503303,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-a-plant-with-roots-4503303/",
+          "query": "Tuvalu atoll rotting plant roots soil",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4503303,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/a-person-holding-a-plant-with-roots-4503303/",
+          "query": "Tuvalu atoll rotting plant roots soil",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 28235502,
+          "kind": "image",
+          "user": "Rafael Ávila Coya",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Maneapa_and_airport_in_Funafuti_atoll,_Tuvalu.jpg",
+          "query": "Tuvalu",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 186115,
+          "kind": "video",
+          "user": "Anewlifetraveling",
+          "pageUrl": "https://pixabay.com/videos/id-186115/",
+          "query": "Tuvalu Highest Point Only Feet Above",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 28235502,
+          "kind": "image",
+          "user": "Rafael Ávila Coya",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Maneapa_and_airport_in_Funafuti_atoll,_Tuvalu.jpg",
+          "query": "Tuvalu",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 28235502,
+          "kind": "image",
+          "user": "Rafael Ávila Coya",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Maneapa_and_airport_in_Funafuti_atoll,_Tuvalu.jpg",
+          "query": "Tuvalu",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 6925639,
+          "kind": "image",
+          "user": "Clarko1959",
+          "pageUrl": "https://pixabay.com/photos/variegated-leaf-giant-taro-plant-6925639/",
+          "query": "taro plant leaf wilting macro shot",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39484473,
+          "kind": "image",
+          "user": "Abdul Kader Nahid",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-taro-leaf-with-dew-drops-39484473/",
+          "query": "taro plant leaf wilting macro shot",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3587,
+          "kind": "video",
+          "user": "Life-Of-Vids",
+          "pageUrl": "https://pixabay.com/videos/id-3587/",
+          "query": "taro plant leaf wilting macro shot",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7882119,
+          "kind": "image",
+          "user": "xiSerge",
+          "pageUrl": "https://pixabay.com/photos/coastline-seascape-coral-reef-atoll-7882119/",
+          "query": "Tuvalu atoll deep pulaka pit",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 12858510,
+          "kind": "image",
+          "user": "Asad Photo Maldives",
+          "pageUrl": "https://www.pexels.com/photo/aerial-view-of-blue-ocean-under-white-clouds-12858510/",
+          "query": "Tuvalu atoll deep pulaka pit",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7882119,
+          "kind": "image",
+          "user": "xiSerge",
+          "pageUrl": "https://pixabay.com/photos/coastline-seascape-coral-reef-atoll-7882119/",
+          "query": "Tuvalu atoll deep pulaka pit",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3021072,
+          "kind": "image",
+          "user": "Julius_Silver",
+          "pageUrl": "https://pixabay.com/photos/polynesia-french-polynesia-tahiti-3021072/",
+          "query": "Tuvalu atoll highest point elevation marker",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3021072,
+          "kind": "image",
+          "user": "Julius_Silver",
+          "pageUrl": "https://pixabay.com/photos/polynesia-french-polynesia-tahiti-3021072/",
+          "query": "Tuvalu atoll highest point elevation marker",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3021072,
+          "kind": "image",
+          "user": "Julius_Silver",
+          "pageUrl": "https://pixabay.com/photos/polynesia-french-polynesia-tahiti-3021072/",
+          "query": "Tuvalu atoll highest point elevation marker",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7876868,
+          "kind": "video",
+          "user": "JohnEGo!",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-an-island-7876868/",
+          "query": "Tuvalu atoll glowing holographic island",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7876868,
+          "kind": "video",
+          "user": "JohnEGo!",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-an-island-7876868/",
+          "query": "Tuvalu atoll glowing holographic island",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33243110,
+          "kind": "image",
+          "user": "Faik  Akmd",
+          "pageUrl": "https://www.pexels.com/photo/aerial-view-of-stunning-maldives-atoll-33243110/",
+          "query": "Tuvalu atoll aerial mapping satellite data",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33243110,
+          "kind": "image",
+          "user": "Faik  Akmd",
+          "pageUrl": "https://www.pexels.com/photo/aerial-view-of-stunning-maldives-atoll-33243110/",
+          "query": "Tuvalu atoll aerial mapping satellite data",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 138039980,
+          "kind": "video",
+          "user": "Ciell",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Moving_archive_cabinets_in_IHLIA_depot.webm",
+          "query": "archive",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 138039980,
+          "kind": "video",
+          "user": "Ciell",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Moving_archive_cabinets_in_IHLIA_depot.webm",
+          "query": "archive",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 47618,
+          "kind": "video",
+          "user": "kastaniubrunn",
+          "pageUrl": "https://pixabay.com/videos/id-47618/",
+          "query": "Tuvalu coastal village virtual replica",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 47618,
+          "kind": "video",
+          "user": "kastaniubrunn",
+          "pageUrl": "https://pixabay.com/videos/id-47618/",
+          "query": "Tuvalu coastal village virtual replica",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2132661,
+          "kind": "image",
+          "user": "David_Peterson",
+          "pageUrl": "https://pixabay.com/photos/tuvalu-peace-hand-nation-2132661/",
+          "query": "Tuvalu sovereign state territory",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2132661,
+          "kind": "image",
+          "user": "David_Peterson",
+          "pageUrl": "https://pixabay.com/photos/tuvalu-peace-hand-nation-2132661/",
+          "query": "Tuvalu sovereign state territory",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 344922,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-344922/",
+          "query": "Tuvalu atoll",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2347239,
+          "kind": "image",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/photos/lagoon-boat-morning-the-water-shed-2347239/",
+          "query": "Tuvalu atoll",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2431190,
+          "kind": "image",
+          "user": "paulbr75",
+          "pageUrl": "https://pixabay.com/photos/dredger-boat-business-water-2431190/",
+          "query": "dredging ship pumping sand onto tropical",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35801161,
+          "kind": "video",
+          "user": "willy one",
+          "pageUrl": "https://www.pexels.com/video/large-dredging-ship-on-river-at-sunset-35801161/",
+          "query": "dredging ship pumping sand onto tropical",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 204667,
+          "kind": "video",
+          "user": "alexandergomes2309",
+          "pageUrl": "https://pixabay.com/videos/id-204667/",
+          "query": "heavy machinery depositing marine sand",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1174428,
+          "kind": "image",
+          "user": "652234",
+          "pageUrl": "https://pixabay.com/photos/excavator-construction-site-build-1174428/",
+          "query": "heavy machinery depositing marine sand",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38971199,
+          "kind": "video",
+          "user": "Wolfgang Weiser",
+          "pageUrl": "https://www.pexels.com/video/road-construction-with-asphalt-roller-machine-38971199/",
+          "query": "roller machine compacting artificial plateau",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 27991545,
+          "kind": "video",
+          "user": "Collab Media",
+          "pageUrl": "https://www.pexels.com/video/a-road-roller-machine-smoothing-a-new-asphalt-layer-during-road-construction-with-a-focus-on-the-machinery-and-street-environment-27991545/",
+          "query": "roller machine compacting artificial plateau",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39976011,
+          "kind": "video",
+          "user": "Mahidul Islam Nakib",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-construction-site-with-ship-docked-39976011/",
+          "query": "cargo ship carrying construction machinery",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39976011,
+          "kind": "video",
+          "user": "Mahidul Islam Nakib",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-construction-site-with-ship-docked-39976011/",
+          "query": "cargo ship carrying construction machinery",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 259359,
+          "kind": "video",
+          "user": "Jackdrafahl",
+          "pageUrl": "https://pixabay.com/videos/id-259359/",
+          "query": "coral reef structure beneath ocean waves",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1697195,
+          "kind": "image",
+          "user": "Andy Collins, NOAA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Acropora_coral_ffs.jpg",
+          "query": "coral reef",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 12540971,
+          "kind": "video",
+          "user": "Asad Photo Maldives",
+          "pageUrl": "https://www.pexels.com/video/breaking-waves-on-a-tropical-island-beach-12540971/",
+          "query": "Tuvalu island artificially raised section",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6434160,
+          "kind": "video",
+          "user": "Taryn Elliott",
+          "pageUrl": "https://www.pexels.com/video/low-angle-shot-of-the-tropical-island-6434160/",
+          "query": "Tuvalu island artificially raised section",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38649073,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-serene-tropical-island-in-philippines-38649073/",
+          "query": "Tuvalu island artificially raised section",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9132000,
+          "kind": "image",
+          "user": "HARU_Creative",
+          "pageUrl": "https://pixabay.com/photos/ai-generated-location-marker-pin-9132000/",
+          "query": "digital map",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9132000,
+          "kind": "image",
+          "user": "HARU_Creative",
+          "pageUrl": "https://pixabay.com/photos/ai-generated-location-marker-pin-9132000/",
+          "query": "digital map",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 204664,
+          "kind": "video",
+          "user": "Radds",
+          "pageUrl": "https://pixabay.com/videos/id-204664/",
+          "query": "Tuvalu coastline wireframe terrain point cloud",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 360527,
+          "kind": "video",
+          "user": "MAdrian78",
+          "pageUrl": "https://pixabay.com/videos/id-360527/",
+          "query": "Tuvalu coastline wireframe terrain point cloud",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 847,
+          "kind": "video",
+          "user": "geralt",
+          "pageUrl": "https://pixabay.com/videos/id-847/",
+          "query": "Tuvalu virtual twin",
+          "license": ""
+        },
+        {
+          "provider": "nasa",
+          "id": "GRC-2019-C-11122",
+          "kind": "image",
+          "user": "NASA/GRC/Marvin Smith",
+          "pageUrl": "https://images-assets.nasa.gov/image/GRC-2019-C-11122/GRC-2019-C-11122~medium.jpg",
+          "query": "computer",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 847,
+          "kind": "video",
+          "user": "geralt",
+          "pageUrl": "https://pixabay.com/videos/id-847/",
+          "query": "Tuvalu virtual twin",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34352895,
+          "kind": "video",
+          "user": "Burak Elçi",
+          "pageUrl": "https://www.pexels.com/video/silhouetted-palm-trees-at-twilight-34352895/",
+          "query": "coral atoll palm tree silhouette",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4441056,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/a-dark-silhouette-of-palm-trees-and-a-street-light-4441056/",
+          "query": "coral atoll palm tree silhouette",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 156151,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-156151/",
+          "query": "submerged coral reef bioluminescent green light",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 156148,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-156148/",
+          "query": "submerged coral reef bioluminescent green light",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1868046,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/animal-turtle-coral-reef-ocean-sea-1868046/",
+          "query": "submerged coral reef bioluminescent green light",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 23362463,
+          "kind": "image",
+          "user": "INABA Tomoaki",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Inaba-10.jpg",
+          "query": "Tuvalu",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 23362463,
+          "kind": "image",
+          "user": "INABA Tomoaki",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Inaba-10.jpg",
+          "query": "Tuvalu",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 23362463,
+          "kind": "image",
+          "user": "INABA Tomoaki",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tuvalu_Inaba-10.jpg",
+          "query": "Tuvalu",
+          "license": "CC BY-SA 2.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Tuvalu's 15-Foot Elevation Leaves Nine Islands Exposed - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside Tuvalu's 15-Foot Atoll Facing the Pacific Ocean",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Tuvalu Survives on Just 15 Feet of Coral Sand",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
             "noun"
           ]
         }
