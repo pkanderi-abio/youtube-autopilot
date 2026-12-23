@@ -161,7 +161,8 @@
     "The Quietest Birthday Wish",
     "Two Goodnight Windows",
     "The Night Before the Dentist",
-    "The First Library Card"
+    "The First Library Card",
+    "The Night Before the Trip"
   ],
   "videos": [
     {
@@ -5780,6 +5781,88 @@
         {
           "provider": "cartoon",
           "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "The Night Before the Trip | Bedtime Story for Kids #shorts",
+      "url": "https://youtu.be/z8l3PTjPbdQ",
+      "format": "short",
+      "publishedAt": "2026-12-23T03:00:31.533Z",
+      "sourcePoolItem": "The Night Before the Trip",
+      "pillar": "bigDays",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "9-0",
           "kind": "video",
           "license": "original",
           "query": "bedroom"
