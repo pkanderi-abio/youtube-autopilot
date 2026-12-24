@@ -12044,6 +12044,155 @@
           ]
         }
       ]
+    },
+    {
+      "title": "How 5,000-Year-Old Stone Box Beds Survived Beneath Orkney Dunes",
+      "url": "https://youtu.be/jbrb0x-k04U",
+      "format": "short",
+      "publishedAt": "2026-12-24T23:24:53.762Z",
+      "sourcePoolItem": "Skara Brae: The Stone Village a Storm Uncovered",
+      "pillar": "lostCities",
+      "trailerFor": "https://youtu.be/3KwMdiFpC2g",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 14140156,
+          "kind": "image",
+          "user": "Liudmyla Shalimova",
+          "pageUrl": "https://www.pexels.com/photo/old-stone-walls-covered-with-moss-14140156/",
+          "query": "Skara Brae",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14140156,
+          "kind": "image",
+          "user": "Liudmyla Shalimova",
+          "pageUrl": "https://www.pexels.com/photo/old-stone-walls-covered-with-moss-14140156/",
+          "query": "Skara Brae",
+          "license": ""
+        },
+        {
+          "provider": "openverse",
+          "id": "a9a1c5c9-6a4b-4221-bbd9-0556a455c902",
+          "kind": "image",
+          "user": "Wknight94",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=2685554",
+          "query": "Skara Brae",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "e624ceda-e067-458a-9545-0520c8f62a5a",
+          "kind": "image",
+          "user": "Wknight94",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=2680073",
+          "query": "Skara Brae",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "4262b1b5-e8a7-4f9e-acba-a43fde3c03a6",
+          "kind": "image",
+          "user": "Wknight94",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=2676908",
+          "query": "Skara Brae",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 99893897,
+          "kind": "image",
+          "user": "Mike McBey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Skara_Brae,_Orkney_Islands_(39567064675).jpg",
+          "query": "Skara Brae The Stone Village Storm",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "4262b1b5-e8a7-4f9e-acba-a43fde3c03a6",
+          "kind": "image",
+          "user": "Wknight94",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=2676908",
+          "query": "Skara Brae",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 14140156,
+          "kind": "image",
+          "user": "Liudmyla Shalimova",
+          "pageUrl": "https://www.pexels.com/photo/old-stone-walls-covered-with-moss-14140156/",
+          "query": "Skara Brae",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14140156,
+          "kind": "image",
+          "user": "Liudmyla Shalimova",
+          "pageUrl": "https://www.pexels.com/photo/old-stone-walls-covered-with-moss-14140156/",
+          "query": "Skara Brae",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36961231,
+          "kind": "video",
+          "user": "Thea Cintia Paixão da Silva",
+          "pageUrl": "https://www.pexels.com/video/dramatic-ocean-waves-hitting-rocky-coastline-36961231/",
+          "query": "Skara Brae ocean waves hitting the",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 34498827,
+          "kind": "video",
+          "user": "Nadya Guerrero De Williams",
+          "pageUrl": "https://www.pexels.com/video/dramatic-ocean-waves-against-rocky-shoreline-34498827/",
+          "query": "Skara Brae ocean waves hitting the",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14140156,
+          "kind": "image",
+          "user": "Liudmyla Shalimova",
+          "pageUrl": "https://www.pexels.com/photo/old-stone-walls-covered-with-moss-14140156/",
+          "query": "Skara Brae",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 5,000-Year-Old Stone Box Beds Survived Beneath Orkney Dunes",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside 4 Neolithic Stone Houses Uncovered by an 1850 Storm",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "What an 1850 Orkney Gale Exposed Beneath the Sand",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
