@@ -163,7 +163,8 @@
     "The Night Before the Dentist",
     "The First Library Card",
     "The Night Before the Trip",
-    "The Ball That Learned to Rest"
+    "The Ball That Learned to Rest",
+    "The Very First Show and Tell"
   ],
   "videos": [
     {
@@ -6107,6 +6108,88 @@
         {
           "provider": "cartoon",
           "id": "32-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "The Very First Show and Tell Bedtime Story | Pip's Special Block #shorts",
+      "url": "https://youtu.be/QGn5nDnnoKk",
+      "format": "short",
+      "publishedAt": "2026-12-24T02:58:56.980Z",
+      "sourcePoolItem": "The Very First Show and Tell",
+      "pillar": "bigDays",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "9-0",
           "kind": "video",
           "license": "original",
           "query": "bedroom"
