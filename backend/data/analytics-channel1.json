@@ -1,55 +1,6 @@
 {
-  "fetchedAt": "2026-12-23T12:55:01.394Z",
+  "fetchedAt": "2026-12-24T12:59:28.608Z",
   "videos": [
-    {
-      "url": "https://youtu.be/vfOlHOv6K1M",
-      "title": "A 400-Foot Underwater Wonder That Can Be Seen from Space",
-      "format": "short",
-      "publishedAt": "2026-08-30T00:02:31.984Z",
-      "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
-      "pillar": null,
-      "viewCount": 1129,
-      "likeCount": 32,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/_g783tOKHEE",
-      "title": "90-Mile Border: The World's Shortest International Boundary",
-      "format": "short",
-      "publishedAt": "2026-08-30T18:03:03.666Z",
-      "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
-      "pillar": null,
-      "viewCount": 850,
-      "likeCount": 24,
-      "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
-      "comments": [
-        {
-          "id": "Ugw1OJDKDCv4y0Bs-hN4AaABAg",
-          "text": "What the hell?  There’s not a single accurate statement or image in the AI generated crap.",
-          "publishedAt": "2026-08-30T22:22:40Z",
-          "likeCount": 0,
-          "replyCount": 0,
-          "ownerReplied": false
-        }
-      ]
-    },
-    {
-      "url": "https://youtu.be/V2fmIigZe-4",
-      "title": "Sweden's 24,000 Islands",
-      "format": "short",
-      "publishedAt": "2026-08-31T00:17:49.581Z",
-      "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
-      "pillar": null,
-      "viewCount": 270,
-      "likeCount": 9,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/5JJOZHBQB8Q",
       "title": "Salalah Salt Hotel: Oman's 1,000-Year-Old Desert Oasis",
@@ -1730,7 +1681,7 @@
       "publishedAt": "2026-11-12T02:43:06.465Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
       "pillar": null,
-      "viewCount": 105,
+      "viewCount": 106,
       "likeCount": 2,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2021,7 +1972,7 @@
       "publishedAt": "2026-11-28T20:36:39.242Z",
       "sourcePoolItem": "The Train Route With No Roads for 1,700 Miles",
       "pillar": null,
-      "viewCount": 147,
+      "viewCount": 148,
       "likeCount": 5,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2034,7 +1985,7 @@
       "publishedAt": "2026-11-28T21:33:40.442Z",
       "sourcePoolItem": "Antarctica Is Technically Classified as a Desert",
       "pillar": null,
-      "viewCount": 143,
+      "viewCount": 144,
       "likeCount": 2,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2408,7 +2359,7 @@
       "publishedAt": "2026-12-15T22:35:59.073Z",
       "sourcePoolItem": "How Tesla Cast a Car's Rear Body in One Piece",
       "pillar": "howItWorks",
-      "viewCount": 6,
+      "viewCount": 8,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": 6,
@@ -2437,8 +2388,8 @@
       "viewCount": 5,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 5,
+      "viewsAt7dFetchedAt": "2026-12-24T12:59:28.608Z"
     },
     {
       "url": "https://youtu.be/rMbSIwSs3bI",
@@ -2450,8 +2401,8 @@
       "viewCount": 19,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 19,
+      "viewsAt7dFetchedAt": "2026-12-24T12:59:28.608Z"
     },
     {
       "url": "https://youtu.be/wT2CF07WcoY",
@@ -2551,7 +2502,7 @@
       "publishedAt": "2026-12-18T17:17:09.564Z",
       "sourcePoolItem": "Saudi Arabia Is the Largest Country With No Permanent River",
       "pillar": "tinyPlaces",
-      "viewCount": 17,
+      "viewCount": 18,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2652,7 +2603,7 @@
       "publishedAt": "2026-12-20T14:30:34.916Z",
       "sourcePoolItem": "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
       "pillar": "howItWorks",
-      "viewCount": 48,
+      "viewCount": 50,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2698,7 +2649,7 @@
       "publishedAt": "2026-12-20T15:52:39.358Z",
       "sourcePoolItem": "How an Aircraft Carrier Stops a Landing Jet in About 2 Seconds",
       "pillar": "howItWorks",
-      "viewCount": 24,
+      "viewCount": 27,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2836,7 +2787,7 @@
       "publishedAt": "2026-12-22T20:10:45.494Z",
       "sourcePoolItem": "How Tesla Cast a Car's Rear Body in One Piece",
       "pillar": "howItWorks",
-      "viewCount": 10,
+      "viewCount": 25,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2869,6 +2820,75 @@
           "id": "UgxowddGDpWvYxJe4sh4AaABAg",
           "text": "Would you use bent timber to build a ship?",
           "publishedAt": "2026-12-23T01:54:07Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/0-aP1fpKrIo",
+      "title": "Inside the Washington logging camp frozen since 1980 - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-23T19:48:01.622Z",
+      "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
+      "pillar": "extremeNature",
+      "viewCount": 4,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugxz4a6hXGpCQJQyAqN4AaABAg",
+          "text": "Would you explore a ghost town frozen the exact second disaster struck?",
+          "publishedAt": "2026-12-23T19:48:01Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/M-QIgFbvG10",
+      "title": "Inside Tuvalu's 15-Foot Atoll Facing the Pacific Ocean",
+      "format": "long",
+      "publishedAt": "2026-12-23T22:08:59.904Z",
+      "sourcePoolItem": "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
+      "pillar": "tinyPlaces",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyeWVXU2gpDldhcECR4AaABAg",
+          "text": "Would you live on an island where the highest ground is only 15 feet tall?",
+          "publishedAt": "2026-12-23T22:08:59Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/WYdR9AHerD4",
+      "title": "What 38% gravity does to a human born on Mars",
+      "format": "short",
+      "publishedAt": "2026-12-24T02:04:14.459Z",
+      "sourcePoolItem": null,
+      "pillar": "whatIfBody",
+      "viewCount": 4,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgyrG45gsHLH4IHmLjZ4AaABAg",
+          "text": "Could you survive living in Earth's gravity after growing up on Mars?",
+          "publishedAt": "2026-12-24T02:04:14Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false

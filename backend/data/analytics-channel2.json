@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T12:55:05.943Z",
+  "fetchedAt": "2026-12-24T12:59:33.952Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -2413,7 +2413,7 @@
       "publishedAt": "2026-12-20T14:24:06.206Z",
       "sourcePoolItem": "Mary Had a Little Lamb: Sunny Walk to School",
       "pillar": "animalCountingRhymes",
-      "viewCount": 6,
+      "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2505,6 +2505,32 @@
       "sourcePoolItem": "The Night Before the Trip",
       "pillar": "bigDays",
       "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/pcqJ2DOxwn0",
+      "title": "The Ball That Learned to Rest | Bedtime Story for Kids",
+      "format": "long",
+      "publishedAt": "2026-12-23T15:31:02.215Z",
+      "sourcePoolItem": "The Ball That Learned to Rest",
+      "pillar": "kindFriends",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/QGn5nDnnoKk",
+      "title": "The Very First Show and Tell Bedtime Story | Pip's Special Block #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-24T02:58:56.980Z",
+      "sourcePoolItem": "The Very First Show and Tell",
+      "pillar": "bigDays",
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
