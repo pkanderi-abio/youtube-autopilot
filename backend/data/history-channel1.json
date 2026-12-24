@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Salalah Salt Hotel: Oman's 1,000-Year-Old Desert Oasis",
-      "url": "https://youtu.be/5JJOZHBQB8Q",
-      "format": "short",
-      "publishedAt": "2026-08-31T19:58:19.804Z",
-      "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years"
-    },
-    {
       "title": "80-Decibel Explosion Heard 3,000 Miles Away",
       "url": "https://youtu.be/D3F7ynTAF7E",
       "format": "long",
@@ -11377,6 +11370,125 @@
         },
         {
           "title": "Why a Martian native could never survive on Earth",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why children born on Mars could grow 7 feet tall",
+      "url": "https://youtu.be/hUYNodH1nS8",
+      "format": "short",
+      "publishedAt": "2026-12-24T19:45:17.785Z",
+      "pillar": "whatIfBody",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 7541369,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Base_of_the_spine_and_hip_bones.jpg",
+          "query": "human spine",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 85006,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-85006/",
+          "query": "human skeleton Martian habitat module",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 85006,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-85006/",
+          "query": "human skeleton Martian habitat module",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8471621,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/hanging-human-skeleton-8471621/",
+          "query": "human vertebrae decompressing low gravity",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8471621,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/hanging-human-skeleton-8471621/",
+          "query": "human vertebrae decompressing low gravity",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 84709,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-84709/",
+          "query": "human skeletal model reduced bone density",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 84708,
+          "kind": "video",
+          "user": "NickiAnimations",
+          "pageUrl": "https://pixabay.com/videos/id-84708/",
+          "query": "human skeletal model reduced bone density",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2267910,
+          "kind": "image",
+          "user": "Bru-nO",
+          "pageUrl": "https://pixabay.com/photos/skeleton-bone-life-human-to-sit-2267910/",
+          "query": "skeleton",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2267910,
+          "kind": "image",
+          "user": "Bru-nO",
+          "pageUrl": "https://pixabay.com/photos/skeleton-bone-life-human-to-sit-2267910/",
+          "query": "skeleton",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why children born on Mars could grow 7 feet tall",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 38 percent gravity alters a Martian's bones",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The hidden danger of growing up on Mars",
           "score": 4,
           "notes": [
             "over-30",
