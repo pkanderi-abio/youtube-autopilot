@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "Ca Lottery winners reveal hilarious reactions to life-changing wins",
     "The Impact of Mainstreaming Athletes' Activism on Influencer Marketing and Brand Partnerships",
     "The surprising ways Bubba Wallace's Echopark Speedway penalty is influencing NASCAR culture",
     "The viral 'hauntologist' behind the latest creepypasta phenomenon, Cole Hauser's surprise cameo in a popular true crime podcast, and what it says about our cultural obsession with the supernatural",
@@ -199,16 +198,10 @@
     "The Falkirk Wheel Lifts Boats 79 Feet by Balancing Them",
     "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
     "Axolotls Can Regrow Heart Tissue After an Injury",
-    "What Would Happen If Earth Suddenly Stopped Spinning"
+    "What Would Happen If Earth Suddenly Stopped Spinning",
+    "What If You Were Born on Mars? 🤔"
   ],
   "videos": [
-    {
-      "title": "Sweden's 24,000 Islands",
-      "url": "https://youtu.be/V2fmIigZe-4",
-      "format": "short",
-      "publishedAt": "2026-08-31T00:17:49.581Z",
-      "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth"
-    },
     {
       "title": "Salalah Salt Hotel: Oman's 1,000-Year-Old Desert Oasis",
       "url": "https://youtu.be/5JJOZHBQB8Q",
@@ -11266,6 +11259,127 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What 38% gravity does to a human born on Mars",
+      "url": "https://youtu.be/WYdR9AHerD4",
+      "format": "short",
+      "publishedAt": "2026-12-24T02:04:14.459Z",
+      "pillar": "whatIfBody",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "card",
+          "id": "0-0",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "card",
+          "id": "0-1",
+          "kind": "image",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 174086,
+          "kind": "video",
+          "user": "riaz-baloch",
+          "pageUrl": "https://pixabay.com/videos/id-174086/",
+          "query": "medical hologram showing spinal elongation amber",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 174086,
+          "kind": "video",
+          "user": "riaz-baloch",
+          "pageUrl": "https://pixabay.com/videos/id-174086/",
+          "query": "medical hologram showing spinal elongation amber",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4705427,
+          "kind": "image",
+          "user": "VolekChristian",
+          "pageUrl": "https://pixabay.com/photos/body-worlds-human-exhibition-museum-4705427/",
+          "query": "muscle fiber simulation against dark background",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4705427,
+          "kind": "image",
+          "user": "VolekChristian",
+          "pageUrl": "https://pixabay.com/photos/body-worlds-human-exhibition-museum-4705427/",
+          "query": "muscle fiber simulation against dark background",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 216826,
+          "kind": "video",
+          "user": "AdisResic",
+          "pageUrl": "https://pixabay.com/videos/id-216826/",
+          "query": "subterranean habitat tunnel lit industrial white",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 261898,
+          "kind": "video",
+          "user": "AdisResic",
+          "pageUrl": "https://pixabay.com/videos/id-261898/",
+          "query": "subterranean habitat tunnel lit industrial white",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 127428,
+          "kind": "video",
+          "user": "samirsmier",
+          "pageUrl": "https://pixabay.com/videos/id-127428/",
+          "query": "Martian dust under harsh noon sunlight",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 127428,
+          "kind": "video",
+          "user": "samirsmier",
+          "pageUrl": "https://pixabay.com/videos/id-127428/",
+          "query": "Martian dust under harsh noon sunlight",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "What 38% gravity does to a human born on Mars",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why humans born on Mars would grow shockingly tall",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why a Martian native could never survive on Earth",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
