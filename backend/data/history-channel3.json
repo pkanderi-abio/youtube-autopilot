@@ -11,7 +11,8 @@
     "The Wreck of the Endurance Found 107 Years Later",
     "The Antikythera Mechanism: A 2,000-Year-Old Computer",
     "The Great Stink: How London Got Its Sewers",
-    "Skara Brae: The Stone Village a Storm Uncovered"
+    "Skara Brae: The Stone Village a Storm Uncovered",
+    "How the Channel Tunnel Was Dug Under the Sea"
   ],
   "videos": [
     {
@@ -12185,6 +12186,145 @@
         },
         {
           "title": "What an 1850 Orkney Gale Exposed Beneath the Sand",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Two Tunneling Machines Met Beneath the Seabed in 1994",
+      "url": "https://youtu.be/09u_wHRD3MA",
+      "format": "short",
+      "publishedAt": "2026-12-25T23:18:56.502Z",
+      "sourcePoolItem": "How the Channel Tunnel Was Dug Under the Sea",
+      "pillar": "modernMarvels",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 30029841,
+          "kind": "image",
+          "user": "Jean-Pol GRANDMONT",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:0_Le_Cap_Blanc-Nez_et_la_Manche_vus_du_cimeti%C3%A8re_de_Tardinghen_(1).JPG",
+          "query": "English Channel",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 30029841,
+          "kind": "image",
+          "user": "Jean-Pol GRANDMONT",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:0_Le_Cap_Blanc-Nez_et_la_Manche_vus_du_cimeti%C3%A8re_de_Tardinghen_(1).JPG",
+          "query": "English Channel",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 34573691,
+          "kind": "image",
+          "user": "Marina Zvada",
+          "pageUrl": "https://www.pexels.com/photo/detailed-architectural-blueprints-on-desk-34573691/",
+          "query": "historical blueprint",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7311107,
+          "kind": "video",
+          "user": "kaboompics",
+          "pageUrl": "https://www.pexels.com/video/people-drawing-on-a-paper-7311107/",
+          "query": "historical blueprint",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 8535324,
+          "kind": "image",
+          "user": "Хрюша",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A5_Biel,_Ostast_01_09.jpg",
+          "query": "tunnel boring machine",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3612084,
+          "kind": "image",
+          "user": "Reinhard Dietrich",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Distelrasen_Tunnelbohrmaschine_Modell_2.jpg",
+          "query": "tunnel boring machine",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 35383154,
+          "kind": "video",
+          "user": "Musicaloris",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Drilling_a_gear_wheel_on_a_turning_machine.WebM",
+          "query": "drill bit",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 1743621,
+          "kind": "image",
+          "user": "BenTheWikiMan at Dutch Wikipedia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Beitels-muurboren.jpg",
+          "query": "drill bit",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 855686,
+          "kind": "image",
+          "user": "422737",
+          "pageUrl": "https://pixabay.com/photos/measuring-device-laser-device-855686/",
+          "query": "laser alignment device tunnel ceiling survey",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 855686,
+          "kind": "image",
+          "user": "422737",
+          "pageUrl": "https://pixabay.com/photos/measuring-device-laser-device-855686/",
+          "query": "laser alignment device tunnel ceiling survey",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 7062871,
+          "kind": "image",
+          "user": "Rémih",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cairo-Aswan_train.JPG",
+          "query": "passenger train",
+          "license": "CC BY-SA 3.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Two Tunneling Machines Met Beneath the Seabed in 1994",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 1994 Breakthrough of the Channel Tunnel Bores",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Digging 31 Kilometers Under the English Channel",
           "score": 6,
           "notes": [
             "over-30",
