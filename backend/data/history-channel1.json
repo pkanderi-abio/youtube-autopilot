@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "The Impact of Mainstreaming Athletes' Activism on Influencer Marketing and Brand Partnerships",
     "The surprising ways Bubba Wallace's Echopark Speedway penalty is influencing NASCAR culture",
     "The viral 'hauntologist' behind the latest creepypasta phenomenon, Cole Hauser's surprise cameo in a popular true crime podcast, and what it says about our cultural obsession with the supernatural",
     "What's the real reason Matt Damon and Cameron Diaz's infamous rom-com chemistry never made it to a sequel?",
@@ -199,16 +198,10 @@
     "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
     "Axolotls Can Regrow Heart Tissue After an Injury",
     "What Would Happen If Earth Suddenly Stopped Spinning",
-    "What If You Were Born on Mars? 🤔"
+    "What If You Were Born on Mars? 🤔",
+    "5 Foods That Are Illegal in Certain Countries"
   ],
   "videos": [
-    {
-      "title": "Fiji's Best Hidden Beaches",
-      "url": "https://youtu.be/BvEPz8egcyA",
-      "format": "short",
-      "publishedAt": "2026-09-01T01:08:36.459Z",
-      "sourcePoolItem": "The Volcano That Glows Blue at Night"
-    },
     {
       "title": "Fiji's 80-Decibel Explosion Heard 3000 Miles Away",
       "url": "https://youtu.be/LHugW6QTniA",
@@ -11620,6 +11613,170 @@
         },
         {
           "title": "Why crossing the border in France and Germany leaves no passport stamp",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why 5 everyday foods are completely illegal in Europe",
+      "url": "https://youtu.be/U_xoGJNVCys",
+      "format": "short",
+      "publishedAt": "2026-12-25T19:33:27.509Z",
+      "sourcePoolItem": "5 Foods That Are Illegal in Certain Countries",
+      "pillar": "tinyPlaces",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 192575781,
+          "kind": "image",
+          "user": "Toby Scratch Fanatic",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bowl_of_mixed_cereals.jpg",
+          "query": "breakfast cereal",
+          "license": "CC0"
+        },
+        {
+          "provider": "pexels",
+          "id": 12543388,
+          "kind": "video",
+          "user": "Yusuf Çelik",
+          "pageUrl": "https://www.pexels.com/video/woman-pouring-breakfast-cereal-into-bowl-12543388/",
+          "query": "breakfast cereal loops countertop",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 33568931,
+          "kind": "video",
+          "user": "Yeşim Çolak",
+          "pageUrl": "https://www.pexels.com/video/vibrant-dye-dissolving-in-water-abstract-art-33568931/",
+          "query": "artificial food dye dissolving water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2018966,
+          "kind": "image",
+          "user": "emilyralston",
+          "pageUrl": "https://pixabay.com/photos/glass-jar-abstract-water-2018966/",
+          "query": "artificial food dye dissolving water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4315,
+          "kind": "video",
+          "user": "bottlein",
+          "pageUrl": "https://pixabay.com/videos/id-4315/",
+          "query": "unpasteurized milk poured into glass bottle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6144418,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/a-hand-pouring-a-glass-of-milk-in-the-bowl-of-cornflakes-6144418/",
+          "query": "unpasteurized milk poured into glass bottle",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 5623327,
+          "kind": "image",
+          "user": "Alexandre Soares",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:CoolingTank.jpg",
+          "query": "pasteurization equipment",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 34705708,
+          "kind": "video",
+          "user": "Umar Saudagar",
+          "pageUrl": "https://www.pexels.com/video/traditional-process-of-milk-boiling-in-large-vat-34705708/",
+          "query": "pasteurization equipment",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2752167,
+          "kind": "image",
+          "user": "CarinHvdB",
+          "pageUrl": "https://pixabay.com/photos/bread-baker-rack-2752167/",
+          "query": "sandwich bread golden sliced loaf",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 19749787,
+          "kind": "image",
+          "user": "loppear",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pullman_loaf.jpg",
+          "query": "sandwich bread",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 40861159,
+          "kind": "video",
+          "user": "azra melek",
+          "pageUrl": "https://www.pexels.com/video/artisan-bread-making-dough-preparation-process-40861159/",
+          "query": "potassium bromate bread dough stretching",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40727328,
+          "kind": "video",
+          "user": "Rene Strgar",
+          "pageUrl": "https://www.pexels.com/video/skilled-chef-stretching-pizza-dough-in-kitchen-40727328/",
+          "query": "potassium bromate bread dough stretching",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7024550,
+          "kind": "image",
+          "user": "Sunriseforever",
+          "pageUrl": "https://pixabay.com/photos/girl-chips-supermarket-package-7024550/",
+          "query": "packaged grocery items shelf",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36108503,
+          "kind": "video",
+          "user": "Airam Dato-on",
+          "pageUrl": "https://www.pexels.com/video/assorted-spice-jars-on-grocery-shelf-display-36108503/",
+          "query": "packaged grocery items shelf",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why 5 everyday foods are completely illegal in Europe",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why certain countries ban common bread ingredients",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why American breakfast cereal is banned in Europe",
           "score": 4,
           "notes": [
             "over-30",
