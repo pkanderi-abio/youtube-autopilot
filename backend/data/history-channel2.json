@@ -164,7 +164,8 @@
     "The First Library Card",
     "The Night Before the Trip",
     "The Ball That Learned to Rest",
-    "The Very First Show and Tell"
+    "The Very First Show and Tell",
+    "The Smallest Goodnight"
   ],
   "videos": [
     {
@@ -6193,6 +6194,81 @@
           "kind": "video",
           "license": "original",
           "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "The Smallest Goodnight | Bedtime Story for Kids #shorts",
+      "url": "https://youtu.be/TYJOpKbJwD4",
+      "format": "short",
+      "publishedAt": "2026-12-25T02:51:23.291Z",
+      "sourcePoolItem": "The Smallest Goodnight",
+      "pillar": "kindFriends",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "park"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
         }
       ],
       "titleCandidates": []
