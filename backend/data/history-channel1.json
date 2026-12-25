@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "80-Decibel Explosion Heard 3,000 Miles Away",
-      "url": "https://youtu.be/D3F7ynTAF7E",
-      "format": "long",
-      "publishedAt": "2026-08-31T22:03:14.043Z",
-      "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year"
-    },
-    {
       "title": "Fiji's Best Hidden Beaches",
       "url": "https://youtu.be/BvEPz8egcyA",
       "format": "short",
@@ -11489,6 +11482,144 @@
         },
         {
           "title": "The hidden danger of growing up on Mars",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 29 European nations let you cross borders without a stamp",
+      "url": "https://youtu.be/O4J5Y7UUT7g",
+      "format": "short",
+      "publishedAt": "2026-12-25T02:01:19.611Z",
+      "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
+      "pillar": "tinyPlaces",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 42947495,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Blueeyes-Passport.JPG",
+          "query": "passport",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 42947495,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Blueeyes-Passport.JPG",
+          "query": "passport",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1383,
+          "kind": "video",
+          "user": "Activedia",
+          "pageUrl": "https://pixabay.com/videos/id-1383/",
+          "query": "automated metal border gate glass terminal",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2350380,
+          "kind": "image",
+          "user": "the2me",
+          "pageUrl": "https://pixabay.com/photos/terminal-the-lobby-man-airport-2350380/",
+          "query": "automated metal border gate glass terminal",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 53583,
+          "kind": "video",
+          "user": "dlabiebrzy",
+          "pageUrl": "https://pixabay.com/videos/id-53583/",
+          "query": "highway crossing European countryside border line",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 189819,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-189819/",
+          "query": "highway crossing European countryside border line",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7317017,
+          "kind": "video",
+          "user": "Angela Roma",
+          "pageUrl": "https://www.pexels.com/video/blank-identification-card-7317017/",
+          "query": "plastic card enhanced driver license",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7317017,
+          "kind": "video",
+          "user": "Angela Roma",
+          "pageUrl": "https://www.pexels.com/video/blank-identification-card-7317017/",
+          "query": "plastic card enhanced driver license",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 28320,
+          "kind": "video",
+          "user": "Cliply",
+          "pageUrl": "https://pixabay.com/videos/id-28320/",
+          "query": "digital computer terminal screen reflecting data",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 27706,
+          "kind": "video",
+          "user": "Ceos_Stock",
+          "pageUrl": "https://pixabay.com/videos/id-27706/",
+          "query": "digital computer terminal screen reflecting data",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 4268178,
+          "kind": "image",
+          "user": "Jon Rawlinson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Passport_pages_30-31.jpg",
+          "query": "passport stamp",
+          "license": "CC BY 2.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 29 European nations let you cross borders without a stamp",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "5 countries you can visit without a passport stamp",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why crossing the border in France and Germany leaves no passport stamp",
           "score": 4,
           "notes": [
             "over-30",
