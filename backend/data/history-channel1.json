@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Fiji's 80-Decibel Explosion Heard 3000 Miles Away",
-      "url": "https://youtu.be/LHugW6QTniA",
-      "format": "short",
-      "publishedAt": "2026-09-01T17:44:15.358Z",
-      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away"
-    },
-    {
       "title": "Fiji's Secret Island with 30-Foot Clear Water",
       "url": "https://youtu.be/St7Dnsok34g",
       "format": "short",
@@ -11777,6 +11770,802 @@
         },
         {
           "title": "Why American breakfast cereal is banned in Europe",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why airplane windows have a tiny hole at 35000 feet",
+      "url": "https://youtu.be/Oafj5oCgP6M",
+      "format": "long",
+      "publishedAt": "2026-12-25T22:01:30.245Z",
+      "sourcePoolItem": "Why Airplane Windows Have a Tiny Hole in Them",
+      "pillar": "howItWorks",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 995,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-995/",
+          "query": "airplane window cabin breather hole",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8495967,
+          "kind": "image",
+          "user": "Kai-Chieh Chan",
+          "pageUrl": "https://www.pexels.com/photo/view-of-the-clouds-from-the-window-plane-8495967/",
+          "query": "airplane window cabin breather hole",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29442797,
+          "kind": "video",
+          "user": "dumitru bumbu",
+          "pageUrl": "https://www.pexels.com/video/serene-sky-view-from-airplane-window-29442797/",
+          "query": "airplane window cabin breather hole",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28586466,
+          "kind": "video",
+          "user": "AP Vibes",
+          "pageUrl": "https://www.pexels.com/video/breathtaking-cloudscape-from-airplane-window-28586466/",
+          "query": "airplane window cabin breather hole",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3785721,
+          "kind": "video",
+          "user": "Taryn Elliott",
+          "pageUrl": "https://www.pexels.com/video/view-of-the-airport-field-from-an-airplane-s-window-3785721/",
+          "query": "airplane window cabin breather hole",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10691582,
+          "kind": "video",
+          "user": "Alexandr Shorban",
+          "pageUrl": "https://www.pexels.com/video/rural-landscape-seen-from-airplane-window-10691582/",
+          "query": "airplane window pressure valve cross section",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6522,
+          "kind": "video",
+          "user": "bookministry",
+          "pageUrl": "https://pixabay.com/videos/id-6522/",
+          "query": "airplane window pressure valve cross section",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4193,
+          "kind": "video",
+          "user": "Peggy_Marco",
+          "pageUrl": "https://pixabay.com/videos/id-4193/",
+          "query": "airplane window pressure valve cross section",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 50969936,
+          "kind": "video",
+          "user": "F ASTILY",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Clouds_from_Airplane_Window_1_2016-08-29.webm",
+          "query": "airplane window",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 17857335,
+          "kind": "video",
+          "user": "Peter Lane",
+          "pageUrl": "https://www.pexels.com/video/flugzeugrumpf-airplane-fuselage-17857335/",
+          "query": "airplane fuselage pressure differential",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 200261,
+          "kind": "image",
+          "user": "26089",
+          "pageUrl": "https://pixabay.com/photos/aircraft-flying-propeller-200261/",
+          "query": "airplane fuselage pressure differential",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1866567,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/abandoned-airplane-wreck-wreckage-1866567/",
+          "query": "airplane fuselage pressure differential",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17857335,
+          "kind": "video",
+          "user": "Peter Lane",
+          "pageUrl": "https://www.pexels.com/video/flugzeugrumpf-airplane-fuselage-17857335/",
+          "query": "airplane fuselage pressure differential",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6768714,
+          "kind": "image",
+          "user": "annekroiss",
+          "pageUrl": "https://pixabay.com/photos/sky-aviation-airplane-aircraft-6768714/",
+          "query": "airplane window air pressure equalizer",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3274832,
+          "kind": "image",
+          "user": "Artūras Kokorevas",
+          "pageUrl": "https://www.pexels.com/photo/view-of-an-airplane-wing-during-sunset-3274832/",
+          "query": "airplane window air pressure equalizer",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6768714,
+          "kind": "image",
+          "user": "annekroiss",
+          "pageUrl": "https://pixabay.com/photos/sky-aviation-airplane-aircraft-6768714/",
+          "query": "airplane window air pressure equalizer",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6768714,
+          "kind": "image",
+          "user": "annekroiss",
+          "pageUrl": "https://pixabay.com/photos/sky-aviation-airplane-aircraft-6768714/",
+          "query": "airplane window air pressure equalizer",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 204293406,
+          "kind": "video",
+          "user": "Gkm563",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_clouds_from_airplane_window_(V21).webm",
+          "query": "airplane window",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 160,
+          "kind": "video",
+          "user": "Vimeo-Free-Videos",
+          "pageUrl": "https://pixabay.com/videos/id-160/",
+          "query": "airplane window",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28674756,
+          "kind": "video",
+          "user": "Pho Tomass",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-from-commercial-airplane-over-africa-28674756/",
+          "query": "airplane window",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 129855,
+          "kind": "video",
+          "user": "rodneyeastman5",
+          "pageUrl": "https://pixabay.com/videos/id-129855/",
+          "query": "airliner",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 200636446,
+          "kind": "image",
+          "user": "Aryan loves planes",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:KLM_Embraer_E175STD_(E75L)_PH-EXN_Landing_At_Amsterdam_Schipol_International_Airport.png",
+          "query": "airplane",
+          "license": "CC0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 204453,
+          "kind": "video",
+          "user": "phlyingdoctor",
+          "pageUrl": "https://pixabay.com/videos/id-204453/",
+          "query": "aircraft body",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2545346,
+          "kind": "image",
+          "user": "Emslichter",
+          "pageUrl": "https://pixabay.com/photos/airliner-boeing-planes-b-747-jet-2545346/",
+          "query": "aircraft body",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 181728760,
+          "kind": "image",
+          "user": "Funforme3",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:DC9_Cut_Fuselage_(18761).jpg",
+          "query": "aircraft fuselage",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 181728767,
+          "kind": "image",
+          "user": "Funforme3",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:DC9_Cut_Fuselage_(81668).jpg",
+          "query": "aircraft fuselage",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 6156696,
+          "kind": "video",
+          "user": "YAUHENI ZAITSAU",
+          "pageUrl": "https://www.pexels.com/video/video-footage-of-a-blue-sky-from-the-airplane-window-6156696/",
+          "query": "airplane window frame atmospheric forces",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7317620,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/outside-view-from-an-airplane-window-7317620/",
+          "query": "airplane window frame atmospheric forces",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 995,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-995/",
+          "query": "airplane window cabin breather hole",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 995,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-995/",
+          "query": "airplane window cabin breather hole",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6511877,
+          "kind": "image",
+          "user": "StuBaileyPhoto",
+          "pageUrl": "https://pixabay.com/photos/plane-seats-window-aviation-6511877/",
+          "query": "aircraft window multi layered barrier system",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8511231,
+          "kind": "video",
+          "user": "Lukas L",
+          "pageUrl": "https://www.pexels.com/video/a-view-in-the-window-seat-8511231/",
+          "query": "aircraft window multi layered barrier system",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 77939944,
+          "kind": "image",
+          "user": "Kgbo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cabin_window_view_of_Gold_Coast,_Queensland.jpg",
+          "query": "cabin window",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 77939945,
+          "kind": "image",
+          "user": "Kgbo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cabin_window_view_of_clouds_%26_aircraft_wing_over_Queensland.jpg",
+          "query": "cabin window",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 3191809,
+          "kind": "video",
+          "user": "Pressmaster",
+          "pageUrl": "https://www.pexels.com/video/footage-of-an-airplane-engine-turbine-through-the-window-3191809/",
+          "query": "aircraft window outermost pane sub zero",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13880783,
+          "kind": "video",
+          "user": "CoolPlaces4K  JC",
+          "pageUrl": "https://www.pexels.com/video/raindrops-on-a-airplane-window-during-a-flight-13880783/",
+          "query": "aircraft window outermost pane sub zero",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10691586,
+          "kind": "video",
+          "user": "Alexandr Shorban",
+          "pageUrl": "https://www.pexels.com/video/view-on-plains-from-airplane-window-10691586/",
+          "query": "aircraft window middle pane breather hole",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 10691586,
+          "kind": "video",
+          "user": "Alexandr Shorban",
+          "pageUrl": "https://www.pexels.com/video/view-on-plains-from-airplane-window-10691586/",
+          "query": "aircraft window middle pane breather hole",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 77939944,
+          "kind": "image",
+          "user": "Kgbo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cabin_window_view_of_Gold_Coast,_Queensland.jpg",
+          "query": "cabin window",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 77939944,
+          "kind": "image",
+          "user": "Kgbo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cabin_window_view_of_Gold_Coast,_Queensland.jpg",
+          "query": "cabin window",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 33322,
+          "kind": "video",
+          "user": "tmeier1964",
+          "pageUrl": "https://pixabay.com/videos/id-33322/",
+          "query": "aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10834,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-10834/",
+          "query": "aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4512518,
+          "kind": "video",
+          "user": "Asko",
+          "pageUrl": "https://www.pexels.com/video/airplane-window-view-4512518/",
+          "query": "aircraft window stretched acrylic molecular chains",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4512518,
+          "kind": "video",
+          "user": "Asko",
+          "pageUrl": "https://www.pexels.com/video/airplane-window-view-4512518/",
+          "query": "aircraft window stretched acrylic molecular chains",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 205505,
+          "kind": "video",
+          "user": "JoshuaWoroniecki",
+          "pageUrl": "https://pixabay.com/videos/id-205505/",
+          "query": "aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1690952,
+          "kind": "image",
+          "user": "Kuranosuke Oishi from Milan, Italy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_window_interior.jpg",
+          "query": "aircraft window",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 3740041,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/view-of-sunset-from-an-airplane-in-flight-3740041/",
+          "query": "aircraft window pressure cross section animation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3740041,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/view-of-sunset-from-an-airplane-in-flight-3740041/",
+          "query": "aircraft window pressure cross section animation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11837874,
+          "kind": "image",
+          "user": "HIEU NGUYEN",
+          "pageUrl": "https://www.pexels.com/photo/view-from-the-airplane-window-11837874/",
+          "query": "aircraft window bleed hole",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32346742,
+          "kind": "image",
+          "user": "FBO Media",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-beechcraft-king-air-c90a-cockpit-32346742/",
+          "query": "aircraft window acrylic panes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 32346742,
+          "kind": "image",
+          "user": "FBO Media",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-beechcraft-king-air-c90a-cockpit-32346742/",
+          "query": "aircraft window acrylic panes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9099202,
+          "kind": "video",
+          "user": "Unknown Author",
+          "pageUrl": "https://www.pexels.com/video/a-footage-of-the-sky-from-an-airplane-window-9099202/",
+          "query": "aircraft window inner pane close",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8044823,
+          "kind": "video",
+          "user": "Vlada Karpovich",
+          "pageUrl": "https://www.pexels.com/video/a-view-from-a-plane-window-8044823/",
+          "query": "aircraft window inner pane close",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2817491,
+          "kind": "image",
+          "user": "Adrien Olichon",
+          "pageUrl": "https://www.pexels.com/photo/photo-of-aircraft-wing-2817491/",
+          "query": "aircraft window outer pane load transfer",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2817491,
+          "kind": "image",
+          "user": "Adrien Olichon",
+          "pageUrl": "https://www.pexels.com/photo/photo-of-aircraft-wing-2817491/",
+          "query": "aircraft window outer pane load transfer",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2588202,
+          "kind": "image",
+          "user": "StockSnap",
+          "pageUrl": "https://pixabay.com/photos/airplane-travel-adventure-plane-2588202/",
+          "query": "airplane windows aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2588202,
+          "kind": "image",
+          "user": "StockSnap",
+          "pageUrl": "https://pixabay.com/photos/airplane-travel-adventure-plane-2588202/",
+          "query": "airplane windows aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 1152348,
+          "kind": "video",
+          "user": "Nishant Vyas",
+          "pageUrl": "https://www.pexels.com/video/view-from-aircraft-window-1152348/",
+          "query": "multi layered aircraft window frost evaporation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4247481,
+          "kind": "video",
+          "user": "Chris G",
+          "pageUrl": "https://www.pexels.com/video/view-from-window-seat-4247481/",
+          "query": "multi-layered aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 1152348,
+          "kind": "video",
+          "user": "Nishant Vyas",
+          "pageUrl": "https://www.pexels.com/video/view-from-aircraft-window-1152348/",
+          "query": "multi layered aircraft window frost evaporation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 1152348,
+          "kind": "video",
+          "user": "Nishant Vyas",
+          "pageUrl": "https://www.pexels.com/video/view-from-aircraft-window-1152348/",
+          "query": "multi layered aircraft window frost evaporation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18757423,
+          "kind": "video",
+          "user": "Khanh Hoang Minh 2",
+          "pageUrl": "https://www.pexels.com/video/a-plane-is-seen-through-a-window-with-rain-18757423/",
+          "query": "aircraft window breather hole moisture condensation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18757423,
+          "kind": "video",
+          "user": "Khanh Hoang Minh 2",
+          "pageUrl": "https://www.pexels.com/video/a-plane-is-seen-through-a-window-with-rain-18757423/",
+          "query": "aircraft window breather hole moisture condensation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18757423,
+          "kind": "video",
+          "user": "Khanh Hoang Minh 2",
+          "pageUrl": "https://www.pexels.com/video/a-plane-is-seen-through-a-window-with-rain-18757423/",
+          "query": "aircraft window breather hole moisture condensation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18757423,
+          "kind": "video",
+          "user": "Khanh Hoang Minh 2",
+          "pageUrl": "https://www.pexels.com/video/a-plane-is-seen-through-a-window-with-rain-18757423/",
+          "query": "aircraft window breather hole moisture condensation",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 31420381,
+          "kind": "image",
+          "user": "Woakamkurhram",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:HK_plastic_container_n_bag_%E7%A1%85%E8%86%A0%E4%B9%BE%E7%87%A5%E5%8A%91_Silica_gel_Desiccant_small_pack_Feb-2014.JPG",
+          "query": "silica gel",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 62338221,
+          "kind": "image",
+          "user": "Mauro Cateb",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Blue_silica_gel.jpg",
+          "query": "silica gel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 128054693,
+          "kind": "image",
+          "user": "PapiPijuan",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Lavender_Silica_Gel.jpg",
+          "query": "silica gel",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2588202,
+          "kind": "image",
+          "user": "StockSnap",
+          "pageUrl": "https://pixabay.com/photos/airplane-travel-adventure-plane-2588202/",
+          "query": "airplane windows aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2588202,
+          "kind": "image",
+          "user": "StockSnap",
+          "pageUrl": "https://pixabay.com/photos/airplane-travel-adventure-plane-2588202/",
+          "query": "airplane windows aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39765546,
+          "kind": "video",
+          "user": "Frank Litschel",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-from-airplane-window-over-clouds-39765546/",
+          "query": "airplane window inner pane cracking simulation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 735236,
+          "kind": "image",
+          "user": "Myburgh Roux",
+          "pageUrl": "https://www.pexels.com/photo/photography-of-airplane-window-during-dusk-735236/",
+          "query": "airplane window inner pane",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39765546,
+          "kind": "video",
+          "user": "Frank Litschel",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-from-airplane-window-over-clouds-39765546/",
+          "query": "airplane window inner pane cracking simulation",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39765546,
+          "kind": "video",
+          "user": "Frank Litschel",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-from-airplane-window-over-clouds-39765546/",
+          "query": "airplane window inner pane cracking simulation",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10782,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-10782/",
+          "query": "airplane windows aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 140382,
+          "kind": "video",
+          "user": "PabloMay",
+          "pageUrl": "https://pixabay.com/videos/id-140382/",
+          "query": "airplane windows aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10782,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-10782/",
+          "query": "airplane windows aircraft window",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 203569798,
+          "kind": "image",
+          "user": "New York-air",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rumpfquerschnitt_Airbus_A300_im_Deutschen_Museum.jpg",
+          "query": "aircraft fuselage cross section",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 203569798,
+          "kind": "image",
+          "user": "New York-air",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rumpfquerschnitt_Airbus_A300_im_Deutschen_Museum.jpg",
+          "query": "aircraft fuselage cross section",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 203569798,
+          "kind": "image",
+          "user": "New York-air",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rumpfquerschnitt_Airbus_A300_im_Deutschen_Museum.jpg",
+          "query": "aircraft fuselage cross section",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 203569798,
+          "kind": "image",
+          "user": "New York-air",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Rumpfquerschnitt_Airbus_A300_im_Deutschen_Museum.jpg",
+          "query": "aircraft fuselage cross section",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 11276663,
+          "kind": "video",
+          "user": "Артём Старшинов",
+          "pageUrl": "https://www.pexels.com/video/person-looking-through-window-on-airplane-11276663/",
+          "query": "airplane window glass",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11276663,
+          "kind": "video",
+          "user": "Артём Старшинов",
+          "pageUrl": "https://www.pexels.com/video/person-looking-through-window-on-airplane-11276663/",
+          "query": "airplane window glass",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11276663,
+          "kind": "video",
+          "user": "Артём Старшинов",
+          "pageUrl": "https://www.pexels.com/video/person-looking-through-window-on-airplane-11276663/",
+          "query": "airplane window glass",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why airplane windows have a tiny hole at 35000 feet",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why airplane windows have a tiny hole - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The hidden reason airplane windows have a microscopic hole",
           "score": 4,
           "notes": [
             "over-30",
