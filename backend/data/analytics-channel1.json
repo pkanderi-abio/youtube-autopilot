@@ -1,32 +1,6 @@
 {
-  "fetchedAt": "2026-12-24T12:59:28.608Z",
+  "fetchedAt": "2026-12-25T12:52:27.845Z",
   "videos": [
-    {
-      "url": "https://youtu.be/5JJOZHBQB8Q",
-      "title": "Salalah Salt Hotel: Oman's 1,000-Year-Old Desert Oasis",
-      "format": "short",
-      "publishedAt": "2026-08-31T19:58:19.804Z",
-      "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
-      "pillar": null,
-      "viewCount": 195,
-      "likeCount": 7,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/D3F7ynTAF7E",
-      "title": "80-Decibel Explosion Heard 3,000 Miles Away",
-      "format": "long",
-      "publishedAt": "2026-08-31T22:03:14.043Z",
-      "sourcePoolItem": "The City That Sinks a Few Millimeters Every Year",
-      "pillar": null,
-      "viewCount": 20,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/BvEPz8egcyA",
       "title": "Fiji's Best Hidden Beaches",
@@ -1144,7 +1118,7 @@
       "publishedAt": "2026-10-19T12:39:15.078Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 135,
+      "viewCount": 136,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2216,7 +2190,7 @@
       "publishedAt": "2026-12-08T03:22:17.137Z",
       "sourcePoolItem": "The Great Wall of China Isn't Actually Visible From Space",
       "pillar": null,
-      "viewCount": 12,
+      "viewCount": 13,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2414,8 +2388,8 @@
       "viewCount": 5,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 5,
+      "viewsAt7dFetchedAt": "2026-12-25T12:52:27.845Z"
     },
     {
       "url": "https://youtu.be/it8jPQ3JC1Q",
@@ -2427,8 +2401,8 @@
       "viewCount": 9,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 9,
+      "viewsAt7dFetchedAt": "2026-12-25T12:52:27.845Z"
     },
     {
       "url": "https://youtu.be/Thw1ywX_QtI",
@@ -2440,8 +2414,8 @@
       "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 2,
+      "viewsAt7dFetchedAt": "2026-12-25T12:52:27.845Z"
     },
     {
       "url": "https://youtu.be/TIpOuRINOPM",
@@ -2453,8 +2427,8 @@
       "viewCount": 5,
       "likeCount": 1,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 5,
+      "viewsAt7dFetchedAt": "2026-12-25T12:52:27.845Z"
     },
     {
       "url": "https://youtu.be/u9VhflaQ4Ac",
@@ -2466,8 +2440,8 @@
       "viewCount": 20,
       "likeCount": 2,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 20,
+      "viewsAt7dFetchedAt": "2026-12-25T12:52:27.845Z"
     },
     {
       "url": "https://youtu.be/sqmMYSMnyrs",
@@ -2810,7 +2784,7 @@
       "publishedAt": "2026-12-23T01:54:07.906Z",
       "sourcePoolItem": "The Forest Where Every Tree Grows Sideways",
       "pillar": "extremeNature",
-      "viewCount": 1,
+      "viewCount": 4,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2856,7 +2830,7 @@
       "publishedAt": "2026-12-23T22:08:59.904Z",
       "sourcePoolItem": "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
       "pillar": "tinyPlaces",
-      "viewCount": 0,
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2879,7 +2853,7 @@
       "publishedAt": "2026-12-24T02:04:14.459Z",
       "sourcePoolItem": null,
       "pillar": "whatIfBody",
-      "viewCount": 4,
+      "viewCount": 9,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2889,6 +2863,52 @@
           "id": "UgyrG45gsHLH4IHmLjZ4AaABAg",
           "text": "Could you survive living in Earth's gravity after growing up on Mars?",
           "publishedAt": "2026-12-24T02:04:14Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/hUYNodH1nS8",
+      "title": "Why children born on Mars could grow 7 feet tall",
+      "format": "short",
+      "publishedAt": "2026-12-24T19:45:17.785Z",
+      "sourcePoolItem": null,
+      "pillar": "whatIfBody",
+      "viewCount": 7,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgymDQW4MqguJ9pec8x4AaABAg",
+          "text": "Could you survive the trip back to Earth with Martian bones?",
+          "publishedAt": "2026-12-24T19:45:17Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/O4J5Y7UUT7g",
+      "title": "How 29 European nations let you cross borders without a stamp",
+      "format": "short",
+      "publishedAt": "2026-12-25T02:01:19.611Z",
+      "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
+      "pillar": "tinyPlaces",
+      "viewCount": 6,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzzjcSgZ-XWUh0Rxbl4AaABAg",
+          "text": "Would you miss getting physical stamps in your passport?",
+          "publishedAt": "2026-12-25T02:01:19Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false

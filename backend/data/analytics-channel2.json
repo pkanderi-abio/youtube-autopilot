@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:59:33.952Z",
+  "fetchedAt": "2026-12-25T12:52:33.258Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -2531,6 +2531,19 @@
       "sourcePoolItem": "The Very First Show and Tell",
       "pillar": "bigDays",
       "viewCount": 3,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/TYJOpKbJwD4",
+      "title": "The Smallest Goodnight | Bedtime Story for Kids #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-25T02:51:23.291Z",
+      "sourcePoolItem": "The Smallest Goodnight",
+      "pillar": "kindFriends",
+      "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,

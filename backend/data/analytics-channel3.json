@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T12:59:34.202Z",
+  "fetchedAt": "2026-12-25T12:52:33.435Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -34,8 +34,8 @@
       "viewCount": 935,
       "likeCount": 39,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 935,
+      "viewsAt7dFetchedAt": "2026-12-25T12:52:33.435Z",
       "comments": [
         {
           "id": "UgytZH30jCA4jQQfNJN4AaABAg",
@@ -57,8 +57,8 @@
       "viewCount": 142,
       "likeCount": 4,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 142,
+      "viewsAt7dFetchedAt": "2026-12-25T12:52:33.435Z",
       "comments": [
         {
           "id": "UgyQW8h4BYj58l2LMHJ4AaABAg",
@@ -218,7 +218,7 @@
       "publishedAt": "2026-12-20T15:25:18.343Z",
       "sourcePoolItem": "Cahokia: The Forgotten City on the Mississippi",
       "pillar": "lostCities",
-      "viewCount": 115,
+      "viewCount": 117,
       "likeCount": 3,
       "commentCount": 2,
       "viewsAt7d": null,
@@ -272,7 +272,7 @@
       "publishedAt": "2026-12-20T22:06:03.105Z",
       "sourcePoolItem": "The Race to Build the Transcontinental Railroad",
       "pillar": "modernMarvels",
-      "viewCount": 457,
+      "viewCount": 458,
       "likeCount": 10,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -295,8 +295,8 @@
       "publishedAt": "2026-12-22T01:14:00.820Z",
       "sourcePoolItem": "The Wreck of the Endurance Found 107 Years Later",
       "pillar": "expeditionsWrecks",
-      "viewCount": 1056,
-      "likeCount": 28,
+      "viewCount": 1058,
+      "likeCount": 29,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -341,7 +341,7 @@
       "publishedAt": "2026-12-22T23:42:15.428Z",
       "sourcePoolItem": "The Antikythera Mechanism: A 2,000-Year-Old Computer",
       "pillar": "ancientEngineering",
-      "viewCount": 196,
+      "viewCount": 200,
       "likeCount": 8,
       "commentCount": 2,
       "viewsAt7d": null,
@@ -365,7 +365,7 @@
       "sourcePoolItem": "The Great Stink: How London Got Its Sewers",
       "pillar": "inventionsTurningPoints",
       "viewCount": 111,
-      "likeCount": 5,
+      "likeCount": 6,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -374,6 +374,52 @@
           "id": "Ugy44esGKT7fxDONx_l4AaABAg",
           "text": "Would London's sewers have ever been built without the stench reaching Parliament?",
           "publishedAt": "2026-12-23T23:41:26Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/3KwMdiFpC2g",
+      "title": "Skara Brae: The 5,000-Year-Old Stone Village Exposed by an Orkney Storm",
+      "format": "long",
+      "publishedAt": "2026-12-24T21:22:32.698Z",
+      "sourcePoolItem": "Skara Brae: The Stone Village a Storm Uncovered",
+      "pillar": "lostCities",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwtNFFl6mTH-XgPtpd4AaABAg",
+          "text": "What surprised you most about the stone furniture and layout preserved inside Skara Brae's homes?",
+          "publishedAt": "2026-12-24T21:22:32Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/jbrb0x-k04U",
+      "title": "How 5,000-Year-Old Stone Box Beds Survived Beneath Orkney Dunes",
+      "format": "short",
+      "publishedAt": "2026-12-24T23:24:53.762Z",
+      "sourcePoolItem": "Skara Brae: The Stone Village a Storm Uncovered",
+      "pillar": "lostCities",
+      "viewCount": 220,
+      "likeCount": 8,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgxZiCNAyiohaOzsH_l4AaABAg",
+          "text": "Do you think Skara Brae was abandoned in a sudden storm, or slowly left behind over generations? Share your theory below.",
+          "publishedAt": "2026-12-24T23:24:53Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
