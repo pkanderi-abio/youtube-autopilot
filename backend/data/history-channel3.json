@@ -12,7 +12,8 @@
     "The Antikythera Mechanism: A 2,000-Year-Old Computer",
     "The Great Stink: How London Got Its Sewers",
     "Skara Brae: The Stone Village a Storm Uncovered",
-    "How the Channel Tunnel Was Dug Under the Sea"
+    "How the Channel Tunnel Was Dug Under the Sea",
+    "The Vasa: The Warship That Sank on Its First Voyage"
   ],
   "videos": [
     {
@@ -12329,6 +12330,1593 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Sweden's 1628 Warship Vasa Sank 1,300 Meters Into Its Maiden Voyage",
+      "url": "https://youtu.be/-Jk5g-muyKk",
+      "format": "long",
+      "publishedAt": "2026-12-26T20:17:43.601Z",
+      "sourcePoolItem": "The Vasa: The Warship That Sank on Its First Voyage",
+      "pillar": "expeditionsWrecks",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66954427,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1019_-_Back_end_of_the_Vasa_(4036287216).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 4085342,
+          "kind": "image",
+          "user": "Pistols Drawn",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Model_boat_-_Woodwork.jpg",
+          "query": "wooden ship model",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 24669206,
+          "kind": "image",
+          "user": "CarlosVdeHabsburgo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Galeondemanilapilar.JPG",
+          "query": "wooden ship model",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 24967102,
+          "kind": "image",
+          "user": "CarlosVdeHabsburgo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Nao_san_pedro.JPG",
+          "query": "wooden ship model",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 39411089,
+          "kind": "image",
+          "user": "VORON SPb",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Albatros_Scale_Model.jpg",
+          "query": "wooden ship model",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 4085342,
+          "kind": "image",
+          "user": "Pistols Drawn",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Model_boat_-_Woodwork.jpg",
+          "query": "wooden ship model",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 4085342,
+          "kind": "image",
+          "user": "Pistols Drawn",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Model_boat_-_Woodwork.jpg",
+          "query": "wooden ship model",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 72955221,
+          "kind": "image",
+          "user": "Sinikka Halme",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Djurgarden_shipyard_Stockholm_-_front.jpg",
+          "query": "Stockholm shipyard",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 72955221,
+          "kind": "image",
+          "user": "Sinikka Halme",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Djurgarden_shipyard_Stockholm_-_front.jpg",
+          "query": "Stockholm shipyard",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 72955221,
+          "kind": "image",
+          "user": "Sinikka Halme",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Djurgarden_shipyard_Stockholm_-_front.jpg",
+          "query": "Stockholm shipyard",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 72955221,
+          "kind": "image",
+          "user": "Sinikka Halme",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Djurgarden_shipyard_Stockholm_-_front.jpg",
+          "query": "Stockholm shipyard",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 72955221,
+          "kind": "image",
+          "user": "Sinikka Halme",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Djurgarden_shipyard_Stockholm_-_front.jpg",
+          "query": "Stockholm shipyard",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 72955221,
+          "kind": "image",
+          "user": "Sinikka Halme",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Djurgarden_shipyard_Stockholm_-_front.jpg",
+          "query": "Stockholm shipyard",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024800,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24490197659).jpg",
+          "query": "Stockholm warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024805,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24490221869).jpg",
+          "query": "Stockholm warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024808,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24857824605).jpg",
+          "query": "Stockholm warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024812,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24739945892).jpg",
+          "query": "Stockholm warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024816,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24831562846).jpg",
+          "query": "Stockholm warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024800,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24490197659).jpg",
+          "query": "Stockholm warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024631,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fully_intact_17th_century_ship_that_has_ever_been_salvaged,_the_64-gun_warship_Vasa_(24489785059).jpg",
+          "query": "Vasa",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66129411,
+          "kind": "image",
+          "user": "Peulle",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_modell.jpg",
+          "query": "Vasa",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66129415,
+          "kind": "image",
+          "user": "Peulle",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_lettb%C3%A5t_(2).jpg",
+          "query": "Vasa",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024631,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fully_intact_17th_century_ship_that_has_ever_been_salvaged,_the_64-gun_warship_Vasa_(24489785059).jpg",
+          "query": "Vasa",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024631,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fully_intact_17th_century_ship_that_has_ever_been_salvaged,_the_64-gun_warship_Vasa_(24489785059).jpg",
+          "query": "Vasa",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024631,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Fully_intact_17th_century_ship_that_has_ever_been_salvaged,_the_64-gun_warship_Vasa_(24489785059).jpg",
+          "query": "Vasa",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2611216,
+          "kind": "image",
+          "user": "Momentmal",
+          "pageUrl": "https://pixabay.com/photos/cannon-middle-ages-gun-old-metal-2611216/",
+          "query": "bronze cannons enclosed gun decks",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2611216,
+          "kind": "image",
+          "user": "Momentmal",
+          "pageUrl": "https://pixabay.com/photos/cannon-middle-ages-gun-old-metal-2611216/",
+          "query": "bronze cannons enclosed gun decks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35559847,
+          "kind": "image",
+          "user": "Natalia Sevruk",
+          "pageUrl": "https://www.pexels.com/photo/detailed-wooden-ship-model-with-historical-design-35559847/",
+          "query": "wooden ship cross-section model",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35559847,
+          "kind": "image",
+          "user": "Natalia Sevruk",
+          "pageUrl": "https://www.pexels.com/photo/detailed-wooden-ship-model-with-historical-design-35559847/",
+          "query": "wooden ship cross-section model",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35559847,
+          "kind": "image",
+          "user": "Natalia Sevruk",
+          "pageUrl": "https://www.pexels.com/photo/detailed-wooden-ship-model-with-historical-design-35559847/",
+          "query": "wooden ship cross-section model",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35559847,
+          "kind": "image",
+          "user": "Natalia Sevruk",
+          "pageUrl": "https://www.pexels.com/photo/detailed-wooden-ship-model-with-historical-design-35559847/",
+          "query": "wooden ship cross-section model",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66954425,
+          "kind": "image",
+          "user": "Dennis G. Jarvis",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Sweden_1033_-_Vasa_(4036313901).jpg",
+          "query": "warship gundeck bronze cannons",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8765820,
+          "kind": "image",
+          "user": "Peter Isotalo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa-bilge_pump-upper_gun_deck-1.jpg",
+          "query": "Stockholm warship upper deck",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8765899,
+          "kind": "image",
+          "user": "Peter Isotalo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa-bilge_pump-upper_gun_deck-6.jpg",
+          "query": "Stockholm warship upper deck",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8766280,
+          "kind": "image",
+          "user": "Peter Isotalo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa-mainmast_upper_gun_deck-2.jpg",
+          "query": "Stockholm warship upper deck",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640273,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_10.jpg",
+          "query": "Vasa",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 288503,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-288503/",
+          "query": "The Vasa The Warship That Sank",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 91640273,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_10.jpg",
+          "query": "Vasa",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8767028,
+          "kind": "image",
+          "user": "Peter Isotalo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa-lower_gun_deck_companionways.jpg",
+          "query": "wooden warship deck",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8767028,
+          "kind": "image",
+          "user": "Peter Isotalo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa-lower_gun_deck_companionways.jpg",
+          "query": "wooden warship deck",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8767028,
+          "kind": "image",
+          "user": "Peter Isotalo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa-lower_gun_deck_companionways.jpg",
+          "query": "wooden warship deck",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8767028,
+          "kind": "image",
+          "user": "Peter Isotalo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa-lower_gun_deck_companionways.jpg",
+          "query": "wooden warship deck",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2232962,
+          "kind": "image",
+          "user": "MarkMartins",
+          "pageUrl": "https://pixabay.com/photos/post-design-beam-structure-2232962/",
+          "query": "warship timber beams",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2232962,
+          "kind": "image",
+          "user": "MarkMartins",
+          "pageUrl": "https://pixabay.com/photos/post-design-beam-structure-2232962/",
+          "query": "warship timber beams",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2232962,
+          "kind": "image",
+          "user": "MarkMartins",
+          "pageUrl": "https://pixabay.com/photos/post-design-beam-structure-2232962/",
+          "query": "warship timber beams",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7345196,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/woman-writing-a-letter-using-pen-and-ink-7345196/",
+          "query": "royal letter",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7345196,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/woman-writing-a-letter-using-pen-and-ink-7345196/",
+          "query": "royal letter",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7345196,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/woman-writing-a-letter-using-pen-and-ink-7345196/",
+          "query": "royal letter",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7345196,
+          "kind": "video",
+          "user": "MART  PRODUCTION",
+          "pageUrl": "https://www.pexels.com/video/woman-writing-a-letter-using-pen-and-ink-7345196/",
+          "query": "royal letter",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 374656,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-374656/",
+          "query": "warship mast",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 200245,
+          "kind": "video",
+          "user": "harrisonmiller",
+          "pageUrl": "https://pixabay.com/videos/id-200245/",
+          "query": "warship mast",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 374656,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-374656/",
+          "query": "warship mast",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 374656,
+          "kind": "video",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/videos/id-374656/",
+          "query": "warship mast",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 153839393,
+          "kind": "image",
+          "user": "Q.M.R. Verheull (1787-1860)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Evertsen_verwelkomd_door_de_inwoners_van_Banda.jpg",
+          "query": "warship",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 153839393,
+          "kind": "image",
+          "user": "Q.M.R. Verheull (1787-1860)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Evertsen_verwelkomd_door_de_inwoners_van_Banda.jpg",
+          "query": "warship",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 153839393,
+          "kind": "image",
+          "user": "Q.M.R. Verheull (1787-1860)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Evertsen_verwelkomd_door_de_inwoners_van_Banda.jpg",
+          "query": "warship",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 153839393,
+          "kind": "image",
+          "user": "Q.M.R. Verheull (1787-1860)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Evertsen_verwelkomd_door_de_inwoners_van_Banda.jpg",
+          "query": "warship",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 18959229,
+          "kind": "image",
+          "user": "Germannavyphotograph",
+          "pageUrl": "https://www.pexels.com/photo/silhouette-of-warship-on-the-sea-18959229/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18959229,
+          "kind": "image",
+          "user": "Germannavyphotograph",
+          "pageUrl": "https://www.pexels.com/photo/silhouette-of-warship-on-the-sea-18959229/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18959229,
+          "kind": "image",
+          "user": "Germannavyphotograph",
+          "pageUrl": "https://www.pexels.com/photo/silhouette-of-warship-on-the-sea-18959229/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18959229,
+          "kind": "image",
+          "user": "Germannavyphotograph",
+          "pageUrl": "https://www.pexels.com/photo/silhouette-of-warship-on-the-sea-18959229/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 91013,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/canary-islands-shipwreck-ship-91013/",
+          "query": "warship listing sharply choppy water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 91013,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/canary-islands-shipwreck-ship-91013/",
+          "query": "warship listing sharply choppy water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 91013,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/canary-islands-shipwreck-ship-91013/",
+          "query": "warship listing sharply choppy water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7074786,
+          "kind": "image",
+          "user": "Canadian-Nature-Visions",
+          "pageUrl": "https://pixabay.com/photos/warship-destroyer-marine-7074786/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 205115707,
+          "kind": "image",
+          "user": "Joaquim Augusto de Sousa",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PT-ABM-JAS-761_-_Navio_de_guerra_italiano_de_quatro_chamin%C3%A9s.jpg",
+          "query": "warship",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 32863926,
+          "kind": "image",
+          "user": "jason hu",
+          "pageUrl": "https://www.pexels.com/photo/illuminated-naval-warship-at-sunset-32863926/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37687292,
+          "kind": "image",
+          "user": "Serhat Aktepe",
+          "pageUrl": "https://www.pexels.com/photo/modern-naval-warship-cruising-on-calm-sea-37687292/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 69764959,
+          "kind": "image",
+          "user": "Richard Mortel from Riyadh, Saudi Arabia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Swedish_warship_Vasa,_sank_1628,_Vasamuseet,_Stockholm_(37)_(35433603574).jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640262,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_03.jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640270,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_09.jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 4665298,
+          "kind": "image",
+          "user": "marcelkessler",
+          "pageUrl": "https://pixabay.com/photos/the-vasa-museum-stockholm-building-4665298/",
+          "query": "Vasa warship listing heavily Stockholm harbor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4665298,
+          "kind": "image",
+          "user": "marcelkessler",
+          "pageUrl": "https://pixabay.com/photos/the-vasa-museum-stockholm-building-4665298/",
+          "query": "Vasa warship listing heavily Stockholm harbor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4665298,
+          "kind": "image",
+          "user": "marcelkessler",
+          "pageUrl": "https://pixabay.com/photos/the-vasa-museum-stockholm-building-4665298/",
+          "query": "Vasa warship listing heavily Stockholm harbor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4665298,
+          "kind": "image",
+          "user": "marcelkessler",
+          "pageUrl": "https://pixabay.com/photos/the-vasa-museum-stockholm-building-4665298/",
+          "query": "Vasa warship listing heavily Stockholm harbor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3202571,
+          "kind": "image",
+          "user": "vinsky2002",
+          "pageUrl": "https://pixabay.com/photos/architecture-house-old-window-3202571/",
+          "query": "Vasa warship open wooden gunports underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3202571,
+          "kind": "image",
+          "user": "vinsky2002",
+          "pageUrl": "https://pixabay.com/photos/architecture-house-old-window-3202571/",
+          "query": "Vasa warship open wooden gunports underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3202571,
+          "kind": "image",
+          "user": "vinsky2002",
+          "pageUrl": "https://pixabay.com/photos/architecture-house-old-window-3202571/",
+          "query": "Vasa warship open wooden gunports underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3202571,
+          "kind": "image",
+          "user": "vinsky2002",
+          "pageUrl": "https://pixabay.com/photos/architecture-house-old-window-3202571/",
+          "query": "Vasa warship open wooden gunports underwater",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 206929,
+          "kind": "video",
+          "user": "Mohamed_hassan",
+          "pageUrl": "https://pixabay.com/videos/id-206929/",
+          "query": "wooden rowboat navigating through wreckage Stockholm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4395855,
+          "kind": "image",
+          "user": "GoranH",
+          "pageUrl": "https://pixabay.com/photos/wooden-boat-rowboat-lake-boat-4395855/",
+          "query": "wooden rowboat navigating through wreckage Stockholm",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17592601,
+          "kind": "image",
+          "user": "Andrew Patrick Photo",
+          "pageUrl": "https://www.pexels.com/photo/wooden-boat-in-sea-17592601/",
+          "query": "wooden rowboat navigating through wreckage Stockholm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 206929,
+          "kind": "video",
+          "user": "Mohamed_hassan",
+          "pageUrl": "https://pixabay.com/videos/id-206929/",
+          "query": "wooden rowboat navigating through wreckage Stockholm",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 206929,
+          "kind": "video",
+          "user": "Mohamed_hassan",
+          "pageUrl": "https://pixabay.com/videos/id-206929/",
+          "query": "wooden rowboat navigating through wreckage Stockholm",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 91640317,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_41.jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640317,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_41.jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640317,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_41.jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640317,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_41.jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1260536,
+          "kind": "image",
+          "user": "monikawl999",
+          "pageUrl": "https://pixabay.com/photos/vasa-museum-stockholm-warship-1260536/",
+          "query": "Vasa warship",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1260536,
+          "kind": "image",
+          "user": "monikawl999",
+          "pageUrl": "https://pixabay.com/photos/vasa-museum-stockholm-warship-1260536/",
+          "query": "Vasa warship",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1260536,
+          "kind": "image",
+          "user": "monikawl999",
+          "pageUrl": "https://pixabay.com/photos/vasa-museum-stockholm-warship-1260536/",
+          "query": "Vasa warship",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1260536,
+          "kind": "image",
+          "user": "monikawl999",
+          "pageUrl": "https://pixabay.com/photos/vasa-museum-stockholm-warship-1260536/",
+          "query": "Vasa warship",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 53554126,
+          "kind": "image",
+          "user": "Tomwsulcer",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bermuda_(UK)_image_number_281.jpg",
+          "query": "courthouse",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 58862957,
+          "kind": "image",
+          "user": "Michael Coghlan from Adelaide, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Government_Building_and_Flag_(30167777870).jpg",
+          "query": "courthouse",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61875194,
+          "kind": "image",
+          "user": "JD Mason jmason",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Courthouse_(Unsplash).jpg",
+          "query": "courthouse",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 67221083,
+          "kind": "image",
+          "user": "Laborec mlbi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Budova_s%C3%BAdu_seri%C3%A1lu_Matlock.jpg",
+          "query": "courthouse",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 7977624,
+          "kind": "video",
+          "user": "RDNE Stock project",
+          "pageUrl": "https://www.pexels.com/video/a-quill-on-top-of-an-open-book-7977624/",
+          "query": "iron quill pen resting blank parchment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7977624,
+          "kind": "video",
+          "user": "RDNE Stock project",
+          "pageUrl": "https://www.pexels.com/video/a-quill-on-top-of-an-open-book-7977624/",
+          "query": "iron quill pen resting blank parchment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7977624,
+          "kind": "video",
+          "user": "RDNE Stock project",
+          "pageUrl": "https://www.pexels.com/video/a-quill-on-top-of-an-open-book-7977624/",
+          "query": "iron quill pen resting blank parchment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41762829,
+          "kind": "image",
+          "user": "Filipp Romanovski",
+          "pageUrl": "https://www.pexels.com/photo/architectural-blueprints-and-scale-ruler-on-desk-41762829/",
+          "query": "architectural blueprint scroll unrolled dark timber",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6615086,
+          "kind": "image",
+          "user": "Tima Miroshnichenko",
+          "pageUrl": "https://www.pexels.com/photo/close-up-photo-of-a-diagram-with-drawing-compass-6615086/",
+          "query": "architectural blueprint scroll unrolled dark timber",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41762829,
+          "kind": "image",
+          "user": "Filipp Romanovski",
+          "pageUrl": "https://www.pexels.com/photo/architectural-blueprints-and-scale-ruler-on-desk-41762829/",
+          "query": "architectural blueprint scroll unrolled dark timber",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41762829,
+          "kind": "image",
+          "user": "Filipp Romanovski",
+          "pageUrl": "https://www.pexels.com/photo/architectural-blueprints-and-scale-ruler-on-desk-41762829/",
+          "query": "architectural blueprint scroll unrolled dark timber",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 137753,
+          "kind": "video",
+          "user": "-Northstar-",
+          "pageUrl": "https://pixabay.com/videos/id-137753/",
+          "query": "wooden deck planking",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 137750,
+          "kind": "video",
+          "user": "-Northstar-",
+          "pageUrl": "https://pixabay.com/videos/id-137750/",
+          "query": "wooden deck planking",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 137758,
+          "kind": "video",
+          "user": "-Northstar-",
+          "pageUrl": "https://pixabay.com/videos/id-137758/",
+          "query": "wooden deck planking",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 45529,
+          "kind": "video",
+          "user": "FilipFilipovic",
+          "pageUrl": "https://pixabay.com/videos/id-45529/",
+          "query": "wooden deck planking",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5502889,
+          "kind": "image",
+          "user": "Mike van Schoonderwalt",
+          "pageUrl": "https://www.pexels.com/photo/a-brown-rusty-metal-handle-5502889/",
+          "query": "corroded iron bolt embedded dark timber",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5502889,
+          "kind": "image",
+          "user": "Mike van Schoonderwalt",
+          "pageUrl": "https://www.pexels.com/photo/a-brown-rusty-metal-handle-5502889/",
+          "query": "corroded iron bolt embedded dark timber",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5502889,
+          "kind": "image",
+          "user": "Mike van Schoonderwalt",
+          "pageUrl": "https://www.pexels.com/photo/a-brown-rusty-metal-handle-5502889/",
+          "query": "corroded iron bolt embedded dark timber",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5502889,
+          "kind": "image",
+          "user": "Mike van Schoonderwalt",
+          "pageUrl": "https://www.pexels.com/photo/a-brown-rusty-metal-handle-5502889/",
+          "query": "corroded iron bolt embedded dark timber",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 113407,
+          "kind": "video",
+          "user": "AttilaPergel",
+          "pageUrl": "https://pixabay.com/videos/id-113407/",
+          "query": "leather bound ledger",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1659717,
+          "kind": "image",
+          "user": "garten-gg",
+          "pageUrl": "https://pixabay.com/photos/christmas-background-book-read-old-1659717/",
+          "query": "leather bound ledger",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 419254,
+          "kind": "image",
+          "user": "stux",
+          "pageUrl": "https://pixabay.com/photos/library-books-old-books-419254/",
+          "query": "leather bound ledger",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9382,
+          "kind": "image",
+          "user": "ClickerHappy",
+          "pageUrl": "https://www.pexels.com/photo/metal-vintage-old-antique-9382/",
+          "query": "leather bound ledger",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2371966,
+          "kind": "image",
+          "user": "Tama66",
+          "pageUrl": "https://pixabay.com/photos/cannon-historical-weapon-fortress-2371966/",
+          "query": "bronze cannon",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1927760,
+          "kind": "image",
+          "user": "jackmac34",
+          "pageUrl": "https://pixabay.com/photos/moscow-kremlin-cannon-tsar-cannon-1927760/",
+          "query": "bronze cannon",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3340804,
+          "kind": "image",
+          "user": "MemoryCatcher",
+          "pageUrl": "https://pixabay.com/photos/cannon-wheel-old-war-military-gun-3340804/",
+          "query": "bronze cannon",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 16206207,
+          "kind": "image",
+          "user": "BabelStone",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bronze_cannon_of_1332.jpg",
+          "query": "bronze cannon",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2371966,
+          "kind": "image",
+          "user": "Tama66",
+          "pageUrl": "https://pixabay.com/photos/cannon-historical-weapon-fortress-2371966/",
+          "query": "bronze cannon",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 143630795,
+          "kind": "image",
+          "user": "Bahnfrend",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Colin_Jack-Hinton_Maritime_Gallery,_2023_(15).jpg",
+          "query": "diving bell",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3939877,
+          "kind": "image",
+          "user": "Ji-Elle",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:ChambreRecompression.JPG",
+          "query": "diving bell",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 143630795,
+          "kind": "image",
+          "user": "Bahnfrend",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Colin_Jack-Hinton_Maritime_Gallery,_2023_(15).jpg",
+          "query": "diving bell",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 143630795,
+          "kind": "image",
+          "user": "Bahnfrend",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Colin_Jack-Hinton_Maritime_Gallery,_2023_(15).jpg",
+          "query": "diving bell",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 143630795,
+          "kind": "image",
+          "user": "Bahnfrend",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Colin_Jack-Hinton_Maritime_Gallery,_2023_(15).jpg",
+          "query": "diving bell",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8481076,
+          "kind": "image",
+          "user": "Press photo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_14_maj_1961.jpg",
+          "query": "Vasa warship wreck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 15024976,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_b%C3%A4rgas.jpg",
+          "query": "Vasa warship wreck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 38400422,
+          "kind": "video",
+          "user": "JUN HO LEE",
+          "pageUrl": "https://www.pexels.com/video/mesmerizing-underwater-shipwreck-exploration-38400422/",
+          "query": "Vasa warship wreck",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 8481076,
+          "kind": "image",
+          "user": "Press photo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_14_maj_1961.jpg",
+          "query": "Vasa warship wreck",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2616319,
+          "kind": "image",
+          "user": "vlromero5",
+          "pageUrl": "https://pixabay.com/photos/boat-water-ocean-sea-ship-vessel-2616319/",
+          "query": "wooden barge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1413672,
+          "kind": "image",
+          "user": "pixel2013",
+          "pageUrl": "https://pixabay.com/photos/dusseldorf-city-1413672/",
+          "query": "wooden barge",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 148273071,
+          "kind": "image",
+          "user": "NPS Photo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Drakes_Estero-_Restoration-_An_excavator_on_a_barge_removing_a_vertical_wooden_post_from_an_oyster_rack_-_November_22,_2016_(5011efd5-1dd8-b71b-0be3-7c9c53803a61).jpg",
+          "query": "wooden barge",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 8206977,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/drone-shot-of-a-barge-8206977/",
+          "query": "wooden barge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13414117,
+          "kind": "video",
+          "user": "utopia 36",
+          "pageUrl": "https://www.pexels.com/video/a-tugboat-pushing-barges-in-the-dnieper-river-ukraine-13414117/",
+          "query": "wooden barge",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 66024787,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24562295560).jpg",
+          "query": "Vasa warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024793,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24229632684).jpg",
+          "query": "Vasa warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024797,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24490201809).jpg",
+          "query": "Vasa warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 66024787,
+          "kind": "image",
+          "user": "Jorge Láscar from Melbourne, Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%22Vasa%22,_a_fully_intact_64_gun_warship_from_the_17th_century_that_was_salvaged_(24562295560).jpg",
+          "query": "Vasa warship hull",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 3292934,
+          "kind": "image",
+          "user": "Atlantios",
+          "pageUrl": "https://pixabay.com/photos/boat-sea-sky-landscape-nature-3292934/",
+          "query": "Vasa warship hull resting upright deep",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3292934,
+          "kind": "image",
+          "user": "Atlantios",
+          "pageUrl": "https://pixabay.com/photos/boat-sea-sky-landscape-nature-3292934/",
+          "query": "Vasa warship hull resting upright deep",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 11091190,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PSM_V13_D568_Teredo_navalis.jpg",
+          "query": "Teredo navalis",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 11091190,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PSM_V13_D568_Teredo_navalis.jpg",
+          "query": "Teredo navalis",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 11091190,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PSM_V13_D568_Teredo_navalis.jpg",
+          "query": "Teredo navalis",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 11091190,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:PSM_V13_D568_Teredo_navalis.jpg",
+          "query": "Teredo navalis",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 130239,
+          "kind": "video",
+          "user": "RizqiPandu",
+          "pageUrl": "https://pixabay.com/videos/id-130239/",
+          "query": "salvage diver working underwater blue clay",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 9328628,
+          "kind": "image",
+          "user": "Franziska_Stier",
+          "pageUrl": "https://pixabay.com/photos/diver-anemone-fish-underwater-9328628/",
+          "query": "salvage diver working underwater blue clay",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 229363,
+          "kind": "image",
+          "user": "Antranias",
+          "pageUrl": "https://pixabay.com/photos/excavator-construction-site-water-229363/",
+          "query": "floating pontoon salvage barge Stockholm harbor",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 229363,
+          "kind": "image",
+          "user": "Antranias",
+          "pageUrl": "https://pixabay.com/photos/excavator-construction-site-water-229363/",
+          "query": "floating pontoon salvage barge Stockholm harbor",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 91640325,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_48.jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640325,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_48.jpg",
+          "query": "Stockholm Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 244039,
+          "kind": "image",
+          "user": "marmax",
+          "pageUrl": "https://pixabay.com/photos/wood-wooden-floor-leaves-flooring-244039/",
+          "query": "oak wood grain cracking dries",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1866667,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/wood-floor-backdrop-background-1866667/",
+          "query": "oak wood grain cracking dries",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3031731,
+          "kind": "image",
+          "user": "Momentmal",
+          "pageUrl": "https://pixabay.com/photos/boat-old-wood-old-boat-weathered-3031731/",
+          "query": "timber hull sprayed with polyethylene glycol",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3031731,
+          "kind": "image",
+          "user": "Momentmal",
+          "pageUrl": "https://pixabay.com/photos/boat-old-wood-old-boat-weathered-3031731/",
+          "query": "timber hull sprayed with polyethylene glycol",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3031731,
+          "kind": "image",
+          "user": "Momentmal",
+          "pageUrl": "https://pixabay.com/photos/boat-old-wood-old-boat-weathered-3031731/",
+          "query": "timber hull sprayed with polyethylene glycol",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8171206,
+          "kind": "image",
+          "user": "soultrain",
+          "pageUrl": "https://pixabay.com/photos/twilight-bridge-fortress-river-8171206/",
+          "query": "Stockholm harbor sulfur rich mud sediment",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4478471,
+          "kind": "image",
+          "user": "Bru-nO",
+          "pageUrl": "https://pixabay.com/photos/city-cityscape-waterfront-4478471/",
+          "query": "Stockholm harbor sulfur rich mud sediment",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 78859504,
+          "kind": "image",
+          "user": "Anil K. Pokharia, Rajesh Agnihotri , Shalini Sharma, Sunil Bajpai, Jitendra Nath",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Archaeological_artifacts_recovered_from_Khirsara,_Indus_Valley_Civilization.jpg",
+          "query": "recovered artifact",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 174199110,
+          "kind": "image",
+          "user": "Tim Sheerman-Chase",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mess_Bucket_Recovered_From_HMS_Invincible_(1747)_-_54756508575.jpg",
+          "query": "recovered artifact",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 7348172,
+          "kind": "video",
+          "user": "Charlie Mounsey",
+          "pageUrl": "https://www.pexels.com/video/bronze-coins-on-a-turntable-7348172/",
+          "query": "copper coins",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 400275,
+          "kind": "image",
+          "user": "stux",
+          "pageUrl": "https://pixabay.com/photos/cents-coins-currency-cash-money-400275/",
+          "query": "copper coins",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 3965494,
+          "kind": "image",
+          "user": "Leo Johannes",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Djurg%C3%A5rden_seen_from_Djurg%C3%A5rdsf%C3%A4rjan_spring_2008.JPG",
+          "query": "Vasa museum",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3965528,
+          "kind": "image",
+          "user": "Leo Johannes",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Djurg%C3%A5rden_seen_from_Djurg%C3%A5rdsf%C3%A4rjan_spring_2008-2.JPG",
+          "query": "Vasa museum",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 3965494,
+          "kind": "image",
+          "user": "Leo Johannes",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Djurg%C3%A5rden_seen_from_Djurg%C3%A5rdsf%C3%A4rjan_spring_2008.JPG",
+          "query": "Vasa museum",
+          "license": "Public domain"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Sweden's 1628 Warship Vasa Sank 1,300 Meters Into Its Maiden Voyage",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 64-Cannon Vasa Warship: Why Sweden's Flagship Sank in 1628",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside the Flawed Design of the Vasa Warship That Sank in Stockholm",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
