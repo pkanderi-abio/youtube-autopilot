@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T12:52:33.258Z",
+  "fetchedAt": "2026-12-26T12:10:51.329Z",
   "videos": [
     {
       "url": "https://youtu.be/UjxA71nOrDU",
@@ -2517,7 +2517,7 @@
       "publishedAt": "2026-12-23T15:31:02.215Z",
       "sourcePoolItem": "The Ball That Learned to Rest",
       "pillar": "kindFriends",
-      "viewCount": 2,
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2543,6 +2543,32 @@
       "publishedAt": "2026-12-25T02:51:23.291Z",
       "sourcePoolItem": "The Smallest Goodnight",
       "pillar": "kindFriends",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/--BfNvy0efc",
+      "title": "The Last Night in Our Old House | Bedtime Story for Kids #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-26T02:42:12.814Z",
+      "sourcePoolItem": "The Last Night in Our Old House",
+      "pillar": "bigDays",
+      "viewCount": 3,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/GRgmffY3G4M",
+      "title": "Bella and the Last Page | Bedtime Story for Kids",
+      "format": "long",
+      "publishedAt": "2026-12-26T04:29:52.902Z",
+      "sourcePoolItem": "Bella and the Last Page",
+      "pillar": "cozyHome",
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
