@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "The surprising ways Bubba Wallace's Echopark Speedway penalty is influencing NASCAR culture",
     "The viral 'hauntologist' behind the latest creepypasta phenomenon, Cole Hauser's surprise cameo in a popular true crime podcast, and what it says about our cultural obsession with the supernatural",
     "What's the real reason Matt Damon and Cameron Diaz's infamous rom-com chemistry never made it to a sequel?",
     "The Royal Treatment: Kate Middleton's Princess Charlotte Wins Wimbledon Fans Over",
@@ -199,16 +198,10 @@
     "Axolotls Can Regrow Heart Tissue After an Injury",
     "What Would Happen If Earth Suddenly Stopped Spinning",
     "What If You Were Born on Mars? 🤔",
-    "5 Foods That Are Illegal in Certain Countries"
+    "5 Foods That Are Illegal in Certain Countries",
+    "A Teaspoon of Neutron Star Weighs About a Billion Tons"
   ],
   "videos": [
-    {
-      "title": "Fiji's Secret Island with 30-Foot Clear Water",
-      "url": "https://youtu.be/St7Dnsok34g",
-      "format": "short",
-      "publishedAt": "2026-09-01T23:56:20.318Z",
-      "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood"
-    },
     {
       "title": "Savusavu Island's 100:1 Rabbit Population",
       "url": "https://youtu.be/EuxpGx6uJfk",
@@ -12566,6 +12559,124 @@
         },
         {
           "title": "The hidden reason airplane windows have a microscopic hole",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What happens when you drop a marshmallow on a neutron star",
+      "url": "https://youtu.be/jRaT38cO7Cw",
+      "format": "short",
+      "publishedAt": "2026-12-26T01:56:12.609Z",
+      "sourcePoolItem": "A Teaspoon of Neutron Star Weighs About a Billion Tons",
+      "pillar": "animalsSpace",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 189009994,
+          "kind": "image",
+          "user": "X-ray: NASA/CXC/Southampton/W. Ho et al.; Illustration: NASA/CXC/M.Weiss",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cassiopeia_A-_Carbon_Atmosphere_Discovered_On_Neutron_Star_(2009-cassio_-_cassio_ill).jpg",
+          "query": "neutron star",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 4537081,
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2004_stellar_quake_full.jpg",
+          "query": "neutron star",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 4537081,
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2004_stellar_quake_full.jpg",
+          "query": "neutron star",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 8579,
+          "kind": "video",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/videos/id-8579/",
+          "query": "neutron star atomic particles crushed together",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 17583154,
+          "kind": "image",
+          "user": "NASA/Goddard Space Flight Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Christmas_burst.ogv",
+          "query": "neutron star",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 307398,
+          "kind": "video",
+          "user": "u_6cnilicef2",
+          "pageUrl": "https://pixabay.com/videos/id-307398/",
+          "query": "neutron star mass Mount Everest compressed",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 307398,
+          "kind": "video",
+          "user": "u_6cnilicef2",
+          "pageUrl": "https://pixabay.com/videos/id-307398/",
+          "query": "neutron star mass Mount Everest compressed",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39576806,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/stunning-cosmic-journey-through-spiral-galaxies-39576806/",
+          "query": "neutron star",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 17583165,
+          "kind": "image",
+          "user": "NASA/Goddard Space Flight Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Christmas_burst_comet_%26_neutron_star.ogv",
+          "query": "neutron star",
+          "license": "Public domain"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "What happens when you drop a marshmallow on a neutron star",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why a teaspoon of a neutron star weighs a billion tons",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Compressing Mount Everest into a sugar cube",
           "score": 4,
           "notes": [
             "over-30",
