@@ -13921,6 +13921,155 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Stockholm Harbor's 1628 Vasa Disaster Explained",
+      "url": "https://youtu.be/vPMSY3lfP8g",
+      "format": "short",
+      "publishedAt": "2026-12-26T22:38:09.243Z",
+      "sourcePoolItem": "The Vasa: The Warship That Sank on Its First Voyage",
+      "pillar": "expeditionsWrecks",
+      "trailerFor": "https://youtu.be/-Jk5g-muyKk",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 338280,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-338280/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 338280,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-338280/",
+          "query": "warship",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39992949,
+          "kind": "video",
+          "user": "SN.CHE",
+          "pageUrl": "https://www.pexels.com/video/historic-cannon-in-front-of-building-39992949/",
+          "query": "bronze cannon Vasa warship gun deck",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39992949,
+          "kind": "video",
+          "user": "SN.CHE",
+          "pageUrl": "https://www.pexels.com/video/historic-cannon-in-front-of-building-39992949/",
+          "query": "bronze cannon Vasa warship gun deck",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 8481076,
+          "kind": "image",
+          "user": "Press photo",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_14_maj_1961.jpg",
+          "query": "Vasa warship",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 51193359,
+          "kind": "image",
+          "user": "JL0312",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Warship_Vasa_01.jpg",
+          "query": "Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2410797,
+          "kind": "image",
+          "user": "ksoliman2001ks",
+          "pageUrl": "https://pixabay.com/photos/boat-ship-sea-water-ocean-travel-2410797/",
+          "query": "Vasa warship canvas sails over choppy",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 456840,
+          "kind": "image",
+          "user": "fotshot",
+          "pageUrl": "https://pixabay.com/photos/ship-sails-museum-masts-jib-456840/",
+          "query": "Vasa warship canvas sails over choppy",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 51193360,
+          "kind": "image",
+          "user": "JL0312",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Warship_Vasa_03.jpg",
+          "query": "Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 8037128,
+          "kind": "image",
+          "user": "JavierKohen",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Vasa_from_the_Bow.jpg",
+          "query": "Vasa warship",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640291,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_24.jpg",
+          "query": "Vasa warship",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91640324,
+          "kind": "image",
+          "user": "Murat Özsoy 1958",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Vasa_(ship,_1627),_64_Gun_Warship,_Stockholm,_Sweden_-_Murat_%C3%96zsoy_47.jpg",
+          "query": "Vasa warship",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why the 1628 Warship Vasa Sank After 1,300 Meters",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside the 1628 Maiden Voyage That Sank the Vasa",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Stockholm Harbor's 1628 Vasa Disaster Explained",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
