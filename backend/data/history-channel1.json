@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Philippines Has Over 2,000 Islands",
-      "url": "https://youtu.be/fySNyH4NcAI",
-      "format": "long",
-      "publishedAt": "2026-09-02T19:58:46.799Z",
-      "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth"
-    },
-    {
       "title": "Underwater Waterfall Near Mauritius Hidden 30 Meters Below",
       "url": "https://youtu.be/LrYPvxWozUs",
       "format": "short",
@@ -12800,6 +12793,136 @@
         },
         {
           "title": "Driving Across the Ocean Floor on the Passage du Gois",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why 20000 pounds of pressure seals a plane door - Part 2",
+      "url": "https://youtu.be/WgbFri6zrIs",
+      "format": "short",
+      "publishedAt": "2026-12-27T01:08:44.010Z",
+      "sourcePoolItem": "Why You Can't Open a Plane Door Mid-Flight",
+      "pillar": "howItWorks",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 37645082,
+          "kind": "image",
+          "user": "Mariya Eskina",
+          "pageUrl": "https://www.pexels.com/photo/airplane-emergency-exit-door-interior-view-37645082/",
+          "query": "airplane door",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 743597,
+          "kind": "image",
+          "user": "NASA/USRA 1998",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:SOFIA_Boeing_747SP_1998AC0014.jpg",
+          "query": "airliner fuselage flying above clouds",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 743597,
+          "kind": "image",
+          "user": "NASA/USRA 1998",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:SOFIA_Boeing_747SP_1998AC0014.jpg",
+          "query": "airliner fuselage flying above clouds",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 79718730,
+          "kind": "video",
+          "user": "Jan Beránek",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Airplane_evacuation.webm",
+          "query": "airplane cabin",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "d90f9d82-2434-48e9-a073-ce2da5159c5a",
+          "kind": "image",
+          "user": "Sintegrity",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=123885182",
+          "query": "airplane door",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "d90f9d82-2434-48e9-a073-ce2da5159c5a",
+          "kind": "image",
+          "user": "Sintegrity",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=123885182",
+          "query": "airplane door",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 79718730,
+          "kind": "video",
+          "user": "Jan Beránek",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Airplane_evacuation.webm",
+          "query": "airplane cabin",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 79718730,
+          "kind": "video",
+          "user": "Jan Beránek",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Airplane_evacuation.webm",
+          "query": "airplane cabin",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 79718730,
+          "kind": "video",
+          "user": "Jan Beránek",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Airplane_evacuation.webm",
+          "query": "airplane cabin",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 79718730,
+          "kind": "video",
+          "user": "Jan Beránek",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Airplane_evacuation.webm",
+          "query": "airplane cabin",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why 20000 pounds of pressure seals a plane door - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why you cannot open a plane door at 35000 feet",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The physics keeping airplane doors shut mid-flight",
           "score": 4,
           "notes": [
             "over-30",
