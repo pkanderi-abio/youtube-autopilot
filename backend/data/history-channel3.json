@@ -13,7 +13,8 @@
     "The Great Stink: How London Got Its Sewers",
     "Skara Brae: The Stone Village a Storm Uncovered",
     "How the Channel Tunnel Was Dug Under the Sea",
-    "The Vasa: The Warship That Sank on Its First Voyage"
+    "The Vasa: The Warship That Sank on Its First Voyage",
+    "Why the Hagia Sophia Dome Fell and How It Was Rebuilt"
   ],
   "videos": [
     {
@@ -14066,6 +14067,171 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The 558 CE Earthquake That Destroyed the Hagia Sophia Dome",
+      "url": "https://youtu.be/IZ02IrGWjt4",
+      "format": "short",
+      "publishedAt": "2026-12-27T22:49:55.673Z",
+      "sourcePoolItem": "Why the Hagia Sophia Dome Fell and How It Was Rebuilt",
+      "pillar": "ancientEngineering",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 34102700,
+          "kind": "video",
+          "user": "Burak Bahadır  Büyükkılınç",
+          "pageUrl": "https://www.pexels.com/video/exploring-the-magnificent-hagia-sophia-interior-34102700/",
+          "query": "Hagia Sophia interior dome",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35759635,
+          "kind": "video",
+          "user": "Mehmet Turgut  Kirkgoz",
+          "pageUrl": "https://www.pexels.com/video/stunning-interior-of-hagia-sophia-in-istanbul-35759635/",
+          "query": "Hagia Sophia interior dome",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 273965,
+          "kind": "video",
+          "user": "AbdulWahab_092",
+          "pageUrl": "https://pixabay.com/videos/id-273965/",
+          "query": "Hagia Sophia Byzantine stone masonry",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1541,
+          "kind": "video",
+          "user": "Peggy_Marco",
+          "pageUrl": "https://pixabay.com/videos/id-1541/",
+          "query": "Hagia Sophia Byzantine stone masonry",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36365713,
+          "kind": "video",
+          "user": "Hobi Photography",
+          "pageUrl": "https://www.pexels.com/video/majestic-interior-of-hagia-sophia-with-visitors-36365713/",
+          "query": "Hagia Sophia stone arches and pendentives",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 273961,
+          "kind": "video",
+          "user": "AbdulWahab_092",
+          "pageUrl": "https://pixabay.com/videos/id-273961/",
+          "query": "Hagia Sophia stone arches and pendentives",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38491579,
+          "kind": "video",
+          "user": "İnsantoloji",
+          "pageUrl": "https://www.pexels.com/video/stunning-interior-of-hagia-sophia-in-istanbul-38491579/",
+          "query": "Hagia Sophia interior dome ribs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 77138,
+          "kind": "video",
+          "user": "lumosajans",
+          "pageUrl": "https://pixabay.com/videos/id-77138/",
+          "query": "Hagia Sophia interior dome ribs",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31802398,
+          "kind": "video",
+          "user": "Okan Demiray",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-hagia-sophia-in-istanbul-31802398/",
+          "query": "Hagia Sophia ancient porous brick",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31888071,
+          "kind": "video",
+          "user": "الف",
+          "pageUrl": "https://www.pexels.com/video/sunny-day-at-historic-hagia-sophia-31888071/",
+          "query": "Hagia Sophia ancient porous brick",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35286039,
+          "kind": "video",
+          "user": "Kenan Turguç",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-hagia-sophia-dome-in-istanbul-35286039/",
+          "query": "Hagia Sophia massive structural piers",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35286039,
+          "kind": "video",
+          "user": "Kenan Turguç",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-hagia-sophia-dome-in-istanbul-35286039/",
+          "query": "Hagia Sophia massive structural piers",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 261966,
+          "kind": "video",
+          "user": "AbdulWahab_092",
+          "pageUrl": "https://pixabay.com/videos/id-261966/",
+          "query": "Isidore Hagia Sophia",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 261966,
+          "kind": "video",
+          "user": "AbdulWahab_092",
+          "pageUrl": "https://pixabay.com/videos/id-261966/",
+          "query": "Isidore Hagia Sophia",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "The 558 CE Earthquake That Destroyed the Hagia Sophia Dome",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why the Hagia Sophia Dome Collapsed in 558 CE",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Isidore Rebuilt the Hagia Sophia Dome Seven Meters Higher",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
