@@ -167,7 +167,8 @@
     "The Very First Show and Tell",
     "The Smallest Goodnight",
     "The Last Night in Our Old House",
-    "Bella and the Last Page"
+    "Bella and the Last Page",
+    "A Place for the Duck"
   ],
   "videos": [
     {
@@ -6586,6 +6587,74 @@
         {
           "provider": "cartoon",
           "id": "32-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "A Bed for Duck | Bedtime Story for Kids #shorts",
+      "url": "https://youtu.be/s-HncU1JqeA",
+      "format": "short",
+      "publishedAt": "2026-12-27T02:06:13.269Z",
+      "sourcePoolItem": "A Place for the Duck",
+      "pillar": "kindFriends",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
           "kind": "video",
           "license": "original",
           "query": "bedroom"
