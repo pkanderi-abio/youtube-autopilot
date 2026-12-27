@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "The viral 'hauntologist' behind the latest creepypasta phenomenon, Cole Hauser's surprise cameo in a popular true crime podcast, and what it says about our cultural obsession with the supernatural",
     "What's the real reason Matt Damon and Cameron Diaz's infamous rom-com chemistry never made it to a sequel?",
     "The Royal Treatment: Kate Middleton's Princess Charlotte Wins Wimbledon Fans Over",
     "What's Behind the Viral Reaction to Sylvester Stallone's Career Resurgence?",
@@ -199,16 +198,10 @@
     "What Would Happen If Earth Suddenly Stopped Spinning",
     "What If You Were Born on Mars? 🤔",
     "5 Foods That Are Illegal in Certain Countries",
-    "A Teaspoon of Neutron Star Weighs About a Billion Tons"
+    "A Teaspoon of Neutron Star Weighs About a Billion Tons",
+    "The Eiffel Tower Grows Up to 6 Inches Every Summer"
   ],
   "videos": [
-    {
-      "title": "Underwater Waterfall Near Mauritius Hidden 30 Meters Below",
-      "url": "https://youtu.be/LrYPvxWozUs",
-      "format": "short",
-      "publishedAt": "2026-09-02T23:57:38.107Z",
-      "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't"
-    },
     {
       "title": "Fiji's 90-Mile Border: The World's Shortest International Crossing",
       "url": "https://youtu.be/eUCL-30cy-c",
@@ -12923,6 +12916,151 @@
         },
         {
           "title": "The physics keeping airplane doors shut mid-flight",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How scorching summer heat makes the Eiffel Tower grow",
+      "url": "https://youtu.be/bBIBkco4aus",
+      "format": "short",
+      "publishedAt": "2026-12-27T18:42:32.061Z",
+      "sourcePoolItem": "The Eiffel Tower Grows Up to 6 Inches Every Summer",
+      "pillar": "howItWorks",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 39038094,
+          "kind": "video",
+          "user": "Smitha Nittur",
+          "pageUrl": "https://www.pexels.com/video/stunning-view-of-eiffel-tower-in-summer-39038094/",
+          "query": "Eiffel Tower summer sky iron lattice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1532,
+          "kind": "video",
+          "user": "Peggy_Marco",
+          "pageUrl": "https://pixabay.com/videos/id-1532/",
+          "query": "Eiffel Tower iron structural beams and",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8133,
+          "kind": "video",
+          "user": "glorydays2012pro",
+          "pageUrl": "https://pixabay.com/videos/id-8133/",
+          "query": "Eiffel Tower iron lattice legs afternoon",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 200239962,
+          "kind": "image",
+          "user": "Kelisi",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:EiffelLifts.jpg",
+          "query": "Eiffel Tower",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 215421,
+          "kind": "video",
+          "user": "Yago_Trillo",
+          "pageUrl": "https://pixabay.com/videos/id-215421/",
+          "query": "Eiffel Tower metal structure heating daylight",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31222817,
+          "kind": "video",
+          "user": "BAE  JUN",
+          "pageUrl": "https://www.pexels.com/video/eiffel-tower-in-paris-on-a-clear-day-31222817/",
+          "query": "Eiffel Tower metal structure heating daylight",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 205387171,
+          "kind": "image",
+          "user": "Tetiana Stepanets",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_below_against_a_clear_blue_sky_-_August_2025.jpg",
+          "query": "Eiffel Tower",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 29249782,
+          "kind": "video",
+          "user": "BAE  JUN",
+          "pageUrl": "https://www.pexels.com/video/stunning-eiffel-tower-against-clear-blue-sky-29249782/",
+          "query": "Eiffel Tower first platform clear blue",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36154964,
+          "kind": "video",
+          "user": "Melike",
+          "pageUrl": "https://www.pexels.com/video/eiffel-tower-view-of-paris-skyline-36154964/",
+          "query": "Eiffel Tower upper section iron framework",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 19093288,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/the-eiffel-tower-is-the-tallest-building-in-paris-19093288/",
+          "query": "Eiffel Tower upper section iron framework",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35751577,
+          "kind": "video",
+          "user": "Yunus KARA",
+          "pageUrl": "https://www.pexels.com/video/eiffel-tower-amidst-winter-trees-in-paris-35751577/",
+          "query": "Eiffel Tower cool overcast daylight winter",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 205227756,
+          "kind": "image",
+          "user": "Tetiana Stepanets",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_on_a_cloudy_winter_day_from_the_Seine_bank_-_December_2023.jpg",
+          "query": "Eiffel Tower",
+          "license": "CC BY-SA 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How scorching summer heat makes the Eiffel Tower grow",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why the Eiffel Tower changes height when it gets hot",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why the Eiffel Tower grows six inches every summer",
           "score": 4,
           "notes": [
             "over-30",
