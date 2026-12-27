@@ -1,42 +1,6 @@
 {
-  "fetchedAt": "2026-12-26T12:10:46.073Z",
+  "fetchedAt": "2026-12-27T12:24:53.418Z",
   "videos": [
-    {
-      "url": "https://youtu.be/EuxpGx6uJfk",
-      "title": "Savusavu Island's 100:1 Rabbit Population",
-      "format": "short",
-      "publishedAt": "2026-09-02T17:50:16.678Z",
-      "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1",
-      "pillar": null,
-      "viewCount": 1127,
-      "likeCount": 51,
-      "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
-      "comments": [
-        {
-          "id": "UgxzWn1bj5SXw6vysWR4AaABAg",
-          "text": "Hungry?",
-          "publishedAt": "2026-09-03T00:43:11Z",
-          "likeCount": 0,
-          "replyCount": 0,
-          "ownerReplied": false
-        }
-      ]
-    },
-    {
-      "url": "https://youtu.be/fySNyH4NcAI",
-      "title": "Philippines Has Over 2,000 Islands",
-      "format": "long",
-      "publishedAt": "2026-09-02T19:58:46.799Z",
-      "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth",
-      "pillar": null,
-      "viewCount": 5,
-      "likeCount": 1,
-      "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/LrYPvxWozUs",
       "title": "Underwater Waterfall Near Mauritius Hidden 30 Meters Below",
@@ -905,7 +869,7 @@
       "publishedAt": "2026-10-06T19:24:06.675Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 55,
+      "viewCount": 56,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -1715,7 +1679,7 @@
       "publishedAt": "2026-11-19T22:03:26.041Z",
       "sourcePoolItem": "There's a Tree That Produces 40 Different Fruits",
       "pillar": null,
-      "viewCount": 54,
+      "viewCount": 55,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2474,8 +2438,8 @@
       "viewCount": 4,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 4,
+      "viewsAt7dFetchedAt": "2026-12-27T12:24:53.418Z"
     },
     {
       "url": "https://youtu.be/EaciXeJwhcM",
@@ -2487,8 +2451,8 @@
       "viewCount": 7,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 7,
+      "viewsAt7dFetchedAt": "2026-12-27T12:24:53.418Z"
     },
     {
       "url": "https://youtu.be/u94vR9nNGBM",
@@ -2704,7 +2668,7 @@
       "publishedAt": "2026-12-22T20:10:45.494Z",
       "sourcePoolItem": "How Tesla Cast a Car's Rear Body in One Piece",
       "pillar": "howItWorks",
-      "viewCount": 26,
+      "viewCount": 30,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2773,7 +2737,7 @@
       "publishedAt": "2026-12-23T22:08:59.904Z",
       "sourcePoolItem": "Tuvalu's Highest Point Is Only 15 Feet Above Sea Level",
       "pillar": "tinyPlaces",
-      "viewCount": 5,
+      "viewCount": 7,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2819,7 +2783,7 @@
       "publishedAt": "2026-12-24T19:45:17.785Z",
       "sourcePoolItem": null,
       "pillar": "whatIfBody",
-      "viewCount": 10,
+      "viewCount": 12,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2842,7 +2806,7 @@
       "publishedAt": "2026-12-25T02:01:19.611Z",
       "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
       "pillar": "tinyPlaces",
-      "viewCount": 12,
+      "viewCount": 14,
       "likeCount": 1,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2865,7 +2829,7 @@
       "publishedAt": "2026-12-25T19:33:27.509Z",
       "sourcePoolItem": "5 Foods That Are Illegal in Certain Countries",
       "pillar": "tinyPlaces",
-      "viewCount": 52,
+      "viewCount": 69,
       "likeCount": 1,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2911,7 +2875,7 @@
       "publishedAt": "2026-12-26T01:56:12.609Z",
       "sourcePoolItem": "A Teaspoon of Neutron Star Weighs About a Billion Tons",
       "pillar": "animalsSpace",
-      "viewCount": 33,
+      "viewCount": 32,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2921,6 +2885,52 @@
           "id": "UgyQPUQHgBmpctHoMZt4AaABAg",
           "text": "Would you survive hitting a neutron star surface at bullet speed?",
           "publishedAt": "2026-12-26T01:56:12Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/jN0iN0hO2ME",
+      "title": "The French Tidal Road That Disappears Under 4 Meters of Water",
+      "format": "short",
+      "publishedAt": "2026-12-26T18:33:54.893Z",
+      "sourcePoolItem": "The Road That Floods Twice a Day and Still Gets Used",
+      "pillar": "extremeNature",
+      "viewCount": 33,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwBF8dGIkjzvchKrMN4AaABAg",
+          "text": "Would you risk driving across this ocean road?",
+          "publishedAt": "2026-12-26T18:33:54Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/WgbFri6zrIs",
+      "title": "Why 20000 pounds of pressure seals a plane door - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-27T01:08:44.010Z",
+      "sourcePoolItem": "Why You Can't Open a Plane Door Mid-Flight",
+      "pillar": "howItWorks",
+      "viewCount": 905,
+      "likeCount": 2,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugw9mXK_uaysTi8mSXJ4AaABAg",
+          "text": "Would you ever dare test the handle during a flight?",
+          "publishedAt": "2026-12-27T01:08:43Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
