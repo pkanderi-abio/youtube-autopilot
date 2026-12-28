@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T12:24:58.858Z",
+  "fetchedAt": "2026-12-28T15:12:29.959Z",
   "videos": [
-    {
-      "url": "https://youtu.be/UjxA71nOrDU",
-      "title": "a viral moment people are talking about today in whatever topic is spiking today, gener...",
-      "format": null,
-      "publishedAt": "2026-07-07T22:55:53.376Z",
-      "sourcePoolItem": null,
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/EtGkNai7dms",
       "title": "a surprising everyday life hack in whatever topic is spiking today, general interest",
@@ -2429,8 +2416,8 @@
       "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 2,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:29.959Z"
     },
     {
       "url": "https://youtu.be/CwBQriWGtsk",
@@ -2442,8 +2429,8 @@
       "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 2,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:29.959Z"
     },
     {
       "url": "https://youtu.be/BQ5NI06G4cg",
@@ -2455,8 +2442,8 @@
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 1,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:29.959Z"
     },
     {
       "url": "https://youtu.be/2SXjcXu8yyg",
@@ -2468,8 +2455,8 @@
       "viewCount": 4,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 4,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:29.959Z"
     },
     {
       "url": "https://youtu.be/izrIejTolvY",
@@ -2596,6 +2583,19 @@
       "sourcePoolItem": "The New Friend Next Door",
       "pillar": "bigDays",
       "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/Jipxp-7vRos",
+      "title": "The Pocket of Quiet | Bedtime Story for Kids #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-28T02:31:09.263Z",
+      "sourcePoolItem": "The Pocket of Quiet",
+      "pillar": "cozyHome",
+      "viewCount": 4,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,

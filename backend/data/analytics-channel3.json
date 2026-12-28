@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T12:24:59.035Z",
+  "fetchedAt": "2026-12-28T15:12:30.228Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -8,7 +8,7 @@
       "publishedAt": "2026-12-17T00:50:13.361Z",
       "sourcePoolItem": "How Roman Concrete Repairs Its Own Cracks",
       "pillar": "ancientEngineering",
-      "viewCount": 224,
+      "viewCount": 225,
       "likeCount": 10,
       "commentCount": 1,
       "viewsAt7d": 224,
@@ -100,7 +100,7 @@
       "publishedAt": "2026-12-19T19:55:58.926Z",
       "sourcePoolItem": "The Clock That Solved the Longitude Problem",
       "pillar": "inventionsTurningPoints",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": 1,
@@ -221,8 +221,8 @@
       "viewCount": 119,
       "likeCount": 3,
       "commentCount": 2,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 119,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:30.228Z",
       "comments": [
         {
           "id": "Ugyf7FdusMXpyoPjCP94AaABAg",
@@ -252,8 +252,8 @@
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 1,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:30.228Z",
       "comments": [
         {
           "id": "Ugy8c-0o23vJh8itwFB4AaABAg",
@@ -275,8 +275,8 @@
       "viewCount": 458,
       "likeCount": 10,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 458,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:30.228Z",
       "comments": [
         {
           "id": "UgzcObHGhH59o6NSb3t4AaABAg",
@@ -295,7 +295,7 @@
       "publishedAt": "2026-12-22T01:14:00.820Z",
       "sourcePoolItem": "The Wreck of the Endurance Found 107 Years Later",
       "pillar": "expeditionsWrecks",
-      "viewCount": 1060,
+      "viewCount": 1061,
       "likeCount": 29,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -387,7 +387,7 @@
       "publishedAt": "2026-12-24T21:22:32.698Z",
       "sourcePoolItem": "Skara Brae: The Stone Village a Storm Uncovered",
       "pillar": "lostCities",
-      "viewCount": 0,
+      "viewCount": 4,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -410,7 +410,7 @@
       "publishedAt": "2026-12-24T23:24:53.762Z",
       "sourcePoolItem": "Skara Brae: The Stone Village a Storm Uncovered",
       "pillar": "lostCities",
-      "viewCount": 235,
+      "viewCount": 239,
       "likeCount": 8,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -433,7 +433,7 @@
       "publishedAt": "2026-12-25T23:18:56.502Z",
       "sourcePoolItem": "How the Channel Tunnel Was Dug Under the Sea",
       "pillar": "modernMarvels",
-      "viewCount": 168,
+      "viewCount": 170,
       "likeCount": 7,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -456,7 +456,7 @@
       "publishedAt": "2026-12-26T20:17:43.601Z",
       "sourcePoolItem": "The Vasa: The Warship That Sank on Its First Voyage",
       "pillar": "expeditionsWrecks",
-      "viewCount": 1,
+      "viewCount": 8,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -479,7 +479,7 @@
       "publishedAt": "2026-12-26T22:38:09.243Z",
       "sourcePoolItem": "The Vasa: The Warship That Sank on Its First Voyage",
       "pillar": "expeditionsWrecks",
-      "viewCount": 229,
+      "viewCount": 233,
       "likeCount": 6,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -490,6 +490,29 @@
           "text": "Would you have set sail on the Vasa after seeing those stability test results?",
           "publishedAt": "2026-12-26T22:38:09Z",
           "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/IZ02IrGWjt4",
+      "title": "The 558 CE Earthquake That Destroyed the Hagia Sophia Dome",
+      "format": "short",
+      "publishedAt": "2026-12-27T22:49:55.673Z",
+      "sourcePoolItem": "Why the Hagia Sophia Dome Fell and How It Was Rebuilt",
+      "pillar": "ancientEngineering",
+      "viewCount": 778,
+      "likeCount": 21,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgxKBmRLZlfPDpsVxSR4AaABAg",
+          "text": "Would modern engineers use Isidore's Rhodian clay brick technique today?",
+          "publishedAt": "2026-12-27T22:49:55Z",
+          "likeCount": 1,
           "replyCount": 0,
           "ownerReplied": false
         }

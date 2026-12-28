@@ -1,52 +1,6 @@
 {
-  "fetchedAt": "2026-12-27T12:24:53.418Z",
+  "fetchedAt": "2026-12-28T15:12:23.222Z",
   "videos": [
-    {
-      "url": "https://youtu.be/LrYPvxWozUs",
-      "title": "Underwater Waterfall Near Mauritius Hidden 30 Meters Below",
-      "format": "short",
-      "publishedAt": "2026-09-02T23:57:38.107Z",
-      "sourcePoolItem": "Why Bananas Are Technically Berries But Strawberries Aren't",
-      "pillar": null,
-      "viewCount": 1088,
-      "likeCount": 28,
-      "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
-      "comments": [
-        {
-          "id": "UgyHRWI3dPa7OjmfYUB4AaABAg",
-          "text": "I didn't see nothing which means there is nothing.",
-          "publishedAt": "2026-09-03T01:37:59Z",
-          "likeCount": 0,
-          "replyCount": 0,
-          "ownerReplied": false
-        }
-      ]
-    },
-    {
-      "url": "https://youtu.be/eUCL-30cy-c",
-      "title": "Fiji's 90-Mile Border: The World's Shortest International Crossing",
-      "format": "short",
-      "publishedAt": "2026-09-03T17:37:59.374Z",
-      "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius",
-      "pillar": null,
-      "viewCount": 983,
-      "likeCount": 16,
-      "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
-      "comments": [
-        {
-          "id": "UgzzcmSuaqHiooN5iht4AaABAg",
-          "text": "Fantastic idea- I would love to learn more about the wildlife in your back yard- excited!!! blessings to you all from Australia.",
-          "publishedAt": "2026-09-04T01:16:26Z",
-          "likeCount": 0,
-          "replyCount": 0,
-          "ownerReplied": false
-        }
-      ]
-    },
     {
       "url": "https://youtu.be/RKguOc0_69g",
       "title": "Liechtenstein's 1-Minute Walk",
@@ -830,7 +784,7 @@
       "publishedAt": "2026-10-05T00:32:58.678Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 162,
+      "viewCount": 163,
       "likeCount": 2,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -870,7 +824,7 @@
       "sourcePoolItem": null,
       "pillar": null,
       "viewCount": 56,
-      "likeCount": 1,
+      "likeCount": 2,
       "commentCount": 0,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null
@@ -1204,7 +1158,7 @@
       "publishedAt": "2026-10-26T19:46:19.477Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
       "pillar": null,
-      "viewCount": 46,
+      "viewCount": 47,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -1809,7 +1763,7 @@
       "publishedAt": "2026-11-27T22:30:56.353Z",
       "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
       "pillar": null,
-      "viewCount": 1151,
+      "viewCount": 1152,
       "likeCount": 33,
       "commentCount": 2,
       "viewsAt7d": null,
@@ -1879,7 +1833,7 @@
       "publishedAt": "2026-11-29T02:50:12.159Z",
       "sourcePoolItem": "The Village Where Every House Is Painted the Same Color",
       "pillar": null,
-      "viewCount": 1056,
+      "viewCount": 1058,
       "likeCount": 40,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -1967,7 +1921,7 @@
       "publishedAt": "2026-12-03T16:20:14.848Z",
       "sourcePoolItem": "The Ghost Village Preserved Exactly as It Was Evacuated Decades Ago",
       "pillar": null,
-      "viewCount": 11,
+      "viewCount": 12,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2110,7 +2064,7 @@
       "publishedAt": "2026-12-08T05:37:11.901Z",
       "sourcePoolItem": "You Can Almost Walk From Alaska to Russia",
       "pillar": null,
-      "viewCount": 12,
+      "viewCount": 13,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2510,8 +2464,8 @@
       "viewCount": 4,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 4,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:23.222Z",
       "comments": [
         {
           "id": "Ugx1rKvfQILy36qsAtZ4AaABAg",
@@ -2533,8 +2487,8 @@
       "viewCount": 28,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 28,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:23.222Z",
       "comments": [
         {
           "id": "Ugz9CO7CDM3LRmDZp7h4AaABAg",
@@ -2556,8 +2510,8 @@
       "viewCount": 15,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 15,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:23.222Z",
       "comments": [
         {
           "id": "Ugx0AYHV-9xKL8yuOYB4AaABAg",
@@ -2579,8 +2533,8 @@
       "viewCount": 2,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 2,
+      "viewsAt7dFetchedAt": "2026-12-28T15:12:23.222Z",
       "comments": [
         {
           "id": "UgwVS82wyer8H5pfyYV4AaABAg",
@@ -2668,7 +2622,7 @@
       "publishedAt": "2026-12-22T20:10:45.494Z",
       "sourcePoolItem": "How Tesla Cast a Car's Rear Body in One Piece",
       "pillar": "howItWorks",
-      "viewCount": 30,
+      "viewCount": 31,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2691,7 +2645,7 @@
       "publishedAt": "2026-12-23T01:54:07.906Z",
       "sourcePoolItem": "The Forest Where Every Tree Grows Sideways",
       "pillar": "extremeNature",
-      "viewCount": 4,
+      "viewCount": 5,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2783,7 +2737,7 @@
       "publishedAt": "2026-12-24T19:45:17.785Z",
       "sourcePoolItem": null,
       "pillar": "whatIfBody",
-      "viewCount": 12,
+      "viewCount": 16,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2806,7 +2760,7 @@
       "publishedAt": "2026-12-25T02:01:19.611Z",
       "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
       "pillar": "tinyPlaces",
-      "viewCount": 14,
+      "viewCount": 19,
       "likeCount": 1,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2829,7 +2783,7 @@
       "publishedAt": "2026-12-25T19:33:27.509Z",
       "sourcePoolItem": "5 Foods That Are Illegal in Certain Countries",
       "pillar": "tinyPlaces",
-      "viewCount": 69,
+      "viewCount": 67,
       "likeCount": 1,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2875,8 +2829,8 @@
       "publishedAt": "2026-12-26T01:56:12.609Z",
       "sourcePoolItem": "A Teaspoon of Neutron Star Weighs About a Billion Tons",
       "pillar": "animalsSpace",
-      "viewCount": 32,
-      "likeCount": 0,
+      "viewCount": 39,
+      "likeCount": 1,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -2898,7 +2852,7 @@
       "publishedAt": "2026-12-26T18:33:54.893Z",
       "sourcePoolItem": "The Road That Floods Twice a Day and Still Gets Used",
       "pillar": "extremeNature",
-      "viewCount": 33,
+      "viewCount": 75,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2921,7 +2875,7 @@
       "publishedAt": "2026-12-27T01:08:44.010Z",
       "sourcePoolItem": "Why You Can't Open a Plane Door Mid-Flight",
       "pillar": "howItWorks",
-      "viewCount": 905,
+      "viewCount": 1070,
       "likeCount": 2,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2931,6 +2885,52 @@
           "id": "Ugw9mXK_uaysTi8mSXJ4AaABAg",
           "text": "Would you ever dare test the handle during a flight?",
           "publishedAt": "2026-12-27T01:08:43Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/bBIBkco4aus",
+      "title": "How scorching summer heat makes the Eiffel Tower grow",
+      "format": "short",
+      "publishedAt": "2026-12-27T18:42:32.061Z",
+      "sourcePoolItem": "The Eiffel Tower Grows Up to 6 Inches Every Summer",
+      "pillar": "howItWorks",
+      "viewCount": 13,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugzc181xuQ8L44nmu4x4AaABAg",
+          "text": "Did you know the Eiffel Tower actually tilts away from the sun when it gets hot?",
+          "publishedAt": "2026-12-27T18:42:32Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/d1pR0yxuxxY",
+      "title": "Why lightning is 5 times hotter than the Sun - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-28T01:50:52.579Z",
+      "sourcePoolItem": "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface",
+      "pillar": "extremeNature",
+      "viewCount": 45,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwTHxMPO803ehwosHZ4AaABAg",
+          "text": "Would you survive being this close to a lightning strike?",
+          "publishedAt": "2026-12-28T01:50:52Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
