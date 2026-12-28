@@ -169,14 +169,10 @@
     "The Last Night in Our Old House",
     "Bella and the Last Page",
     "A Place for the Duck",
-    "The New Friend Next Door"
+    "The New Friend Next Door",
+    "The Pocket of Quiet"
   ],
   "videos": [
-    {
-      "title": "a viral moment people are talking about today in whatever topic is spiking today, gener...",
-      "url": "https://youtu.be/UjxA71nOrDU",
-      "publishedAt": "2026-07-07T22:55:53.376Z"
-    },
     {
       "title": "a surprising everyday life hack in whatever topic is spiking today, general interest",
       "url": "https://youtu.be/EtGkNai7dms",
@@ -6885,6 +6881,88 @@
         {
           "provider": "cartoon",
           "id": "30-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "The Pocket of Quiet | Bedtime Story for Kids #shorts",
+      "url": "https://youtu.be/Jipxp-7vRos",
+      "format": "short",
+      "publishedAt": "2026-12-28T02:31:09.263Z",
+      "sourcePoolItem": "The Pocket of Quiet",
+      "pillar": "cozyHome",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "9-0",
           "kind": "video",
           "license": "original",
           "query": "bedroom"
