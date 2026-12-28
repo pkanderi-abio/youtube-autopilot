@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "What's the real reason Matt Damon and Cameron Diaz's infamous rom-com chemistry never made it to a sequel?",
     "The Royal Treatment: Kate Middleton's Princess Charlotte Wins Wimbledon Fans Over",
     "What's Behind the Viral Reaction to Sylvester Stallone's Career Resurgence?",
     "The Rise of Luxury SUVs in Hipster Culture: A Look at the 1973 Ford Bronco Revival",
@@ -199,16 +198,10 @@
     "What If You Were Born on Mars? 🤔",
     "5 Foods That Are Illegal in Certain Countries",
     "A Teaspoon of Neutron Star Weighs About a Billion Tons",
-    "The Eiffel Tower Grows Up to 6 Inches Every Summer"
+    "The Eiffel Tower Grows Up to 6 Inches Every Summer",
+    "Inside an Aircraft Carrier Engine Room 😱 | How Does This Giant Ship Move? 🚢 #Shorts"
   ],
   "videos": [
-    {
-      "title": "Liechtenstein's 1-Minute Walk",
-      "url": "https://youtu.be/RKguOc0_69g",
-      "format": "short",
-      "publishedAt": "2026-09-03T23:54:50.142Z",
-      "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes"
-    },
     {
       "title": "Bering Strait's 56-Mile Divide",
       "url": "https://youtu.be/JXDtcyN_2zc",
@@ -13184,6 +13177,162 @@
         },
         {
           "title": "Why lightning is 5 times hotter than the Sun",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 2 Nuclear Reactors Power a 100,000-Ton Aircraft Carrier",
+      "url": "https://youtu.be/QcjCewjtcwI",
+      "format": "short",
+      "publishedAt": "2026-12-28T23:37:08.552Z",
+      "pillar": "howItWorks",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 39495535,
+          "kind": "video",
+          "user": "Mary Ann Foreman",
+          "pageUrl": "https://www.pexels.com/video/majestic-naval-aircraft-carrier-by-the-pier-39495535/",
+          "query": "aircraft carrier cutting through deep blue",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39495535,
+          "kind": "video",
+          "user": "Mary Ann Foreman",
+          "pageUrl": "https://www.pexels.com/video/majestic-naval-aircraft-carrier-by-the-pier-39495535/",
+          "query": "aircraft carrier cutting through deep blue",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 95699859,
+          "kind": "image",
+          "user": "Wikideas1",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mobile_Offshore_Base_future_aircraft_carrier.png",
+          "query": "aircraft carrier",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 95699860,
+          "kind": "image",
+          "user": "Wikideas1",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Mobile_Offshore_Base_super_carrier.png",
+          "query": "aircraft carrier",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 80931651,
+          "kind": "video",
+          "user": "Naval Surface Warriors",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_Launch.webm",
+          "query": "aircraft carrier",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 304410,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-304410/",
+          "query": "aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 131686049,
+          "kind": "image",
+          "user": "Fotoafdrukken Koninklijke Marine",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Hr.Ms._Karel_Doorman_(QH1)_(2158_000837).jpg",
+          "query": "aircraft carrier",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 138964591,
+          "kind": "image",
+          "user": "DKjellby",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:HMS_Queen_Elizabeth_in_Gothenburg,_Sweden.jpg",
+          "query": "aircraft carrier",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 160696091,
+          "kind": "image",
+          "user": "Maria Vittoria Maranzano",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Italian_landing_helicopter_dock_Trieste.jpg",
+          "query": "aircraft carrier",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 160696091,
+          "kind": "image",
+          "user": "Maria Vittoria Maranzano",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Italian_landing_helicopter_dock_Trieste.jpg",
+          "query": "aircraft carrier",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 70700422,
+          "kind": "image",
+          "user": "National Museum of the U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:330-ps-9034-usn-1036576_15828688802_o.jpg",
+          "query": "aircraft carrier",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 70700422,
+          "kind": "image",
+          "user": "National Museum of the U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:330-ps-9034-usn-1036576_15828688802_o.jpg",
+          "query": "aircraft carrier",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 39495535,
+          "kind": "video",
+          "user": "Mary Ann Foreman",
+          "pageUrl": "https://www.pexels.com/video/majestic-naval-aircraft-carrier-by-the-pier-39495535/",
+          "query": "aircraft carrier cutting through deep blue",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 2 Nuclear Reactors Power a 100,000-Ton Aircraft Carrier",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Aircraft Carriers Run for 20 Years Without Refueling",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside the Engine Room of a 100,000-Ton Nuclear Warship",
           "score": 6,
           "notes": [
             "over-30",
