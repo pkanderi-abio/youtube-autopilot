@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Fiji's 90-Mile Border: The World's Shortest International Crossing",
-      "url": "https://youtu.be/eUCL-30cy-c",
-      "format": "short",
-      "publishedAt": "2026-09-03T17:37:59.374Z",
-      "sourcePoolItem": "The Underwater Waterfall Hidden Beneath the Ocean Near Mauritius"
-    },
-    {
       "title": "Liechtenstein's 1-Minute Walk",
       "url": "https://youtu.be/RKguOc0_69g",
       "format": "short",
@@ -13064,6 +13057,137 @@
           "score": 4,
           "notes": [
             "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why lightning is 5 times hotter than the Sun - Part 2",
+      "url": "https://youtu.be/d1pR0yxuxxY",
+      "format": "short",
+      "publishedAt": "2026-12-28T01:50:52.579Z",
+      "sourcePoolItem": "A Lightning Bolt Is About 5 Times Hotter Than the Sun's Surface",
+      "pillar": "extremeNature",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 214089,
+          "kind": "video",
+          "user": "KunalKapoor7",
+          "pageUrl": "https://pixabay.com/videos/id-214089/",
+          "query": "lightning bolt electrical arc dark background",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 149447,
+          "kind": "video",
+          "user": "Damnwell_Media",
+          "pageUrl": "https://pixabay.com/videos/id-149447/",
+          "query": "plasma energy glowing atmospheric chamber",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 11414,
+          "kind": "video",
+          "user": "anncapictures",
+          "pageUrl": "https://pixabay.com/videos/id-11414/",
+          "query": "electrical discharge air molecules superheating",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 219220,
+          "kind": "video",
+          "user": "Luis_Humanoide",
+          "pageUrl": "https://pixabay.com/videos/id-219220/",
+          "query": "electrical current",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 159089,
+          "kind": "video",
+          "user": "Luis_Humanoide",
+          "pageUrl": "https://pixabay.com/videos/id-159089/",
+          "query": "electrical current",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 212968,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-212968/",
+          "query": "sonic shockwave thermal energy atmosphere",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 212967,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-212967/",
+          "query": "sonic shockwave thermal energy atmosphere",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 718712,
+          "kind": "image",
+          "user": "José Reynaldo da Fonseca",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cron%C3%B3grafo_anal%C3%B3gico(REFON-Reynaldo).jpg",
+          "query": "stopwatch",
+          "license": "CC BY 2.5"
+        },
+        {
+          "provider": "pixabay",
+          "id": 284688,
+          "kind": "image",
+          "user": "Bergadder",
+          "pageUrl": "https://pixabay.com/photos/clouds-sky-sunset-dusk-atmosphere-284688/",
+          "query": "storm cloud",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1179700,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2006_08_22_143513_Gdynia-Amerika_Linien_ubt.jpeg",
+          "query": "thermometer",
+          "license": "CC BY 2.5"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why lightning is 5 times hotter than the Sun - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How lightning reaches 30,000 kelvin in a flash",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why lightning is 5 times hotter than the Sun",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
             "noun"
           ]
         }
