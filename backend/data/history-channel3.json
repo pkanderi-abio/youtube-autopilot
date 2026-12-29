@@ -14,7 +14,8 @@
     "Skara Brae: The Stone Village a Storm Uncovered",
     "How the Channel Tunnel Was Dug Under the Sea",
     "The Vasa: The Warship That Sank on Its First Voyage",
-    "Why the Hagia Sophia Dome Fell and How It Was Rebuilt"
+    "Why the Hagia Sophia Dome Fell and How It Was Rebuilt",
+    "How Petra's Water System Kept a Desert City Alive"
   ],
   "videos": [
     {
@@ -14377,6 +14378,1341 @@
         },
         {
           "title": "How Ice Water Saved the Hoover Dam from Cracking",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How Petra Survived the Desert With 6 Inches of Rain",
+      "url": "https://youtu.be/Pj7_x2jagY8",
+      "format": "long",
+      "publishedAt": "2026-12-29T22:16:34.519Z",
+      "sourcePoolItem": "How Petra's Water System Kept a Desert City Alive",
+      "pillar": "ancientEngineering",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 383365,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-383365/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10205003,
+          "kind": "image",
+          "user": "Złapane_Chwile",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-canyon-sandstone-10205003/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3005,
+          "kind": "image",
+          "user": "LoggaWiggler",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-vacations-travel-3005/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3262148,
+          "kind": "image",
+          "user": "Daisy_H",
+          "pageUrl": "https://pixabay.com/photos/desert-travel-landscape-mountain-3262148/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 137573,
+          "kind": "video",
+          "user": "ucuzucuyorum",
+          "pageUrl": "https://pixabay.com/videos/id-137573/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6294051,
+          "kind": "image",
+          "user": "ChiemSeherin",
+          "pageUrl": "https://pixabay.com/photos/petra-ad-deir-world-heritage-6294051/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3032,
+          "kind": "image",
+          "user": "LoggaWiggler",
+          "pageUrl": "https://pixabay.com/photos/wadi-rum-negev-negev-desert-jordan-3032/",
+          "query": "Petra weathered desert sandstone texture",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 404001,
+          "kind": "image",
+          "user": "uroburos",
+          "pageUrl": "https://pixabay.com/photos/rock-erosion-rock-weathering-404001/",
+          "query": "Petra weathered desert sandstone texture",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4688355,
+          "kind": "image",
+          "user": "falco",
+          "pageUrl": "https://pixabay.com/photos/jordan-petra-desert-sandstone-4688355/",
+          "query": "Petra weathered desert sandstone texture",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4971956,
+          "kind": "image",
+          "user": "ChiemSeherin",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-treasure-house-4971956/",
+          "query": "Petra weathered desert sandstone texture",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2595597,
+          "kind": "image",
+          "user": "StockSnap",
+          "pageUrl": "https://pixabay.com/photos/archaeology-city-petra-jordan-2595597/",
+          "query": "Petra weathered desert sandstone texture",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4259460,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/petra-vue-jordanie-4259460/",
+          "query": "Petra weathered desert sandstone texture",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1846284,
+          "kind": "image",
+          "user": "mikaelthunberg",
+          "pageUrl": "https://pixabay.com/photos/jordan-petra-camels-dromedary-1846284/",
+          "query": "Petra towering sandstone canyon walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637933,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/majestic-sandstone-canyons-of-petra-jordan-41637933/",
+          "query": "Petra towering sandstone canyon walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17814727,
+          "kind": "image",
+          "user": "Jeffry Surianto",
+          "pageUrl": "https://www.pexels.com/photo/siq-narrow-gorge-in-petra-jordan-17814727/",
+          "query": "Petra towering sandstone canyon walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4361412,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/canyon-in-petra-jordan-leading-to-the-lost-city-4361412/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5362519,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/people-walking-on-a-narrow-pathway-between-canyons-5362519/",
+          "query": "Petra towering sandstone canyon walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4361420,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/the-monastery-in-petra-jordan-4361420/",
+          "query": "Petra towering sandstone canyon walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17857269,
+          "kind": "image",
+          "user": "Keith David Pearson",
+          "pageUrl": "https://www.pexels.com/photo/ancient-classic-column-17857269/",
+          "query": "Petra ancient ceramic pipe fragment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18717366,
+          "kind": "image",
+          "user": "AXP Photography",
+          "pageUrl": "https://www.pexels.com/photo/petra-in-jordan-18717366/",
+          "query": "Petra ancient ceramic pipe fragment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17586882,
+          "kind": "image",
+          "user": "Pexels User",
+          "pageUrl": "https://www.pexels.com/photo/people-walking-near-ancient-ruins-17586882/",
+          "query": "Petra ancient ceramic pipe fragment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5362509,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/facade-of-petra-5362509/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17857269,
+          "kind": "image",
+          "user": "Keith David Pearson",
+          "pageUrl": "https://www.pexels.com/photo/ancient-classic-column-17857269/",
+          "query": "Petra ancient ceramic pipe fragment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17857269,
+          "kind": "image",
+          "user": "Keith David Pearson",
+          "pageUrl": "https://www.pexels.com/photo/ancient-classic-column-17857269/",
+          "query": "Petra ancient ceramic pipe fragment",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4982348,
+          "kind": "image",
+          "user": "ChiemSeherin",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-the-monastery-ad-deir-4982348/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4945669,
+          "kind": "image",
+          "user": "ChiemSeherin",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-monument-sandstone-4945669/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4982346,
+          "kind": "image",
+          "user": "ChiemSeherin",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-the-monastery-ad-deir-4982346/",
+          "query": "Petra ancient rock cut water channel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36283918,
+          "kind": "image",
+          "user": "Mert Çelik",
+          "pageUrl": "https://www.pexels.com/photo/ancient-rock-carving-at-petra-jordan-36283918/",
+          "query": "Petra ancient rock cut water channel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4982346,
+          "kind": "image",
+          "user": "ChiemSeherin",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-the-monastery-ad-deir-4982346/",
+          "query": "Petra ancient rock cut water channel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 176671,
+          "kind": "video",
+          "user": "ReconnServices",
+          "pageUrl": "https://pixabay.com/videos/id-176671/",
+          "query": "Petra arid desert valley aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 70576,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-70576/",
+          "query": "Petra arid desert valley aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 70579,
+          "kind": "video",
+          "user": "Amirirani",
+          "pageUrl": "https://pixabay.com/videos/id-70579/",
+          "query": "Petra arid desert valley aerial view",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637940,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/majestic-sandstone-canyon-walls-in-petra-jordan-41637940/",
+          "query": "Petra sandstone canyon glowing pink and",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637940,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/majestic-sandstone-canyon-walls-in-petra-jordan-41637940/",
+          "query": "Petra sandstone canyon glowing pink and",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4373643,
+          "kind": "image",
+          "user": "dimitrisvetsikas1969",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-caves-ancient-4373643/",
+          "query": "Petra ancient stone cistern cliff base",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15997973,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/clear-sky-over-carvings-in-rocks-in-petra-15997973/",
+          "query": "Petra ancient stone cistern cliff base",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41116696,
+          "kind": "video",
+          "user": "Salih Sezgen",
+          "pageUrl": "https://www.pexels.com/video/ancient-rock-temple-with-columns-embedded-41116696/",
+          "query": "Petra ceramic pipes embedded rock wall",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41116696,
+          "kind": "video",
+          "user": "Salih Sezgen",
+          "pageUrl": "https://www.pexels.com/video/ancient-rock-temple-with-columns-embedded-41116696/",
+          "query": "Petra ceramic pipes embedded rock wall",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 154976,
+          "kind": "video",
+          "user": "Lvcomsol",
+          "pageUrl": "https://pixabay.com/videos/id-154976/",
+          "query": "Petra untouched sandstone ravine",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7927409,
+          "kind": "image",
+          "user": "baranova_n",
+          "pageUrl": "https://pixabay.com/photos/desert-red-rocks-mountains-dry-7927409/",
+          "query": "Petra untouched sandstone ravine",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4373553,
+          "kind": "image",
+          "user": "dimitrisvetsikas1969",
+          "pageUrl": "https://pixabay.com/photos/al-siq-canyon-canyon-gorge-travel-4373553/",
+          "query": "Petra Siq canyon narrow gorge walls",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 110661,
+          "kind": "image",
+          "user": "ZEBULON72",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-rock-pierre-throat-110661/",
+          "query": "Petra Siq canyon narrow gorge walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 23124016,
+          "kind": "image",
+          "user": "Mihaela Claudia  Puscas",
+          "pageUrl": "https://www.pexels.com/photo/entrance-to-the-petra-23124016/",
+          "query": "Petra ancient stone dam structure",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 23124016,
+          "kind": "image",
+          "user": "Mihaela Claudia  Puscas",
+          "pageUrl": "https://www.pexels.com/photo/entrance-to-the-petra-23124016/",
+          "query": "Petra ancient stone dam structure",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 328654,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-328654/",
+          "query": "desert gorge",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4361423,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/time-lapse-footage-of-historical-place-in-jordan-4361423/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 328654,
+          "kind": "video",
+          "user": "doktorkleinmusic",
+          "pageUrl": "https://pixabay.com/videos/id-328654/",
+          "query": "desert gorge",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4337901,
+          "kind": "image",
+          "user": "dimitrisvetsikas1969",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-treasury-ancient-4337901/",
+          "query": "Petra sandstone diversion channel carved wall",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 23124659,
+          "kind": "image",
+          "user": "Mihaela Claudia  Puscas",
+          "pageUrl": "https://www.pexels.com/photo/low-angle-shot-of-the-al-khazneh-in-petra-jordan-23124659/",
+          "query": "Petra sandstone diversion channel carved wall",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 383365,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-383365/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 383365,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-383365/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11195783,
+          "kind": "image",
+          "user": "Yasir Gürbüz",
+          "pageUrl": "https://www.pexels.com/photo/brown-rock-formation-in-close-up-photography-11195783/",
+          "query": "Petra Siq entrance carved rock topography",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28344019,
+          "kind": "image",
+          "user": "Yolanda Reinoso Barzallo",
+          "pageUrl": "https://www.pexels.com/photo/little-petra-28344019/",
+          "query": "Petra Siq entrance carved rock topography",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 45341,
+          "kind": "video",
+          "user": "ChristianBodhi",
+          "pageUrl": "https://pixabay.com/videos/id-45341/",
+          "query": "Petra Moghrabi Tunnel rock cut entrance",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 204199,
+          "kind": "video",
+          "user": "Oleh_1977",
+          "pageUrl": "https://pixabay.com/videos/id-204199/",
+          "query": "Petra Moghrabi Tunnel rock cut entrance",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15998106,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/cave-entrance-in-petra-15998106/",
+          "query": "Petra Moghrabi Tunnel rock cut entrance",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 45341,
+          "kind": "video",
+          "user": "ChristianBodhi",
+          "pageUrl": "https://pixabay.com/videos/id-45341/",
+          "query": "Petra Moghrabi Tunnel rock cut entrance",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 23119583,
+          "kind": "image",
+          "user": "Mihaela Claudia  Puscas",
+          "pageUrl": "https://www.pexels.com/photo/low-angle-shot-of-canyon-in-jordan-23119583/",
+          "query": "Petra Wadi Musa water tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 16118911,
+          "kind": "image",
+          "user": "Mikołaj Kołodziejczyk",
+          "pageUrl": "https://www.pexels.com/photo/people-visiting-carved-temple-petra-jordan-16118911/",
+          "query": "Petra Wadi Musa water tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 23119583,
+          "kind": "image",
+          "user": "Mihaela Claudia  Puscas",
+          "pageUrl": "https://www.pexels.com/photo/low-angle-shot-of-canyon-in-jordan-23119583/",
+          "query": "Petra Wadi Musa water tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 23119583,
+          "kind": "image",
+          "user": "Mihaela Claudia  Puscas",
+          "pageUrl": "https://www.pexels.com/photo/low-angle-shot-of-canyon-in-jordan-23119583/",
+          "query": "Petra Wadi Musa water tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15997966,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-petra-columns-15997966/",
+          "query": "Petra diversion system archway",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15997966,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-petra-columns-15997966/",
+          "query": "Petra diversion system archway",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15997966,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/close-up-of-petra-columns-15997966/",
+          "query": "Petra diversion system archway",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40464695,
+          "kind": "image",
+          "user": "Сокіл Sokil",
+          "pageUrl": "https://www.pexels.com/photo/petra-s-ancient-rock-carvings-in-wadi-musa-40464695/",
+          "query": "Petra stone channels hillside topography",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40464695,
+          "kind": "image",
+          "user": "Сокіл Sokil",
+          "pageUrl": "https://www.pexels.com/photo/petra-s-ancient-rock-carvings-in-wadi-musa-40464695/",
+          "query": "Petra stone channels hillside topography",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40464695,
+          "kind": "image",
+          "user": "Сокіл Sokil",
+          "pageUrl": "https://www.pexels.com/photo/petra-s-ancient-rock-carvings-in-wadi-musa-40464695/",
+          "query": "Petra stone channels hillside topography",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35573253,
+          "kind": "image",
+          "user": "Tuấn Nguyễn Văn",
+          "pageUrl": "https://www.pexels.com/photo/man-carrying-clay-pipes-outdoors-35573253/",
+          "query": "Petra terracotta pipe segment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35573253,
+          "kind": "image",
+          "user": "Tuấn Nguyễn Văn",
+          "pageUrl": "https://www.pexels.com/photo/man-carrying-clay-pipes-outdoors-35573253/",
+          "query": "Petra terracotta pipe segment",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35573253,
+          "kind": "image",
+          "user": "Tuấn Nguyễn Văn",
+          "pageUrl": "https://www.pexels.com/photo/man-carrying-clay-pipes-outdoors-35573253/",
+          "query": "Petra terracotta pipe segment",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3009,
+          "kind": "image",
+          "user": "LoggaWiggler",
+          "pageUrl": "https://pixabay.com/photos/ed-deir-monastery-petra-jordan-3009/",
+          "query": "Petra ceramic water network ruined cliff",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3009,
+          "kind": "image",
+          "user": "LoggaWiggler",
+          "pageUrl": "https://pixabay.com/photos/ed-deir-monastery-petra-jordan-3009/",
+          "query": "Petra ceramic water network ruined cliff",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3009,
+          "kind": "image",
+          "user": "LoggaWiggler",
+          "pageUrl": "https://pixabay.com/photos/ed-deir-monastery-petra-jordan-3009/",
+          "query": "Petra ceramic water network ruined cliff",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4253642,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/monument-petra-jordanie-4253642/",
+          "query": "Petra open air rock cut channels",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4253642,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/monument-petra-jordanie-4253642/",
+          "query": "Petra open air rock cut channels",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 174181,
+          "kind": "image",
+          "user": "stux",
+          "pageUrl": "https://pixabay.com/photos/cave-living-room-structure-174181/",
+          "query": "Petra stone canyon",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4383350,
+          "kind": "image",
+          "user": "dimitrisvetsikas1969",
+          "pageUrl": "https://pixabay.com/photos/stone-caves-al-siq-canyon-canyon-4383350/",
+          "query": "Petra stone canyon",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4365313,
+          "kind": "image",
+          "user": "dimitrisvetsikas1969",
+          "pageUrl": "https://pixabay.com/photos/mules-donkeys-transportation-desert-4365313/",
+          "query": "Petra stone canyon",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 23124404,
+          "kind": "image",
+          "user": "Mihaela Claudia  Puscas",
+          "pageUrl": "https://www.pexels.com/photo/cliffs-and-rocks-in-petra-jordan-23124404/",
+          "query": "Petra shaped runoff trenches",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637957,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/majestic-rock-formations-in-petra-jordan-41637957/",
+          "query": "Petra shaped runoff trenches",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20488170,
+          "kind": "image",
+          "user": "Yousef salah",
+          "pageUrl": "https://www.pexels.com/photo/ruins-of-petra-in-jordan-20488170/",
+          "query": "Petra hierarchical distribution grid stone basin",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20488170,
+          "kind": "image",
+          "user": "Yousef salah",
+          "pageUrl": "https://www.pexels.com/photo/ruins-of-petra-in-jordan-20488170/",
+          "query": "Petra hierarchical distribution grid stone basin",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 20488170,
+          "kind": "image",
+          "user": "Yousef salah",
+          "pageUrl": "https://www.pexels.com/photo/ruins-of-petra-in-jordan-20488170/",
+          "query": "Petra hierarchical distribution grid stone basin",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3999418,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/water-flowing-in-a-drainage-3999418/",
+          "query": "water channels",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3999418,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/water-flowing-in-a-drainage-3999418/",
+          "query": "water channels",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3999418,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/water-flowing-in-a-drainage-3999418/",
+          "query": "water channels",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39180210,
+          "kind": "image",
+          "user": "Israel Markle",
+          "pageUrl": "https://www.pexels.com/photo/colorful-rock-formations-in-petra-jordan-39180210/",
+          "query": "Petra ancient stone cistern canyon winding",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39180210,
+          "kind": "image",
+          "user": "Israel Markle",
+          "pageUrl": "https://www.pexels.com/photo/colorful-rock-formations-in-petra-jordan-39180210/",
+          "query": "Petra ancient stone cistern canyon winding",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15997882,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/ancient-temple-triclinium-in-petra-15997882/",
+          "query": "Petra high sandstone ridge cistern massive",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15997882,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/ancient-temple-triclinium-in-petra-15997882/",
+          "query": "Petra high sandstone ridge cistern massive",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9862722,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/cave-indoors-with-falling-drops-of-water-9862722/",
+          "query": "Petra subterranean stone cistern interior walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41940275,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/mysterious-underground-cavern-footage-41940275/",
+          "query": "Petra subterranean stone cistern interior walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9862722,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/cave-indoors-with-falling-drops-of-water-9862722/",
+          "query": "Petra subterranean stone cistern interior walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 9862722,
+          "kind": "video",
+          "user": "cottonbro studio",
+          "pageUrl": "https://www.pexels.com/video/cave-indoors-with-falling-drops-of-water-9862722/",
+          "query": "Petra subterranean stone cistern interior walls",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637927,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/stunning-red-rock-formations-of-petra-jordan-41637927/",
+          "query": "Petra rock cut channels sandstone plateau",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15998104,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/ancient-en-nejr-theatre-in-petra-15998104/",
+          "query": "Petra rock cut channels sandstone plateau",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637927,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/stunning-red-rock-formations-of-petra-jordan-41637927/",
+          "query": "Petra rock cut channels sandstone plateau",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637927,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/stunning-red-rock-formations-of-petra-jordan-41637927/",
+          "query": "Petra rock cut channels sandstone plateau",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637927,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/stunning-red-rock-formations-of-petra-jordan-41637927/",
+          "query": "Petra rock cut channels sandstone plateau",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15998112,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/ancient-buildings-of-petra-15998112/",
+          "query": "Petra sandstone cliffs dusk",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15998112,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/ancient-buildings-of-petra-15998112/",
+          "query": "Petra sandstone cliffs dusk",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 15998112,
+          "kind": "image",
+          "user": "Francesco Ungaro",
+          "pageUrl": "https://www.pexels.com/photo/ancient-buildings-of-petra-15998112/",
+          "query": "Petra sandstone cliffs dusk",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17857210,
+          "kind": "image",
+          "user": "Keith David Pearson",
+          "pageUrl": "https://www.pexels.com/photo/ad-deir-carved-in-sandstone-17857210/",
+          "query": "How Petra Water System Kept Desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17857210,
+          "kind": "image",
+          "user": "Keith David Pearson",
+          "pageUrl": "https://www.pexels.com/photo/ad-deir-carved-in-sandstone-17857210/",
+          "query": "How Petra Water System Kept Desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17857210,
+          "kind": "image",
+          "user": "Keith David Pearson",
+          "pageUrl": "https://www.pexels.com/photo/ad-deir-carved-in-sandstone-17857210/",
+          "query": "How Petra Water System Kept Desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 17857210,
+          "kind": "image",
+          "user": "Keith David Pearson",
+          "pageUrl": "https://www.pexels.com/photo/ad-deir-carved-in-sandstone-17857210/",
+          "query": "How Petra Water System Kept Desert",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3736776,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/water-dripping-from-the-edges-of-a-stonewall-3736776/",
+          "query": "Petra stone retaining wall ceramic pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3736776,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/water-dripping-from-the-edges-of-a-stonewall-3736776/",
+          "query": "Petra stone retaining wall ceramic pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3736776,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/water-dripping-from-the-edges-of-a-stonewall-3736776/",
+          "query": "Petra stone retaining wall ceramic pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3736776,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/water-dripping-from-the-edges-of-a-stonewall-3736776/",
+          "query": "Petra stone retaining wall ceramic pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3736776,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/water-dripping-from-the-edges-of-a-stonewall-3736776/",
+          "query": "Petra stone retaining wall ceramic pipes",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18717328,
+          "kind": "image",
+          "user": "AXP Photography",
+          "pageUrl": "https://www.pexels.com/photo/the-monastery-in-petra-18717328/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18717328,
+          "kind": "image",
+          "user": "AXP Photography",
+          "pageUrl": "https://www.pexels.com/photo/the-monastery-in-petra-18717328/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18717328,
+          "kind": "image",
+          "user": "AXP Photography",
+          "pageUrl": "https://www.pexels.com/photo/the-monastery-in-petra-18717328/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18717328,
+          "kind": "image",
+          "user": "AXP Photography",
+          "pageUrl": "https://www.pexels.com/photo/the-monastery-in-petra-18717328/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18717328,
+          "kind": "image",
+          "user": "AXP Photography",
+          "pageUrl": "https://www.pexels.com/photo/the-monastery-in-petra-18717328/",
+          "query": "Petra",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 168579,
+          "kind": "video",
+          "user": "Joe_hackney",
+          "pageUrl": "https://pixabay.com/videos/id-168579/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5484883,
+          "kind": "image",
+          "user": "Mike van Schoonderwalt",
+          "pageUrl": "https://www.pexels.com/photo/a-temple-in-the-side-of-a-mountain-5484883/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5362455,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/an-archeological-site-in-jordan-5362455/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 168579,
+          "kind": "video",
+          "user": "Joe_hackney",
+          "pageUrl": "https://pixabay.com/videos/id-168579/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5079834,
+          "kind": "image",
+          "user": "ChiemSeherin",
+          "pageUrl": "https://pixabay.com/photos/wadi-rum-jordan-desert-mountains-5079834/",
+          "query": "Petra dry wadi floor sandstone cliffs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1834373,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/desert-dry-mountains-1834373/",
+          "query": "Petra dry wadi floor sandstone cliffs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4940300,
+          "kind": "image",
+          "user": "ChiemSeherin",
+          "pageUrl": "https://pixabay.com/photos/desert-wadi-rum-jordan-sand-stone-4940300/",
+          "query": "Petra dry wadi floor sandstone cliffs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1930735,
+          "kind": "image",
+          "user": "GidonPico",
+          "pageUrl": "https://pixabay.com/photos/dead-sea-caravan-camel-red-brown-1930735/",
+          "query": "Petra dry wadi floor sandstone cliffs",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637931,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/petra-s-stunning-red-rock-canyon-under-blue-sky-41637931/",
+          "query": "Petra cracked sandstone pink cliffs",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637932,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/majestic-canyon-landscape-in-petra-jordan-41637932/",
+          "query": "Petra cracked sandstone pink cliffs",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637931,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/petra-s-stunning-red-rock-canyon-under-blue-sky-41637931/",
+          "query": "Petra cracked sandstone pink cliffs",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41637931,
+          "kind": "image",
+          "user": "Fatih Kopcal",
+          "pageUrl": "https://www.pexels.com/photo/petra-s-stunning-red-rock-canyon-under-blue-sky-41637931/",
+          "query": "Petra cracked sandstone pink cliffs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 383365,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-383365/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 383365,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-383365/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 383365,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-383365/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 383365,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-383365/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 383365,
+          "kind": "video",
+          "user": "flutie8211",
+          "pageUrl": "https://pixabay.com/videos/id-383365/",
+          "query": "Petra sandstone canyon desert landscape",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4389242,
+          "kind": "image",
+          "user": "dimitrisvetsikas1969",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-caves-ancient-4389242/",
+          "query": "Petra abandoned stone cisterns carved rock",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31400957,
+          "kind": "image",
+          "user": "Leon Hellegers",
+          "pageUrl": "https://www.pexels.com/photo/ancient-rock-carved-architecture-in-al-baydha-jordan-31400957/",
+          "query": "Petra abandoned stone cisterns carved rock",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4389242,
+          "kind": "image",
+          "user": "dimitrisvetsikas1969",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-caves-ancient-4389242/",
+          "query": "Petra abandoned stone cisterns carved rock",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4389242,
+          "kind": "image",
+          "user": "dimitrisvetsikas1969",
+          "pageUrl": "https://pixabay.com/photos/petra-jordan-caves-ancient-4389242/",
+          "query": "Petra abandoned stone cisterns carved rock",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36283912,
+          "kind": "image",
+          "user": "Mert Çelik",
+          "pageUrl": "https://www.pexels.com/photo/the-treasury-at-petra-through-siq-canyon-36283912/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4253640,
+          "kind": "video",
+          "user": "Adrien JACTA",
+          "pageUrl": "https://www.pexels.com/video/desert-canyon-arbre-jordanie-4253640/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36283912,
+          "kind": "image",
+          "user": "Mert Çelik",
+          "pageUrl": "https://www.pexels.com/photo/the-treasury-at-petra-through-siq-canyon-36283912/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36283912,
+          "kind": "image",
+          "user": "Mert Çelik",
+          "pageUrl": "https://www.pexels.com/photo/the-treasury-at-petra-through-siq-canyon-36283912/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36283912,
+          "kind": "image",
+          "user": "Mert Çelik",
+          "pageUrl": "https://www.pexels.com/photo/the-treasury-at-petra-through-siq-canyon-36283912/",
+          "query": "Petra chiseled rock cut channels sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 18765298,
+          "kind": "image",
+          "user": "Ehsan Haque",
+          "pageUrl": "https://www.pexels.com/photo/the-treasury-in-petra-18765298/",
+          "query": "Petra grand rock cut facade sandstone",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36723805,
+          "kind": "image",
+          "user": "Jennifer",
+          "pageUrl": "https://www.pexels.com/photo/petra-s-al-khazneh-treasury-in-bright-sunlight-36723805/",
+          "query": "Petra grand rock cut facade sandstone",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Petra Survived the Desert With 6 Inches of Rain",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside Petra's 2,000-Year-Old Desert Water System",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How the Nabataeans Harnessed Flash Floods in Petra",
           "score": 4,
           "notes": [
             "over-30",
