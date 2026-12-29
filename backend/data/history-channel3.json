@@ -14236,6 +14236,154 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Part 2: Freezing the Hoover Dam from the Inside Out",
+      "url": "https://youtu.be/-h_i9tChBY8",
+      "format": "short",
+      "publishedAt": "2026-12-29T02:10:38.174Z",
+      "sourcePoolItem": "How the Hoover Dam's Concrete Was Cooled",
+      "pillar": "modernMarvels",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 37019457,
+          "kind": "image",
+          "user": "CGP Grey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2006-08-17_-_Road_Trip_-_Day_25_-_United_States_-_Nevada_-_Hoover_Dam_-_Black_and_White_4889494460.jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 37019508,
+          "kind": "image",
+          "user": "CGP Grey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Arizona_-_Nevada_-_The_West_-_Southwest_(4892993905).jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 118274,
+          "kind": "image",
+          "user": "Ansel Adams",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Adams_Boulder_Dam_1942.jpg",
+          "query": "Hoover Dam",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 118274,
+          "kind": "image",
+          "user": "Ansel Adams",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Adams_Boulder_Dam_1942.jpg",
+          "query": "Hoover Dam",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 4093073,
+          "kind": "image",
+          "user": "Ronen Perry",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:226_Hoover_Dam.jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 4093079,
+          "kind": "image",
+          "user": "Ronen Perry",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:227_Hoover_Dam.jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 174096,
+          "kind": "video",
+          "user": "ECLoverde",
+          "pageUrl": "https://pixabay.com/videos/id-174096/",
+          "query": "Hoover Dam",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 10769567,
+          "kind": "image",
+          "user": "Bureau of Reclamation photographer",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Arizonaspillway.jpg",
+          "query": "Hoover Dam",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 148540,
+          "kind": "video",
+          "user": "Joko_Narimo",
+          "pageUrl": "https://pixabay.com/videos/id-148540/",
+          "query": "liquid cement",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 37019588,
+          "kind": "image",
+          "user": "CGP Grey",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2006-08-17_-_Road_Trip_-_Day_25_-_United_States_-_Nevada_-_Hoover_Dam_-_Pylons_4889511178.jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 25580065,
+          "kind": "image",
+          "user": "Hypersite",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Barrage_de_hoover.JPG",
+          "query": "Hoover Dam",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 60589920,
+          "kind": "image",
+          "user": "Scott Thompson",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Big_gulp_-_panoramio.jpg",
+          "query": "Hoover Dam",
+          "license": "CC BY 3.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Part 2: Freezing the Hoover Dam from the Inside Out",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why the Hoover Dam Needed 125 Years of Cooling",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Ice Water Saved the Hoover Dam from Cracking",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
