@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2026-12-28T15:12:29.959Z",
+  "fetchedAt": "2026-12-29T14:18:08.813Z",
   "videos": [
-    {
-      "url": "https://youtu.be/EtGkNai7dms",
-      "title": "a surprising everyday life hack in whatever topic is spiking today, general interest",
-      "format": null,
-      "publishedAt": "2026-07-07T23:07:32.059Z",
-      "sourcePoolItem": null,
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/eE0QidmpyxA",
       "title": "a strange but true fact in whatever topic is spiking today, general interest",
@@ -2400,7 +2387,7 @@
       "publishedAt": "2026-12-20T14:24:06.206Z",
       "sourcePoolItem": "Mary Had a Little Lamb: Sunny Walk to School",
       "pillar": "animalCountingRhymes",
-      "viewCount": 8,
+      "viewCount": 9,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2468,8 +2455,8 @@
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 1,
+      "viewsAt7dFetchedAt": "2026-12-29T14:18:08.813Z"
     },
     {
       "url": "https://youtu.be/0VcxVZ42ZfE",
@@ -2517,7 +2504,7 @@
       "publishedAt": "2026-12-24T02:58:56.980Z",
       "sourcePoolItem": "The Very First Show and Tell",
       "pillar": "bigDays",
-      "viewCount": 3,
+      "viewCount": 4,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2596,6 +2583,19 @@
       "sourcePoolItem": "The Pocket of Quiet",
       "pillar": "cozyHome",
       "viewCount": 4,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/FI2ndDkLNHM",
+      "title": "The Evening Listening Club | Bedtime Story for Kids #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-29T04:31:30.596Z",
+      "sourcePoolItem": "The Little Listening Club",
+      "pillar": "kindFriends",
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,

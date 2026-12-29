@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T15:12:30.228Z",
+  "fetchedAt": "2026-12-29T14:18:08.994Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -100,7 +100,7 @@
       "publishedAt": "2026-12-19T19:55:58.926Z",
       "sourcePoolItem": "The Clock That Solved the Longitude Problem",
       "pillar": "inventionsTurningPoints",
-      "viewCount": 2,
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": 1,
@@ -298,8 +298,8 @@
       "viewCount": 1061,
       "likeCount": 29,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 1061,
+      "viewsAt7dFetchedAt": "2026-12-29T14:18:08.994Z",
       "comments": [
         {
           "id": "UgzpIbxklaQPOHXnxnN4AaABAg",
@@ -387,7 +387,7 @@
       "publishedAt": "2026-12-24T21:22:32.698Z",
       "sourcePoolItem": "Skara Brae: The Stone Village a Storm Uncovered",
       "pillar": "lostCities",
-      "viewCount": 4,
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -410,8 +410,8 @@
       "publishedAt": "2026-12-24T23:24:53.762Z",
       "sourcePoolItem": "Skara Brae: The Stone Village a Storm Uncovered",
       "pillar": "lostCities",
-      "viewCount": 239,
-      "likeCount": 8,
+      "viewCount": 241,
+      "likeCount": 9,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -456,7 +456,7 @@
       "publishedAt": "2026-12-26T20:17:43.601Z",
       "sourcePoolItem": "The Vasa: The Warship That Sank on Its First Voyage",
       "pillar": "expeditionsWrecks",
-      "viewCount": 8,
+      "viewCount": 11,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -479,7 +479,7 @@
       "publishedAt": "2026-12-26T22:38:09.243Z",
       "sourcePoolItem": "The Vasa: The Warship That Sank on Its First Voyage",
       "pillar": "expeditionsWrecks",
-      "viewCount": 233,
+      "viewCount": 234,
       "likeCount": 6,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -502,8 +502,8 @@
       "publishedAt": "2026-12-27T22:49:55.673Z",
       "sourcePoolItem": "Why the Hagia Sophia Dome Fell and How It Was Rebuilt",
       "pillar": "ancientEngineering",
-      "viewCount": 778,
-      "likeCount": 21,
+      "viewCount": 787,
+      "likeCount": 22,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -513,6 +513,29 @@
           "text": "Would modern engineers use Isidore's Rhodian clay brick technique today?",
           "publishedAt": "2026-12-27T22:49:55Z",
           "likeCount": 1,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/-h_i9tChBY8",
+      "title": "Part 2: Freezing the Hoover Dam from the Inside Out",
+      "format": "short",
+      "publishedAt": "2026-12-29T02:10:38.174Z",
+      "sourcePoolItem": "How the Hoover Dam's Concrete Was Cooled",
+      "pillar": "modernMarvels",
+      "viewCount": 1288,
+      "likeCount": 29,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzMrPlTPMaj4t-08QR4AaABAg",
+          "text": "Would you trust a dam built with such an experimental cooling system?",
+          "publishedAt": "2026-12-29T02:10:38Z",
+          "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
         }
