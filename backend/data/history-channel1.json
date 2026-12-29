@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Bering Strait's 56-Mile Divide",
-      "url": "https://youtu.be/JXDtcyN_2zc",
-      "format": "short",
-      "publishedAt": "2026-09-04T17:28:26.832Z",
-      "sourcePoolItem": "You Can Almost Walk From Alaska to Russia"
-    },
-    {
       "title": "The Fiji Underwater Explosion That Shocked Scientists",
       "url": "https://youtu.be/t2Z6gVPf5Y0",
       "format": "long",
@@ -13333,6 +13326,909 @@
         },
         {
           "title": "Inside the Engine Room of a 100,000-Ton Nuclear Warship",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How steam turbines drive a 100,000-ton warship at 30 knots",
+      "url": "https://youtu.be/8V5O7OL5gjo",
+      "format": "long",
+      "publishedAt": "2026-12-29T01:07:11.703Z",
+      "pillar": "howItWorks",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 12955448,
+          "kind": "video",
+          "user": "Arnis Rascal",
+          "pageUrl": "https://www.pexels.com/video/us-navy-aircraft-carrier-in-harbor-12955448/",
+          "query": "Nimitz class aircraft carrier cutting through",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6333333,
+          "kind": "video",
+          "user": "Carl Weingarten",
+          "pageUrl": "https://www.pexels.com/video/aerial-shot-of-a-aircraft-carrier-6333333/",
+          "query": "Nimitz class aircraft carrier cutting through",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4825305,
+          "kind": "video",
+          "user": "CityXcape",
+          "pageUrl": "https://www.pexels.com/video/an-aircraft-carrier-docked-in-the-sea-bay-4825305/",
+          "query": "Nimitz class aircraft carrier cutting through",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 64045208,
+          "kind": "image",
+          "user": "U.S. Navy photo by Lt. j.g. James Griffin",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_Nimitz_(CVN-68),_USS_Theodore_Roosevelt_(CVN-71)_and_USS_Ronald_Reagan_(CVN-76)_underway_in_the_Western_Pacific_on_12_November_2017_(171112-N-LB724-346).jpg",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 95635600,
+          "kind": "image",
+          "user": "COMSEVENTHFLT",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:USS_John_C._Stennis,_RSS_Formidable_and_RSS_Stalwart_cruising_in_formation.jpg",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 29161042,
+          "kind": "video",
+          "user": "JeetsVids",
+          "pageUrl": "https://www.pexels.com/video/drone-shot-of-aircraft-carrier-at-sunset-29161042/",
+          "query": "Nimitz class aircraft carrier steel bulkheads",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6588205,
+          "kind": "video",
+          "user": "Carl Weingarten",
+          "pageUrl": "https://www.pexels.com/video/aircrafts-on-a-naval-ship-6588205/",
+          "query": "Nimitz class aircraft carrier steel bulkheads",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41566423,
+          "kind": "video",
+          "user": "tunnel motions",
+          "pageUrl": "https://www.pexels.com/video/nuclear-control-panel-with-retro-gauges-41566423/",
+          "query": "Nimitz class aircraft carrier reactor control",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41566250,
+          "kind": "video",
+          "user": "tunnel motions",
+          "pageUrl": "https://www.pexels.com/video/retro-futuristic-control-panel-video-41566250/",
+          "query": "Nimitz class aircraft carrier reactor control",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41566423,
+          "kind": "video",
+          "user": "tunnel motions",
+          "pageUrl": "https://www.pexels.com/video/nuclear-control-panel-with-retro-gauges-41566423/",
+          "query": "Nimitz class aircraft carrier reactor control",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5882849,
+          "kind": "video",
+          "user": "CityXcape",
+          "pageUrl": "https://www.pexels.com/video/video-of-an-american-warship-5882849/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 12485411,
+          "kind": "image",
+          "user": "Jaxon Matthew Willis",
+          "pageUrl": "https://www.pexels.com/photo/drone-shots-of-uss-yorktown-aircraft-carrier-in-the-harbor-12485411/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5882849,
+          "kind": "video",
+          "user": "CityXcape",
+          "pageUrl": "https://www.pexels.com/video/video-of-an-american-warship-5882849/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38563668,
+          "kind": "image",
+          "user": "Soly Moses",
+          "pageUrl": "https://www.pexels.com/photo/uss-aircraft-carrier-docked-in-san-diego-bay-at-sunset-38563668/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38563668,
+          "kind": "image",
+          "user": "Soly Moses",
+          "pageUrl": "https://www.pexels.com/photo/uss-aircraft-carrier-docked-in-san-diego-bay-at-sunset-38563668/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38563668,
+          "kind": "image",
+          "user": "Soly Moses",
+          "pageUrl": "https://www.pexels.com/photo/uss-aircraft-carrier-docked-in-san-diego-bay-at-sunset-38563668/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38563668,
+          "kind": "image",
+          "user": "Soly Moses",
+          "pageUrl": "https://www.pexels.com/photo/uss-aircraft-carrier-docked-in-san-diego-bay-at-sunset-38563668/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 11784606,
+          "kind": "image",
+          "user": "Michael Concepcion",
+          "pageUrl": "https://www.pexels.com/photo/aircraft-carrier-uss-midway-museum-at-navy-pier-in-san-diego-california-11784606/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11784606,
+          "kind": "image",
+          "user": "Michael Concepcion",
+          "pageUrl": "https://www.pexels.com/photo/aircraft-carrier-uss-midway-museum-at-navy-pier-in-san-diego-california-11784606/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11784606,
+          "kind": "image",
+          "user": "Michael Concepcion",
+          "pageUrl": "https://www.pexels.com/photo/aircraft-carrier-uss-midway-museum-at-navy-pier-in-san-diego-california-11784606/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 11784606,
+          "kind": "image",
+          "user": "Michael Concepcion",
+          "pageUrl": "https://www.pexels.com/photo/aircraft-carrier-uss-midway-museum-at-navy-pier-in-san-diego-california-11784606/",
+          "query": "Nimitz-class aircraft carrier",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 10580865,
+          "kind": "image",
+          "user": "Maharanibegum",
+          "pageUrl": "https://pixabay.com/photos/pipe-flange-stainless-steel-10580865/",
+          "query": "Nimitz class aircraft carrier steel piping",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 10580865,
+          "kind": "image",
+          "user": "Maharanibegum",
+          "pageUrl": "https://pixabay.com/photos/pipe-flange-stainless-steel-10580865/",
+          "query": "Nimitz class aircraft carrier steel piping",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 61346063,
+          "kind": "image",
+          "user": "Bryant Midura",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AircraftCarriersWide.JPG",
+          "query": "Nimitz-class aircraft carrier",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 52536,
+          "kind": "video",
+          "user": "mariohagen",
+          "pageUrl": "https://pixabay.com/videos/id-52536/",
+          "query": "metal turbine blade",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 210686,
+          "kind": "video",
+          "user": "allser",
+          "pageUrl": "https://pixabay.com/videos/id-210686/",
+          "query": "metal turbine blade",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 210118,
+          "kind": "video",
+          "user": "allser",
+          "pageUrl": "https://pixabay.com/videos/id-210118/",
+          "query": "metal turbine blade",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 55714,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-55714/",
+          "query": "reduction gears inside steel housing",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35069286,
+          "kind": "video",
+          "user": "Diego Castro Calderon",
+          "pageUrl": "https://www.pexels.com/video/industrial-gear-machining-in-action-35069286/",
+          "query": "reduction gears inside steel housing",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31802320,
+          "kind": "video",
+          "user": "Dominik Zítka",
+          "pageUrl": "https://www.pexels.com/video/mesmerizing-close-up-of-industrial-gears-in-motion-31802320/",
+          "query": "reduction gears inside steel housing",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 34409321,
+          "kind": "video",
+          "user": "Sergiy Sheyko",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Gear_bearing.webm",
+          "query": "gear",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 203801103,
+          "kind": "video",
+          "user": "Sebastian Hirnschall (planex2d.org)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Gear_generation_by_a_rack_cutter_animation.webm",
+          "query": "gear",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 35069287,
+          "kind": "video",
+          "user": "Diego Castro Calderon",
+          "pageUrl": "https://www.pexels.com/video/industrial-machinery-in-operation-inside-factory-35069287/",
+          "query": "steel drive shaft inside massive steel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35069287,
+          "kind": "video",
+          "user": "Diego Castro Calderon",
+          "pageUrl": "https://www.pexels.com/video/industrial-machinery-in-operation-inside-factory-35069287/",
+          "query": "steel drive shaft inside massive steel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35069287,
+          "kind": "video",
+          "user": "Diego Castro Calderon",
+          "pageUrl": "https://www.pexels.com/video/industrial-machinery-in-operation-inside-factory-35069287/",
+          "query": "steel drive shaft inside massive steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 75110,
+          "kind": "image",
+          "user": "stux",
+          "pageUrl": "https://pixabay.com/photos/turbine-water-turbine-75110/",
+          "query": "bronze propeller blade edge under water",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39079706,
+          "kind": "video",
+          "user": "Glowplug Media",
+          "pageUrl": "https://www.pexels.com/video/underwater-view-of-speedboat-propeller-in-motion-39079706/",
+          "query": "bronze propeller blade edge under water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 75110,
+          "kind": "image",
+          "user": "stux",
+          "pageUrl": "https://pixabay.com/photos/turbine-water-turbine-75110/",
+          "query": "bronze propeller blade edge under water",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 393242,
+          "kind": "image",
+          "user": "Kapa65",
+          "pageUrl": "https://pixabay.com/photos/propeller-brass-drive-ship-public-393242/",
+          "query": "bronze blades",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 393242,
+          "kind": "image",
+          "user": "Kapa65",
+          "pageUrl": "https://pixabay.com/photos/propeller-brass-drive-ship-public-393242/",
+          "query": "bronze blades",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 393242,
+          "kind": "image",
+          "user": "Kapa65",
+          "pageUrl": "https://pixabay.com/photos/propeller-brass-drive-ship-public-393242/",
+          "query": "bronze blades",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3164897,
+          "kind": "image",
+          "user": "herbert2512",
+          "pageUrl": "https://pixabay.com/photos/gear-machine-technical-devices-3164897/",
+          "query": "rotating drive mechanism along massive steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 820,
+          "kind": "video",
+          "user": "8385",
+          "pageUrl": "https://pixabay.com/videos/id-820/",
+          "query": "rotating drive mechanism",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 146301,
+          "kind": "video",
+          "user": "olenchic",
+          "pageUrl": "https://pixabay.com/videos/id-146301/",
+          "query": "rotating drive mechanism along massive steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3164897,
+          "kind": "image",
+          "user": "herbert2512",
+          "pageUrl": "https://pixabay.com/photos/gear-machine-technical-devices-3164897/",
+          "query": "rotating drive mechanism along massive steel",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4720048,
+          "kind": "image",
+          "user": "WorldInMyEyes",
+          "pageUrl": "https://pixabay.com/photos/propeller-metal-stole-iron-ship-4720048/",
+          "query": "bronze propeller",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4720048,
+          "kind": "image",
+          "user": "WorldInMyEyes",
+          "pageUrl": "https://pixabay.com/photos/propeller-metal-stole-iron-ship-4720048/",
+          "query": "bronze propeller",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4720048,
+          "kind": "image",
+          "user": "WorldInMyEyes",
+          "pageUrl": "https://pixabay.com/photos/propeller-metal-stole-iron-ship-4720048/",
+          "query": "bronze propeller",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4720048,
+          "kind": "image",
+          "user": "WorldInMyEyes",
+          "pageUrl": "https://pixabay.com/photos/propeller-metal-stole-iron-ship-4720048/",
+          "query": "bronze propeller",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3702273,
+          "kind": "image",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/photos/germany-lubmin-nuclear-reactor-3702273/",
+          "query": "uranium",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3702272,
+          "kind": "image",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/photos/germany-lubmin-nuclear-reactor-3702272/",
+          "query": "uranium",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3702273,
+          "kind": "image",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/photos/germany-lubmin-nuclear-reactor-3702273/",
+          "query": "uranium",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3702273,
+          "kind": "image",
+          "user": "2427999",
+          "pageUrl": "https://pixabay.com/photos/germany-lubmin-nuclear-reactor-3702273/",
+          "query": "uranium",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 53053556,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pompe_%C3%A0_vapeur_Durenne_%26_Krebs,_mod%C3%A8le_1888-3.jpg",
+          "query": "steam generator",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53053556,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pompe_%C3%A0_vapeur_Durenne_%26_Krebs,_mod%C3%A8le_1888-3.jpg",
+          "query": "steam generator",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53053556,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pompe_%C3%A0_vapeur_Durenne_%26_Krebs,_mod%C3%A8le_1888-3.jpg",
+          "query": "steam generator",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 53053556,
+          "kind": "image",
+          "user": "Unknown author Unknown author",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Pompe_%C3%A0_vapeur_Durenne_%26_Krebs,_mod%C3%A8le_1888-3.jpg",
+          "query": "steam generator",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 2050725,
+          "kind": "image",
+          "user": "Rasi57",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Dampfturbine-2451.jpg",
+          "query": "steam turbine",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 3407231,
+          "kind": "image",
+          "user": "Joe Mabel",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Georgetown_PowerPlant_Museum_-_Lilly_Tellefson_01.jpg",
+          "query": "steam turbine",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 9596532,
+          "kind": "image",
+          "user": "Andy Dingley (scanner)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AEG_marine_steam_turbine_(Rankin_Kennedy,_Modern_Engines,_Vol_VI).jpg",
+          "query": "steam turbine",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 141534639,
+          "kind": "video",
+          "user": "FILMING CORK",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cargo_ship_Telmo_departs_the_Port_of_Cork,_Ireland.webm",
+          "query": "cargo ship",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48457421,
+          "kind": "image",
+          "user": "Ian Gratton from Sutton-n-Craven, North Yorkshire, England",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cargo_ship_at_dusk_(15953825200).jpg",
+          "query": "cargo ship",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 48457436,
+          "kind": "image",
+          "user": "Ian Gratton from Sutton-n-Craven, North Yorkshire, England",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cargo_ship_at_dusk_(16140378612).jpg",
+          "query": "cargo ship",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 49817190,
+          "kind": "image",
+          "user": "Griselda21",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cruise_Ship_Kitchen.jpg",
+          "query": "ship kitchen",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 49817194,
+          "kind": "image",
+          "user": "Griselda21",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kitchen_of_a_cruise_ship.jpg",
+          "query": "ship kitchen",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 49817190,
+          "kind": "image",
+          "user": "Griselda21",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Cruise_Ship_Kitchen.jpg",
+          "query": "ship kitchen",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 80931651,
+          "kind": "video",
+          "user": "Naval Surface Warriors",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_Carrier_Launch.webm",
+          "query": "aircraft carrier",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 70700422,
+          "kind": "image",
+          "user": "National Museum of the U.S. Navy",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:330-ps-9034-usn-1036576_15828688802_o.jpg",
+          "query": "aircraft carrier",
+          "license": "Public domain"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 2 nuclear reactors push a 100,000-ton aircraft carrier",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How steam turbines drive a 100,000-ton warship at 30 knots",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "What powers a 100,000-ton aircraft carrier without oil",
           "score": 6,
           "notes": [
             "over-30",
