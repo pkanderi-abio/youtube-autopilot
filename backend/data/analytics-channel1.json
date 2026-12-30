@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T14:18:03.051Z",
+  "fetchedAt": "2026-12-30T13:27:47.970Z",
   "videos": [
-    {
-      "url": "https://youtu.be/t2Z6gVPf5Y0",
-      "title": "The Fiji Underwater Explosion That Shocked Scientists",
-      "format": "long",
-      "publishedAt": "2026-09-04T19:33:58.769Z",
-      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/EYXMLoRcQSI",
       "title": "The World's Most Bizarre Salt Hotel in Salar de Uyuni",
@@ -228,7 +215,7 @@
       "publishedAt": "2026-09-13T17:19:16.782Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 68,
+      "viewCount": 69,
       "likeCount": 1,
       "commentCount": null,
       "viewsAt7d": null,
@@ -1122,7 +1109,7 @@
       "publishedAt": "2026-10-26T19:46:19.477Z",
       "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes",
       "pillar": null,
-      "viewCount": 47,
+      "viewCount": 48,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -1976,7 +1963,7 @@
       "publishedAt": "2026-12-06T02:59:53.515Z",
       "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away",
       "pillar": null,
-      "viewCount": 30,
+      "viewCount": 32,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2589,8 +2576,8 @@
       "viewCount": 33,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 33,
+      "viewsAt7dFetchedAt": "2026-12-30T13:27:47.970Z",
       "comments": [
         {
           "id": "UgzrN8TnisZMEZJEfFx4AaABAg",
@@ -2612,8 +2599,8 @@
       "viewCount": 6,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 6,
+      "viewsAt7dFetchedAt": "2026-12-30T13:27:47.970Z",
       "comments": [
         {
           "id": "UgxowddGDpWvYxJe4sh4AaABAg",
@@ -2839,7 +2826,7 @@
       "publishedAt": "2026-12-27T01:08:44.010Z",
       "sourcePoolItem": "Why You Can't Open a Plane Door Mid-Flight",
       "pillar": "howItWorks",
-      "viewCount": 1068,
+      "viewCount": 1066,
       "likeCount": 2,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2862,7 +2849,7 @@
       "publishedAt": "2026-12-27T18:42:32.061Z",
       "sourcePoolItem": "The Eiffel Tower Grows Up to 6 Inches Every Summer",
       "pillar": "howItWorks",
-      "viewCount": 16,
+      "viewCount": 17,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2908,8 +2895,8 @@
       "publishedAt": "2026-12-28T23:37:08.552Z",
       "sourcePoolItem": null,
       "pillar": "howItWorks",
-      "viewCount": 1122,
-      "likeCount": 17,
+      "viewCount": 1145,
+      "likeCount": 18,
       "commentCount": 2,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -2949,6 +2936,29 @@
           "id": "UgxH7uon47TfZjYxlHx4AaABAg",
           "text": "Would you want to work inside a nuclear reactor room?",
           "publishedAt": "2026-12-29T01:07:11Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/TJJTgZqVsTE",
+      "title": "How 5 European microstates let you travel completely passport-free - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-30T02:23:37.352Z",
+      "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
+      "pillar": "tinyPlaces",
+      "viewCount": 40,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgzWHjGFbl5gKR69WLh4AaABAg",
+          "text": "Which of these five microstates would you visit first?",
+          "publishedAt": "2026-12-30T02:23:37Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false

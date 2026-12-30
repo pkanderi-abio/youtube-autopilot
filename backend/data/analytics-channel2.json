@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2026-12-29T14:18:08.813Z",
+  "fetchedAt": "2026-12-30T13:27:54.966Z",
   "videos": [
-    {
-      "url": "https://youtu.be/eE0QidmpyxA",
-      "title": "a strange but true fact in whatever topic is spiking today, general interest",
-      "format": null,
-      "publishedAt": "2026-07-07T23:35:20.503Z",
-      "sourcePoolItem": null,
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/eaF311Wn7Nc",
       "title": "Twinkle Twinkle Little Star in toddler-friendly nursery rhymes, counting, colors, anima...",
@@ -2387,7 +2374,7 @@
       "publishedAt": "2026-12-20T14:24:06.206Z",
       "sourcePoolItem": "Mary Had a Little Lamb: Sunny Walk to School",
       "pillar": "animalCountingRhymes",
-      "viewCount": 9,
+      "viewCount": 10,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2468,8 +2455,8 @@
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 0,
+      "viewsAt7dFetchedAt": "2026-12-30T13:27:54.966Z"
     },
     {
       "url": "https://youtu.be/z8l3PTjPbdQ",
@@ -2481,8 +2468,8 @@
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 0,
+      "viewsAt7dFetchedAt": "2026-12-30T13:27:54.966Z"
     },
     {
       "url": "https://youtu.be/pcqJ2DOxwn0",
@@ -2595,7 +2582,20 @@
       "publishedAt": "2026-12-29T04:31:30.596Z",
       "sourcePoolItem": "The Little Listening Club",
       "pillar": "kindFriends",
-      "viewCount": 1,
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/JBYrxObemAo",
+      "title": "The Big Bed Bedtime Story | Pip and the Big Bed #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-30T03:08:34.971Z",
+      "sourcePoolItem": "The Big Bed",
+      "pillar": "bigDays",
+      "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
