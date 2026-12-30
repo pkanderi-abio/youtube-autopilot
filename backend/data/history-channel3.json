@@ -15720,6 +15720,180 @@
           ]
         }
       ]
+    },
+    {
+      "title": "How Nabataean Engineers Harnessed Flash Floods in Petra",
+      "url": "https://youtu.be/VGLvlF0z6QE",
+      "format": "short",
+      "publishedAt": "2026-12-30T00:06:17.795Z",
+      "sourcePoolItem": "How Petra's Water System Kept a Desert City Alive",
+      "pillar": "ancientEngineering",
+      "trailerFor": "https://youtu.be/Pj7_x2jagY8",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 1846289,
+          "kind": "image",
+          "user": "mikaelthunberg",
+          "pageUrl": "https://pixabay.com/photos/jordan-petra-horse-road-stones-1846289/",
+          "query": "Petra sandstone cliffs desert",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1846288,
+          "kind": "image",
+          "user": "mikaelthunberg",
+          "pageUrl": "https://pixabay.com/photos/jordan-petra-stone-palace-pillar-1846288/",
+          "query": "Petra sandstone cliffs desert",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4784653,
+          "kind": "image",
+          "user": "Squirrel_photos",
+          "pageUrl": "https://pixabay.com/photos/petra-treasury-rocks-cliffs-jordan-4784653/",
+          "query": "Petra sandstone gorge floor",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 97169028,
+          "kind": "image",
+          "user": "Indyblue",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Bedouin_friends,_Petra.jpg",
+          "query": "Petra carved stone water channel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 97169029,
+          "kind": "image",
+          "user": "Indyblue",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Siq.jpg",
+          "query": "Petra carved stone water channel",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2986,
+          "kind": "image",
+          "user": "LoggaWiggler",
+          "pageUrl": "https://pixabay.com/photos/siq-jordan-vacations-travel-2986/",
+          "query": "Petra Siq slot canyon",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 31947634,
+          "kind": "image",
+          "user": "Jorge Láscar from Australia",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Natural_fault_of_al-S%C4%ABq,_the_grand_caravan_entrance_into_Petra_(The_Siq)_(12302506424).jpg",
+          "query": "Petra Siq slot canyon",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 84483517,
+          "kind": "video",
+          "user": "Ankur P",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Siq_at_Petra_Ankur_P_Nov2018.webm",
+          "query": "Petra",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 91079162,
+          "kind": "video",
+          "user": "ZDF/Terra X/interscience film/Gero von Boehm/Faber Courtial/ Mounir Zaroub/Andre",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Petra,_Hauptstadt_der_Nabat%C3%A4er_(CC_BY-SA_4.0).webm",
+          "query": "Petra",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 137573,
+          "kind": "video",
+          "user": "ucuzucuyorum",
+          "pageUrl": "https://pixabay.com/videos/id-137573/",
+          "query": "Petra ancient stone masonry alcove",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 172455,
+          "kind": "video",
+          "user": "Engin_Akyurt",
+          "pageUrl": "https://pixabay.com/videos/id-172455/",
+          "query": "Petra ancient stone masonry alcove",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1189957,
+          "kind": "image",
+          "user": "fsHH",
+          "pageUrl": "https://pixabay.com/photos/desert-jordan-petra-middle-east-1189957/",
+          "query": "Petra Treasury cliff facade",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 4784651,
+          "kind": "image",
+          "user": "Squirrel_photos",
+          "pageUrl": "https://pixabay.com/photos/petra-treasury-rocks-cliffs-jordan-4784651/",
+          "query": "Petra Treasury cliff facade",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35225085,
+          "kind": "video",
+          "user": "Sefa Demirtaş",
+          "pageUrl": "https://www.pexels.com/video/exploring-iconic-petra-treasury-in-jordan-35225085/",
+          "query": "Petra cave opening dry valley",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35225085,
+          "kind": "video",
+          "user": "Sefa Demirtaş",
+          "pageUrl": "https://www.pexels.com/video/exploring-iconic-petra-treasury-in-jordan-35225085/",
+          "query": "Petra cave opening dry valley",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How Petra Survived the Desert With 6 Inches of Rain",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Nabataean Engineers Harnessed Flash Floods in Petra",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Inside Petra's Hidden Terra Cotta Pipes and Cisterns",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
