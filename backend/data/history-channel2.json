@@ -171,14 +171,10 @@
     "A Place for the Duck",
     "The New Friend Next Door",
     "The Pocket of Quiet",
-    "The Little Listening Club"
+    "The Little Listening Club",
+    "The Big Bed"
   ],
   "videos": [
-    {
-      "title": "a strange but true fact in whatever topic is spiking today, general interest",
-      "url": "https://youtu.be/eE0QidmpyxA",
-      "publishedAt": "2026-07-07T23:35:20.503Z"
-    },
     {
       "title": "Twinkle Twinkle Little Star in toddler-friendly nursery rhymes, counting, colors, anima...",
       "url": "https://youtu.be/eaF311Wn7Nc",
@@ -7044,6 +7040,81 @@
           "kind": "video",
           "license": "original",
           "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "The Big Bed Bedtime Story | Pip and the Big Bed #shorts",
+      "url": "https://youtu.be/JBYrxObemAo",
+      "format": "short",
+      "publishedAt": "2026-12-30T03:08:34.971Z",
+      "sourcePoolItem": "The Big Bed",
+      "pillar": "bigDays",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
         }
       ],
       "titleCandidates": []
