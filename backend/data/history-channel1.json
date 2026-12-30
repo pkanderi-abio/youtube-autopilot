@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "The Fiji Underwater Explosion That Shocked Scientists",
-      "url": "https://youtu.be/t2Z6gVPf5Y0",
-      "format": "long",
-      "publishedAt": "2026-09-04T19:33:58.769Z",
-      "sourcePoolItem": "The Loudest Sound Ever Recorded Was Heard 3,000 Miles Away"
-    },
-    {
       "title": "The World's Most Bizarre Salt Hotel in Salar de Uyuni",
       "url": "https://youtu.be/EYXMLoRcQSI",
       "format": "short",
@@ -14233,6 +14226,154 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How 5 European microstates let you travel completely passport-free - Part 2",
+      "url": "https://youtu.be/TJJTgZqVsTE",
+      "format": "short",
+      "publishedAt": "2026-12-30T02:23:37.352Z",
+      "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
+      "pillar": "tinyPlaces",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 34241827,
+          "kind": "image",
+          "user": "anonymous",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Paszport_wystawiony_przez_wladze_miasta_Krakowa_dla_Rajmunda_Skorzewskiego.jpg",
+          "query": "passport",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 34241832,
+          "kind": "image",
+          "user": "anonymous",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Paszport_wystawiony_przez_wladze_szwajcarskie_dla_Ann%C3%A9e_Perret.jpg",
+          "query": "passport",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 241802,
+          "kind": "video",
+          "user": "xBriantcx",
+          "pageUrl": "https://pixabay.com/videos/id-241802/",
+          "query": "European border winding mountain road",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 364184,
+          "kind": "video",
+          "user": "Hoangbuifilms",
+          "pageUrl": "https://pixabay.com/videos/id-364184/",
+          "query": "European border winding mountain road",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 78538,
+          "kind": "video",
+          "user": "mdayon12",
+          "pageUrl": "https://pixabay.com/videos/id-78538/",
+          "query": "international boundary metal road sign",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 78538,
+          "kind": "video",
+          "user": "mdayon12",
+          "pageUrl": "https://pixabay.com/videos/id-78538/",
+          "query": "international boundary metal road sign",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29842314,
+          "kind": "video",
+          "user": "Marian Croitoru",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-modern-highway-infrastructure-29842314/",
+          "query": "European valley modern highway",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29842323,
+          "kind": "video",
+          "user": "Marian Croitoru",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-european-highway-intersection-29842323/",
+          "query": "European valley modern highway",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2225380,
+          "kind": "image",
+          "user": "12019",
+          "pageUrl": "https://pixabay.com/photos/train-station-depot-hdr-los-angeles-2225380/",
+          "query": "European transit terminal customs officer",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 37130621,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/busy-airport-terminal-with-travelers-passing-by-37130621/",
+          "query": "European transit terminal customs officer",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 151904174,
+          "kind": "image",
+          "user": "InnenRaum",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Steinbach_am_Attersee_-_Dorfzentrum.jpg",
+          "query": "tourist office",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 153509576,
+          "kind": "image",
+          "user": "Marsupium",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:New_Capry_Hotel_02.jpg",
+          "query": "tourist office",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How 5 European microstates let you travel completely passport-free - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 5 European microstates let you travel completely passport-free",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why Vatican City and Monaco let you enter without any border checks",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
