@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "The World's Most Bizarre Salt Hotel in Salar de Uyuni",
-      "url": "https://youtu.be/EYXMLoRcQSI",
-      "format": "short",
-      "publishedAt": "2026-09-04T23:50:07.492Z",
-      "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert"
-    },
-    {
       "title": "Netherlands City Sinks 3mm Every Year",
       "url": "https://youtu.be/-vPMGirIm54",
       "format": "short",
@@ -14371,6 +14364,144 @@
         },
         {
           "title": "Why Vatican City and Monaco let you enter without any border checks",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How axolotls regrow damaged heart muscle - Part 2",
+      "url": "https://youtu.be/VT_0tj8HTXg",
+      "format": "short",
+      "publishedAt": "2026-12-30T20:31:46.281Z",
+      "sourcePoolItem": "Axolotls Can Regrow Heart Tissue After an Injury",
+      "pillar": "animalsSpace",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 30803865,
+          "kind": "video",
+          "user": "kori monster from portland",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Axolotl_(Ambystoma_mexicanum).webm",
+          "query": "axolotl",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 1761037,
+          "kind": "image",
+          "user": "- E.Faccio P.Saccheri -",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Basecuore.jpg",
+          "query": "heart",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 1761037,
+          "kind": "image",
+          "user": "- E.Faccio P.Saccheri -",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Basecuore.jpg",
+          "query": "heart",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 179166267,
+          "kind": "video",
+          "user": "Brandon Antonio Segura Torres & Priscilla Vieto Bonilla",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Axolote_leucisitico_juvenil_Ambystoma_Mexicanum_con_branquias_rojas_y_carnosas.webm",
+          "query": "axolotl",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36444124,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_standing_%C3%A9corch%C3%A9_figure_viewed_from_the_back_Wellcome_V0008864.jpg",
+          "query": "muscle",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 154947675,
+          "kind": "image",
+          "user": "DataBase Center for Life Science (DBCLS)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:202410_Three_Types_of_Muscles.svg",
+          "query": "muscle",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 8838030,
+          "kind": "video",
+          "user": "Los Muertos Crew",
+          "pageUrl": "https://www.pexels.com/video/an-axolotl-swimming-in-an-aquarium-8838030/",
+          "query": "axolotl",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40470286,
+          "kind": "video",
+          "user": "Olga Kobylko",
+          "pageUrl": "https://www.pexels.com/video/white-axolotl-in-aquarium-setting-40470286/",
+          "query": "axolotl textured skin dorsal fin",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 40470286,
+          "kind": "video",
+          "user": "Olga Kobylko",
+          "pageUrl": "https://www.pexels.com/video/white-axolotl-in-aquarium-setting-40470286/",
+          "query": "axolotl textured skin dorsal fin",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 36034853,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_young_man_conducting_an_experiment_in_a_chemical_laborator_Wellcome_L0029503.jpg",
+          "query": "laboratory",
+          "license": "CC BY 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36576032,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:An_alchemist_in_his_untidy_laboratory._Etching_by_L._Le_Gran_Wellcome_V0025552.jpg",
+          "query": "laboratory",
+          "license": "CC BY 4.0"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How axolotls regrow damaged heart muscle - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why axolotls heal heart injury without scar tissue",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "How axolotl cells reboot to fix a broken heart",
           "score": 4,
           "notes": [
             "over-30",
