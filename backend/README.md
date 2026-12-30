@@ -156,8 +156,9 @@ video is already live.
    only approved ones are used. It first reads the title, description, and
    categories, then looks at the picture as viewers will see it, cropped.
 6. A scene with nothing approved gets another search: a simpler subject, then
-   the original subject with more stills. Kids scenes retry even when the
-   simpler subject is the same ordinary noun, such as flower or grass.
+   the original subject with more stills, then a different photographable
+   stand-in tied to the topic. Kids scenes retry even when the simpler subject
+   is the same ordinary noun, such as flower or grass.
 7. Every shot gets a different picture. If there are not enough, a shot repeats
    one approved for the same scene or subject. A scene with nothing at all
    repeats another scene's picture, or gets a blank card if it comes first. Both

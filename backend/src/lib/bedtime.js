@@ -43,6 +43,9 @@ const propSynonyms = {
 };
 const moodSynonyms = {
   cheerful: 'happy', glad: 'happy', calm: 'happy', content: 'happy',
+  thoughtful: 'happy', curious: 'surprised', worried: 'surprised', nervous: 'surprised',
+  excited: 'happy', proud: 'happy', shy: 'happy', hopeful: 'happy', gentle: 'happy',
+  confused: 'surprised', peaceful: 'sleepy', quiet: 'sleepy',
   tired: 'sleepy', drowsy: 'sleepy', asleep: 'sleepy',
   surprise: 'surprised', amazed: 'surprised'
 };
@@ -128,6 +131,20 @@ function normalizeCast(cast) {
   return extracted.length ? extracted : unique([normalizeWho(raw)].filter(Boolean));
 }
 
+// The cartoon can draw three friends, but a bedtime scene is written for one
+// or two. Keep the friends named in the line, then the first allowed names.
+function recoverCast(cast, narration = '') {
+  const names = normalizeCast(cast);
+  const allowed = names.filter((who) => people.includes(who));
+  if (allowed.length <= 2) return allowed.length ? allowed : names;
+  const spoken = String(narration || '').toLowerCase();
+  const mentioned = allowed.filter((who) => {
+    if (spoken.includes(who)) return true;
+    return Object.entries(castSynonyms).some(([alias, name]) => name === who && spoken.includes(alias));
+  });
+  return (mentioned.length ? mentioned : allowed).slice(0, 2);
+}
+
 function normalizePlace(place) {
   return matchAllowed(token(place), places, placeSynonyms);
 }
@@ -162,14 +179,16 @@ export function readStory(draft, long) {
     }
     let { narration, place, cast, prop, mood } = scene;
     narration = clean(narration);
-    if (!narration || lines.has(narration.toLowerCase())) throw Error('Empty or repeated scene');
+    if (!narration || lines.has(narration.toLowerCase())) {
+      throw Error(`Empty or repeated scene ${index + 1}`);
+    }
     lines.add(narration.toLowerCase());
     const rawPlace = place;
     const rawCast = cast;
     const rawMood = mood;
     place = normalizePlace(place);
     prop = normalizeProp(prop);
-    cast = normalizeCast(cast);
+    cast = recoverCast(cast, narration);
     mood = normalizeMood(mood);
     if (!places.includes(place)) throw illustrationError(index, 'place', rawPlace, places.join(', '));
     if (!props.includes(prop)) throw illustrationError(index, 'prop', prop, props.join(', '));
@@ -200,6 +219,89 @@ export function readStory(draft, long) {
   return { scenes: normalized, narration, visualBible: 'Soft moonlit picture book', story: { title, summary, thumbnail } };
 }
 
+function sceneRepairNeeded(error) {
+  return /Invalid bedtime illustration in scene|Empty or repeated scene/.test(String(error?.message || ''));
+}
+
+function failedSceneIndexes(draft) {
+  const scenes = Array.isArray(draft?.scenes) ? draft.scenes : [];
+  const lines = new Set();
+  const failed = [];
+  scenes.forEach((scene, index) => {
+    const narration = typeof scene?.narration === 'string' ? scene.narration.replace(/\s+/g, ' ').trim() : '';
+    if (!scene || typeof scene !== 'object' || !narration || lines.has(narration.toLowerCase())) {
+      failed.push(index);
+      return;
+    }
+    lines.add(narration.toLowerCase());
+    try {
+      readStory({
+        title: 'Repair check title',
+        summary: 'A short repair check for one bedtime scene.',
+        thumbnail: 'Repair',
+        scenes: Array.from({ length: 6 }, (_, i) => (i === 0 ? scene : {
+          narration: `Repair filler line ${i + 1} stays unique.`,
+          place: 'bedroom',
+          cast: ['bella'],
+          prop: 'book',
+          mood: 'happy'
+        }))
+      }, false);
+    } catch (error) {
+      if (/Invalid bedtime illustration/.test(error.message)) failed.push(index);
+    }
+  });
+  return [...new Set(failed)];
+}
+
+function mergeRepairedScenes(draft, repairs) {
+  const scenes = Array.isArray(draft?.scenes) ? draft.scenes.map((scene) => ({ ...scene })) : [];
+  for (const row of repairs || []) {
+    const index = Number(row?.index);
+    if (!Number.isInteger(index) || index < 0 || index >= scenes.length || !row || typeof row !== 'object') continue;
+    scenes[index] = {
+      ...scenes[index],
+      narration: row.narration ?? scenes[index].narration,
+      place: row.place ?? scenes[index].place,
+      cast: row.cast ?? scenes[index].cast,
+      prop: row.prop ?? scenes[index].prop,
+      mood: row.mood ?? scenes[index].mood
+    };
+  }
+  return { ...draft, scenes };
+}
+
+async function repairFailedScenes(draft, long, complete) {
+  const indexes = failedSceneIndexes(draft);
+  if (!indexes.length) return draft;
+  const scenes = draft.scenes || [];
+  const prompt = `Repair only the failed scenes of this original bedtime story for ages 3–6. Keep every other scene unchanged.
+Use one or two of bella, pip, and dot. Places: ${places.join(', ')}. Props: ${props.join(', ')}. Moods: happy, surprised, sleepy.
+Each repaired scene needs unique spoken narration that continues the story. Do not repeat another scene.
+Failed scenes:
+${indexes.map((index) => `${index}. ${JSON.stringify(scenes[index] || {})}`).join('\n')}
+Nearby story:
+${scenes.map((scene, index) => `${index}. ${scene?.narration || ''}`).join('\n')}
+Return JSON only: {"scenes":[{"index":0,"narration":"spoken text only","place":"bedroom","cast":["bella"],"prop":"book","mood":"happy"}]}`;
+  const out = await complete(prompt, {
+    maxTokens: long ? 2400 : 1200,
+    mock: () => ({
+      scenes: indexes.map((index) => ({
+        index,
+        ...(scenes[index] || {}),
+        narration: scenes[index]?.narration || `A quiet repair line for scene ${index + 1}.`,
+        place: places.includes(normalizePlace(scenes[index]?.place)) ? normalizePlace(scenes[index].place) : 'bedroom',
+        cast: recoverCast(scenes[index]?.cast, scenes[index]?.narration).filter((who) => people.includes(who)).slice(0, 2).concat(['bella']).slice(0, 2),
+        prop: normalizeProp(scenes[index]?.prop),
+        mood: moods.includes(normalizeMood(scenes[index]?.mood)) ? normalizeMood(scenes[index].mood) : 'happy'
+      }))
+    })
+  });
+  const repairs = Array.isArray(out?.scenes) ? out.scenes : [];
+  console.warn(`[bedtime] repairing ${indexes.length} scene${indexes.length === 1 ? '' : 's'}: ${indexes.map((index) => index + 1).join(', ')}`);
+  return mergeRepairedScenes(draft, repairs);
+}
+
 export async function writeStory(channel, topic, complete = completeJSON) {
   const long = channel.format === 'long';
   const prompt = `Write an original English read-aloud bedtime story for ages 3–6. Set the story on the evening before a meaningful event. Use this premise: ${topic.topic}. ${topic.hook || topic.angle || ''}
@@ -208,16 +310,28 @@ Start in a quiet, concrete moment. Give one friend a small wish. Let the friend 
 Only use Bella the white bunny (bella), Pip the child (pip), and Dot the little green dinosaur (dot). Keep the lead consistent. Vary the pictures to follow the action. Use these exact codes. Places: ${places.join(', ')}. Props: ${props.join(', ')}. Moods: happy, surprised, sleepy. Use bedroom or night for the final scene.
 Return one JSON object with title (a distinctive story name under 65 characters, without a channel or series suffix), summary (one specific sentence about the plot), thumbnail (2–3 words), scenes (array). Each scene looks like {"narration":"spoken text only","place":"bedroom","cast":["bella"],"prop":"book","mood":"happy"}. Use one or two cast members per scene.`;
   let feedback = '';
+  let lastError;
   for (let attempt = 0; attempt < STORY_ATTEMPTS; attempt++) {
-    const draft = await complete(prompt + feedback, { maxTokens: long ? 8800 : 2800, mock: () => (long ? mockLong() : pilot) });
+    let draft = await complete(prompt + feedback, { maxTokens: long ? 8800 : 2800, mock: () => (long ? mockLong() : pilot) });
     try {
       return readStory(draft, long);
     } catch (error) {
+      lastError = error;
       console.warn(`[bedtime] draft ${attempt + 1}/${STORY_ATTEMPTS} rejected: ${error.message}`);
-      if (attempt === STORY_ATTEMPTS - 1) throw error;
-      feedback = '\nRewrite the full story. Correct this validation error: ' + error.message;
+      if (sceneRepairNeeded(error)) {
+        try {
+          draft = await repairFailedScenes(draft, long, complete);
+          return readStory(draft, long);
+        } catch (repairError) {
+          lastError = repairError;
+          console.warn(`[bedtime] scene repair rejected: ${repairError.message}`);
+        }
+      }
+      if (attempt === STORY_ATTEMPTS - 1) throw lastError;
+      feedback = '\nRewrite the full story. Correct this validation error: ' + lastError.message;
     }
   }
+  throw lastError;
 }
 
 // Only exercised by MOCK_AI dry runs. No production fallback.
