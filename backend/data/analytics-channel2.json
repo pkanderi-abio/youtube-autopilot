@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T13:27:54.966Z",
+  "fetchedAt": "2026-12-31T13:42:38.458Z",
   "videos": [
-    {
-      "url": "https://youtu.be/eaF311Wn7Nc",
-      "title": "Twinkle Twinkle Little Star in toddler-friendly nursery rhymes, counting, colors, anima...",
-      "format": null,
-      "publishedAt": "2026-07-08T00:02:09.165Z",
-      "sourcePoolItem": null,
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/bh3R2RbQZHc",
       "title": "Old MacDonald Had a Farm - Animal Sounds Sing Along",
@@ -2348,7 +2335,7 @@
       "publishedAt": "2026-12-20T13:43:35.675Z",
       "sourcePoolItem": "The Alphabet Song: Colorful Letters with Animal Friends",
       "pillar": "classicRhymes",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2481,8 +2468,8 @@
       "viewCount": 5,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 5,
+      "viewsAt7dFetchedAt": "2026-12-31T13:42:38.458Z"
     },
     {
       "url": "https://youtu.be/QGn5nDnnoKk",
@@ -2494,8 +2481,8 @@
       "viewCount": 4,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 4,
+      "viewsAt7dFetchedAt": "2026-12-31T13:42:38.458Z"
     },
     {
       "url": "https://youtu.be/TYJOpKbJwD4",
@@ -2504,7 +2491,7 @@
       "publishedAt": "2026-12-25T02:51:23.291Z",
       "sourcePoolItem": "The Smallest Goodnight",
       "pillar": "kindFriends",
-      "viewCount": 0,
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2596,6 +2583,19 @@
       "sourcePoolItem": "The Big Bed",
       "pillar": "bigDays",
       "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/2LSVANC61CE",
+      "title": "Bella and Pip's Dream Boat | Bedtime Story for Kids #shorts",
+      "format": "short",
+      "publishedAt": "2026-12-31T03:15:21.953Z",
+      "sourcePoolItem": "A Boat Made of Dreams",
+      "pillar": "kindFriends",
+      "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,

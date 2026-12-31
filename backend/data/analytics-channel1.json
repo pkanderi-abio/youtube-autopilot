@@ -1,55 +1,6 @@
 {
-  "fetchedAt": "2026-12-30T13:27:47.970Z",
+  "fetchedAt": "2026-12-31T13:42:31.119Z",
   "videos": [
-    {
-      "url": "https://youtu.be/EYXMLoRcQSI",
-      "title": "The World's Most Bizarre Salt Hotel in Salar de Uyuni",
-      "format": "short",
-      "publishedAt": "2026-09-04T23:50:07.492Z",
-      "sourcePoolItem": "The Hotel Built Entirely From Salt in the Middle of a Desert",
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
-    {
-      "url": "https://youtu.be/-vPMGirIm54",
-      "title": "Netherlands City Sinks 3mm Every Year",
-      "format": "short",
-      "publishedAt": "2026-09-05T16:38:14.527Z",
-      "sourcePoolItem": "Honey Never Spoils, Even After 3,000 Years",
-      "pillar": null,
-      "viewCount": 383,
-      "likeCount": 5,
-      "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
-      "comments": [
-        {
-          "id": "UgxHnHAZkGtVlk88TLV4AaABAg",
-          "text": "AI slop is slipping. There’s no actual image here lol",
-          "publishedAt": "2026-09-06T05:45:46Z",
-          "likeCount": 0,
-          "replyCount": 0,
-          "ownerReplied": false
-        }
-      ]
-    },
-    {
-      "url": "https://youtu.be/Zbzl_2-CQOM",
-      "title": "Octopuses Have Three Hearts and Blue Blood",
-      "format": "short",
-      "publishedAt": "2026-09-05T23:38:49.841Z",
-      "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood",
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/528bcqGz4vI",
       "title": "Monaco's 2 km Border",
@@ -1758,7 +1709,7 @@
       "publishedAt": "2026-11-28T20:36:39.242Z",
       "sourcePoolItem": "The Train Route With No Roads for 1,700 Miles",
       "pillar": null,
-      "viewCount": 148,
+      "viewCount": 149,
       "likeCount": 5,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -1885,7 +1836,7 @@
       "publishedAt": "2026-12-03T18:43:13.373Z",
       "sourcePoolItem": "Some Lakes Change Color With the Seasons",
       "pillar": null,
-      "viewCount": 2,
+      "viewCount": 3,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -1924,7 +1875,7 @@
       "publishedAt": "2026-12-04T23:43:14.375Z",
       "sourcePoolItem": null,
       "pillar": null,
-      "viewCount": 83,
+      "viewCount": 85,
       "likeCount": 1,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2002,7 +1953,7 @@
       "publishedAt": "2026-12-08T03:22:17.137Z",
       "sourcePoolItem": "The Great Wall of China Isn't Actually Visible From Space",
       "pillar": null,
-      "viewCount": 13,
+      "viewCount": 14,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2573,7 +2524,7 @@
       "publishedAt": "2026-12-22T20:10:45.494Z",
       "sourcePoolItem": "How Tesla Cast a Car's Rear Body in One Piece",
       "pillar": "howItWorks",
-      "viewCount": 33,
+      "viewCount": 34,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": 33,
@@ -2622,8 +2573,8 @@
       "viewCount": 5,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 5,
+      "viewsAt7dFetchedAt": "2026-12-31T13:42:31.119Z",
       "comments": [
         {
           "id": "Ugxz4a6hXGpCQJQyAqN4AaABAg",
@@ -2645,8 +2596,8 @@
       "viewCount": 7,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 7,
+      "viewsAt7dFetchedAt": "2026-12-31T13:42:31.119Z",
       "comments": [
         {
           "id": "UgyeWVXU2gpDldhcECR4AaABAg",
@@ -2668,8 +2619,8 @@
       "viewCount": 9,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 9,
+      "viewsAt7dFetchedAt": "2026-12-31T13:42:31.119Z",
       "comments": [
         {
           "id": "UgyrG45gsHLH4IHmLjZ4AaABAg",
@@ -2711,7 +2662,7 @@
       "publishedAt": "2026-12-25T02:01:19.611Z",
       "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
       "pillar": "tinyPlaces",
-      "viewCount": 19,
+      "viewCount": 21,
       "likeCount": 1,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2895,7 +2846,7 @@
       "publishedAt": "2026-12-28T23:37:08.552Z",
       "sourcePoolItem": null,
       "pillar": "howItWorks",
-      "viewCount": 1145,
+      "viewCount": 1155,
       "likeCount": 18,
       "commentCount": 2,
       "viewsAt7d": null,
@@ -2949,7 +2900,7 @@
       "publishedAt": "2026-12-30T02:23:37.352Z",
       "sourcePoolItem": "5 Countries You Can Visit Without a Passport Stamp",
       "pillar": "tinyPlaces",
-      "viewCount": 40,
+      "viewCount": 46,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -2959,6 +2910,75 @@
           "id": "UgzWHjGFbl5gKR69WLh4AaABAg",
           "text": "Which of these five microstates would you visit first?",
           "publishedAt": "2026-12-30T02:23:37Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/VT_0tj8HTXg",
+      "title": "How axolotls regrow damaged heart muscle - Part 2",
+      "format": "short",
+      "publishedAt": "2026-12-30T20:31:46.281Z",
+      "sourcePoolItem": "Axolotls Can Regrow Heart Tissue After an Injury",
+      "pillar": "animalsSpace",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgySZYNlcXXZibbdveR4AaABAg",
+          "text": "Would human heart tissue ever be able to heal this way?",
+          "publishedAt": "2026-12-30T20:31:46Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/Q_axgdgasC0",
+      "title": "How the Soviet Union Covered 1/6th of Earth",
+      "format": "long",
+      "publishedAt": "2026-12-30T22:56:21.943Z",
+      "sourcePoolItem": null,
+      "pillar": "tinyPlaces",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugz-VDLqzAnd1Td5Mcl4AaABAg",
+          "text": "What surprised you the most about map projection distortions?",
+          "publishedAt": "2026-12-30T22:56:21Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/o5TsrP55fcU",
+      "title": "Why 1,000 mph winds hit Earth if it stops spinning",
+      "format": "short",
+      "publishedAt": "2026-12-31T02:02:00.176Z",
+      "sourcePoolItem": "What Would Happen If Earth Suddenly Stopped Spinning",
+      "pillar": "whatIfBody",
+      "viewCount": 316,
+      "likeCount": 5,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwyB0WMqDh7AENcyRZ4AaABAg",
+          "text": "Which detail in the explanation was the surprising part?",
+          "publishedAt": "2026-12-31T02:02:00Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false
