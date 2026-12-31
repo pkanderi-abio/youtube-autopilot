@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Octopuses Have Three Hearts and Blue Blood",
-      "url": "https://youtu.be/Zbzl_2-CQOM",
-      "format": "short",
-      "publishedAt": "2026-09-05T23:38:49.841Z",
-      "sourcePoolItem": "Octopuses Have Three Hearts and Blue Blood"
-    },
-    {
       "title": "Monaco's 2 km Border",
       "url": "https://youtu.be/528bcqGz4vI",
       "format": "short",
@@ -15324,6 +15317,91 @@
         },
         {
           "title": "Why the Soviet Union Was Bigger Than Pluto",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why 1,000 mph winds hit Earth if it stops spinning",
+      "url": "https://youtu.be/o5TsrP55fcU",
+      "format": "short",
+      "publishedAt": "2026-12-31T02:02:00.176Z",
+      "sourcePoolItem": "What Would Happen If Earth Suddenly Stopped Spinning",
+      "pillar": "whatIfBody",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 56751,
+          "kind": "video",
+          "user": "ccjmusic",
+          "pageUrl": "https://pixabay.com/videos/id-56751/",
+          "query": "Planet Earth rotating space dramatic sunlight",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8947,
+          "kind": "video",
+          "user": "RPXStudio",
+          "pageUrl": "https://pixabay.com/videos/id-8947/",
+          "query": "Planet Earth global wind streams and",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2118,
+          "kind": "video",
+          "user": "Osckar",
+          "pageUrl": "https://pixabay.com/videos/id-2118/",
+          "query": "Planet Earth wind waves tearing across",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 97553788,
+          "kind": "image",
+          "user": "pingnews.com",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Released_to_Public_Africa_and_Middle_East_(NASA)_(446808930).jpg",
+          "query": "Planet Earth",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2611,
+          "kind": "video",
+          "user": "993199",
+          "pageUrl": "https://pixabay.com/videos/id-2611/",
+          "query": "Planet Earth surface rock glowing under",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why 1,000 mph winds hit Earth if it stops spinning",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "What happens when Earth stops spinning - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How supersonic winds wipe out Earth if rotation stops",
           "score": 4,
           "notes": [
             "over-30",
