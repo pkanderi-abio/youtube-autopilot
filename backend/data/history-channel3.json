@@ -15,7 +15,8 @@
     "How the Channel Tunnel Was Dug Under the Sea",
     "The Vasa: The Warship That Sank on Its First Voyage",
     "Why the Hagia Sophia Dome Fell and How It Was Rebuilt",
-    "How Petra's Water System Kept a Desert City Alive"
+    "How Petra's Water System Kept a Desert City Alive",
+    "How Codebreakers at Bletchley Park Cracked Enigma"
   ],
   "videos": [
     {
@@ -15887,6 +15888,135 @@
         },
         {
           "title": "Inside Petra's Hidden Terra Cotta Pipes and Cisterns",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inside Hut 8: The Secret Mission to Decipher Enigma",
+      "url": "https://youtu.be/UiNpdPyRRUg",
+      "format": "short",
+      "publishedAt": "2026-12-31T00:25:21.501Z",
+      "sourcePoolItem": "How Codebreakers at Bletchley Park Cracked Enigma",
+      "pillar": "inventionsTurningPoints",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "openverse",
+          "id": "32a1691b-cbfb-47c6-8e9a-298d9ee1abec",
+          "kind": "image",
+          "user": "mattk1979",
+          "pageUrl": "https://commons.wikimedia.org/w/index.php?curid=98556710",
+          "query": "German Enigma machine",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "openverse",
+          "id": "5079c3a3-b766-4fab-90eb-8a94b9850dc3",
+          "kind": "image",
+          "user": "leewrightonflickr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/103230583",
+          "query": "German Enigma machine",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 94749606,
+          "kind": "image",
+          "user": "Caskination",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Alan_Turing%27s_room.jpg",
+          "query": "Bletchley Park",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 94749606,
+          "kind": "image",
+          "user": "Caskination",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Alan_Turing%27s_room.jpg",
+          "query": "Bletchley Park",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 5394,
+          "kind": "video",
+          "user": "tommyvideo",
+          "pageUrl": "https://pixabay.com/videos/id-5394/",
+          "query": "Bombe machine",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 136511,
+          "kind": "video",
+          "user": "Az1975",
+          "pageUrl": "https://pixabay.com/videos/id-136511/",
+          "query": "Bombe machine",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 116747296,
+          "kind": "image",
+          "user": "EnigmaSOI1993",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Enigma_wczoraj_i_dzi%C5%9B.jpg",
+          "query": "Enigma machine",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 116747296,
+          "kind": "image",
+          "user": "EnigmaSOI1993",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Enigma_wczoraj_i_dzi%C5%9B.jpg",
+          "query": "Enigma machine",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 11015,
+          "kind": "image",
+          "user": "WikiImages",
+          "pageUrl": "https://pixabay.com/photos/earth-globe-planet-world-space-11015/",
+          "query": "German Atlantic Ocean map",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 11015,
+          "kind": "image",
+          "user": "WikiImages",
+          "pageUrl": "https://pixabay.com/photos/earth-globe-planet-world-space-11015/",
+          "query": "German Atlantic Ocean map",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Inside Hut 8: The Secret Mission to Decipher Enigma",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Bletchley Park Cracked Naval Enigma in 1941",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Alan Turing's Bombe Machine Defeated U-Boats",
           "score": 4,
           "notes": [
             "over-30",
