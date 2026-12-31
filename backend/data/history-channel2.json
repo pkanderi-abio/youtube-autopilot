@@ -172,14 +172,10 @@
     "The New Friend Next Door",
     "The Pocket of Quiet",
     "The Little Listening Club",
-    "The Big Bed"
+    "The Big Bed",
+    "A Boat Made of Dreams"
   ],
   "videos": [
-    {
-      "title": "Twinkle Twinkle Little Star in toddler-friendly nursery rhymes, counting, colors, anima...",
-      "url": "https://youtu.be/eaF311Wn7Nc",
-      "publishedAt": "2026-07-08T00:02:09.165Z"
-    },
     {
       "title": "Old MacDonald Had a Farm - Animal Sounds Sing Along",
       "url": "https://youtu.be/bh3R2RbQZHc",
@@ -7115,6 +7111,81 @@
           "kind": "video",
           "license": "original",
           "query": "night"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "Bella and Pip's Dream Boat | Bedtime Story for Kids #shorts",
+      "url": "https://youtu.be/2LSVANC61CE",
+      "format": "short",
+      "publishedAt": "2026-12-31T03:15:21.953Z",
+      "sourcePoolItem": "A Boat Made of Dreams",
+      "pillar": "kindFriends",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
         }
       ],
       "titleCandidates": []
