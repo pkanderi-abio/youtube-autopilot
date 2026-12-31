@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Monaco's 2 km Border",
-      "url": "https://youtu.be/528bcqGz4vI",
-      "format": "short",
-      "publishedAt": "2026-09-06T16:48:58.735Z",
-      "sourcePoolItem": "The Country With More Islands Than Any Other Nation on Earth"
-    },
-    {
       "title": "Madagascar's Rabbit Overrun: A Lonely Island's Bizarre Wildlife Balance",
       "url": "https://youtu.be/_eACJxOjFrM",
       "format": "short",
@@ -15405,6 +15398,101 @@
           "score": 4,
           "notes": [
             "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why 1 teaspoon of a neutron star weighs 6 billion tons - Part 2",
+      "url": "https://youtu.be/E6Jr-3ILFoU",
+      "format": "short",
+      "publishedAt": "2026-12-31T20:46:26.559Z",
+      "sourcePoolItem": "A Teaspoon of Neutron Star Weighs About a Billion Tons",
+      "pillar": "animalsSpace",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "commons",
+          "id": 626190,
+          "kind": "image",
+          "user": "",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:1997NeutronStar.jpg",
+          "query": "neutron star",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 213484,
+          "kind": "video",
+          "user": "AndreyС",
+          "pageUrl": "https://pixabay.com/videos/id-213484/",
+          "query": "supernova massive star collapsing nebula",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 4537081,
+          "kind": "image",
+          "user": "NASA",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2004_stellar_quake_full.jpg",
+          "query": "neutron star",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 6976932,
+          "kind": "image",
+          "user": "Anynobody",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Earbhnscity.png",
+          "query": "neutron star",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 17583154,
+          "kind": "image",
+          "user": "NASA/Goddard Space Flight Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Christmas_burst.ogv",
+          "query": "neutron star",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 17583165,
+          "kind": "image",
+          "user": "NASA/Goddard Space Flight Center",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Christmas_burst_comet_%26_neutron_star.ogv",
+          "query": "neutron star",
+          "license": "Public domain"
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why 1 teaspoon of a neutron star weighs 6 billion tons - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why 1 teaspoon of a neutron star weighs 6 billion tons",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How dead stars create matter weighing 6 billion tons",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
             "noun"
           ]
         }
