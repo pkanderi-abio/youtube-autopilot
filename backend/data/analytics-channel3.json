@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T13:42:38.672Z",
+  "fetchedAt": "2027-01-01T14:14:44.099Z",
   "videos": [
     {
       "url": "https://youtu.be/rITJonqa3SE",
@@ -100,7 +100,7 @@
       "publishedAt": "2026-12-19T19:55:58.926Z",
       "sourcePoolItem": "The Clock That Solved the Longitude Problem",
       "pillar": "inventionsTurningPoints",
-      "viewCount": 3,
+      "viewCount": 4,
       "likeCount": 0,
       "commentCount": 1,
       "viewsAt7d": 1,
@@ -172,7 +172,7 @@
       "publishedAt": "2026-12-20T14:18:41.292Z",
       "sourcePoolItem": "How the Great Pyramid Was Built Without Wheels or Iron Tools",
       "pillar": "ancientEngineering",
-      "viewCount": 116,
+      "viewCount": 117,
       "likeCount": 3,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -390,8 +390,8 @@
       "viewCount": 3,
       "likeCount": 0,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 3,
+      "viewsAt7dFetchedAt": "2027-01-01T14:14:44.099Z",
       "comments": [
         {
           "id": "UgwtNFFl6mTH-XgPtpd4AaABAg",
@@ -413,8 +413,8 @@
       "viewCount": 248,
       "likeCount": 10,
       "commentCount": 1,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null,
+      "viewsAt7d": 248,
+      "viewsAt7dFetchedAt": "2027-01-01T14:14:44.099Z",
       "comments": [
         {
           "id": "UgxZiCNAyiohaOzsH_l4AaABAg",
@@ -525,7 +525,7 @@
       "publishedAt": "2026-12-29T02:10:38.174Z",
       "sourcePoolItem": "How the Hoover Dam's Concrete Was Cooled",
       "pillar": "modernMarvels",
-      "viewCount": 1331,
+      "viewCount": 1332,
       "likeCount": 31,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -571,7 +571,7 @@
       "publishedAt": "2026-12-30T00:06:17.795Z",
       "sourcePoolItem": "How Petra's Water System Kept a Desert City Alive",
       "pillar": "ancientEngineering",
-      "viewCount": 1294,
+      "viewCount": 1306,
       "likeCount": 44,
       "commentCount": 1,
       "viewsAt7d": null,
@@ -594,8 +594,8 @@
       "publishedAt": "2026-12-31T00:25:21.501Z",
       "sourcePoolItem": "How Codebreakers at Bletchley Park Cracked Enigma",
       "pillar": "inventionsTurningPoints",
-      "viewCount": 120,
-      "likeCount": 0,
+      "viewCount": 123,
+      "likeCount": 1,
       "commentCount": 1,
       "viewsAt7d": null,
       "viewsAt7dFetchedAt": null,
@@ -604,6 +604,52 @@
           "id": "UgwYK3PVEZRvehVoFPR4AaABAg",
           "text": "Do you think the Battle of the Atlantic could have been won without the cryptanalysts at Hut 8?",
           "publishedAt": "2026-12-31T00:25:21Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/QHR1oQ6zhrs",
+      "title": "Part 2: Why Ernest Shackleton's 1914 Antarctic Crew Survived",
+      "format": "long",
+      "publishedAt": "2026-12-31T22:09:34.958Z",
+      "sourcePoolItem": "The Wreck of the Endurance Found 107 Years Later",
+      "pillar": "expeditionsWrecks",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "Ugwda-jKVNVn9NNB6aZ4AaABAg",
+          "text": "Would you have volunteered for Shackleton's hazardous 1914 journey after reading the original newspaper ad?",
+          "publishedAt": "2026-12-31T22:09:34Z",
+          "likeCount": 0,
+          "replyCount": 0,
+          "ownerReplied": false
+        }
+      ]
+    },
+    {
+      "url": "https://youtu.be/KqO_9_aT4PI",
+      "title": "Why Shackleton's Crew Abandoned the Endurance in 1915",
+      "format": "short",
+      "publishedAt": "2027-01-01T00:03:06.645Z",
+      "sourcePoolItem": "The Wreck of the Endurance Found 107 Years Later",
+      "pillar": "expeditionsWrecks",
+      "viewCount": 62,
+      "likeCount": 1,
+      "commentCount": 1,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null,
+      "comments": [
+        {
+          "id": "UgwQVnFJiafGxSxoGGJ4AaABAg",
+          "text": "How do you think Shackleton managed to keep all 28 men alive through such extreme isolation?",
+          "publishedAt": "2027-01-01T00:03:06Z",
           "likeCount": 0,
           "replyCount": 0,
           "ownerReplied": false

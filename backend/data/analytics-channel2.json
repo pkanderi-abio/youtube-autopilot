@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2026-12-31T13:42:38.458Z",
+  "fetchedAt": "2027-01-01T14:14:43.801Z",
   "videos": [
-    {
-      "url": "https://youtu.be/bh3R2RbQZHc",
-      "title": "Old MacDonald Had a Farm - Animal Sounds Sing Along",
-      "format": null,
-      "publishedAt": "2026-07-08T00:14:44.389Z",
-      "sourcePoolItem": null,
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/hg8qtL6JAHE",
       "title": "The Wheels on the Bus | Sing Along with Animals",
@@ -2494,8 +2481,8 @@
       "viewCount": 1,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 1,
+      "viewsAt7dFetchedAt": "2027-01-01T14:14:43.801Z"
     },
     {
       "url": "https://youtu.be/--BfNvy0efc",
@@ -2596,6 +2583,19 @@
       "sourcePoolItem": "A Boat Made of Dreams",
       "pillar": "kindFriends",
       "viewCount": 1,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/Rt5XonQCUP0",
+      "title": "Dot's Pillow Post Office | Bedtime Story for Kids #shorts",
+      "format": "short",
+      "publishedAt": "2027-01-01T03:23:44.791Z",
+      "sourcePoolItem": "The Pillow Post Office",
+      "pillar": "cozyHome",
+      "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
