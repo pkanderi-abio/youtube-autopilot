@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "You Can Walk Across Monaco in Under 20 Minutes, Meet the Royal Family Behind the Tiny Nation",
-      "url": "https://youtu.be/GQvgMMpejnA",
-      "format": "short",
-      "publishedAt": "2026-09-07T03:26:56.886Z",
-      "sourcePoolItem": "The Smallest Country You Could Walk Across in 20 Minutes"
-    },
-    {
       "title": "How Air Force One Survives a Nuclear EMP Blast",
       "url": "https://youtu.be/GO6hR3wnX4A",
       "format": "short",
@@ -15594,6 +15587,91 @@
         },
         {
           "title": "Why the Eiffel Tower grows six inches in summer",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Antarctica gets less than 2 inches of precipitation a year",
+      "url": "https://youtu.be/MBRlz3Cm1Qc",
+      "format": "short",
+      "publishedAt": "2027-01-01T21:08:57.396Z",
+      "sourcePoolItem": "Antarctica Is Technically Classified as a Desert",
+      "pillar": "extremeNature",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 185273,
+          "kind": "video",
+          "user": "santosjesus90",
+          "pageUrl": "https://pixabay.com/videos/id-185273/",
+          "query": "Antarctic ice sheet",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4434219,
+          "kind": "video",
+          "user": "Yaroslav Shuraev",
+          "pageUrl": "https://www.pexels.com/video/ice-crystal-on-snow-4434219/",
+          "query": "Antarctic snow dune blowing ice crystals",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2360374,
+          "kind": "image",
+          "user": "Simon",
+          "pageUrl": "https://pixabay.com/photos/ice-cream-glacier-frozen-cold-ice-2360374/",
+          "query": "Antarctic glacial ice wall towering blue",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35809255,
+          "kind": "video",
+          "user": "Aibek Skakov",
+          "pageUrl": "https://www.pexels.com/video/frozen-antarctic-landscape-under-blue-sky-35809255/",
+          "query": "Antarctic ice plateau desolate landscape shadows",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 203660,
+          "kind": "video",
+          "user": "BINGIL",
+          "pageUrl": "https://pixabay.com/videos/id-203660/",
+          "query": "Antarctic ancient glacial ice",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Antarctica gets less than 2 inches of precipitation a year",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why freezing Antarctica is classified as a dry desert - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How Antarctica holds most fresh water but is technically a desert",
           "score": 4,
           "notes": [
             "over-30",
