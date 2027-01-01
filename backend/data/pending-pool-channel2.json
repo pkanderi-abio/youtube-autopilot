@@ -1,0 +1,297 @@
+{
+  "channelId": "channel2",
+  "generatedAt": "2027-01-01T16:24:34.660Z",
+  "note": "Review only. These items are not live until a person copies them into config/channels.json.",
+  "items": [
+    {
+      "topic": "The Night Before the First Haircut",
+      "hook": "Leo wonders if his curls will miss him when they are gone, so he practices a very still goodnight pose.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Art Museum",
+      "hook": "Maya worries her paintbrush is too tired to paint masterpieces tomorrow, until she tucks it into a soft crayon box.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Puppy Arrives",
+      "hook": "Sam practices whispering quiet commands to his stuffed bear so he won't startle the new little dog in the morning.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before Planting the Garden",
+      "hook": "Toby counts his tiny seed packets like sleepy ducklings, making sure each one has a cozy blanket of dirt.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the First Swim Lesson",
+      "hook": "Cleo practices blowing gentle bubbles in her nighttime cup of water to get ready for the big pool.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Shoe Store",
+      "hook": "Ben lines up his old scuffed sneakers to thank them for the miles before stepping into tomorrow's bigger size.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Train Ride",
+      "hook": "Mia listens to the rhythmic ticking of her bedroom clock, pretending it is the wheels rolling down the track.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before Building the Treehouse",
+      "hook": "Eli holds his plastic toy hammer and taps his pillow three times to test out tomorrow's construction sounds.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Big Sandbox",
+      "hook": "Zoe shakes the last grain of daytime sand from her socks and dreams of the towering castles she will build.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Ballet Recital",
+      "hook": "Lila practices her bedtime tiptoe walk across the wooden floor to make sure her feet know how to float.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Farmer's Market",
+      "hook": "Nico tucks his favorite toy basket into bed so it is ready to carry shiny red apples in the morning.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the First Music Class",
+      "hook": "Finn hums a very quiet lullaby to his xylophone so the notes stay sweet and sleepy until dawn.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Kite Festival",
+      "hook": "Rosa watches the gentle bedroom curtains flutter in the nighttime breeze and practices her gentle pull on the string.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Dentist Checkup",
+      "hook": "Max helps his toy dinosaur brush its giant plastic teeth so they are sparkling clean for the morning.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before Meeting the New Baby",
+      "hook": "Ada saves her very softest whisper for her doll, practicing how quiet the house will be when the little one sleeps.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Pajama Party",
+      "hook": "Gus folds his favorite star-patterned sleep shirt twice to make sure it holds extra sweet dreams inside.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Playground Grand Opening",
+      "hook": "Pip climbs the rungs of his wooden bed frame just once to make sure his climbing hands are ready for the big slide.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the Neighborhood Parade",
+      "hook": "Jules polishes his shiny toy trumpet with the edge of his blanket so it will catch the morning sun.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before Baking Bread",
+      "hook": "Kira kneads her soft pillow like a big ball of dough, watching it bounce back up into a cozy cloud.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the First Loose Tooth",
+      "hook": "Charlie gives his wiggly tooth a gentle goodnight wiggle and whispers a soft promise to the pillow fairy.",
+      "pillar": "bigDays"
+    },
+    {
+      "topic": "The Night Before the First Soccer Practice",
+      "hook": "Bella worries her new shin guards are too squeaky, while Pip wonders if the ball will roll away in the dark.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Apple Orchard Trip",
+      "hook": "Pip frets that he won't reach the highest apples, and Bella practices holding her basket just right.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Loose Tooth Falls",
+      "hook": "Bella checks her tooth a hundred times in the mirror, while Pip worries about where wobbly teeth go at night.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Trip to the Zoo",
+      "hook": "Bella worries the monkeys might be asleep when she arrives, and Pip packs a banana just in case.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Neighborhood Garage Sale",
+      "hook": "Pip feels sad about letting his old toy truck go, and Bella finds a way to say a gentle goodbye.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the First Day of Ballet",
+      "hook": "Bella practices her tiptoe walk down the hallway, worrying she might trip on the wooden floor.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Fire Station Visit",
+      "hook": "Pip is nervous about the loud sirens, so Bella teaches him how to make a quiet sound instead.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the First Karate Class",
+      "hook": "Bella practices a very slow, quiet karate chop that doesn't wake up the sleeping shadows.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Family Camping Trip",
+      "hook": "Pip worries that the tent zipper will sound like a roaring bear in the dark woods.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Pumpkin Patch Visit",
+      "hook": "Bella searches for the roundest pumpkin in her mind, worrying they will all be gone by morning.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the First Day of Gymnastics",
+      "hook": "Pip worries the balance beam is as high as the sky, until Bella shows him how wide the floor is.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Science Museum Trip",
+      "hook": "Pip worries the dinosaur bones might miss their home, so he leaves a reassuring note by his bed.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the First Violin Lesson",
+      "hook": "Bella worries her bow will make a squeaky cat sound instead of a sweet bedtime tune.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the First Day of T-Ball",
+      "hook": "Pip practices his swing with a rolled-up blanket, worrying the bat is much too heavy.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Puppet Show",
+      "hook": "Bella worries her dragon puppet will forget its lines and sneeze instead of roar.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the First Day of Swimming",
+      "hook": "Pip counts his splashing toes in the tub, wondering if the big pool has an edge to hold.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the Pajama Party at Grandma's",
+      "hook": "Bella worries her favorite stuffed rabbit will miss his own bed in the morning.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the First Day of Ice Skating",
+      "hook": "Pip wears his fuzzy winter socks to bed, practicing how to glide across the slippery floor.",
+      "pillar": "kindFriends"
+    },
+    {
+      "topic": "The Night Before the First Soccer Practice",
+      "hook": "Leo practices gently kicking his soft plush ball toward the laundry basket before curling up to sleep.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the Trip to the Zoo",
+      "hook": "Maya counts her favorite stuffed monkeys and makes sure her little notebook is tucked safely under her pillow.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First Day of Ballet",
+      "hook": "Chloe practices her tiptoe balance on the soft bedroom rug right before tucking her pink slippers in.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before Baking Grandad's Birthday Cake",
+      "hook": "Sammy lines up his wooden spoons on the nightstand so he is ready to help stir in the morning.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First T-Ball Game",
+      "hook": "Benny polishes his shiny new glove with a soft cloth and sets it right beside his bed.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the Trip to the Museum",
+      "hook": "Oliver wears his dinosaur pajamas and whispers goodnight to the plastic T-Rex on his dresser.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First Day of Gymnastics",
+      "hook": "Mia rolls out her small blue mat in the bedroom to practice a gentle somersault before lights out.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the Family Camping Trip",
+      "hook": "Toby tests his tiny flashlight against the bedroom wall to make sure the beam is soft and friendly.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before Feeding the Neighbors' Cat",
+      "hook": "Lily sets out a clean ceramic bowl and practices a quiet meow so she is ready for her new furry friend.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First Day of Karate",
+      "hook": "Noah practices a slow, quiet stretch by his nightlight so his legs feel ready for the big class.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the Big Pumpkin Patch Visit",
+      "hook": "Zack measures his orange wagon to make sure it has plenty of room to bring home the roundest pumpkin.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First Ice Skating Lesson",
+      "hook": "Emma traces figure eights on her cozy comforter with her finger while pretending to glide on ice.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before Mailing a Letter to Grandma",
+      "hook": "Finn draws a bright yellow sun on the envelope flap and seals it with a very careful sticker.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First Day of Swimming",
+      "hook": "Gemma lines up her colorful goggles and bright orange towel right by the bedroom door.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the Trip to the Apple Orchard",
+      "hook": "Lucas puts his smallest basket on the floor and practices reaching up high to pick imaginary apples.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First Piano Lesson",
+      "hook": "Penny presses her fingers gently against the wooden edge of her bed as if playing a lullaby.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First Day of Horseback Riding",
+      "hook": "Jonah brushes his toy wooden horse's mane until it is smooth and ready for tomorrow's adventure.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the Trip to the Planetarium",
+      "hook": "Stella sticks glowing paper stars on her ceiling so she can fall asleep under her own private galaxy.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the First Day of Pottery Class",
+      "hook": "Eli squeezes a lump of soft blue clay in his hands, shaping a tiny sleepy turtle for his desk.",
+      "pillar": "cozyHome"
+    },
+    {
+      "topic": "The Night Before the Trip to the Lighthouse",
+      "hook": "Nora watches her spinning globe nightlight cast gentle circles of light across the bedroom wall.",
+      "pillar": "cozyHome"
+    }
+  ]
+}

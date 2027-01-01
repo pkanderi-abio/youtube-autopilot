@@ -1,0 +1,432 @@
+{
+  "channelId": "channel1",
+  "generatedAt": "2027-01-01T16:24:17.996Z",
+  "note": "Review only. These items are not live until a person copies them into config/channels.json.",
+  "items": [
+    {
+      "topic": "How a Modern Suspension Bridge Uses Aerodynamics to Stop Itself From Twisting Apart",
+      "hook": "Why this massive bridge is deliberately designed to let cars ride waves in high winds.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Active Noise Cancellation Actually Silences Jet Engine Roar",
+      "hook": "How shooting identical sound waves at each other completely deletes noise.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How the Panama Canal Lifts Massive Ships Uphill Without Using Pumps",
+      "hook": "How gravity and pure rainwater lift a 50,000-ton cargo ship across a continent.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How High-Speed Cameras Capture Millions of Frames Per Second Using Light Triggers",
+      "hook": "How this camera films a beam of light moving across a room in slow motion.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Undersea Fiber Optic Cables Transmit the Entire Internet Across Oceans",
+      "hook": "How a cable thinner than a garden hose carries every Google search and Netflix stream across the Atlantic.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Modern Skyscrapers Use Tuned Mass Dampers to Survive Earthquakes",
+      "hook": "How a 600-ton swinging pendulum keeps a skyscraper from snapping in half during a typhoon.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Night Vision Goggles Multiply Invisible Infrared Light Into Bright Green Images",
+      "hook": "How a single photon of invisible light is turned into a visible picture in pitch darkness.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Commercial Airplanes Keep Cabin Air Fresh at 35,000 Feet",
+      "hook": "Where the air you breathe on a packed commercial flight actually comes from.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Nuclear Submarines Generate Their Own Oxygen and Drinking Water Underwater",
+      "hook": "How sailors breathe and drink for months beneath the ocean without ever surfacing.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Touchscreen Phones Detect Your Finger Before You Even Touch the Glass",
+      "hook": "How your phone senses electricity inside your skin through solid glass.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How GPS Satellites Measure Distance Using the Speed of Light",
+      "hook": "Why your phone needs atomic clocks floating in space to know you are standing on this exact street corner.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Airport Full-Body Scanners See Through Your Clothes Using Millimeter Waves",
+      "hook": "How invisible radio waves bounce off your skin to detect hidden objects without taking X-rays.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Modern Elevator Emergency Brakes Work if All Cables Snap",
+      "hook": "Why a falling elevator will automatically clamp itself to the walls if every steel cable breaks.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How the Large Hadron Collider Accelerates Particles Close to the Speed of Light",
+      "hook": "How a 17-mile ring of superconducting magnets smashes subatomic particles together to recreate the Big Bang.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Thermal Imaging Cameras See Heat Signatures Through Total Darkness",
+      "hook": "How a special lens translates invisible infrared heat radiation into a full-color picture.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "How Ballpoint Pens Use Gravity and Rolling Spheres to Control Ink Flow",
+      "hook": "Why this tiny steel ball spinning in a socket never leaks out all its ink in your pocket.",
+      "pillar": "howItWorks"
+    },
+    {
+      "topic": "The Country That Is Entirely Enclosed Inside Another City",
+      "hook": "Vatican City is the world's smallest sovereign state, but did you know it fits entirely inside the urban boundaries of Rome?",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Island That Switches Countries Every Six Months",
+      "hook": "Pheasant Island belongs to Spain for half the year and France for the other half, changing hands without a single shot fired.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Tiny Nation With No Military That Is Protected by Another Country",
+      "hook": "San Marino is one of the oldest republics in the world, completely landlocked inside Italy and relying on them for defense.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The European Town Split Between Two Different Countries",
+      "hook": "Baarle-Nassau and Baarle-Hertog share streets, cafes, and front doors split right down the middle by the Belgium-Netherlands border.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Tiny Island Nation That Is Sinking Into the Pacific",
+      "hook": "Tuvalu's landmass is so low and narrow that rising tides threaten to submerge the entire country in the coming decades.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Microstate That Added Land to the Sea to Grow",
+      "hook": "Monaco is so densely packed and tiny that it constantly reclaims land from the Mediterranean Sea to build new skyscrapers.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Remote Island Territory Where Everyone Speaks Pitkern",
+      "hook": "Pitcairn Island is home to just dozens of descendants of the Mutiny on the Bounty, isolated in the middle of the Pacific Ocean.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Country That Has Three Capitals Instead of One",
+      "hook": "South Africa splits its branches of government across Pretoria, Cape Town, and Bloemfontein instead of having a single capital city.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Border Line Painted Through a Library",
+      "hook": "The Haskell Free Library was deliberately built right on the US-Canada border, leaving its books in one country and piano in another.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Tiny Island Nation That Built Its Wealth on Guano",
+      "hook": "Nauru was once one of the wealthiest countries per capita in the world thanks entirely to massive deposits of bird droppings used for fertilizer.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Smallest Independent Island Nation in the World",
+      "hook": "Nauru is also the world's smallest island nation, measuring just 8 square miles total.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Divided Capital City Patrolled by the United Nations",
+      "hook": "Nicosia is the last divided capital in Europe, separated by a UN buffer zone known as the Green Line.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Royal Fort That Declared Itself an Independent Micro-Nation",
+      "hook": "The Principality of Sealand is an abandoned WWII anti-aircraft platform in the North Sea that claims to be a sovereign micronation.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The European Country Where You Can Drive Across the Entire Width in 20 Minutes",
+      "hook": "Liechtenstein is so small that you can easily hike or drive across its entire territory in less than half an hour.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Island Nation That Completely Shifts Its Time Zone to Avoid Confusion",
+      "hook": "Samoa jumped across the International Date Line, completely erasing a calendar day to align its trade with Australia and New Zealand.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Tiny Border Town Where You Can Stand in Four States at Once",
+      "hook": "Four Corners is the only place in the United States where Utah, Colorado, Arizona, and New Mexico meet at a single exact point.",
+      "pillar": "tinyPlaces"
+    },
+    {
+      "topic": "The Blood Falls of Antarctica",
+      "hook": "An eerie crimson waterfall gushes from an Antarctic glacier, and scientists finally solved where the blood-red color comes from.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Petrifying Well of Knaresborough",
+      "hook": "A historic well in England turns everyday objects like teddy bears and bicycles completely into solid stone within months.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Eternal Flames of Yanar Dag",
+      "hook": "A hillside in Azerbaijan has been burning continuously for thousands of years, fueled by natural gas seeping straight out of the earth.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Door to Hell in Turkmenistan",
+      "hook": "A massive desert crater has been raging with intense fire for over fifty years after a drilling rig accidentally collapsed into it.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Asir Province Green Mountains",
+      "hook": "Parts of Saudi Arabia's southwestern region burst into vibrant green mountain terraces and seasonal fog instead of dry desert sand.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Movile Cave Ecosystem",
+      "hook": "A sealed Romanian cave cut off from the outside world for millions of years hosts bizarre creatures surviving entirely on toxic gas.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Spotted Lake of British Columbia",
+      "hook": "During summer, a Canadian lake dries up to reveal hundreds of high-mineral polka-dot pools of colorful water.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Richat Structure Eye of the Sahara",
+      "hook": "A massive geological bullseye deep in the Sahara Desert is so gigantic that astronauts use it as a landmark from space.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Painted Hills of Oregon",
+      "hook": "Layers of colorful clay strata in the American Pacific Northwest change vibrant shades of red and gold depending on the moisture and sunlight.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Salar de Uyuni Mirror Effect",
+      "hook": "The world's largest salt flat transforms into a giant natural mirror every rainy season, blurring the horizon completely.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Fire Rainbows of the Sky",
+      "hook": "A rare optical phenomenon called a circumhorizontal arc paints high altitude clouds in blazing neon rainbow brushstrokes.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Cave of the Crystals in Naica",
+      "hook": "Deep beneath Mexico, a cavern houses gigantic crystal pillars stretching over thirty feet long in an environment hot enough to kill a human.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Catatumbo Lightning Storm",
+      "hook": "Over a Venezuelan river mouth, lightning strikes relentlessly for nearly 160 nights a year, creating a nearly endless light show.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Singing Sands of Desert Dunes",
+      "hook": "Certain desert dunes in the Sahara and California emit a deep, eerie booming sound when the sand grains slide down the slope.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Underwater River of Cenote Angelita",
+      "hook": "Divers in Mexico exploring a deep sinkhole can swim through a surreal, flowing underground river sitting beneath the saltwater.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Mount Roraima Tepui Tabletop Mountain",
+      "hook": "A sheer cliff tabletop mountain in South America is so isolated that unique species found nowhere else evolve on its flat summit.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "The Lake Natron Petroifying Waters",
+      "hook": "A highly alkaline lake in Tanzania turns dead animals into bizarre, stone-like statues wrapped in crystallized salt crusts.",
+      "pillar": "extremeNature"
+    },
+    {
+      "topic": "What Happens to Your Blood in Zero Gravity",
+      "hook": "Why astronauts grow taller in space and where all their blood suddenly rushes.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If You Fell Into a Black Hole",
+      "hook": "How gravity would stretch your body like a noodle before you even hit the center.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What Happens to the Human Body at Mach 3",
+      "hook": "Why an ejection at extreme speeds subjects a pilot to crushing G-forces.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If You Stopped Drinking Water Completely",
+      "hook": "The exact timeline of how your organs begin to shut down after just three days.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What Happens When Lightning Strikes a Human",
+      "hook": "Why survivors are often left with permanent, fern-like Lichtenberg scars on their skin.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If Earth's Oxygen Doubled Overnight",
+      "hook": "Why insects would grow to monstrous sizes and fires would become completely unstoppable.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If You Never Slept Again",
+      "hook": "The terrifying biological countdown that causes brain tissue to break down within weeks.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What Happens to Your Body in Quicksand",
+      "hook": "Why you cannot actually sink all the way under and how physics saves you.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If You Swallowed a Spoonful of a Neutron Star",
+      "hook": "Why that tiny amount of matter would instantly punch straight through the Earth.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What Happens When You Crack Your Knuckles",
+      "hook": "The microscopic nitrogen gas bubble bursting inside your joints that creates that loud pop.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If the Sun Disappeared Right Now",
+      "hook": "Why we would continue walking around in warm sunlight for eight full minutes.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What Happens to Your Eyes in Total Darkness",
+      "hook": "How the pigment rhodopsin bleaches and rebuilds to let you see faint shadows.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If You Were Stranded in the Sahara Desert",
+      "hook": "How your body sacrifices its own sweat and blood volume to keep your brain cool.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What Happens Inside Your Ear When You Get Dizzy",
+      "hook": "Why the tiny fluid-filled canals in your inner ear trick your brain into thinking you are spinning.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If Humans Could Photosynthesize Like Plants",
+      "hook": "Why green skin would mean you barely ever needed to eat a heavy meal again.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What Happens When You Hold in a Cough",
+      "hook": "Why trapping high-pressure air in your chest can dangerously rupture your throat tissue.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "What If You Fell Into an Active Volcano",
+      "hook": "Why you wouldn't actually sink into lava, but instead bounce off the dense molten rock.",
+      "pillar": "whatIfBody"
+    },
+    {
+      "topic": "The Cosmic Weight of a Single Neutron Star",
+      "hook": "A spoonful of this dead star weighs as much as Mount Everest.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "How Tardigrades Survive the Vacuum of Space",
+      "hook": "This microscopic animal can freeze, boil, and survive the vacuum of deep space.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Planet Where It Rains Glass Sideways",
+      "hook": "On exoplanet HD 189733b, howling winds drive supersonic glass storms sideways.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "Why Mars Appears Retrograde in the Night Sky",
+      "hook": "Mars occasionally stops and reverses its path in the night sky due to orbital mechanics.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Deepest Ocean Trench Versus Mount Everest",
+      "hook": "If you dropped Mount Everest into the Mariana Trench, its peak would still be a mile underwater.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Mysterious Animal That Can Regenerate Its Entire Brain",
+      "hook": "Axolotls can regrow missing limbs, spinal cords, and even parts of their own brains.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "What Happens to the Human Body in Zero Gravity",
+      "hook": "Astronauts grow up to two inches taller in space because their spines decompress.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Animal That Holds Its Breath for Over Three Hours",
+      "hook": "Cuvier's beaked whale can dive nearly two miles deep and hold its breath for 222 minutes.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Only Animal Immune to Almost All Cancers",
+      "hook": "Naked mole rats possess a unique biological quirk that makes them virtually immune to cancer.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "How Saturn's Rings Are Slowly Disappearing",
+      "hook": "Saturn's iconic rings are being pulled into the planet by gravity in a process called ring rain.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Bird That Can Fly Non-Stop for Ten Months",
+      "hook": "The common swift can stay airborne, eat, sleep, and mate entirely in flight for nearly a year.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Strongest Magnet in the Known Universe",
+      "hook": "A magnetar's magnetic field is so powerful it could strip the data from your credit card from the Moon.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Deep Sea Creature With No Stomach or Brain",
+      "hook": "Glass sponges have no nervous, digestive, or circulatory system, yet they live for thousands of years.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Speed at Which Our Entire Solar System Moves",
+      "hook": "Earth is hurtling through the Milky Way galaxy at a staggering 515,000 miles per hour.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Immortal Jellyfish That Reverses Its Lifecycle",
+      "hook": "Turritopsis dohrnii can cheat death by transforming its adult cells back into a baby polyp.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Fastest Spinning Planet in Our Solar System",
+      "hook": "Jupiter completes a full rotation on its axis in under 10 hours, causing its equator to bulge.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Animal That Can See Millions of Colors Invisible to Humans",
+      "hook": "Mantis shrimp can see ultraviolet and polarized light with eyes containing 16 types of color receptors.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Coldest Known Place in the Entire Universe",
+      "hook": "The Boomerang Nebula is colder than deep space, absorbing heat from the cosmic microwave background.",
+      "pillar": "animalsSpace"
+    },
+    {
+      "topic": "The Insect That Uses Gear Teeth to Jump",
+      "hook": "Juvenile issus plant-hoppers possess natural mechanical gears in their legs to synchronize their jumps.",
+      "pillar": "animalsSpace"
+    }
+  ]
+}
