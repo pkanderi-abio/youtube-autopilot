@@ -17505,6 +17505,191 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Why Shackleton's Crew Abandoned the Endurance in 1915",
+      "url": "https://youtu.be/KqO_9_aT4PI",
+      "format": "short",
+      "publishedAt": "2027-01-01T00:03:06.645Z",
+      "sourcePoolItem": "The Wreck of the Endurance Found 107 Years Later",
+      "pillar": "expeditionsWrecks",
+      "trailerFor": "https://youtu.be/QHR1oQ6zhrs",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 53906,
+          "kind": "video",
+          "user": "spalla67",
+          "pageUrl": "https://pixabay.com/videos/id-53906/",
+          "query": "Endurance ship trapped Antarctic pack ice",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 53906,
+          "kind": "video",
+          "user": "spalla67",
+          "pageUrl": "https://pixabay.com/videos/id-53906/",
+          "query": "Endurance ship trapped Antarctic pack ice",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 9724226,
+          "kind": "image",
+          "user": "Jason Auch",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Antarctic_mountains,_pack_ice_and_ice_floes.jpg",
+          "query": "Antarctic sea ice",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 34911405,
+          "kind": "image",
+          "user": "Anne Dirkse (www.annedirkse.com)",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Blue_Ice_in_Antarctica.jpg",
+          "query": "Antarctic sea ice",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 38811222,
+          "kind": "video",
+          "user": "Manjit Singh",
+          "pageUrl": "https://www.pexels.com/video/orange-lifeboat-on-calm-sea-from-ship-deck-38811222/",
+          "query": "Endurance wooden lifeboat hauled across ice",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38811222,
+          "kind": "video",
+          "user": "Manjit Singh",
+          "pageUrl": "https://www.pexels.com/video/orange-lifeboat-on-calm-sea-from-ship-deck-38811222/",
+          "query": "Endurance wooden lifeboat hauled across ice",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 24330531,
+          "kind": "image",
+          "user": "michael clarke stuff",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AP97_ice_floes_(3422931129).jpg",
+          "query": "ice floe",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 24330538,
+          "kind": "image",
+          "user": "michael clarke stuff",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AP93_ice_floes_(3423736620).jpg",
+          "query": "ice floe",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 4549771,
+          "kind": "image",
+          "user": "Depistotele",
+          "pageUrl": "https://pixabay.com/photos/sea-ship-boat-wave-sunset-sun-4549771/",
+          "query": "wooden lifeboat",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 30474693,
+          "kind": "video",
+          "user": "Çağrı KANMAZ",
+          "pageUrl": "https://www.pexels.com/video/dynamic-ocean-waves-with-bubbling-foam-30474693/",
+          "query": "ocean waves",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 29285421,
+          "kind": "video",
+          "user": "Ne Hayaldesin",
+          "pageUrl": "https://www.pexels.com/video/dynamic-ocean-waves-captured-from-above-29285421/",
+          "query": "ocean waves",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1731949,
+          "kind": "image",
+          "user": "Frank Hurley",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg",
+          "query": "Elephant Island",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 1731949,
+          "kind": "image",
+          "user": "Frank Hurley",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg",
+          "query": "Elephant Island",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pixabay",
+          "id": 8199764,
+          "kind": "image",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/photos/starry-sky-milky-way-mountains-camp-8199764/",
+          "query": "tent camp",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8199764,
+          "kind": "image",
+          "user": "Kanenori",
+          "pageUrl": "https://pixabay.com/photos/starry-sky-milky-way-mountains-camp-8199764/",
+          "query": "tent camp",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 53906,
+          "kind": "video",
+          "user": "spalla67",
+          "pageUrl": "https://pixabay.com/videos/id-53906/",
+          "query": "Endurance ship trapped Antarctic pack ice",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Shackleton's Crew Abandoned the Endurance in 1915",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 3 Open Lifeboats That Saved Shackleton's Men",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How 28 Men Survived 5 Months on Antarctic Ice",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
     }
   ]
 }
