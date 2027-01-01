@@ -203,13 +203,6 @@
   ],
   "videos": [
     {
-      "title": "Madagascar's Rabbit Overrun: A Lonely Island's Bizarre Wildlife Balance",
-      "url": "https://youtu.be/_eACJxOjFrM",
-      "format": "short",
-      "publishedAt": "2026-09-06T23:35:09.454Z",
-      "sourcePoolItem": "The Island Where Rabbits Outnumber People 100 to 1"
-    },
-    {
       "title": "You Can Walk Across Monaco in Under 20 Minutes, Meet the Royal Family Behind the Tiny Nation",
       "url": "https://youtu.be/GQvgMMpejnA",
       "format": "short",
@@ -15493,6 +15486,117 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How thermal expansion stretches the Eiffel Tower - Part 2",
+      "url": "https://youtu.be/xruath98XOk",
+      "format": "short",
+      "publishedAt": "2027-01-01T02:22:23.890Z",
+      "sourcePoolItem": "The Eiffel Tower Grows Up to 6 Inches Every Summer",
+      "pillar": "howItWorks",
+      "part": 2,
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 39038094,
+          "kind": "video",
+          "user": "Smitha Nittur",
+          "pageUrl": "https://www.pexels.com/video/stunning-view-of-eiffel-tower-in-summer-39038094/",
+          "query": "Eiffel Tower iron lattice beams summer",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1532,
+          "kind": "video",
+          "user": "Peggy_Marco",
+          "pageUrl": "https://pixabay.com/videos/id-1532/",
+          "query": "Eiffel Tower metal rivets sunlight",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14281699,
+          "kind": "video",
+          "user": "Zheltenko Oleksandr",
+          "pageUrl": "https://www.pexels.com/video/people-relaxing-and-taking-photos-of-the-eiffel-tower-in-champ-de-mars-14281699/",
+          "query": "Eiffel Tower Champ Mars shadow",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 393094,
+          "kind": "video",
+          "user": "TatianaTz",
+          "pageUrl": "https://pixabay.com/videos/id-393094/",
+          "query": "Eiffel Tower Champ Mars shadow",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36154963,
+          "kind": "video",
+          "user": "Melike",
+          "pageUrl": "https://www.pexels.com/video/iconic-iron-structure-overlooking-scenic-river-36154963/",
+          "query": "Eiffel Tower diagonal iron beams structure",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 19093288,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/the-eiffel-tower-is-the-tallest-building-in-paris-19093288/",
+          "query": "Eiffel Tower diagonal iron beams structure",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 205387171,
+          "kind": "image",
+          "user": "Tetiana Stepanets",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_from_below_against_a_clear_blue_sky_-_August_2025.jpg",
+          "query": "Eiffel Tower",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 40645,
+          "kind": "video",
+          "user": "Mohamed_hassan",
+          "pageUrl": "https://pixabay.com/videos/id-40645/",
+          "query": "Eiffel Tower winter evening blue sky",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How thermal expansion stretches the Eiffel Tower - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why thousands of iron pieces make the Eiffel Tower grow",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why the Eiffel Tower grows six inches in summer",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
