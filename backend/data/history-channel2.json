@@ -173,14 +173,10 @@
     "The Pocket of Quiet",
     "The Little Listening Club",
     "The Big Bed",
-    "A Boat Made of Dreams"
+    "A Boat Made of Dreams",
+    "The Pillow Post Office"
   ],
   "videos": [
-    {
-      "title": "Old MacDonald Had a Farm - Animal Sounds Sing Along",
-      "url": "https://youtu.be/bh3R2RbQZHc",
-      "publishedAt": "2026-07-08T00:14:44.389Z"
-    },
     {
       "title": "The Wheels on the Bus | Sing Along with Animals",
       "url": "https://youtu.be/hg8qtL6JAHE",
@@ -7186,6 +7182,81 @@
           "kind": "video",
           "license": "original",
           "query": "bedroom"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "Dot's Pillow Post Office | Bedtime Story for Kids #shorts",
+      "url": "https://youtu.be/Rt5XonQCUP0",
+      "format": "short",
+      "publishedAt": "2027-01-01T03:23:44.791Z",
+      "sourcePoolItem": "The Pillow Post Office",
+      "pillar": "cozyHome",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "8-0",
+          "kind": "video",
+          "license": "original",
+          "query": "night"
         }
       ],
       "titleCandidates": []
