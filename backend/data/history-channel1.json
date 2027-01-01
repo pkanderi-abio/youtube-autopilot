@@ -203,12 +203,6 @@
   ],
   "videos": [
     {
-      "title": "How Air Force One Survives a Nuclear EMP Blast",
-      "url": "https://youtu.be/GO6hR3wnX4A",
-      "format": "short",
-      "publishedAt": "2026-09-07T18:40:27.690Z"
-    },
-    {
       "title": "How Submarine Crews Escape Trapped Vessels with 96 Hours of Air",
       "url": "https://youtu.be/9d3XWgu5vJI",
       "format": "short",
@@ -15675,6 +15669,1046 @@
           "score": 4,
           "notes": [
             "over-30",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why nature destroyed a multi-million dollar park in 10 years",
+      "url": "https://youtu.be/wBw0A9WGceY",
+      "format": "long",
+      "publishedAt": "2027-01-01T22:58:19.032Z",
+      "sourcePoolItem": "The Abandoned Amusement Park Reclaimed by Nature",
+      "pillar": "extremeNature",
+      "part": 2,
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pexels",
+          "id": 13183779,
+          "kind": "video",
+          "user": "utopia 36",
+          "pageUrl": "https://www.pexels.com/video/an-abandoned-amusement-park-in-pripyat-ukraine-13183779/",
+          "query": "abandoned amusement park gate overgrown with",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 13183769,
+          "kind": "video",
+          "user": "utopia 36",
+          "pageUrl": "https://www.pexels.com/video/bumper-cars-in-an-abandoned-amusement-park-13183769/",
+          "query": "abandoned amusement park gate overgrown with",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 24924980,
+          "kind": "image",
+          "user": "Neal Ziring",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:A_yellow_roller_coaster_track_set_amid_trees.jpg",
+          "query": "roller coaster",
+          "license": "Public domain"
+        },
+        {
+          "provider": "pexels",
+          "id": 32963341,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/aerial-view-of-amusement-park-roller-coaster-32963341/",
+          "query": "roller coaster tracks rising above decaying",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 68554840,
+          "kind": "image",
+          "user": "Davidbstanley",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Chavy_Land.jpg",
+          "query": "amusement park",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 68554840,
+          "kind": "image",
+          "user": "Davidbstanley",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Chavy_Land.jpg",
+          "query": "amusement park",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 4374757,
+          "kind": "image",
+          "user": "JS Leng",
+          "pageUrl": "https://www.pexels.com/photo/neon-signage-during-nighttime-4374757/",
+          "query": "ticket booth",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4374757,
+          "kind": "image",
+          "user": "JS Leng",
+          "pageUrl": "https://www.pexels.com/photo/neon-signage-during-nighttime-4374757/",
+          "query": "ticket booth",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 42561,
+          "kind": "video",
+          "user": "tmeier1964",
+          "pageUrl": "https://pixabay.com/videos/id-42561/",
+          "query": "amusement park",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 42561,
+          "kind": "video",
+          "user": "tmeier1964",
+          "pageUrl": "https://pixabay.com/videos/id-42561/",
+          "query": "amusement park",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3719871,
+          "kind": "video",
+          "user": "Tom Fisk",
+          "pageUrl": "https://www.pexels.com/video/bird-s-eye-view-of-an-amusement-park-3719871/",
+          "query": "amusement park plaza with jungle foliage",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 3719871,
+          "kind": "video",
+          "user": "Tom Fisk",
+          "pageUrl": "https://www.pexels.com/video/bird-s-eye-view-of-an-amusement-park-3719871/",
+          "query": "amusement park plaza with jungle foliage",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31417853,
+          "kind": "image",
+          "user": "terry narcissan tsui",
+          "pageUrl": "https://www.pexels.com/photo/twisted-tree-roots-on-concrete-in-hong-kong-31417853/",
+          "query": "concrete pillar splitting thick tree roots",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31417853,
+          "kind": "image",
+          "user": "terry narcissan tsui",
+          "pageUrl": "https://www.pexels.com/photo/twisted-tree-roots-on-concrete-in-hong-kong-31417853/",
+          "query": "concrete pillar splitting thick tree roots",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 31417853,
+          "kind": "image",
+          "user": "terry narcissan tsui",
+          "pageUrl": "https://www.pexels.com/photo/twisted-tree-roots-on-concrete-in-hong-kong-31417853/",
+          "query": "concrete pillar splitting thick tree roots",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7830156,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/crack-in-concrete-wall-texture-7830156/",
+          "query": "concrete wall cracks with root hairs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 99057,
+          "kind": "video",
+          "user": "TRAPHITHO",
+          "pageUrl": "https://pixabay.com/videos/id-99057/",
+          "query": "concrete wall cracks with root hairs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1217083,
+          "kind": "image",
+          "user": "PellissierJP",
+          "pageUrl": "https://pixabay.com/photos/wall-background-texture-grunge-1217083/",
+          "query": "concrete wall cracks with root hairs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1850417,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/abstract-art-backdrop-background-1850417/",
+          "query": "concrete wall cracks with root hairs",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 958145,
+          "kind": "image",
+          "user": "Incygneia",
+          "pageUrl": "https://pixabay.com/photos/sunset-roller-coaster-ride-coaster-958145/",
+          "query": "rollercoaster track",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 958145,
+          "kind": "image",
+          "user": "Incygneia",
+          "pageUrl": "https://pixabay.com/photos/sunset-roller-coaster-ride-coaster-958145/",
+          "query": "rollercoaster track",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1504364,
+          "kind": "image",
+          "user": "PIRO4D",
+          "pageUrl": "https://pixabay.com/photos/texture-rough-plaster-plaster-wall-1504364/",
+          "query": "concrete surface dissolving acid secretions",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1646788,
+          "kind": "image",
+          "user": "Predra6_Photos",
+          "pageUrl": "https://pixabay.com/photos/concrete-gray-wall-grunge-1646788/",
+          "query": "concrete surface dissolving acid secretions",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7793216,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/detail-of-cement-surface-7793216/",
+          "query": "concrete surface dissolving acid secretions",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35383091,
+          "kind": "image",
+          "user": "Aleksandar Spasojevic",
+          "pageUrl": "https://www.pexels.com/photo/rustic-ticket-booth-in-scenic-innsbruck-35383091/",
+          "query": "ticket booth partially consumed dense jungle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 261023,
+          "kind": "image",
+          "user": "Pixabay",
+          "pageUrl": "https://www.pexels.com/photo/grayscale-photo-inside-house-261023/",
+          "query": "ticket booth partially consumed dense jungle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35383091,
+          "kind": "image",
+          "user": "Aleksandar Spasojevic",
+          "pageUrl": "https://www.pexels.com/photo/rustic-ticket-booth-in-scenic-innsbruck-35383091/",
+          "query": "ticket booth partially consumed dense jungle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 35383091,
+          "kind": "image",
+          "user": "Aleksandar Spasojevic",
+          "pageUrl": "https://www.pexels.com/photo/rustic-ticket-booth-in-scenic-innsbruck-35383091/",
+          "query": "ticket booth partially consumed dense jungle",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5007368,
+          "kind": "image",
+          "user": "Carola68",
+          "pageUrl": "https://pixabay.com/photos/branch-moss-tree-overgrown-green-5007368/",
+          "query": "branches",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 5007368,
+          "kind": "image",
+          "user": "Carola68",
+          "pageUrl": "https://pixabay.com/photos/branch-moss-tree-overgrown-green-5007368/",
+          "query": "branches",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8783465,
+          "kind": "image",
+          "user": "NetHawk",
+          "pageUrl": "https://pixabay.com/photos/metal-profile-rust-stole-pattern-8783465/",
+          "query": "steel beam",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 839348,
+          "kind": "image",
+          "user": "Foundry",
+          "pageUrl": "https://pixabay.com/photos/beams-architecture-steel-metal-sky-839348/",
+          "query": "steel beam",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 25709,
+          "kind": "image",
+          "user": "Rene Terp",
+          "pageUrl": "https://www.pexels.com/photo/blue-and-brown-metal-frame-25709/",
+          "query": "metal frame",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7829491,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/close-up-video-of-a-rusty-metal-7829491/",
+          "query": "rust",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 7942853,
+          "kind": "image",
+          "user": "ignartonosbg",
+          "pageUrl": "https://pixabay.com/photos/roller-coaster-theme-park-7942853/",
+          "query": "roller coaster track half buried jungle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 12281879,
+          "kind": "video",
+          "user": "Torium Studios",
+          "pageUrl": "https://www.pexels.com/video/roller-coaster-in-theme-park-12281879/",
+          "query": "roller coaster track half buried jungle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 38053795,
+          "kind": "video",
+          "user": "Engin Akyurt",
+          "pageUrl": "https://www.pexels.com/video/macro-view-of-moss-covered-rock-surface-38053795/",
+          "query": "moss",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28682717,
+          "kind": "video",
+          "user": "Nicola Narracci",
+          "pageUrl": "https://www.pexels.com/video/rustic-texture-surface-close-up-28682717/",
+          "query": "iron surface",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 35099847,
+          "kind": "video",
+          "user": "Liquid Art",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Water_Moss_(Fontinalis)_moved_by_the_current_in_Drina_river.webm",
+          "query": "moss",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 19573487,
+          "kind": "video",
+          "user": "Alexandre Henry Alves",
+          "pageUrl": "https://www.pexels.com/video/a-roller-coaster-with-a-basket-on-it-19573487/",
+          "query": "roller coaster skeleton integrated into jungle",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 5098089,
+          "kind": "video",
+          "user": "Stas Knop",
+          "pageUrl": "https://www.pexels.com/video/people-on-the-roller-coaster-5098089/",
+          "query": "roller coaster skeleton integrated into jungle",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8551651,
+          "kind": "image",
+          "user": "ignartonosbg",
+          "pageUrl": "https://pixabay.com/photos/roller-coaster-theme-park-8551651/",
+          "query": "roller coaster skeleton",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3588377,
+          "kind": "image",
+          "user": "distelAPPArath",
+          "pageUrl": "https://pixabay.com/photos/bumper-cars-box-car-fair-kerwe-3588377/",
+          "query": "ticket booth decaying concrete structure overtaken",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 16188094,
+          "kind": "image",
+          "user": "Tranise Foster",
+          "pageUrl": "https://www.pexels.com/photo/tickets-windows-in-downtown-baltimore-16188094/",
+          "query": "ticket booth decaying concrete structure overtaken",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3588377,
+          "kind": "image",
+          "user": "distelAPPArath",
+          "pageUrl": "https://pixabay.com/photos/bumper-cars-box-car-fair-kerwe-3588377/",
+          "query": "ticket booth decaying concrete structure overtaken",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3588377,
+          "kind": "image",
+          "user": "distelAPPArath",
+          "pageUrl": "https://pixabay.com/photos/bumper-cars-box-car-fair-kerwe-3588377/",
+          "query": "ticket booth decaying concrete structure overtaken",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3588377,
+          "kind": "image",
+          "user": "distelAPPArath",
+          "pageUrl": "https://pixabay.com/photos/bumper-cars-box-car-fair-kerwe-3588377/",
+          "query": "ticket booth decaying concrete structure overtaken",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3588377,
+          "kind": "image",
+          "user": "distelAPPArath",
+          "pageUrl": "https://pixabay.com/photos/bumper-cars-box-car-fair-kerwe-3588377/",
+          "query": "ticket booth decaying concrete structure overtaken",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 95507533,
+          "kind": "image",
+          "user": "Vartan62",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%81%CE%BD%CE%B1.jpg",
+          "query": "horn loudspeaker",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 95507533,
+          "kind": "image",
+          "user": "Vartan62",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%81%CE%BD%CE%B1.jpg",
+          "query": "horn loudspeaker",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 95507533,
+          "kind": "image",
+          "user": "Vartan62",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%81%CE%BD%CE%B1.jpg",
+          "query": "horn loudspeaker",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "commons",
+          "id": 95507533,
+          "kind": "image",
+          "user": "Vartan62",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:%CE%9A%CE%BF%CF%81%CE%BD%CE%B1.jpg",
+          "query": "horn loudspeaker",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 1583245,
+          "kind": "image",
+          "user": "mainblick",
+          "pageUrl": "https://pixabay.com/photos/concrete-concrete-pipe-1583245/",
+          "query": "drainage pipe",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1583245,
+          "kind": "image",
+          "user": "mainblick",
+          "pageUrl": "https://pixabay.com/photos/concrete-concrete-pipe-1583245/",
+          "query": "drainage pipe",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1583245,
+          "kind": "image",
+          "user": "mainblick",
+          "pageUrl": "https://pixabay.com/photos/concrete-concrete-pipe-1583245/",
+          "query": "drainage pipe",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1583245,
+          "kind": "image",
+          "user": "mainblick",
+          "pageUrl": "https://pixabay.com/photos/concrete-concrete-pipe-1583245/",
+          "query": "drainage pipe",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 118813927,
+          "kind": "video",
+          "user": "Canobie Coaster",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Impulse_Knoebels_Zierer_Vertical_Drop_Roller_Coaster_POV.webm",
+          "query": "roller coaster",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 125183,
+          "kind": "video",
+          "user": "D-GM",
+          "pageUrl": "https://pixabay.com/videos/id-125183/",
+          "query": "roller coaster",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 20453,
+          "kind": "video",
+          "user": "ChristianBodhi",
+          "pageUrl": "https://pixabay.com/videos/id-20453/",
+          "query": "roller coaster",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 725065,
+          "kind": "image",
+          "user": "Singaporean",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Berjaya_Times_Square_Indoor_Theme_Park.JPG",
+          "query": "roller coaster",
+          "license": "CC0"
+        },
+        {
+          "provider": "commons",
+          "id": 1471343,
+          "kind": "image",
+          "user": "Stefan Scheer",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Alpinabahn_lifthill.jpg",
+          "query": "roller coaster",
+          "license": "CC BY 2.5"
+        },
+        {
+          "provider": "commons",
+          "id": 36990340,
+          "kind": "image",
+          "user": "대한민국 국군 Republic of Korea Armed Forces",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2012%EB%85%84_%EC%A0%84%EC%84%A0%EC%97%90_%EC%84%9C%EB%8B%A4_the_frontline_(8596431313).jpg",
+          "query": "fence",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36990340,
+          "kind": "image",
+          "user": "대한민국 국군 Republic of Korea Armed Forces",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2012%EB%85%84_%EC%A0%84%EC%84%A0%EC%97%90_%EC%84%9C%EB%8B%A4_the_frontline_(8596431313).jpg",
+          "query": "fence",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36990340,
+          "kind": "image",
+          "user": "대한민국 국군 Republic of Korea Armed Forces",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2012%EB%85%84_%EC%A0%84%EC%84%A0%EC%97%90_%EC%84%9C%EB%8B%A4_the_frontline_(8596431313).jpg",
+          "query": "fence",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 36990340,
+          "kind": "image",
+          "user": "대한민국 국군 Republic of Korea Armed Forces",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:2012%EB%85%84_%EC%A0%84%EC%84%A0%EC%97%90_%EC%84%9C%EB%8B%A4_the_frontline_(8596431313).jpg",
+          "query": "fence",
+          "license": "CC BY-SA 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 22511924,
+          "kind": "image",
+          "user": "Sharon Hahn Darlin",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Kiev_metro_ticket_barriers.jpeg",
+          "query": "turnstile",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 31782,
+          "kind": "video",
+          "user": "Expatsiam",
+          "pageUrl": "https://pixabay.com/videos/id-31782/",
+          "query": "turnstile rusted synthetic materials",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 27956613,
+          "kind": "video",
+          "user": "Darina Evstafeva",
+          "pageUrl": "https://www.pexels.com/video/creepy-tunnel-scary-underground-27956613/",
+          "query": "tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 27956648,
+          "kind": "video",
+          "user": "Darina Evstafeva",
+          "pageUrl": "https://www.pexels.com/video/horror-tunnel-creepy-undergrounds-27956648/",
+          "query": "tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 36436353,
+          "kind": "video",
+          "user": "Florian Delée",
+          "pageUrl": "https://www.pexels.com/video/exploring-mysterious-parisian-catacombs-underground-36436353/",
+          "query": "tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 27956613,
+          "kind": "video",
+          "user": "Darina Evstafeva",
+          "pageUrl": "https://www.pexels.com/video/creepy-tunnel-scary-underground-27956613/",
+          "query": "tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 27956613,
+          "kind": "video",
+          "user": "Darina Evstafeva",
+          "pageUrl": "https://www.pexels.com/video/creepy-tunnel-scary-underground-27956613/",
+          "query": "tunnel",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7830155,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/a-crack-on-the-wall-7830155/",
+          "query": "concrete foundation water seeping through cracks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7830155,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/a-crack-on-the-wall-7830155/",
+          "query": "concrete foundation water seeping through cracks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7830155,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/a-crack-on-the-wall-7830155/",
+          "query": "concrete foundation water seeping through cracks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 7830155,
+          "kind": "video",
+          "user": "Monstera Production",
+          "pageUrl": "https://www.pexels.com/video/a-crack-on-the-wall-7830155/",
+          "query": "concrete foundation water seeping through cracks",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 39680665,
+          "kind": "video",
+          "user": "LayG Traveller",
+          "pageUrl": "https://www.pexels.com/video/tranquil-walkway-in-chengdu-people-s-park-39680665/",
+          "query": "park walkway shifting soil subterranean void",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 142,
+          "kind": "video",
+          "user": "Coverr-Free-Footage",
+          "pageUrl": "https://pixabay.com/videos/id-142/",
+          "query": "park walkway shifting soil subterranean void",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 3024773,
+          "kind": "image",
+          "user": "Tama66",
+          "pageUrl": "https://pixabay.com/photos/bridge-path-park-wooden-bridge-3024773/",
+          "query": "park walkway shifting soil subterranean void",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 14480828,
+          "kind": "video",
+          "user": "Kelly",
+          "pageUrl": "https://www.pexels.com/video/low-drone-footage-of-a-pavement-in-a-park-14480828/",
+          "query": "park walkway shifting soil subterranean void",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 21782,
+          "kind": "video",
+          "user": "SAHN_VIT",
+          "pageUrl": "https://pixabay.com/videos/id-21782/",
+          "query": "surface pavement fragile shell over underground",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 21782,
+          "kind": "video",
+          "user": "SAHN_VIT",
+          "pageUrl": "https://pixabay.com/videos/id-21782/",
+          "query": "surface pavement fragile shell over underground",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 21782,
+          "kind": "video",
+          "user": "SAHN_VIT",
+          "pageUrl": "https://pixabay.com/videos/id-21782/",
+          "query": "surface pavement fragile shell over underground",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 21782,
+          "kind": "video",
+          "user": "SAHN_VIT",
+          "pageUrl": "https://pixabay.com/videos/id-21782/",
+          "query": "surface pavement fragile shell over underground",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4707591,
+          "kind": "video",
+          "user": "Matthias Groeneveld",
+          "pageUrl": "https://www.pexels.com/video/block-of-concrete-in-the-forest-4707591/",
+          "query": "concrete block invasive root systems",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4707596,
+          "kind": "video",
+          "user": "Matthias Groeneveld",
+          "pageUrl": "https://www.pexels.com/video/blocks-of-cement-in-the-forest-4707596/",
+          "query": "concrete block invasive root systems",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4707591,
+          "kind": "video",
+          "user": "Matthias Groeneveld",
+          "pageUrl": "https://www.pexels.com/video/block-of-concrete-in-the-forest-4707591/",
+          "query": "concrete block invasive root systems",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4707591,
+          "kind": "video",
+          "user": "Matthias Groeneveld",
+          "pageUrl": "https://www.pexels.com/video/block-of-concrete-in-the-forest-4707591/",
+          "query": "concrete block invasive root systems",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 1567356,
+          "kind": "image",
+          "user": "No machine-readable author provided. Radoslav Radoslavov assumed (based on copyr",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Big-Kahuna%27s-Sven.JPG",
+          "query": "wave pool",
+          "license": "Public domain"
+        },
+        {
+          "provider": "commons",
+          "id": 2452577,
+          "kind": "image",
+          "user": "Kungfuman",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Tropa_Mare_1979.jpg",
+          "query": "wave pool",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 4384960,
+          "kind": "image",
+          "user": "Stinkie Pinkie",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Korea-Daegu-Spa_Valley-01.jpg",
+          "query": "wave pool",
+          "license": "CC BY 2.0"
+        },
+        {
+          "provider": "commons",
+          "id": 5138454,
+          "kind": "image",
+          "user": "Kungfuman",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:TropaMare_1979b.jpg",
+          "query": "wave pool",
+          "license": "CC BY-SA 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 2420845,
+          "kind": "image",
+          "user": "Broesis",
+          "pageUrl": "https://pixabay.com/photos/concrete-architecture-hole-wall-2420845/",
+          "query": "concrete structure microscopic fungi lichens",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6517841,
+          "kind": "image",
+          "user": "Dylanleagh",
+          "pageUrl": "https://pixabay.com/photos/architecture-structure-building-6517841/",
+          "query": "concrete structure microscopic fungi lichens",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 6517488,
+          "kind": "image",
+          "user": "BeJan",
+          "pageUrl": "https://pixabay.com/photos/stairs-architecture-structure-6517488/",
+          "query": "concrete structure microscopic fungi lichens",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 1837166,
+          "kind": "image",
+          "user": "Pexels",
+          "pageUrl": "https://pixabay.com/photos/arches-architecture-bridge-columns-1837166/",
+          "query": "concrete structure microscopic fungi lichens",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2539979,
+          "kind": "image",
+          "user": "Dibjo",
+          "pageUrl": "https://pixabay.com/photos/bricks-walls-pillars-building-2539979/",
+          "query": "cement pillar",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2539979,
+          "kind": "image",
+          "user": "Dibjo",
+          "pageUrl": "https://pixabay.com/photos/bricks-walls-pillars-building-2539979/",
+          "query": "cement pillar",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2539979,
+          "kind": "image",
+          "user": "Dibjo",
+          "pageUrl": "https://pixabay.com/photos/bricks-walls-pillars-building-2539979/",
+          "query": "cement pillar",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2539979,
+          "kind": "image",
+          "user": "Dibjo",
+          "pageUrl": "https://pixabay.com/photos/bricks-walls-pillars-building-2539979/",
+          "query": "cement pillar",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2568358,
+          "kind": "image",
+          "user": "StockSnap",
+          "pageUrl": "https://pixabay.com/photos/buildings-structure-architecture-2568358/",
+          "query": "concrete beam structural roots wrapping",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 40298,
+          "kind": "video",
+          "user": "LadislavBur",
+          "pageUrl": "https://pixabay.com/videos/id-40298/",
+          "query": "concrete beam structural roots wrapping",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 2093640,
+          "kind": "image",
+          "user": "Raa Shu",
+          "pageUrl": "https://www.pexels.com/photo/low-angle-view-photography-of-building-2093640/",
+          "query": "concrete beam structural roots wrapping",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2568358,
+          "kind": "image",
+          "user": "StockSnap",
+          "pageUrl": "https://pixabay.com/photos/buildings-structure-architecture-2568358/",
+          "query": "concrete beam structural roots wrapping",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 85521,
+          "kind": "video",
+          "user": "urban24",
+          "pageUrl": "https://pixabay.com/videos/id-85521/",
+          "query": "amusement park ruined forest biomass",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 4209300,
+          "kind": "video",
+          "user": "Генрих Стурки",
+          "pageUrl": "https://www.pexels.com/video/a-drone-shot-over-an-amusement-park-4209300/",
+          "query": "amusement park ruined forest biomass",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 120286,
+          "kind": "video",
+          "user": "NickyPe",
+          "pageUrl": "https://pixabay.com/videos/id-120286/",
+          "query": "amusement park ruined forest biomass",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 26575927,
+          "kind": "video",
+          "user": "Vitaliy Haiduk",
+          "pageUrl": "https://www.pexels.com/video/amusement-park-26575927/",
+          "query": "amusement park",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 115473,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-115473/",
+          "query": "abandoned park nature overtaking structures",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 1411440,
+          "kind": "image",
+          "user": "Wendelin Jacober",
+          "pageUrl": "https://www.pexels.com/photo/green-trees-1411440/",
+          "query": "abandoned park nature overtaking structures",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 41118073,
+          "kind": "video",
+          "user": "Marc Espejo",
+          "pageUrl": "https://www.pexels.com/video/urban-nature-scene-with-abandoned-building-41118073/",
+          "query": "abandoned park nature overtaking structures",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why nature destroyed a multi-million dollar park in 10 years",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How tree roots crush reinforced concrete in 10 years",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How banyan roots crush concrete in 10 years - Part 2",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
             "noun"
           ]
         }
