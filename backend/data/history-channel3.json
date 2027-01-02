@@ -16,7 +16,8 @@
     "The Vasa: The Warship That Sank on Its First Voyage",
     "Why the Hagia Sophia Dome Fell and How It Was Rebuilt",
     "How Petra's Water System Kept a Desert City Alive",
-    "How Codebreakers at Bletchley Park Cracked Enigma"
+    "How Codebreakers at Bletchley Park Cracked Enigma",
+    "The Accident That Led to Penicillin"
   ],
   "videos": [
     {
@@ -17682,6 +17683,145 @@
         },
         {
           "title": "How 28 Men Survived 5 Months on Antarctic Ice",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Why Fleming's 1928 Penicillin discovery sat ignored for a decade",
+      "url": "https://youtu.be/OwR59sgA0YI",
+      "format": "short",
+      "publishedAt": "2027-01-02T00:29:16.252Z",
+      "sourcePoolItem": "The Accident That Led to Penicillin",
+      "pillar": "inventionsTurningPoints",
+      "shortVariant": "brief",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 197486,
+          "kind": "video",
+          "user": "Roque_dg",
+          "pageUrl": "https://pixabay.com/videos/id-197486/",
+          "query": "vintage glass petri dish with bacteria",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 6203349,
+          "kind": "image",
+          "user": "Katarzyna Modrzejewska",
+          "pageUrl": "https://www.pexels.com/photo/a-person-holding-a-petri-dish-6203349/",
+          "query": "vintage glass petri dish with bacteria",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 8940346,
+          "kind": "image",
+          "user": "Thirdman",
+          "pageUrl": "https://www.pexels.com/photo/petri-dishes-with-growing-bacteria-in-a-laboratory-8940346/",
+          "query": "vintage glass petri dish with bacteria",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 35477522,
+          "kind": "image",
+          "user": "David McClenaghan, CSIRO",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3567_Examining_an_agar_dish_for_bacterial_colonies_as_part_of_the_bioremediation_project.jpg",
+          "query": "agar plate",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "commons",
+          "id": 35477714,
+          "kind": "image",
+          "user": "David McClenaghan, CSIRO",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_3619_Examining_an_agar_dish_for_bacterial_colonies_as_part_of_the_bioremediation_project.jpg",
+          "query": "agar plate",
+          "license": "CC BY 3.0"
+        },
+        {
+          "provider": "pixabay",
+          "id": 262188,
+          "kind": "video",
+          "user": "Kost9n4",
+          "pageUrl": "https://pixabay.com/videos/id-262188/",
+          "query": "brass compound microscope laboratory table",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 262187,
+          "kind": "video",
+          "user": "Kost9n4",
+          "pageUrl": "https://pixabay.com/videos/id-262187/",
+          "query": "brass compound microscope laboratory table",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 197483,
+          "kind": "video",
+          "user": "Roque_dg",
+          "pageUrl": "https://pixabay.com/videos/id-197483/",
+          "query": "Erlenmeyer flask with amber liquid laboratory",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 216233,
+          "kind": "video",
+          "user": "AlexKopeykin",
+          "pageUrl": "https://pixabay.com/videos/id-216233/",
+          "query": "Erlenmeyer flask with amber liquid laboratory",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 144023,
+          "kind": "video",
+          "user": "blackmarketmusic",
+          "pageUrl": "https://pixabay.com/videos/id-144023/",
+          "query": "medical laboratory interior from the 1940s",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 220005,
+          "kind": "image",
+          "user": "PublicDomainPictures",
+          "pageUrl": "https://pixabay.com/photos/biology-research-laboratory-science-220005/",
+          "query": "medical laboratory interior from the 1940s",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "Why Fleming's 1928 Penicillin discovery sat ignored for a decade",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "How a stray 1928 lab mold led to the world's first antibiotic",
+          "score": 6,
+          "notes": [
+            "over-30",
+            "number",
+            "noun"
+          ]
+        },
+        {
+          "title": "The 1941 Oxford experiment that turned lab mold into medicine",
           "score": 6,
           "notes": [
             "over-30",
