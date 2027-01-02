@@ -174,14 +174,10 @@
     "The Little Listening Club",
     "The Big Bed",
     "A Boat Made of Dreams",
-    "The Pillow Post Office"
+    "The Pillow Post Office",
+    "The Night Before a New Game"
   ],
   "videos": [
-    {
-      "title": "The Wheels on the Bus | Sing Along with Animals",
-      "url": "https://youtu.be/hg8qtL6JAHE",
-      "publishedAt": "2026-07-08T00:26:00.900Z"
-    },
     {
       "title": "Five Little Ducks | Counting & Animal Sounds Song for Toddlers",
       "url": "https://youtu.be/MYJoi7JlF9I",
@@ -7257,6 +7253,74 @@
           "kind": "video",
           "license": "original",
           "query": "night"
+        }
+      ],
+      "titleCandidates": []
+    },
+    {
+      "title": "Dot's Big Game Eve | Bedtime Story for Kids #shorts",
+      "url": "https://youtu.be/4SDhv1Wz2Mg",
+      "format": "short",
+      "publishedAt": "2027-01-02T03:00:01.640Z",
+      "sourcePoolItem": "The Night Before a New Game",
+      "pillar": "bigDays",
+      "shortVariant": "bedtime",
+      "sources": [
+        {
+          "provider": "cartoon",
+          "id": "0-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "1-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "2-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "3-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "4-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "5-0",
+          "kind": "video",
+          "license": "original",
+          "query": "playroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "6-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
+        },
+        {
+          "provider": "cartoon",
+          "id": "7-0",
+          "kind": "video",
+          "license": "original",
+          "query": "bedroom"
         }
       ],
       "titleCandidates": []
