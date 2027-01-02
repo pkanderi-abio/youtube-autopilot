@@ -1,19 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T14:14:43.801Z",
+  "fetchedAt": "2027-01-02T12:50:46.935Z",
   "videos": [
-    {
-      "url": "https://youtu.be/hg8qtL6JAHE",
-      "title": "The Wheels on the Bus | Sing Along with Animals",
-      "format": null,
-      "publishedAt": "2026-07-08T00:26:00.900Z",
-      "sourcePoolItem": null,
-      "pillar": null,
-      "viewCount": null,
-      "likeCount": null,
-      "commentCount": null,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
-    },
     {
       "url": "https://youtu.be/MYJoi7JlF9I",
       "title": "Five Little Ducks | Counting & Animal Sounds Song for Toddlers",
@@ -2348,7 +2335,7 @@
       "publishedAt": "2026-12-20T14:24:06.206Z",
       "sourcePoolItem": "Mary Had a Little Lamb: Sunny Walk to School",
       "pillar": "animalCountingRhymes",
-      "viewCount": 10,
+      "viewCount": 11,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2494,8 +2481,8 @@
       "viewCount": 5,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 5,
+      "viewsAt7dFetchedAt": "2027-01-02T12:50:46.935Z"
     },
     {
       "url": "https://youtu.be/GRgmffY3G4M",
@@ -2507,8 +2494,8 @@
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
-      "viewsAt7d": null,
-      "viewsAt7dFetchedAt": null
+      "viewsAt7d": 0,
+      "viewsAt7dFetchedAt": "2027-01-02T12:50:46.935Z"
     },
     {
       "url": "https://youtu.be/s-HncU1JqeA",
@@ -2582,7 +2569,7 @@
       "publishedAt": "2026-12-31T03:15:21.953Z",
       "sourcePoolItem": "A Boat Made of Dreams",
       "pillar": "kindFriends",
-      "viewCount": 1,
+      "viewCount": 2,
       "likeCount": 0,
       "commentCount": 0,
       "viewsAt7d": null,
@@ -2595,6 +2582,19 @@
       "publishedAt": "2027-01-01T03:23:44.791Z",
       "sourcePoolItem": "The Pillow Post Office",
       "pillar": "cozyHome",
+      "viewCount": 2,
+      "likeCount": 0,
+      "commentCount": 0,
+      "viewsAt7d": null,
+      "viewsAt7dFetchedAt": null
+    },
+    {
+      "url": "https://youtu.be/4SDhv1Wz2Mg",
+      "title": "Dot's Big Game Eve | Bedtime Story for Kids #shorts",
+      "format": "short",
+      "publishedAt": "2027-01-02T03:00:01.640Z",
+      "sourcePoolItem": "The Night Before a New Game",
+      "pillar": "bigDays",
       "viewCount": 0,
       "likeCount": 0,
       "commentCount": 0,
