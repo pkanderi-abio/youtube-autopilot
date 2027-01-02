@@ -197,7 +197,8 @@ const VAGUE_SUBJECT = new Set([
 const WEAK_SUBJECT = new Set([
   'found', 'later', 'years', 'year', 'after', 'before', 'first', 'last',
   'under', 'over', 'into', 'from', 'with', 'that', 'this', 'were', 'been',
-  'have', 'will', 'about', 'their', 'there', 'where', 'when', 'then', 'than'
+  'have', 'will', 'about', 'their', 'there', 'where', 'when', 'then', 'than',
+  'without', 'visit', 'could', 'would', 'should'
 ]);
 
 function subjectWords(text) {
@@ -265,6 +266,45 @@ export function kidsRetrySearch(entity, previous = '') {
   };
 }
 
+export function samePictureSubject(left, right) {
+  const a = distinctiveTokens(left).join(' ');
+  const b = distinctiveTokens(right).join(' ');
+  if (!a || !b) return String(left || '').trim().toLowerCase() === String(right || '').trim().toLowerCase();
+  return a === b || a.includes(b) || b.includes(a);
+}
+
+// After a simpler retry and a deeper original search, a scene can still have
+// no approved picture because both searches asked for the same hard subject
+// ("international welcome sign", "official government stamp"). Pick a
+// different photographable stand-in tied to the topic and the spoken line.
+export function standInPictureSubject({
+  entity = '',
+  queries = [],
+  topic = '',
+  scene = {},
+  previous = '',
+  tried = [],
+  subject = ''
+} = {}) {
+  const cleaned = cleanEntity(entity);
+  const blocked = [...tried, previous].map((value) => String(value || '').toLowerCase()).filter(Boolean);
+  const repeats = !cleaned
+    || !pictureSubjectOk(cleaned)
+    || blocked.some((value) => samePictureSubject(cleaned, value));
+  if (cleaned && !repeats) {
+    const list = (queries || []).map((query) => cleanQuery(query)).filter(Boolean);
+    return { entity: cleaned, queries: list.length ? list : [cleaned] };
+  }
+  const unused = [
+    ...subjectWords(topic),
+    ...subjectWords(scene.narration),
+    ...subjectWords(scene.visual),
+    ...subjectWords(subject)
+  ].filter((word, index, all) => all.indexOf(word) === index && !blocked.some((value) => value.includes(word)));
+  const chosen = unused.slice(0, 2).join(' ') || unused[0] || subjectWords(topic).slice(0, 2).join(' ') || 'landscape';
+  return { entity: chosen, queries: [chosen, unused[0] || chosen, chosen] };
+}
+
 // For scenes where nothing found was good enough. The first subject was often
 // too specific for a free photo site.
 function retryPrompt(rows, script, kids, topic = '') {
@@ -273,8 +313,23 @@ No usable picture was found for these scenes. Choose a simpler physical subject 
     ? 'one concrete, easy-to-draw animal or everyday object a toddler knows in 1-2 nouns (e.g. "mouse", "cheese", "kitchen", "cat", "boat", "star", "bowl", "spoon" — NEVER materials or adjectives like "wooden", "ceramic", "plastic", or "tiny").'
     : 'a well-known, concrete thing in 1-2 everyday words that free photo sites are sure to have (e.g. "compass", "telescope", "old map", "submersible", "iceberg", "notebook" — never 3-4 word adjective phrases like "vintage brass magnetic compass"). Prefer the place, building, material, or object over technical or tiny details. Never pick a mood, atmosphere, or abstract idea such as darkness, abyss, mystery, or silence.'}${topic && !kids ? ` The video is about "${topic}". Keep each subject tied to that topic.` : ''}
 Write three short 1-3 word search queries for it. Each one must include the subject. No camera words.
+If the subject already tried is already short, pick a different related object that photo sites are sure to have.
 Scenes:
 ${rows.map((row) => `${row.index}. ${script.scenes[row.index].narration || script.scenes[row.index].visual || ''} | already tried: ${row.entity}`).join('\n')}
+Return ONE JSON object: {"scenes": [{"index": 0, "entity": "...", "queries": ["...", "...", "..."]}]}
+`.trim();
+}
+
+function standInPrompt(rows, script, kids, topic = '') {
+  return `
+These scenes still have no approved picture after a simpler search and a deeper search of the original subject. The subjects already tried were too narrow, abstract, or hard to photograph.
+Choose a DIFFERENT photographable subject for each scene: ${kids
+    ? 'one concrete animal or everyday object a toddler knows, different from the subjects already tried.'
+    : 'a real object, place, vehicle, or everyday scene that belongs with the spoken line and is easy to find on free photo sites. Prefer a well-known object from the video topic over a sign, stamp, document, map, logo, or abstract phrase.'}${topic && !kids ? ` The video is about "${topic}". Keep each subject tied to that topic.` : ''}
+Do not repeat a subject already tried. Never pick a mood, atmosphere, or abstract idea.
+Write three short 1-3 word search queries for it. Each one must include the new subject. No camera words.
+Scenes:
+${rows.map((row) => `${row.index}. ${script.scenes[row.index].narration || script.scenes[row.index].visual || ''} | already tried: ${(row.tried || [row.entity]).join('; ')}`).join('\n')}
 Return ONE JSON object: {"scenes": [{"index": 0, "entity": "...", "queries": ["...", "...", "..."]}]}
 `.trim();
 }
@@ -588,6 +643,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           const retrySearch = kidsRetrySearch(entity || previous, previous);
           // A concrete subject such as "flower" can fail on the first four
           // clips and still have a real photo further down the results.
+          block.tried = [previous, entity].filter(Boolean);
           block.meta = { ...retrySearch, categoryHint: previous };
           retry.push(block);
           continue;
@@ -618,6 +674,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           topic,
           subject: mainSubject(script) || topicNames.find((name) => previousText.includes(name)) || ''
         });
+        block.tried = [previous, picked.entity].filter(Boolean);
         block.meta = anchored;
         retry.push(block);
       }
@@ -627,6 +684,7 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
         console.log(`[stock] no approved picture for ${stillEmpty.length} scenes after the simpler subject - searching the original subject again`);
         for (const block of stillEmpty) {
           const previous = block.previous || block.meta.entity;
+          block.tried = [...new Set([...(block.tried || []), previous, block.meta.entity].filter(Boolean))];
           if (kids) {
             block.meta = { ...kidsRetrySearch(previous, previous), categoryHint: previous };
           } else {
@@ -640,6 +698,60 @@ export async function generateFreeVisuals(channel, script, workDir, plan, { fetc
           }
         }
         await findPictures(stillEmpty, { deep: true });
+      }
+      const stillMissing = blocks.filter((block) => block.groups.every((group) => !group.hit));
+      if (stillMissing.length) {
+        console.log(`[stock] no approved picture for ${stillMissing.length} scenes after retrying the original subject - searching a photographable stand-in`);
+        setUsageStage('keywords');
+        const found = await askKeywords(
+          stillMissing.map(({ item, meta, tried }) => ({ index: item.index, ...meta, tried })),
+          script,
+          kids,
+          complete,
+          standInPrompt,
+          topic
+        );
+        for (const block of stillMissing) {
+          const row = found.get(block.item.index);
+          const previous = block.previous || block.meta.entity;
+          const tried = [...new Set([...(block.tried || []), previous, block.meta.entity].filter(Boolean))];
+          block.tried = tried;
+          if (kids) {
+            const proposed = row ? cleanEntity(row.entity) : '';
+            const fallback = standInPictureSubject({
+              entity: proposed,
+              queries: row?.queries || [],
+              topic,
+              scene: block.scene,
+              previous,
+              tried,
+              subject: topic
+            });
+            const entity = kidsRetrySubject(fallback.entity || proposed || previous, topic, `${block.scene.visual || ''} ${block.scene.narration || ''} ${previous}`);
+            block.meta = { ...kidsRetrySearch(entity || fallback.entity || previous, previous), categoryHint: entity || previous };
+            continue;
+          }
+          const picked = standInPictureSubject({
+            entity: row?.entity || '',
+            queries: row?.queries || [],
+            topic,
+            scene: block.scene,
+            previous,
+            tried,
+            subject: mainSubject(script)
+          });
+          if (!row || picked.entity !== cleanEntity(row.entity)) {
+            console.log(`[stock] stand-in "${row?.entity || previous}" repeats a failed subject - searching "${picked.entity}" instead`);
+          }
+          block.meta = anchoredRetrySearch({
+            entity: picked.entity,
+            queries: [picked.entity, ...anchorQueries(picked.entity, picked.queries.map((query) => cleanQuery(query)), false)],
+            previous: picked.entity,
+            topic,
+            subject: mainSubject(script)
+          });
+        }
+        await findPictures(stillMissing, { deep: true });
       }
     }
   }

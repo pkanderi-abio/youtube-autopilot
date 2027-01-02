@@ -4,7 +4,7 @@ import { mkdtempSync } from 'fs';
 import { tmpdir } from 'os';
 import path from 'path';
 import sharp from 'sharp';
-import { generateFreeVisuals, reusablePicture, simplerPictureSubject, pictureSubjectOk } from '../src/lib/freeVisuals.js';
+import { generateFreeVisuals, reusablePicture, simplerPictureSubject, pictureSubjectOk, standInPictureSubject, samePictureSubject } from '../src/lib/freeVisuals.js';
 import { judgeRelevance } from '../src/lib/relevance.js';
 import { assessGate } from '../src/lib/quality.js';
 
@@ -63,6 +63,26 @@ describe('simplerPictureSubject', () => {
     assert.match(picked.entity, /endurance|shipwreck|wreck/);
     assert.equal(picked.queries.some((query) => /abyss|dark/.test(query)), false);
     assert.equal(simplerPictureSubject({ entity: 'Pantheon', queries: ['Pantheon', 'Pantheon Rome'] }).entity, 'Pantheon');
+  });
+
+  it('replaces a repeated welcome-sign or stamp subject with a photographable stand-in', () => {
+    assert.equal(samePictureSubject('international welcome sign country road', 'international welcome sign'), true);
+    const picked = standInPictureSubject({
+      entity: 'international welcome sign',
+      queries: ['international welcome sign', 'welcome sign'],
+      topic: '5 Countries You Can Visit Without a Passport Stamp',
+      scene: { narration: 'Some borders now welcome you without a passport stamp.', visual: 'international welcome sign' },
+      previous: 'international welcome sign country road',
+      tried: ['international welcome sign country road', 'international welcome sign']
+    });
+    assert.doesNotMatch(picked.entity, /welcome|sign/);
+    assert.match(picked.entity, /passport|stamp|border|countries/i);
+    assert.equal(standInPictureSubject({
+      entity: 'passport control',
+      queries: ['passport control', 'passport'],
+      previous: 'international welcome sign',
+      tried: ['international welcome sign']
+    }).entity, 'passport control');
   });
 });
 
@@ -461,6 +481,120 @@ describe('rejected stock retry', () => {
         maxVolumeDb: -12
       });
       assert.equal(gate.ok, true);
+    } finally {
+      if (saved.pexels === undefined) delete process.env.PEXELS_API_KEY;
+      else process.env.PEXELS_API_KEY = saved.pexels;
+      if (saved.pixabay === undefined) delete process.env.PIXABAY_API_KEY;
+      else process.env.PIXABAY_API_KEY = saved.pixabay;
+    }
+  });
+
+  it('passport-stamp short finds real stand-in pictures after welcome-sign and stamp searches fail', async () => {
+    process.env.PEXELS_API_KEY = 'pex';
+    process.env.PIXABAY_API_KEY = 'pix';
+    const jpeg = await jpegStill();
+    let standIn = false;
+    const fetchImpl = async (url) => {
+      const text = decodeURIComponent(String(url)).replace(/\+/g, ' ').replace(/_/g, ' ');
+      const pages = {};
+      const photoHits = [];
+      const stamp = Math.abs([...text].reduce((sum, ch) => sum + ch.charCodeAt(0), 0)) % 40;
+      const addStill = (id, title, categories) => {
+        pages[id] = commonsStill(id, title, categories);
+        photoHits.push(pixabayPhoto(id, title));
+      };
+      if (/welcome sign|government stamp|city limit/i.test(text) && !standIn) {
+        addStill(11, 'City limit sign locator map', 'Maps');
+        addStill(12, 'Rubber stamp logo packaging', 'Logos');
+      } else if (/passport|border crossing|airport/i.test(text)) {
+        addStill(70 + stamp, /stamp/i.test(text) ? 'Passport control desk with stamp' : 'Airport passport control hall', 'Passports');
+      } else if (/Schengen|highway|border/i.test(text)) {
+        addStill(21, 'Schengen Area highway border crossing', 'Borders');
+      } else if (/identification|identity card/i.test(text)) {
+        addStill(31, 'Government identification card on a counter', 'Identity cards');
+      } else if (/computer|monitor|security/i.test(text)) {
+        addStill(41, 'Border security computer monitor', 'Computers');
+      } else if (/European passport|passport/i.test(text)) {
+        addStill(51, 'European passport', 'Passports');
+      }
+      return {
+        ok: true,
+        status: 200,
+        headers: { get: () => null },
+        json: async () => ({
+          hits: photoHits,
+          videos: [],
+          results: [],
+          collection: { items: [] },
+          search: [],
+          entities: {},
+          query: { pages }
+        }),
+        arrayBuffer: async () => new Uint8Array(await jpeg).buffer
+      };
+    };
+    const scenes = [
+      { narration: 'Five countries skip the passport stamp.', visual: 'European passport', speechDuration: 4 },
+      { narration: 'The Schengen Area highway has no booth.', visual: 'Schengen Area highway border crossing', speechDuration: 4 },
+      { narration: 'A welcome sign is not the border check.', visual: 'international welcome sign country road', speechDuration: 4 },
+      { narration: 'Officers still read an identity card.', visual: 'government identification card metallic counter', speechDuration: 4 },
+      { narration: 'The old ink stamp is gone.', visual: 'official government stamp wooden desk', speechDuration: 4 },
+      { narration: 'A computer now records the crossing.', visual: 'border security computer monitor data', speechDuration: 4 }
+    ];
+    const first = [
+      'European passport',
+      'Schengen Area highway border crossing',
+      'international welcome sign country road',
+      'government identification card metallic counter',
+      'official government stamp wooden desk',
+      'border security computer monitor data'
+    ];
+    const complete = async (prompt, { images } = {}) => {
+      if (prompt.startsWith('These scenes still have no approved picture')) standIn = true;
+      const judged = approveFromPrompt(prompt, images, (text) => {
+        if (/locator map|logo packaging|Maps|Logos/i.test(text)) return false;
+        return /passport|border|Schengen|identity|identification|computer|monitor|airport/i.test(text);
+      });
+      if (judged) return judged;
+      const retry = prompt.startsWith('No usable picture');
+      const replacing = prompt.startsWith('These scenes still have no approved picture');
+      return {
+        scenes: scenes.map((_, index) => {
+          let entity = first[index];
+          if (replacing && (index === 2 || index === 4)) entity = index === 2 ? 'passport control' : 'passport stamp';
+          else if (retry && index === 2) entity = 'international welcome sign';
+          else if (retry && index === 4) entity = 'official government stamp';
+          return { index, entity, queries: [entity, entity, entity] };
+        }).filter((row) => prompt.includes(`${row.index}.`) || prompt.includes('already tried:'))
+      };
+    };
+    try {
+      const out = await generateFreeVisuals(
+        { format: 'short' },
+        { scenes },
+        mkdtempSync(path.join(tmpdir(), 'passport-')),
+        { scenes: scenes.map((_, index) => ({ index })) },
+        { fetchImpl, complete, topic: '5 Countries You Can Visit Without a Passport Stamp' }
+      );
+      assert.equal(out.sceneLog[2].real, true, 'welcome-sign scene should keep a real stand-in picture');
+      assert.equal(out.sceneLog[4].real, true, 'stamp scene should keep a real stand-in picture');
+      const real = scenes.map((_, index) => out.sceneLog.filter((row) => row.scene === index).some((row) => row.real));
+      assert.equal(real.filter(Boolean).length >= 5, true, `expected at least 5 real scenes, got ${real.filter(Boolean).length}`);
+      const gate = assessGate({
+        scenes: real.map((ok) => ({ imagery: ok ? 'real' : 'card', relevant: ok })),
+        audioSeconds: 28,
+        videoSeconds: 28,
+        maxVolumeDb: -12
+      });
+      assert.equal(gate.ok, true);
+      const refused = assessGate({
+        scenes: [...real.map((ok) => ({ imagery: ok ? 'real' : 'card', relevant: ok })).slice(0, 4), { imagery: 'card', relevant: false }, { imagery: 'card', relevant: false }],
+        audioSeconds: 28,
+        videoSeconds: 28,
+        maxVolumeDb: -12
+      });
+      assert.equal(refused.ok, false);
+      assert.match(refused.reasons.join(' '), /under 80%/);
     } finally {
       if (saved.pexels === undefined) delete process.env.PEXELS_API_KEY;
       else process.env.PEXELS_API_KEY = saved.pexels;
