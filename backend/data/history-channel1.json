@@ -1,6 +1,5 @@
 {
   "usedTopics": [
-    "What's Behind the Viral Reaction to Sylvester Stallone's Career Resurgence?",
     "The Rise of Luxury SUVs in Hipster Culture: A Look at the 1973 Ford Bronco Revival",
     "The Stock Market's Wild Ride: How Trump's Truth Social Promotions Affected Wall Street",
     "The Dark Side of Nostalgia: How Retro TV Shows Like 'Daughter from Hell' Are Influencing Modern Entertainment",
@@ -199,15 +198,10 @@
     "A Teaspoon of Neutron Star Weighs About a Billion Tons",
     "The Eiffel Tower Grows Up to 6 Inches Every Summer",
     "Inside an Aircraft Carrier Engine Room 😱 | How Does This Giant Ship Move? 🚢 #Shorts",
-    "How Many Countries Fit Inside the Soviet Union? (True Size) #shorts"
+    "How Many Countries Fit Inside the Soviet Union? (True Size) #shorts",
+    "The Restaurant You Can Only Reach by Boat or Cable Car"
   ],
   "videos": [
-    {
-      "title": "How Submarine Crews Escape Trapped Vessels with 96 Hours of Air",
-      "url": "https://youtu.be/9d3XWgu5vJI",
-      "format": "short",
-      "publishedAt": "2026-09-08T23:54:36.968Z"
-    },
     {
       "title": "What Happens When an 800,000-Pound Cargo Plane Lands 15 MPH Too Fast?",
       "url": "https://youtu.be/L8ERN8-ar54",
@@ -16709,6 +16703,133 @@
           "notes": [
             "over-30",
             "number",
+            "noun"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "How every ingredient reaches this isolated cliffside restaurant",
+      "url": "https://youtu.be/_URsZLCI0V8",
+      "format": "short",
+      "publishedAt": "2027-01-02T02:25:13.467Z",
+      "sourcePoolItem": "The Restaurant You Can Only Reach by Boat or Cable Car",
+      "pillar": "extremeNature",
+      "shortVariant": "standard",
+      "sources": [
+        {
+          "provider": "pixabay",
+          "id": 10329298,
+          "kind": "image",
+          "user": "ahmetyuksek",
+          "pageUrl": "https://pixabay.com/photos/amalfi-coastal-town-10329298/",
+          "query": "cliffside restaurant remote rock faces and",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28899867,
+          "kind": "image",
+          "user": "Ahmet",
+          "pageUrl": "https://www.pexels.com/photo/scenic-cliffside-restaurant-in-lush-surroundings-28899867/",
+          "query": "cliffside restaurant",
+          "license": ""
+        },
+        {
+          "provider": "pexels",
+          "id": 28899867,
+          "kind": "image",
+          "user": "Ahmet",
+          "pageUrl": "https://www.pexels.com/photo/scenic-cliffside-restaurant-in-lush-surroundings-28899867/",
+          "query": "cliffside restaurant",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 8489587,
+          "kind": "image",
+          "user": "CapDeXai66",
+          "pageUrl": "https://pixabay.com/photos/ship-ocean-mountains-mammals-sea-8489587/",
+          "query": "passenger boat cutting through calm blue",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 208947,
+          "kind": "video",
+          "user": "Moviemacker",
+          "pageUrl": "https://pixabay.com/videos/id-208947/",
+          "query": "cable car suspended hundreds feet above",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 2044037,
+          "kind": "image",
+          "user": "Daria-Yakovleva",
+          "pageUrl": "https://pixabay.com/photos/apples-fruits-food-fresh-healthy-2044037/",
+          "query": "wooden crate",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 49338,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-49338/",
+          "query": "historic building weathered wooden beams and",
+          "license": ""
+        },
+        {
+          "provider": "pixabay",
+          "id": 49338,
+          "kind": "video",
+          "user": "Matthias_Groeneveld",
+          "pageUrl": "https://pixabay.com/videos/id-49338/",
+          "query": "historic building weathered wooden beams and",
+          "license": ""
+        },
+        {
+          "provider": "commons",
+          "id": 90777786,
+          "kind": "video",
+          "user": "Tom Ackroyd",
+          "pageUrl": "https://commons.wikimedia.org/wiki/File:Wellington_Cable_Car_2020-05-17.webm",
+          "query": "cable car line",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "provider": "pexels",
+          "id": 38770408,
+          "kind": "video",
+          "user": "DailyMeh",
+          "pageUrl": "https://www.pexels.com/video/coastal-restaurant-dining-overlooking-sunset-ocean-38770408/",
+          "query": "cliffside restaurant glowing softly sunset",
+          "license": ""
+        }
+      ],
+      "titleCandidates": [
+        {
+          "title": "How every ingredient reaches this isolated cliffside restaurant",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "Why you need a cable car to reach this Norway restaurant",
+          "score": 4,
+          "notes": [
+            "over-30",
+            "noun"
+          ]
+        },
+        {
+          "title": "The cliffside restaurant in Norway with zero roads",
+          "score": 4,
+          "notes": [
+            "over-30",
             "noun"
           ]
         }
